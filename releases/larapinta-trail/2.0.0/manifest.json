@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "All 12 sections through Tjoritja / West MacDonnell National Park, from Alice Springs Telegraph Station through Simpsons Gap, Ellery Creek and Ormiston Gorge to Mount Sonder.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3330048,
+      "path": "releases/larapinta-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "97dc06bf975cf767062399ff79a96a2ee7d84f38e74cbbb76785903bcc8c9718",
+      "validation": {
+        "empty_tile_count": 25,
+        "logical_tiles_sha256": "ea66f3a2ab8428649634e64f9bc0c99d10ff1f0cf8ac28c3e27529eeb2986bb2",
+        "tile_count": 1818
+      }
+    },
+    "grid": {
+      "bytes": 1224704,
+      "path": "releases/larapinta-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "c4849c7ebb0cb3934d955ea043a8d4d731430c00b781e3f40e754c6911e1cd22",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f58146defe75971dc982bd70854d45dcd48cc15c3940bd7b888b1fb9b19e2689",
+        "tile_count": 3135
+      }
+    },
+    "hillshade": {
+      "bytes": 7733248,
+      "path": "releases/larapinta-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4bdb88de7d80127e21bd13a4433e2fa95d5e0ddfbbe96f4d846954a9c02e2f65",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c2cfb592cfdfe2a2f179989a863c2413556302b8ef5d51952459099280df2602",
+        "tile_count": 248
+      }
+    },
+    "topography": {
+      "bytes": 27246592,
+      "path": "releases/larapinta-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8536e2b6156093c5107d9a6125d6c35e82db98784d3faeacefd851280f13f21f",
+      "validation": {
+        "empty_tile_count": 43343,
+        "logical_tiles_sha256": "7cd0a09b1adeba9ba4953101d1a50aa44af2111a2a83cf6878738ab4300063ab",
+        "tile_count": 49234
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13029376,
+    "path": "regions/larapinta-trail/garmin/dist/OpenBareMap-Larapinta-Trail.img",
+    "sha256": "1af0f0ffaccc84d8571b6772f6e152a666796a49b3f6f9dc8513597109eb8f45"
+  },
+  "geometryReport": {
+    "path": "build/larapinta-trail-geometry/geometry-report.json",
+    "sha256": "fceb256443a6a0cf797b7d00dd79e49f197c5f853da3e0e441e1ec9a0a156fc2"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1582530,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/larapinta-trail/northern-territory-261127.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-27T21:21:21Z",
+    "sha256": "3b0769af4840a4e759c4916905d9396dc80c5d2e2b1384fbe58d7c602831bb01",
+    "snapshot_date": "2026-11-27",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/northern-territory/northern-territory-261127.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 43869893,
+        "path": "regions/larapinta-trail/android/OpenBareMap-Android.zip",
+        "sha256": "50acca3c5434b5dc4deba6d4c3ae4e030145ce86fa1bb508dac9603e384a219a"
+      },
+      "checksumsSHA256": "d1dbd9450411590be2b30bf2c675f4695365e7fa0b41e17d118482fb86a418b4",
+      "manifestSHA256": "63cb81c3a3db3978d5890a66b4d76bd4eaa23cd360b51ac8af40990bee402087",
+      "path": "regions/larapinta-trail/android",
+      "validationSHA256": "5e49314ba68f976ed24cd03982335087ec01ebf131a5e5ff907ed1e33fecf8c2"
+    },
+    "ios": {
+      "checksumsSHA256": "d838b3b7ec378d1776dbfa30b32eed2a9047387ee278c3d5c1a566c54045f57a",
+      "manifestSHA256": "fe6762a8527db7073de85311a628c5288196dbeafd57bab33310093cef77c040",
+      "path": "regions/larapinta-trail/ios",
+      "validationSHA256": "285fdd6b9b2bc34f6e8a0a5007aa3ce75f9412b270032dc9263d802f1ac6fbfc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "larapinta-trail",
+  "styleSHA256": "0e1e92170f3fad1c91f943c99b2a97358a327f42a42c8a1a52eb3b0c80748132",
+  "terrainLockSHA256": "82ef40050811e219b68004d4951dc08cce2102949bae87a24ba43f585fc3d3c9",
+  "validation": "validation.json"
+}

@@ -367,6 +367,17 @@ three. Each had zero mapped permanent snowfields. More than 99% of the mapped
 glacier area in each footprint overlaps the historical RGI 6.0 outlines.
 These editions retain the OpenStreetMap outlines and use the historical
 inventory for comparison.
+
+The Manaslu extract has 558 OSM glacier polygons covering 508.8 km² within the
+edition footprint. The historical RGI 6.0 outlines overlap 387.2 km². The
+ICIMOD 2020 layer contributes 417 outlines to the comparison and overlaps
+436.1 km², about 86% of the mapped OSM glacier area. The 94 OSM outlines
+with at most 100 m² of individual overlap cover 8.5 km² in total. The edition
+retains the dated OSM geometry and uses both inventories as references.
+The locked OSM extract has zero features tagged as permanent snowfields.
+The reference layers inventory glaciers, so the comparison leaves permanent
+snowfield coverage unverified independently.
+
 Check Czech and Māori labels in the mobile archive and preview, and verify the
 Latin label preparation for Manaslu. Review the coastline, landings and any
 ferry approaches in Hornstrandir and Abel Tasman. Check the Larapinta and Via

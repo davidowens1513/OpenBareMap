@@ -113,6 +113,7 @@ REGIONS = {
         'bounds': [84.24, 28.02, 85.0, 28.81], 'date': '2026-11-22', 'sources': ['nepal'],
         'base': GEOFABRIK+'asia/nepal/', 'cache': 'nepal', 'terrain_cache': 'nepal',
         'language': 'en', 'ice': True, 'required_ice': ['glacier'],
+        'ice_note': 'Mapped ice: OpenStreetMap contributors. Manaslu glacier coverage was compared with the ICIMOD 2020 inventory and the historical Randolph Glacier Inventory. The locked OpenStreetMap extract contains no mapped permanent snowfields.',
         'coverage': 'The Manaslu Circuit from the Arughat and Soti Khola approaches through Machhakhola, Jagat, Samagaon, Samdo and Larkya La to Bimthang and Dharapani.',
         'destinations': {
             'arughat': ('Arughat approach', 84.814, 28.048), 'soti-khola': ('Soti Khola', 84.855, 28.135),

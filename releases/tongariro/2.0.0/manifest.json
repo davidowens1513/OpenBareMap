@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Tongariro, Ng\u0101uruhoe and Ruapehu, including the Alpine Crossing, Northern Circuit, Round the Mountain Track and the Whakapapa and Ohakune approaches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9596928,
+      "path": "releases/tongariro/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3d948789e0bc0dfe61906c0be9bf1948d4841bf879434beb291554738e1f7dbf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1804bd1ea38c40971c04bd379fa399ef4821e1ece6f961e27e44c621f293634f",
+        "tile_count": 1328
+      }
+    },
+    "grid": {
+      "bytes": 487424,
+      "path": "releases/tongariro/2.0.0/maps/grid.mbtiles",
+      "sha256": "48de70e5d870a9bb38fb6c471aeda77d1aca711d295ed1e00b27ec503e2f8ea1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "276d3f0f183e8fb83f0cfa9cb06e8e8cdc2d400f9db25fbbb0514a187c748b7e",
+        "tile_count": 1318
+      }
+    },
+    "hillshade": {
+      "bytes": 4165632,
+      "path": "releases/tongariro/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a72dc2822443ebb7a47f499f7adee8c864a8b72c9d5ba15ba918355281c3fe2d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6de59ffcf92a401d1675a20b4456dfce46eec631a59f1806c3e8f04b4d33ee48",
+        "tile_count": 113
+      }
+    },
+    "topography": {
+      "bytes": 19636224,
+      "path": "releases/tongariro/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "dee3cbcd63a6151ceedc7508bc52aff2b3fa78572af9b6426fe0ad3e7b6b0312",
+      "validation": {
+        "empty_tile_count": 31740,
+        "logical_tiles_sha256": "0dd3c1cfee3c0df547f84a57e4ad33c4a41b9a016a76613b98c369cb9db52c16",
+        "tile_count": 34981
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8998912,
+    "path": "regions/tongariro/garmin/dist/OpenBareMap-Tongariro.img",
+    "sha256": "550d951523d4f7440965433730fe246baa71eba325ac31f38a7181df71ebb526"
+  },
+  "geometryReport": {
+    "path": "build/tongariro-geometry/geometry-report.json",
+    "sha256": "c80c3599229ef4dab2997cc334313194b7341937b37e42e9a32aa415ad2dfbfb"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8090260,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/tongariro/new-zealand-261119.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-19T21:22:20Z",
+    "sha256": "27ec06520e96ddf956a39028a58bf8e64e61147aa261bc26b9f44c4098930a9a",
+    "snapshot_date": "2026-11-19",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261119.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 38520299,
+        "path": "regions/tongariro/android/OpenBareMap-Android.zip",
+        "sha256": "222bb844e7351541f9a5122f5e3ffc4d848c393c77157c1e3cd62a7dd0825589"
+      },
+      "checksumsSHA256": "dbf7c60c396a282eaae429e5423200071bbf6c7c5634bb986c37847bdf852623",
+      "manifestSHA256": "22b9bcf572dd488df9c5fd9ac592a96c6bda333586b63e8c387b9ba49ac156b7",
+      "path": "regions/tongariro/android",
+      "validationSHA256": "f783241a293a573fd1dd95e5cc902f7d48efbf31623c484d177ab797776e31ed"
+    },
+    "ios": {
+      "checksumsSHA256": "210b3be93129511184b5afd2150ae9f195f3754df90487d90a7f7a2b997ce76c",
+      "manifestSHA256": "559905391e8a358efa97e0d1fa3175d49caed6ca7c2289f41e6480b2535e1802",
+      "path": "regions/tongariro/ios",
+      "validationSHA256": "ac7d154089a07459041990276c0ab52239aed413ceff5c67db5f5a964967c54f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "tongariro",
+  "styleSHA256": "9451890a997f68ec4f5c4fca2fc7b33f85fa65e15fc244231152b66c6679e8fc",
+  "terrainLockSHA256": "e9e623a8380a4b8d8fbea1d8554f29e1d7012ec079d115f7d3c78a49fc85e804",
+  "validation": "validation.json"
+}

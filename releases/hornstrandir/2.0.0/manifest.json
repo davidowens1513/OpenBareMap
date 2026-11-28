@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Hornstrandir Nature Reserve, including Hesteyri, Hornv\u00edk, Hornbjarg, Vei\u00f0ileysufj\u00f6r\u00f0ur and the eastern fjords, plus \u00cdsafj\u00f6r\u00f0ur and the neighbouring Drangaj\u00f6kull glacier.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7639040,
+      "path": "releases/hornstrandir/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d01df7b1790373b6773b4dd0f6553d3342424655092f9d33ea780f29789dee75",
+      "validation": {
+        "empty_tile_count": 2435,
+        "logical_tiles_sha256": "0aa837a72503b000afe8f42fbe7eaf9d5235c58c2e2b056e09314d8a25115008",
+        "tile_count": 6976
+      }
+    },
+    "grid": {
+      "bytes": 1789952,
+      "path": "releases/hornstrandir/2.0.0/maps/grid.mbtiles",
+      "sha256": "bd7464b4927dca280c53cec3b540bb0db3614bcb17154e13e8ec37068531fa34",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3e9c79382e6fc9fa87c9a38e51127065f3c2c0c0526f769a56fb1376f75658d7",
+        "tile_count": 6951
+      }
+    },
+    "hillshade": {
+      "bytes": 6004736,
+      "path": "releases/hornstrandir/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4fb4603640dc4abcb52295d173a5ab5a72db219930c49a14c563fd0133ff209f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8272588310f7d83b40ff88aa5af933f5721afb27c278bc10a71a970ce686af66",
+        "tile_count": 327
+      }
+    },
+    "topography": {
+      "bytes": 19369984,
+      "path": "releases/hornstrandir/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a5ad592f206e005f9ca4a0a12f050a70e304efc519aba291d0a038fdad6f2d52",
+      "validation": {
+        "empty_tile_count": 42583,
+        "logical_tiles_sha256": "43146d503674aa1c2293d94742d5552ba3d26f6534b33bea76408470398dccdb",
+        "tile_count": 49330
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7416832,
+    "path": "regions/hornstrandir/garmin/dist/OpenBareMap-Hornstrandir.img",
+    "sha256": "ba8aabf3f6e8961e28a67afb17f8eb1ede1ed9addbb436e2d810bc11dcbd3979"
+  },
+  "geometryReport": {
+    "path": "build/hornstrandir-geometry/geometry-report.json",
+    "sha256": "fa0ea219e7589d9a80485bdb4e29d0dfcc94131f8d6d5b9174bb8ecc09f2b01e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3653928,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/hornstrandir/iceland-261121.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-21T21:20:51Z",
+    "sha256": "d2018308dabc875261cea75d66e97c7fd5f4164371b004da8e7c81776fc8e85a",
+    "snapshot_date": "2026-11-21",
+    "url": "https://download.geofabrik.de/europe/iceland/iceland-261121.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 40809534,
+        "path": "regions/hornstrandir/android/OpenBareMap-Android.zip",
+        "sha256": "0057bf96d03984eddc18b19f5bbb5cc8abdb284a031b668afdb461e7c4e56d81"
+      },
+      "checksumsSHA256": "81a965372b88a3943e13e234755b4ce00adc352ef30b62b7a2c38c5fcc0c530a",
+      "manifestSHA256": "ca4e98ae3b72ff1b9a0309c07bf878a74c77e4f965130d802adb1bacc9d6cf84",
+      "path": "regions/hornstrandir/android",
+      "validationSHA256": "0e5f6088433288c341f6cd552736cc7477d8dc60b1d57964f8c7e26102824911"
+    },
+    "ios": {
+      "checksumsSHA256": "302311971d612ab33cad9473f68d144c29b225fa7866dd6be9dd31b5392ee2ee",
+      "manifestSHA256": "da9f9898c85fbd1aab40e79b55f00ce4df454369887d44ff8e398a5ec7df0f82",
+      "path": "regions/hornstrandir/ios",
+      "validationSHA256": "eb7be266f6701d96924dda76b6ee196913adfff8fa1678a538faf7a49b0b8d9a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "hornstrandir",
+  "styleSHA256": "44134fc61779f7c46b165f97b293c7f1f5ab1a08a43275ae06341b3e7ab10ba9",
+  "terrainLockSHA256": "a808cf917f0ae5e3d9feb6ed9aaafc63e5aab067a4c81bef05bd2ae76a2095a2",
+  "validation": "validation.json"
+}
