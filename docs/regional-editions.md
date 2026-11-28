@@ -267,6 +267,51 @@ PYTHONPATH=work/python python3 scripts/stage_nine_map_release.py \
   --worldwide ../BareGPS-Worldwide/Distribution/worldwide-catalog-v1.json
 ```
 
+## Northern Japan Alps, Tasmania and US national parks collection
+
+This collection defines five new version `2.0.0` editions with Garmin family IDs
+`4908` through `4912`. The profiles use Copernicus GLO-30 and 20 m contours.
+
+| Edition | Coverage check |
+| --- | --- |
+| Northern Japan Alps | Hakuba, Tateyama and Mount Tsurugi, Kamikochi, Yari–Hotaka and Norikura. |
+| Cradle Mountain & the Overland Track | Ronny Creek to Narcissus Hut, plus the lakeside continuation and Cynthia Bay. |
+| Sequoia & Kings Canyon | Both national parks, their principal entrances, Mineral King and the Mount Whitney approach. |
+| Shenandoah | Front Royal to Rockfish Gap, including the in-park Appalachian Trail, Skyline Drive and Old Rag. |
+| Tasman Peninsula & Three Capes Track | Denmans Cove to Fortescue Bay, including Cape Pillar and Cape Hauy, plus Port Arthur and the separate Cape Raoul walk. |
+
+Check the full track or park footprints against the visitor maps from
+[Japan Ministry of the Environment](https://www.env.go.jp/park/content/000216358.pdf),
+[Tasmania Parks and Wildlife Service](https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-walk-notes),
+[Three Capes Track](https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track),
+[Sequoia and Kings Canyon](https://www.nps.gov/seki/planyourvisit/maps.htm) and
+[Shenandoah](https://www.nps.gov/shen/planyourvisit/driving-skyline-drive.htm).
+
+Review glacier and permanent-snowfield counts separately for each locked source.
+Check mapped ice in the Northern Japan Alps and Sequoia & Kings Canyon against
+[Hida Mountains glacier research](https://www.jstage.jst.go.jp/article/grj/91/1/91_910103/_article/-char/en)
+and [National Park Service glacier information](https://www.nps.gov/seki/glaciers.htm).
+Only include documented permanent ice. Verify the Japanese label glyphs in
+the offline packages and preview and check the labels rendered by the Garmin build.
+
+```sh
+export PYTHONPATH=work/python
+python3 scripts/prepare_five_map_release.py
+for edition in northern-japan-alps cradle-mountain-overland-track \
+  us-sequoia-kings-canyon us-shenandoah tasman-peninsula-three-capes; do
+  output="work/$edition-release"
+  python3 scripts/run_full_region.py --region "$edition" || exit
+  python3 scripts/build_app_distribution.py --regions "$edition" \
+    --output "$output/kits" --catalog "$output/catalog.json" || exit
+  python3 scripts/build_web_previews.py --regions "$edition" --output "$output/preview" \
+    --origin "https://downloads.appsbyonzy.dev/OpenBareMap/$edition/2.0.0/preview" || exit
+done
+
+python3 scripts/stage_five_map_release.py \
+  --website-repo ../AppsByOnzy-Website \
+  --worldwide ../BareGPS-Worldwide/Distribution/worldwide-catalog-v1.json
+```
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution
