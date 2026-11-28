@@ -56,7 +56,7 @@ REGIONS = {
             'hornvik': ('Hornvík', -22.489, 66.427), 'hornbjarg': ('Hornbjarg', -22.442, 66.461),
             'drangajokull': ('Drangajökull', -22.187, 66.145),
         },
-        'overview_land': {'isafjordur': [-23.126, 66.074], 'drangajokull': [-22.187, 66.145]},
+        'overview_land': {'isafjordur': [-23.119, 66.073], 'drangajokull': [-22.187, 66.145]},
         'inspection': ['Hesteyri'],
     },
     'abel-tasman-coast-track': {
