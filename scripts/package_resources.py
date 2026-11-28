@@ -1,7 +1,15 @@
 """Platform-neutral land-only capped coast source, preserving land MVT payloads."""
 import json
+import shutil
 import sqlite3
 from build_cartography_2 import layers, encode
+from regions import region_path
+
+
+def copy_regional_fonts(region, destination):
+    regional_fonts = region_path(region, 'fonts')
+    if regional_fonts.is_dir():
+        shutil.copytree(regional_fonts, destination, dirs_exist_ok=True)
 
 def build_capped_coast(top, coast):
     if coast.exists():raise FileExistsError(coast)

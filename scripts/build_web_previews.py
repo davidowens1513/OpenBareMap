@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from regions import terrain_html,ROOT,active_map,profile,region_style,basemap_attribution,REGIONS
 from pmtiles.convert import mbtiles_to_pmtiles
 from pmtiles.reader import Reader,MmapSource
-from package_resources import build_capped_coast
+from package_resources import build_capped_coast, copy_regional_fonts
 from package_preview_ui import package_ui
 
 def digest(p):
@@ -24,6 +24,7 @@ def build(output,origin,regions=None,cached_preview=None):
  if output.exists():raise FileExistsError(output)
  output.mkdir(parents=True);assets=output/'assets';assets.mkdir();maps=output/'data';maps.mkdir()
  for folder in ['fonts','sprites']:shutil.copytree(ROOT/'viewer'/folder,assets/folder)
+ for region in regions:copy_regional_fonts(region,assets/'fonts')
  for file in ['maplibre-gl.js','maplibre-gl.css','LICENSE.txt']:shutil.copyfile(ROOT/'viewer/vendor'/file,assets/file)
  (assets/'terrain-attribution.html').write_text(terrain_html(regions))
  shutil.copyfile(ROOT/'viewer/townlands.geojson',assets/'townlands.geojson')

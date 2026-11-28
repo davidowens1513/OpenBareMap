@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Sequoia and Kings Canyon national parks and their main approaches, including Giant Forest, Grant Grove, Cedar Grove, Mineral King and Mount Whitney.",
+  "datasets": {
+    "basemap": {
+      "bytes": 41730048,
+      "path": "releases/us-sequoia-kings-canyon/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1d94fb474cd60f98c55ba7198383165c326309f02e84d4778ded60652ef3bcb7",
+      "validation": {
+        "empty_tile_count": 10,
+        "logical_tiles_sha256": "09482a026abdd4abf0951b90fa446d66b110bf6cc8683b64a7ad20e3131b8937",
+        "tile_count": 5190
+      }
+    },
+    "grid": {
+      "bytes": 1900544,
+      "path": "releases/us-sequoia-kings-canyon/2.0.0/maps/grid.mbtiles",
+      "sha256": "baedc9cbfd1075551a56a2525f8266e5d5b69fcdc7ccc1f064d6ff82c9d84586",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5012550a95f3a16c169edaf36bed80a0623381c4d12ee23895234bfa95655b60",
+        "tile_count": 5179
+      }
+    },
+    "hillshade": {
+      "bytes": 16752640,
+      "path": "releases/us-sequoia-kings-canyon/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "531a5d7891af0a52ff3f2fad6a84745e3d85d66d1975017c4821517213bc8bda",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f4554f0975a959f71a7c355062686fd54d2e7f004b4b1c0c71a0c203ab5769f0",
+        "tile_count": 366
+      }
+    },
+    "topography": {
+      "bytes": 108482560,
+      "path": "releases/us-sequoia-kings-canyon/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f9ba05dd5a52dd77d5725ba83f9142eb138ef2384286ce8e51a1274a918bfb50",
+      "validation": {
+        "empty_tile_count": 47796,
+        "logical_tiles_sha256": "1c6367b258b22c556dc93c622edcae1491cad0eda111298ef1bf2f7867488299",
+        "tile_count": 56161
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 41721856,
+    "path": "regions/us-sequoia-kings-canyon/garmin/dist/OpenBareMap-US-Sequoia-Kings-Canyon.img",
+    "sha256": "19da064b6440fa16d225b30e4995631fc7bc66b6e3e655b70f0bc51f2e16466e"
+  },
+  "geometryReport": {
+    "path": "build/us-sequoia-kings-canyon-geometry/geometry-report.json",
+    "sha256": "a09cf15b8271eb75eea3b0aa13ab68cc4753ae11460430f0aa5cad8ea974a8ae"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 24109616,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/us-sequoia-kings-canyon/california-261120.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-20T21:21:21Z",
+    "sha256": "0f644fcbc20331d0debcb3eb312a4629388745647650168fb309017fb1a77831",
+    "snapshot_date": "2026-11-20",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261120.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 173268959,
+        "path": "regions/us-sequoia-kings-canyon/android/OpenBareMap-Android.zip",
+        "sha256": "b796e20a6cddc123f7f5561118dffe94182b9a4bd624e4fd0b5133f77ec35bf0"
+      },
+      "checksumsSHA256": "8eaf7b84f90fd390d82873b1250ce43be5c2f52def1e2d3fe1d3249c3bb85104",
+      "manifestSHA256": "4e8798f2bfd5a914612e927d9ca5db42f4616ea390cdacf4b4efeee8b7b74d4a",
+      "path": "regions/us-sequoia-kings-canyon/android",
+      "validationSHA256": "d7634605e7a02715477083b65a9a8dcc0307e8f7634fe3eb6b8d6109a08d91f1"
+    },
+    "ios": {
+      "checksumsSHA256": "862487706254a132932c243e78ad5d50245efa13e649e5737f72f0f43bfdfc68",
+      "manifestSHA256": "5534570d272f88a41d6b202cb734d41fa0fb337950b28c51643d7c2641bb5302",
+      "path": "regions/us-sequoia-kings-canyon/ios",
+      "validationSHA256": "65949b281ddf86e4d31088877b6404f187ec870448474fd6eaee73458c8b5599"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "us-sequoia-kings-canyon",
+  "styleSHA256": "0d12fe942b8eccba62fe67e2984c01be92782e1983fb28a946a7c06e6871bb44",
+  "terrainLockSHA256": "3c02b9eeb351ee496467a871f8f243d836266faa9a6cce6d8c520a413752c273",
+  "validation": "validation.json"
+}

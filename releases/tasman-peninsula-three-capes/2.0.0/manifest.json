@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Tasman Peninsula, including Port Arthur, the Three Capes Track from Denmans Cove to Fortescue Bay via Cape Pillar and Cape Hauy, and the separate Cape Raoul walk.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3145728,
+      "path": "releases/tasman-peninsula-three-capes/2.0.0/maps/basemap.mbtiles",
+      "sha256": "44a441fd335aa8c710644733a918b8ea3a0c23e8d3942ecae6b26cfdbd7a12e5",
+      "validation": {
+        "empty_tile_count": 92,
+        "logical_tiles_sha256": "c626765633329d949fee661eefd56b6f64b44fc9f0647608ae9779eef27331e6",
+        "tile_count": 723
+      }
+    },
+    "grid": {
+      "bytes": 417792,
+      "path": "releases/tasman-peninsula-three-capes/2.0.0/maps/grid.mbtiles",
+      "sha256": "c7d2b14c6a02ca12aecc1b7d2e335273d0a97e5ccccef2837b5156490319a08f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "267c31f51cf83efe605a8262dd8bd87ac22d6978c890e668c3dc992bb7d667c3",
+        "tile_count": 1196
+      }
+    },
+    "hillshade": {
+      "bytes": 1200128,
+      "path": "releases/tasman-peninsula-three-capes/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9bc15a3a7c10a4711b0b5eba30c92e5d3e167c546ae0aaaa8af660f9fbef69d5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2c443171db24edf7dde46e85de09867155dd57153b98d26c6dfb230179a1d89d",
+        "tile_count": 68
+      }
+    },
+    "topography": {
+      "bytes": 5668864,
+      "path": "releases/tasman-peninsula-three-capes/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4acfe7bf0b6ef24273efbb9e6917b22c79867f867924b601b02116c65194b67b",
+      "validation": {
+        "empty_tile_count": 18792,
+        "logical_tiles_sha256": "5cdf9e4f34b1e64821cd1bef496a51626e393935a1ee80883f1c499098b59783",
+        "tile_count": 20625
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2557952,
+    "path": "regions/tasman-peninsula-three-capes/garmin/dist/OpenBareMap-Tasman-Peninsula-Three-Capes.img",
+    "sha256": "e2f46773d784b80d0d59d9ae8b4cf421744e833a92f549cc495ac30fe0191d68"
+  },
+  "geometryReport": {
+    "path": "build/tasman-peninsula-three-capes-geometry/geometry-report.json",
+    "sha256": "fef644664bc0800b77df5ea56dab9875511b530d88e86605ce1f7f2daf10bde7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3826719,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/tasman-peninsula-three-capes/tasmania-261126.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-26T21:21:01Z",
+    "sha256": "004f17dcc60b844d3dd7f6f7953864af264a48840c835a8148fb8932b442300f",
+    "snapshot_date": "2026-11-26",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/tasmania/tasmania-261126.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15373144,
+        "path": "regions/tasman-peninsula-three-capes/android/OpenBareMap-Android.zip",
+        "sha256": "cf6b7bc2acae5d050cec0c241af235449ef05b1d55bb1581a4ace92b60b58266"
+      },
+      "checksumsSHA256": "72cde8d150223fa4fc664732f3898e8bcdd60f8dc231cc1e63f7f135da87a061",
+      "manifestSHA256": "e1fc297a591f81a29e1219cdd694e8efa73645203774629e077b950a30bd26a4",
+      "path": "regions/tasman-peninsula-three-capes/android",
+      "validationSHA256": "60ecd6eb9103c1cea3aab8ca0e1f8a877348bde05f0b434f5b32656ff949f29f"
+    },
+    "ios": {
+      "checksumsSHA256": "5fc82094d56890093c9e7a1d13ec34a9476eacebc61214efb9606ff49cad33af",
+      "manifestSHA256": "ded16c7d6f2a31cb87086c4fa0569826872ed669c2d2560218d490a7bb0c4e92",
+      "path": "regions/tasman-peninsula-three-capes/ios",
+      "validationSHA256": "8561735a66ab6b61a9965c713c1c1cfd871fa36bde280f6c5605d20d43d28ec6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "tasman-peninsula-three-capes",
+  "styleSHA256": "c529c6786c65e01d6e3ad22b15f67fad671cf342af80c6fa83d7784e0b00113b",
+  "terrainLockSHA256": "d3871851d1ccdc4ca16856aed09c6f97b543d0e3b0b05acc67293271ff4450fe",
+  "validation": "validation.json"
+}

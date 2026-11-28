@@ -293,11 +293,32 @@ Check mapped ice in the Northern Japan Alps and Sequoia & Kings Canyon against
 and [National Park Service glacier information](https://www.nps.gov/seki/glaciers.htm).
 Cross-check the two US footprints against the
 [glacier and perennial snowfield inventory](https://pubs.usgs.gov/publication/70249503).
-The preliminary Sequoia & Kings Canyon OSM extract contains 109 glacier
-polygons and no features tagged as permanent snowfields. Compare the source
-classifications and outlines with the inventory before accepting the map.
-Only include documented permanent ice. Verify the Japanese label glyphs in
-the offline packages and preview and check the labels rendered by the Garmin build.
+The first Sequoia & Kings Canyon build had 109 OpenStreetMap glacier polygons,
+of which 91 were tagged as derived from the National Hydrography Dataset.
+The [US Forest Service polygon service](https://apps.fs.usda.gov/fsgisx02/rest/services/wo_nfs_gstc/WO_OSC_Glaciers/MapServer/2)
+returned 29 glacier outlines and no perennial snowfield outlines within the
+edition bounds. Nineteen inventory polygons intersected an OpenStreetMap
+outline. The inventory subset uses 2013–2014 imagery and excludes features
+smaller than 0.01 km². The reviewed edition uses the inventory polygons for
+its ice layer and retains the existing basemap source, topography, grid and
+hillshade. The inventory's coverage and imagery dates limit what the ice
+layer can show.
+
+The Northern Japan Alps source contained 25 glacier-tagged polygons after
+excluding seasonal ice. The reviewed layer retains eight OpenStreetMap
+outlines matched to measured glaciers and uses the permanent-snowfield
+symbol for Hakuba Daisekkei and Tsurugisawa. The published studies also
+identify glaciers at Shakushizawa and Shiroumazawa. The source extract had
+no outline that could be confidently matched to either, so they are omitted
+from this edition. The two Tasmania footprints and Shenandoah yielded zero
+glacier and permanent snowfield polygons in their locked extracts.
+
+`scripts/prepare_five_map_ice.py` records the classifications and reviewed
+inputs. `scripts/prepare_japanese_glyphs.py` selects the Noto Sans CJK JP
+ranges used by the Japanese basemap. The mobile packages and preview include
+the selected glyphs and their SIL Open Font License. Garmin binary inspection
+checks the English place label Hakuba; hardware label rendering still needs
+verification.
 
 ```sh
 export PYTHONPATH=work/python

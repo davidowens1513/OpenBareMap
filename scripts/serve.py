@@ -97,6 +97,13 @@ class Handler(BaseHTTPRequestHandler):
             return
         name = 'index.html' if path == '/' else path.lstrip('/')
         target = (ROOT/'viewer'/name).resolve()
+        if name.startswith('fonts/'):
+            from regions import region_path
+            font_root = region_path(self.server.region, 'fonts').resolve()
+            local_font = (font_root / name.removeprefix('fonts/')).resolve()
+            if local_font.is_relative_to(font_root) and local_font.is_file():
+                self.reply(200, local_font.read_bytes(), 'application/x-protobuf')
+                return
         if not target.is_relative_to((ROOT/'viewer').resolve()) or not target.is_file():
             self.reply(404)
             return
