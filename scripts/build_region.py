@@ -160,10 +160,14 @@ def main():
             for item in json.loads(region_path(region,'active-map.json').read_text())['datasets'].values():
                 if digest(ROOT/item['path'])!=item['sha256']:raise ValueError('Selected output changed')
     if args.stage in ('packages','all'):
-        if profile(region).get('permanentIce'):
+        from validate_region import label_glyphs, permanent_ice_counts
+        edition = profile(region)
+        if edition.get('labelGlyphs'):
+            label_glyphs(region)
+        if edition.get('permanentIce'):
             report = ROOT/'build'/(region+'-release')/'build.json'
-            if not json.loads(report.read_text())['geometryReport'].get('permanentIce'):
-                raise ValueError('Rebuild the regional maps with permanent ice before packaging')
+            counts = permanent_ice_counts(edition, json.loads(report.read_text())['geometryReport'])
+            print(f'{region}: source ice counts before packaging: {counts}', flush=True)
         if not (ROOT/'regions'/region/'legend/legend-manifest.json').exists():run(sys.executable,'scripts/build_app_legend.py','--region',region)
         for platform,builder in [('ios','ios/build_bundle.py'),('android','android/build_package.py')]:
             output=ROOT/'regions'/region/platform

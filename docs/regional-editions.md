@@ -341,33 +341,68 @@ python3 scripts/stage_five_map_release.py \
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution
-catalogue as baselines. Define the next collection using the same
+catalogue as baselines. Use separate release checkouts and preserve unrelated local
+changes. Define the next collection using the same
 `collection_cli` entry point as the eight- and nine-map scripts, with the
 new region IDs, countries, groups and work folder. Register each edition
 in the appropriate group in `config/preview-region-groups.json`.
 
-Run the collection staging command without `--publish-assets`. Review the
-release plan, generated map cards, area pages, coverage graphics and both
-site archives. The standalone catalogue, area directory and sitemap live
-under `openbaremap/`. The Apps by Onzy count is updated under `site/`.
-New coverage SVGs are generated when an area has no checked-in illustration.
-Review or update an existing illustration if the geographic footprint changes.
+Before acquiring sources, run the collection script with `--preflight` in
+the shell that will publish. It checks Geofabrik, all three GitHub `main`
+branches, read access through the configured R2 remote, and the two authenticated
+Wrangler Pages targets. Use macOS Terminal for network steps if the Work shell
+cannot connect. Run all stages against the same SSD release checkout. If Wrangler
+or `npx` is absent, set up the CLI and authenticate before the builds. This
+preflight reads public and authenticated resources without changing them.
 
-Rerun the same command with `--publish-assets` after review. The publisher
-merges against the live catalogue bytes, saves both originals in
-`previous-catalogues/<timestamp>/` under the release folder, and regenerates
-and validates both archives before uploading any release assets. It checks
-download readbacks and PMTiles range responses before replacing the
-catalogues. Publish one collection at a time. The catalogue objects are
-written separately. If only one write succeeds, retry the same staged
-release or restore the saved originals to recover the previous list.
+After locking sources, check coverage and label scripts, and identify regions
+that need glacier and permanent-snowfield review against independent mapping or
+field studies. Record the two ice counts separately, including zero counts.
+Prepare regional offline glyphs before building mobile packages and previews.
+The regional package step checks the declared glyphs and reports the source ice
+counts before packaging. If an ice correction is needed, keep the earlier build
+and reuse the verified terrain and grid where possible. Check that the reviewed
+classes survive vector tiling and Garmin compilation.
 
-From the release folder, deploy `openbaremap-pages.zip` to the OpenBareMap
-Pages project and `appsbyonzy-pages.zip` to the Apps by Onzy Pages project.
-Then verify the new map pages and use **Check for New Maps** in BareGPS
-Worldwide. Commit the website updates and the Worldwide distribution
-catalogue, and use the Worldwide catalogue import script to refresh the
-bundled fallback for future app builds.
+Run the collection script without a mode flag to stage the release. For every
+new map, supply a contextual `coverage.svg` in the website checkout or add a
+specification to `scripts/detailed_coverage_maps.py`. Staging rejects outline-only
+graphics and checks that each graphic links directly to that map's preview.
+Review the generated graphics for useful labels, roads and water or coastline
+where relevant. Check the new area pages at phone and desktop widths, and
+verify the map cards, catalogues, preview selector, area directory, sitemap,
+attribution and totals in both site archives and the relevant READMEs. Commit the
+reviewed build metadata in the OpenBareMap checkout before publishing.
+
+Use the same arguments for each stage. For example, from the five-map OpenBareMap
+checkout, substituting the relevant script and checkout paths for a future batch:
+
+```sh
+export PYTHONPATH=work/python
+release=./scripts/stage_five_map_release.py
+website=work/release-inputs/git-website
+worldwide=work/release-inputs/git-worldwide
+python3 "$release" --website-repo "$website" --worldwide-repo "$worldwide" --preflight
+# After building the maps and preparing the coverage graphics:
+python3 "$release" --website-repo "$website" --worldwide-repo "$worldwide"
+# After reviewing the staged release:
+python3 "$release" --website-repo "$website" --worldwide-repo "$worldwide" --publish-release
+```
+
+`--publish-release` checks the staged release again, merges against the live
+catalogues, backs them up under `previous-catalogues/`, and uploads and verifies
+the files and PMTiles range responses before publishing the catalogue entries.
+It verifies both live catalogue files, deploys and checks the two production sites,
+including each new coverage graphic, then imports the published Worldwide fallback
+and commits and pushes the release files to all three GitHub `main` branches with
+regular fast-forward pushes. The script prints the failing phase and command or
+URL. Rerun the same command to resume. It reuses verified upload receipts and
+checks each public site before redeploying it. Keep the stage folder and commits
+until the release is verified. Publish one collection at a time. If only one
+catalogue write succeeds, retry the same staged release or restore the saved originals.
+
+Use **Check for New Maps** in BareGPS Worldwide and verify rendering on a phone
+and Garmin. Record which device checks were performed and which remain pending.
 
 ## Nepal trekking
 

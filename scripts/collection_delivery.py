@@ -1,0 +1,199 @@
+"""Preflight and finish a staged collection from a network-enabled Terminal."""
+
+import json
+import re
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+import time
+from zipfile import ZipFile
+
+from openbaremap import ROOT, digest
+from stage_us_national_parks import CATALOGUES, PUBLIC, REMOTE
+
+
+SITES = {'openbaremap': 'openbaremap.com', 'appsbyonzy': 'appsbyonzy.dev'}
+
+
+def capture(*command):
+    return subprocess.check_output(list(map(str, command)))
+
+
+def git(repository, *args):
+    return capture('git', '-C', repository, *args).decode().strip()
+
+
+def remote_main(repository):
+    return git(repository, 'ls-remote', '--exit-code', 'origin', 'refs/heads/main').split()[0]
+
+
+def check_git(repository):
+    remote = remote_main(repository)
+    result = subprocess.run(['git', '-C', str(repository), 'merge-base', '--is-ancestor', remote, 'HEAD'])
+    if result.returncode:
+        raise ValueError(f'{repository}: release checkout must include current origin/main ({remote})')
+
+
+def pages_projects(rows):
+    projects = {}
+    for project, domain in SITES.items():
+        matches = [row['Project Name'] for row in rows
+                   if domain in re.split(r'[\s,]+', row.get('Project Domains', ''))]
+        if not matches:
+            matches = [row['Project Name'] for row in rows if row.get('Project Name') == project]
+        if len(matches) != 1:
+            raise ValueError(f'Wrangler could not identify one existing Pages project for {domain}')
+        projects[project] = matches[0]
+    if len(set(projects.values())) != len(SITES):
+        raise ValueError('The two public domains must deploy to different Pages projects')
+    return projects
+
+
+def phase(message, action, *args):
+    print(message, flush=True)
+    try:
+        return action(*args)
+    except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
+        raise RuntimeError(f'{message} failed: {error}') from error
+
+
+def public_bytes(url):
+    return capture('curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '45', url)
+
+
+def preflight(website, worldwide, *, sources):
+    if sources:
+        phase('Check Geofabrik', public_bytes, 'https://download.geofabrik.de/')
+    for repository in (ROOT, website, worldwide):
+        phase(f'Check GitHub main for {repository}', check_git, repository)
+    phase('Check authenticated Cloudflare R2 read', capture, 'rclone', 'cat',
+          REMOTE + CATALOGUES[1][1], '--s3-no-check-bucket')
+    if shutil.which('wrangler'):
+        wrangler = ['wrangler']
+    elif shutil.which('npx'):
+        wrangler = ['npx', '--yes', 'wrangler']
+    else:
+        raise ValueError('Install Wrangler or Node.js/npx and log in to Cloudflare before publishing')
+
+    def lookup():
+        return pages_projects(json.loads(capture(*wrangler, 'pages', 'project', 'list', '--json')))
+
+    projects = phase('Check authenticated Cloudflare Pages projects', lookup)
+    print(f'Cloudflare Pages targets: {projects}', flush=True)
+    return wrangler, projects
+
+
+def verify_catalogues(output):
+    for filename, key in CATALOGUES:
+        path = output / filename
+        url = PUBLIC + key + '?sha256=' + digest(path)
+        if public_bytes(url) != path.read_bytes():
+            raise ValueError(f'Public catalogue differs from the staged file: {url}')
+
+
+def assets_already_published(output):
+    receipt_path = output / 'public-verification.json'
+    if not receipt_path.is_file():
+        return False
+    receipts = json.loads(receipt_path.read_text())
+    plan = json.loads((output / 'release-plan.json').read_text())
+    if any(receipts.get(item['key'], {}).get('sha256') != item['sha256'] for item in plan['assets']):
+        return False
+    if any(receipts.get(key, {}).get('sha256') != digest(output / filename) for filename, key in CATALOGUES):
+        return False
+    records = [
+        (ROOT / 'distribution/app-bundles-v1/catalog.json', output / CATALOGUES[0][0]),
+        (ROOT / 'config/preview-regions.json', output / 'preview-regions.json'),
+    ]
+    for region in plan['regions']:
+        records.extend([
+            (ROOT / f'web-preview/{region}-manifest.json', output.parent / f'{region}-release/preview/manifest.json'),
+            (ROOT / f'distribution/app-bundles-v1/garmin/{region}/manifest.json',
+             output / f'garmin-manifests/{region}/manifest.json'),
+        ])
+    return all(local.is_file() and staged.is_file() and digest(local) == digest(staged)
+               for local, staged in records)
+
+
+def verify_site(site, website, output, count, revision):
+    origin = 'https://' + SITES[site]
+
+    def read(path):
+        return public_bytes(f'{origin}{path}?release={revision}')
+
+    home = read('/')
+    markers = [f'Explore {count} maps with'] if site == 'openbaremap' else [
+        f'{count} OpenBareMap editions from within the app', f'{count} offline hiking maps with',
+        f'selected areas (currently {count})',
+    ]
+    if any(marker.encode() not in home for marker in markers):
+        raise ValueError(f'Expected {count} maps in the homepage at {origin}/')
+    if site == 'openbaremap':
+        sitemap = read('/sitemap.xml')
+        plan = json.loads((output / 'release-plan.json').read_text())
+        previews = {entry['id']: entry['url'] for entry in json.loads((output / 'preview-regions.json').read_text())}
+        for region in plan['regions']:
+            path = f'/maps/{region}/'
+            if (origin + path).encode() not in sitemap:
+                raise ValueError(f'Missing sitemap entry for {origin}{path}')
+            if previews[region].encode() not in read(path):
+                raise ValueError(f'Missing interactive preview at {origin}{path}')
+            graphic = path + 'coverage.svg'
+            if read(graphic) != (website / site / graphic.lstrip('/')).read_bytes():
+                raise ValueError(f'Public coverage graphic differs: {origin}{graphic}')
+
+
+def deploy_sites(output, website, wrangler, projects):
+    count = len(json.loads((output / CATALOGUES[0][0]).read_text())['regions'])
+    for site, project in projects.items():
+        archive_path = output / (site + '-pages.zip')
+        revision = digest(archive_path)[:16]
+        try:
+            verify_site(site, website, output, count, revision)
+        except (ValueError, subprocess.CalledProcessError):
+            print(f'Deploy {SITES[site]} to Pages project {project}', flush=True)
+            # Outside the Git checkout, Wrangler defaults to the project's configured production branch.
+            with TemporaryDirectory(prefix='openbaremap-pages-') as directory:
+                with ZipFile(archive_path) as archive:
+                    archive.extractall(directory)
+                subprocess.run([*wrangler, 'pages', 'deploy', '.', '--project-name', project],
+                               cwd=directory, check=True)
+            for attempt in range(3):
+                try:
+                    verify_site(site, website, output, count, revision)
+                    break
+                except (ValueError, subprocess.CalledProcessError):
+                    if attempt == 2:
+                        raise
+                    time.sleep(3)
+        print(f'Verified live Pages site {SITES[site]}', flush=True)
+
+
+def record_and_push(output, website, worldwide, regions):
+    distribution = worldwide / 'Distribution/worldwide-catalog-v1.json'
+    shutil.copyfile(output / CATALOGUES[1][0], distribution)
+    subprocess.run([sys.executable, worldwide / 'Scripts/import_worldwide_catalog.py'], check=True)
+    jobs = (
+        (ROOT, 'Record published map collection', [
+            'distribution/app-bundles-v1/catalog.json', 'distribution/r2-assets.json', 'config/preview-regions.json',
+            *(f'distribution/app-bundles-v1/garmin/{region}/manifest.json' for region in regions),
+            *(f'web-preview/{region}-manifest.json' for region in regions),
+        ]),
+        (website, 'Publish OpenBareMap collection pages', [
+            'openbaremap/index.html', 'openbaremap/maps/index.html', 'openbaremap/sitemap.xml', 'site/index.html',
+            *(f'openbaremap/maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
+        ]),
+        (worldwide, 'Sync published OpenBareMap catalogue', [
+            'Distribution/worldwide-catalog-v1.json', 'MapHills/Core/OfflineMaps/WorldwideMapCatalog.json',
+        ]),
+    )
+    for repository, message, paths in jobs:
+        git(repository, 'add', '--', *paths)
+        if git(repository, 'diff', '--cached', '--name-only', '--', *paths):
+            git(repository, 'commit', '--only', '-m', message, '--', *paths)
+        git(repository, 'push', 'origin', 'HEAD:refs/heads/main')
+        head = git(repository, 'rev-parse', 'HEAD')
+        if remote_main(repository) != head:
+            raise ValueError(f'{repository}: GitHub main does not match {head}')
+        print(f'Verified GitHub main for {repository} at {head}', flush=True)
