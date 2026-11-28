@@ -19,7 +19,7 @@ def main(region):
     if not selection.exists() or not native_report.exists():
         run('scripts/fetch_region.py','--region',region)
     if not selection.exists():
-        if region in NEPAL_REGIONS or profile(region).get('latinArabicLabels'):
+        if region in NEPAL_REGIONS or region == 'manaslu-circuit' or profile(region).get('latinArabicLabels'):
             run('scripts/prepare_nepal_labels.py','--region',region)
         top=ROOT/'build'/(region+'-topography')
         if not top.exists():run('scripts/build_topography.py',region+'-topography','--region',region)
