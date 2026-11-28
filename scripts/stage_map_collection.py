@@ -13,8 +13,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
-
-from shapely.geometry import shape
+from zipfile import ZipFile
 
 from detailed_coverage_maps import SPECS, coverage_svg
 from openbaremap import ROOT
@@ -95,45 +94,6 @@ def update_counts(page, count, *patterns):
         if changes != 1:
             raise ValueError(f'Expected one edition count matching {pattern}')
     return page
-
-
-def footprint_svg(region):
-    geometry = shape(json.loads((ROOT / 'regions' / region / 'garmin/render-coverage.geojson').read_text())['features'][0]['geometry'])
-    minimum_x, minimum_y, maximum_x, maximum_y = geometry.bounds
-    width = max(maximum_x - minimum_x, 0.01)
-    height = max(maximum_y - minimum_y, 0.01)
-    scale = min(740 / width, 370 / height)
-    offset_x = (840 - width * scale) / 2
-    offset_y = (450 - height * scale) / 2
-
-    def point(coordinate):
-        x = offset_x + (coordinate[0] - minimum_x) * scale
-        y = offset_y + (maximum_y - coordinate[1]) * scale
-        return f'{x:.1f},{y:.1f}'
-
-    def ring_path(ring):
-        coordinates = list(ring.coords)
-        return 'M' + ' L'.join(point(coordinate) for coordinate in coordinates) + 'Z'
-
-    polygons = geometry.geoms if geometry.geom_type == 'MultiPolygon' else (geometry,)
-    paths = []
-    for polygon in polygons:
-        paths.append(ring_path(polygon.exterior))
-        paths.extend(ring_path(ring) for ring in polygon.interiors)
-    label = escape(profile(region)['label'])
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img">
-<title>{label} map coverage</title>
-<rect width="840" height="450" fill="#e7f0f2"/>
-<path d="{' '.join(paths)}" fill="#55a265" fill-opacity=".42" stroke="#146b35" stroke-width="4" stroke-linejoin="round" fill-rule="evenodd"/>
-<g fill="#1c3026" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">
-<rect x="784" y="13" width="43" height="62" rx="9" fill="#fffefa" fill-opacity=".88"/>
-<text x="805.5" y="39">N</text><path d="M805.5 46l-8 18 8-5 8 5z"/>
-</g>
-<g font-family="Arial,sans-serif" font-size="26" fill="#1c3026">
-<rect y="450" width="840" height="48" fill="#fafbf7"/><path d="M0 450H840" stroke="#c8d5c6"/>
-<rect x="20" y="464" width="25" height="20" rx="3" fill="#8bc693" stroke="#146b35" stroke-width="2.5"/>
-<text x="57" y="483">Published map coverage</text>
-</g></svg>\n'''
 
 
 def format_megabytes(value):
@@ -243,12 +203,33 @@ class PageLinks(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.links = []
+        self.anchor = None
+        self.coverage_previews = []
         self.feed(path.read_text())
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag in ('a', 'link', 'img', 'script'):
             self.links.append(attrs)
+        if tag == 'a':
+            self.anchor = attrs.get('href')
+        if tag == 'img' and attrs.get('src') == 'coverage.svg':
+            self.coverage_previews.append(self.anchor)
+
+    def handle_endtag(self, tag):
+        if tag == 'a':
+            self.anchor = None
+
+
+def validate_coverage_graphic(path):
+    graphic = ET.parse(path).getroot()
+    if graphic.tag.rsplit('}', 1)[-1] != 'svg':
+        raise ValueError(f'{path}: expected an SVG coverage graphic')
+    labels = {''.join(node.itertext()).strip() for node in graphic.findall('.//{*}text')}
+    context = {label for label in labels if label and label not in {'N', 'Map coverage'}
+               and not label.startswith('Published map coverage') and not label.endswith(' km')}
+    if len(context) < 2:
+        raise ValueError(f'{path.parent.name}: coverage graphic needs at least two geographic labels')
 
 
 def require_ids(label, actual, expected):
@@ -312,7 +293,8 @@ def validate_release(output, website):
                 raise ValueError(f'{page.relative_to(website)}: missing local link {value}')
     for region in sorted(expected):
         path = directory / region
-        links = PageLinks(path / 'index.html').links
+        page = PageLinks(path / 'index.html')
+        links = page.links
         canonical = [link['href'] for link in links if link.get('rel') == 'canonical']
         if canonical != [f'{SITE_URL}/maps/{region}/']:
             raise ValueError(f'{region}: wrong canonical URL')
@@ -320,6 +302,9 @@ def validate_release(output, website):
             raise ValueError(f'{region}: coverage.svg is missing')
         if region not in staged:
             continue
+        validate_coverage_graphic(path / 'coverage.svg')
+        if page.coverage_previews != [preview_urls[region]]:
+            raise ValueError(f'{region}: coverage graphic must link to the interactive preview')
         hrefs = {link.get('href') for link in links}
         required = {preview_urls[region]}
         for platform in ('ios', 'android', 'garmin'):
@@ -360,8 +345,13 @@ def stage_websites(output, website, entries, countries, groups, count):
             page.write_text(area_page(region, downloads, countries, source_note(region)))
             coverage = destination / 'coverage.svg'
             if not coverage.exists():
-                render_coverage = coverage_svg if region in SPECS else footprint_svg
-                coverage.write_text(render_coverage(region))
+                supplied = website / coverage.relative_to(prepared)
+                if supplied.is_file() and not supplied.is_symlink():
+                    shutil.copyfile(supplied, coverage)
+                elif region in SPECS:
+                    coverage.write_text(coverage_svg(region))
+                else:
+                    raise ValueError(f'{region}: add a contextual coverage graphic or a renderer specification')
             changed += [page, coverage]
         update_directory(maps / 'index.html', countries, groups)
         update_sitemap(standalone / 'sitemap.xml', entries)
@@ -378,33 +368,77 @@ def stage_websites(output, website, entries, countries, groups, count):
             shutil.copyfile(path, target)
 
 
+def validate_pages_archives(output, website, regions):
+    pages = [
+        'index.html', 'maps/index.html', 'sitemap.xml',
+        *(f'maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
+    ]
+    for name, root, paths in (('openbaremap', 'openbaremap', pages), ('appsbyonzy', 'site', ['index.html'])):
+        archive_path = output / f'{name}-pages.zip'
+        with ZipFile(archive_path) as archive:
+            listed = set(archive.namelist())
+            for path in paths:
+                if path not in listed or archive.read(path) != (website / root / path).read_bytes():
+                    raise ValueError(f'{archive_path}: {path} differs from the reviewed site. Rerun staging.')
+
+
 def collection_cli(description, output, regions, countries, groups):
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument('--website-repo', type=Path, required=True,
                         help='AppsByOnzy-Website checkout containing openbaremap/ and site/')
-    parser.add_argument('--worldwide', type=Path, required=True)
-    parser.add_argument('--publish-assets', action='store_true')
+    parser.add_argument('--worldwide', type=Path, help='Existing Worldwide catalogue or a staging copy')
+    parser.add_argument('--worldwide-repo', type=Path, help='BareGPS Worldwide release checkout')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--preflight', action='store_true', help='Check network and credentials before acquiring inputs')
+    mode.add_argument('--publish-assets', action='store_true', help='Publish downloads and catalogues only')
+    mode.add_argument('--publish-release', action='store_true', help='Publish the reviewed collection, deploy Pages and push Git')
     args = parser.parse_args()
     website = args.website_repo.resolve()
-    if not args.worldwide.is_file():
-        parser.error('--worldwide must be the existing BareGPS Worldwide distribution catalogue')
+    worldwide_repo = args.worldwide_repo.resolve() if args.worldwide_repo else None
+    if (args.preflight or args.publish_release) and not worldwide_repo:
+        parser.error('--preflight and --publish-release require --worldwide-repo')
+    worldwide_catalogue = args.worldwide
+    if worldwide_catalogue is None and worldwide_repo:
+        worldwide_catalogue = worldwide_repo / 'Distribution/worldwide-catalog-v1.json'
+    if worldwide_catalogue is None or not worldwide_catalogue.is_file():
+        parser.error('Provide an existing Worldwide catalogue with --worldwide or --worldwide-repo')
     if not all((website / root / 'index.html').is_file() for root in SITE_ROOTS):
         parser.error('--website-repo must contain openbaremap/index.html and site/index.html')
 
     def prepare(plan, count):
         stage_websites(output, website, plan['regions'], countries, groups, count)
 
-    if args.publish_assets:
+    def publish_assets():
         manifests = {f'../{region}-release/preview/manifest.json': f'{region}-manifest.json'
                      for region in regions}
         publish(output, None, regions=regions, render_homepage=None, prepare_release=prepare,
                 preview_manifests=manifests, upload_workers=6)
+
+    if args.preflight or args.publish_release:
+        from collection_delivery import (assets_already_published, deploy_sites, phase, preflight,
+                                         record_and_push, verify_catalogues)
+        if args.publish_release:
+            plan = json.loads((output / 'release-plan.json').read_text())
+            require_ids('Staged collection', plan['regions'].keys(), set(regions))
+            validate_release(output, website)
+            validate_pages_archives(output, website, regions)
+        wrangler, projects = preflight(website, worldwide_repo, sources=args.preflight)
+        if args.preflight:
+            return
+        if not assets_already_published(output):
+            phase('Publish Cloudflare R2 assets and catalogues', publish_assets)
+        phase('Verify live download catalogues', verify_catalogues, output)
+        phase('Deploy and verify production Pages', deploy_sites, output, website, wrangler, projects)
+        phase('Record and push the published release', record_and_push, output, website, worldwide_repo, regions)
+    elif args.publish_assets:
+        publish_assets()
     else:
         output.mkdir(parents=True, exist_ok=True)
         stage(output, None, regions=regions, render=None, version_garmin=True)
-        merge_worldwide_catalogue(output / 'worldwide-catalog-v1.json', args.worldwide, regions=regions)
+        merge_worldwide_catalogue(output / 'worldwide-catalog-v1.json', worldwide_catalogue, regions=regions)
         plan = json.loads((output / 'release-plan.json').read_text())
         count = len(json.loads((output / 'app-bundles-catalog.json').read_text())['regions'])
         prepare(plan, count)
-    shutil.copyfile(output / 'worldwide-catalog-v1.json', args.worldwide)
+    if args.worldwide and not args.publish_release:
+        shutil.copyfile(output / 'worldwide-catalog-v1.json', args.worldwide)
     print(f'Verified Pages archives: {output / "openbaremap-pages.zip"} and {output / "appsbyonzy-pages.zip"}')

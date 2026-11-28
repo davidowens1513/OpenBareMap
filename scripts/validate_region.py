@@ -154,12 +154,20 @@ def label_glyphs(region, fonts=None):
     if not glyphs_for_region:
         glyphs_for_region='ÆæØøÅåÁáČčĐđŊŋŠšŦŧŽž' if region.startswith('norway-') else 'ÁáÆæÐðÍíÓóØøÚúÝý' if region=='faroe-islands' else 'ÀàÈèÉéÌìÒòÙùÄäÖöÜüß' if region=='dolomites' else 'ÀàÂâÇçÈèÉéÊêËëÎîÏïÔôÙùÛûÜüŸÿÁáÍíÓóÚúÑñ' if region=='pyrenees' else 'ÁáÉéÍíÓóÚúÑñÜü' if region=='sierra-nevada' else 'ÀàÈèÌìÒòÙùÁáÉéÓó' if region=='scotland' else 'ŴŵŶŷ'
     required={ord(c) for c in glyphs_for_region}
-    for font in (fonts or ROOT/'viewer/fonts').iterdir():
+    shared = ROOT/'viewer/fonts'
+    regional = region_path(region, 'fonts')
+    for font in (fonts or shared).iterdir():
         if not font.is_dir():continue
         glyphs=set()
         for group in sorted({code//256 for code in required}):
             filename=f'{group*256}-{group*256+255}.pbf'
-            for n,w,stack in fields((font/filename).read_bytes()):
+            source = font/filename
+            override = regional/font.name/filename
+            if fonts is None and override.is_file():
+                source = override
+            if not source.is_file():
+                raise ValueError(f'{region}: missing offline glyph range {font.name}/{filename}')
+            for n,w,stack in fields(source.read_bytes()):
                 if n==1 and w==2:
                     for number,wire,glyph in fields(stack):
                         if number==3 and wire==2:
@@ -167,6 +175,15 @@ def label_glyphs(region, fonts=None):
         if not required.issubset(glyphs):raise ValueError('Missing regional label glyphs: '+font.name)
         result[font.name]=True
     return result
+
+def permanent_ice_counts(edition, geometry):
+    counts = geometry.get('permanentIce', {})
+    if set(counts) != set(PERMANENT_ICE):
+        raise ValueError('Missing permanent ice geometry record')
+    for kind in edition.get('requiredPermanentIce', []):
+        if not counts[kind]:
+            raise ValueError(f'Regional source contains no in-coverage {kind} polygons')
+    return counts
 
 def validate(region):
     p=profile(region);active=active_map(region);output={'region':region,'coverage':p['coverage'],'status':'automated checks passed; visual and hardware acceptance pending','datasets':{}}
@@ -210,13 +227,9 @@ def validate(region):
     if geometry['osm']['sha256']!=json.loads(region_path(region,'sources.lock.json').read_text())['osm']['sha256']:raise ValueError('Wrong geometry source record')
     output['geometryProcessing']=geometry['counts']
     if p.get('permanentIce'):
-        if set(geometry.get('permanentIce', {})) != set(PERMANENT_ICE):
-            raise ValueError('Missing permanent ice geometry record')
-        output['permanentIceSourceCounts'] = geometry['permanentIce']
-        for kind in p.get('requiredPermanentIce', []):
-            if not geometry['permanentIce'][kind]:
-                raise ValueError(f'Regional source contains no in-coverage {kind} polygons')
-        for kind, count in geometry['permanentIce'].items():
+        counts = permanent_ice_counts(p, geometry)
+        output['permanentIceSourceCounts'] = counts
+        for kind, count in counts.items():
             if count and not output['detail']['basemap']['permanentIce'][kind]:
                 raise ValueError(f'No {kind} polygons survived vector tiling')
     garmin=json.loads((ROOT/'regions'/region/'garmin/build-report.json').read_text())

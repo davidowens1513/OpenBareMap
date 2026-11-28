@@ -7,10 +7,47 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
+import collection_delivery as delivery
+from stage_map_collection import PageLinks, validate_coverage_graphic
 import stage_us_national_parks as publisher
 
 
 class CollectionPublicationTests(unittest.TestCase):
+    def test_pages_project_lookup_does_not_require_a_production_branch_column(self):
+        rows = [
+            {'Project Name': 'maps-production', 'Project Domains': 'maps-production.pages.dev, openbaremap.com'},
+            {'Project Name': 'appsbyonzy', 'Project Domains': 'appsbyonzy.pages.dev'},
+        ]
+        self.assertEqual(delivery.pages_projects(rows), {
+            'openbaremap': 'maps-production', 'appsbyonzy': 'appsbyonzy',
+        })
+
+    def test_staging_rejects_an_outline_only_graphic(self):
+        with TemporaryDirectory() as temp:
+            graphic = Path(temp) / 'coverage.svg'
+            graphic.write_text('<svg><text>N</text><text>Published map coverage</text><text>20 km</text></svg>')
+            with self.assertRaisesRegex(ValueError, 'geographic labels'):
+                validate_coverage_graphic(graphic)
+            graphic.write_text('<svg><text>N</text><text>River Derwent</text><text>Dove Lake</text></svg>')
+            validate_coverage_graphic(graphic)
+
+    def test_page_check_identifies_the_link_wrapping_the_graphic(self):
+        with TemporaryDirectory() as temp:
+            page = Path(temp) / 'index.html'
+            page.write_text('<a href="expected-preview">Preview</a><a href="other"><img src="coverage.svg"></a>')
+            self.assertEqual(PageLinks(page).coverage_previews, ['other'])
+
+    def test_resume_skips_a_site_that_already_matches_publication(self):
+        with TemporaryDirectory() as temp:
+            output = Path(temp)
+            (output / delivery.CATALOGUES[0][0]).write_text('{"regions":{"one":{}}}')
+            (output / 'openbaremap-pages.zip').write_bytes(b'staged site')
+            with (patch.object(delivery, 'verify_site') as verify,
+                  patch.object(delivery.subprocess, 'run') as deploy):
+                delivery.deploy_sites(output, output, ['wrangler'], {'openbaremap': 'maps-production'})
+                verify.assert_called_once()
+                deploy.assert_not_called()
+
     def test_failed_website_validation_preserves_both_public_catalogues(self):
         originals = {
             publisher.APP_CATALOGUE: b'{"regions": {"old": {}}, "mapVersions": {"old": "1"}}\n',
