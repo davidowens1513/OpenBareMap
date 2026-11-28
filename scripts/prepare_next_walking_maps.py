@@ -20,6 +20,7 @@ REGIONS = {
     'tongariro': {
         **NZ, 'label': 'Tongariro National Park', 'bundle': 'Tongariro', 'family': 4913, 'zone': 60,
         'bounds': [175.24, -39.47, 175.86, -38.92], 'ice': True, 'required_ice': ['glacier'],
+        'ice_note': 'Mapped ice: OpenStreetMap contributors. Ruapehu glacier coverage was compared with the historical Randolph Glacier Inventory.',
         'coverage': 'Tongariro, Ngāuruhoe and Ruapehu, including the Alpine Crossing, Northern Circuit, Round the Mountain Track and the Whakapapa and Ohakune approaches.',
         'destinations': {
             'whakapapa': ('Whakapapa Village', 175.540, -39.201), 'mangatepopo': ('Mangatepopo', 175.579, -39.145),
@@ -48,6 +49,7 @@ REGIONS = {
         'bounds': [-23.55, 65.95, -21.72, 66.49], 'date': '2026-11-21', 'sources': ['iceland'],
         'base': GEOFABRIK + 'europe/iceland/', 'cache': 'iceland-southern-highlands', 'language': 'is',
         'glyphs': LETTER_CHECK + 'ÁÐÉÍÓÚÝÞÆÖáðéíóúýþæö', 'ice': True, 'required_ice': ['glacier'],
+        'ice_note': 'Mapped ice: OpenStreetMap contributors. Drangajökull coverage was compared with the historical Randolph Glacier Inventory.',
         'coverage': 'Hornstrandir Nature Reserve, including Hesteyri, Hornvík, Hornbjarg, Veiðileysufjörður and the eastern fjords, plus Ísafjörður and the neighbouring Drangajökull glacier.',
         'destinations': {
             'isafjordur': ('Ísafjörður', -23.119, 66.073), 'hesteyri': ('Hesteyri', -22.874, 66.334),
@@ -67,7 +69,7 @@ REGIONS = {
             'wainui': ('Wainui trailhead', 172.956, -40.810), 'kaiteriteri': ('Kaiteriteri', 173.018, -41.037),
         },
         'overview_land': {'south-coast': [172.984, -41.025], 'north-coast': [172.948, -40.847]},
-        'inspection': ['Kaiteriteri'],
+        'inspection': ['Marahau', 'Totaranui'],
     },
     'blue-mountains': {
         'label': 'Blue Mountains & Grand Cliff Top Walk', 'bundle': 'Blue-Mountains', 'family': 4917, 'zone': 56,
@@ -104,7 +106,7 @@ REGIONS = {
             'gaiole': ('Gaiole', 11.429, 43.466), 'castellina': ('Castellina', 11.288, 43.470),
             'siena': ('Siena', 11.335, 43.322),
         },
-        'inspection': ['Siena', 'Firenze'],
+        'inspection': ['Siena', 'Florence'],
     },
     'manaslu-circuit': {
         'label': 'Manaslu Circuit', 'bundle': 'Manaslu-Circuit', 'family': 4920, 'zone': 45,

@@ -362,6 +362,11 @@ References include the [Ruapehu glacier survey](https://www.doc.govt.nz/document
 [ICIMOD Nepal glaciers](https://geoapps.icimod.org/glacier/nepalglacier/) and the
 [Randolph Glacier Inventory](https://rgidata.org/). Record imagery dates and
 review separately where the source inventory distinguishes permanent snow.
+The Ruapehu extract has 26 glacier polygons and the Hornstrandir extract has
+three. Each had zero mapped permanent snowfields. More than 99% of the mapped
+glacier area in each footprint overlaps the historical RGI 6.0 outlines.
+These editions retain the OpenStreetMap outlines and use the historical
+inventory for comparison.
 Check Czech and Māori labels in the mobile archive and preview, and verify the
 Latin label preparation for Manaslu. Review the coastline, landings and any
 ferry approaches in Hornstrandir and Abel Tasman. Check the Larapinta and Via
