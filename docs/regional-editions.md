@@ -374,6 +374,11 @@ ICIMOD 2020 layer contributes 417 outlines to the comparison and overlaps
 436.1 km², about 86% of the mapped OSM glacier area. The 94 OSM outlines
 with at most 100 m² of individual overlap cover 8.5 km² in total. The edition
 retains the dated OSM geometry and uses both inventories as references.
+Within 5 km of the Larkya La map anchor, OSM and ICIMOD show 24.7 km² and
+24.1 km² of glacier area respectively, with 20.0 km² in common.
+In that same area the mapped Manaslu Circuit intersects 465 m of OSM-only
+glacier geometry. Its mapped line has no intersection with the ICIMOD outlines
+there. These are intersections in the source data.
 The locked OSM extract has zero features tagged as permanent snowfields.
 The reference layers inventory glaciers, so the comparison leaves permanent
 snowfield coverage unverified independently.

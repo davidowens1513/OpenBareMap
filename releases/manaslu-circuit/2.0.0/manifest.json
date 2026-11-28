@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Manaslu Circuit from the Arughat and Soti Khola approaches through Machhakhola, Jagat, Samagaon, Samdo and Larkya La to Bimthang and Dharapani.",
+  "datasets": {
+    "basemap": {
+      "bytes": 17301504,
+      "path": "releases/manaslu-circuit/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5ab3fba1f5b9aaf429d1f88e5fd67d3ed9d2f81a8bafc232f8207ec46127a6ac",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "663a0dfa2c5cd35984989773133e2fc33b375c4385c126de1a40c1ea42b849b6",
+        "tile_count": 1900
+      }
+    },
+    "grid": {
+      "bytes": 802816,
+      "path": "releases/manaslu-circuit/2.0.0/maps/grid.mbtiles",
+      "sha256": "5a90b7cf2292954295deb98e6ca61ebd42b954b179ad91a63fb848944bf14e1b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c7ca441dec16698905e230368c1c57682c40416a7f49f72c0be7655d72f225e7",
+        "tile_count": 2079
+      }
+    },
+    "hillshade": {
+      "bytes": 7438336,
+      "path": "releases/manaslu-circuit/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e8449123a824ce4267a5f9059c42b38abe41fe45a22a72c5d1843761e29f81e7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "437c903728132701a5594d4f0c6d20dd9c71f482321bb4c7ea68b19b62a8ffc8",
+        "tile_count": 157
+      }
+    },
+    "topography": {
+      "bytes": 82350080,
+      "path": "releases/manaslu-circuit/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4fe96cdbc88e814a7081697e6f9b9938fcee5febaac316899672b7662fdd9fe1",
+      "validation": {
+        "empty_tile_count": 25030,
+        "logical_tiles_sha256": "1ed36320caade5725f800cbcf95a13fe19f39a6c3d58b2020a0d8a9332ce3df1",
+        "tile_count": 28891
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28210176,
+    "path": "regions/manaslu-circuit/garmin/dist/OpenBareMap-Manaslu-Circuit.img",
+    "sha256": "a3d6d2cadd108273e29e72d7217d8fcfa0ce7c22d953791741fbf70c42443567"
+  },
+  "geometryReport": {
+    "path": "build/manaslu-circuit-geometry/geometry-report.json",
+    "sha256": "29671b0c5a9a0d799a9eff445af35aecaf0b980577f5e3419519769eff08cad8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15746276,
+    "operation": "Complete-feature regional extract with Latin cartographic names",
+    "path": "data/regions/manaslu-circuit/nepal-261122.osm.clipped.latin.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "55a547050c474f5d6d4d832604aa58065936dcddda2bc3f5e494980b7df60750",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/asia/nepal/nepal-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 112107841,
+        "path": "regions/manaslu-circuit/android/OpenBareMap-Android.zip",
+        "sha256": "399c3da980dc7b882a89fff50938385a22295e68f975e713924aab10ac660c70"
+      },
+      "checksumsSHA256": "aeb6b1e79b1b5cd0d0496d89252a3049cbee809720ff0ea43a7224de68aaa68c",
+      "manifestSHA256": "27675c57c2120f524492c4340ba742d5db082b923164cc6fe27f723d9304d97f",
+      "path": "regions/manaslu-circuit/android",
+      "validationSHA256": "a1795d0a8682fd841e5f1625c047021fd44296c43744ad847edff5b89675e69b"
+    },
+    "ios": {
+      "checksumsSHA256": "45f65edb0a3751436f05fa6de721026d6210940e9a0e0978cbf9b13c5c6a3209",
+      "manifestSHA256": "9a3ea7444b10925250b52cefb742d0631bc9a891e8d40dac2c5d6bdc267b5742",
+      "path": "regions/manaslu-circuit/ios",
+      "validationSHA256": "efefe02f430800e34b496564cd5005f858557ad5c592f3718ddd1a18015061d6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "manaslu-circuit",
+  "styleSHA256": "f8cca9d131ca44cd69247aea615955b404c4a676cd6483c2e4c7198275dd3852",
+  "terrainLockSHA256": "5222336d4be74f5cea60ab35362fcc6a13df4a881622e8939ceb78eedc2ebb9b",
+  "validation": "validation.json"
+}
