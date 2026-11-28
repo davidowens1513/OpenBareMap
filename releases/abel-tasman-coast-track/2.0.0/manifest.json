@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The full Coast Track from M\u0101rahau to Wainui, including Anchorage, Bark Bay, Awaroa, T\u014dtaranui, and the Kaiteriteri and Golden Bay approaches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3690496,
+      "path": "releases/abel-tasman-coast-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "029898d8845736c46ad501171ae35696853cd72dd9363cd3a12fabb8410faa41",
+      "validation": {
+        "empty_tile_count": 508,
+        "logical_tiles_sha256": "386664159ff5e8451701dd99421d003ea8fb6f7dd84d14e6d507044613714a82",
+        "tile_count": 980
+      }
+    },
+    "grid": {
+      "bytes": 348160,
+      "path": "releases/abel-tasman-coast-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "ba45ac94e1183b88eccea37e348e78ad011a8d2c88ad807ab538f8038065ac96",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f4430a18f84000ac964d78ae2ec576ecc65e46435f20d747c0650b8ad862d88f",
+        "tile_count": 962
+      }
+    },
+    "hillshade": {
+      "bytes": 1273856,
+      "path": "releases/abel-tasman-coast-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "13573a08f9bde8b12ddf68d36e7c4cd431cea9948aefc2ed0f4e25bb37e38479",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "99b1a15a3d8300133857e4187bdf08e22ae0acf0de3bfc10800d43372755b014",
+        "tile_count": 53
+      }
+    },
+    "topography": {
+      "bytes": 9322496,
+      "path": "releases/abel-tasman-coast-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fbf09ae7509b4f53eda9c312a0fc44550054ea916a67fd39796dba41cd44d4fd",
+      "validation": {
+        "empty_tile_count": 26495,
+        "logical_tiles_sha256": "a18febc621ed9a5483470719c3eaee7ad855ea5de7470e42c8ed96867283aaaa",
+        "tile_count": 28524
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3245056,
+    "path": "regions/abel-tasman-coast-track/garmin/dist/OpenBareMap-Abel-Tasman-Coast-Track.img",
+    "sha256": "f356d78f21372a5d5e4da9ed3461615a309bff3687cd44dc355d5ac4839d0889"
+  },
+  "geometryReport": {
+    "path": "build/abel-tasman-coast-track-geometry/geometry-report.json",
+    "sha256": "a550659db5e647ba67abdec435f6a1519523fa4008665681bdac1979ad0aeca2"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3960339,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/abel-tasman-coast-track/new-zealand-261119.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-19T21:22:20Z",
+    "sha256": "ff94645faf01a7293ad221cc69c59654feeae914c5bedd409eccec24e5f508aa",
+    "snapshot_date": "2026-11-19",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261119.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 19478370,
+        "path": "regions/abel-tasman-coast-track/android/OpenBareMap-Android.zip",
+        "sha256": "e0a1b4780ada9bfe1e0d5457df43190238e3d823b8c086ac8909f537f9aaad32"
+      },
+      "checksumsSHA256": "e91bf915f993d9c87e886ea9e8073418e229d5950ae2a48cceb3df09b871ffa0",
+      "manifestSHA256": "e79de6acd05233f4cfab7ac4f117002a092b0cd4e5b4e1764e89efccb13e3591",
+      "path": "regions/abel-tasman-coast-track/android",
+      "validationSHA256": "ba565bb6d5e14a73c7bfce26d724ebc9eea2d345612e0fbdf598e5f174e705d6"
+    },
+    "ios": {
+      "checksumsSHA256": "b7fe34c5730ac731b32eac9050d481328b125d160cdcb27dce81264a8f72a273",
+      "manifestSHA256": "27d1213c6b0dd05d74190642acb3b1b4246c5a3f5d7d6d7c439ba443d91c3700",
+      "path": "regions/abel-tasman-coast-track/ios",
+      "validationSHA256": "723c53964475f506206a1de2ed3183ba19adc1f00e96ee76885ef951c7141818"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "abel-tasman-coast-track",
+  "styleSHA256": "2d722e54ef8dd852266ee9164655a6fef4c87b9d437ce48b39d7e5765201b1bd",
+  "terrainLockSHA256": "c8ec478c51b9340a57539f2b552d1fb24b38455d53892bce34f5bbe3ad76ec87",
+  "validation": "validation.json"
+}

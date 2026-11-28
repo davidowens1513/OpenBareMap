@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The main Blue Mountains walking areas from Glenbrook to Mount Victoria, including the Grand Cliff Top Walk, Jamison and Grose valleys, and Megalong Valley.",
+  "datasets": {
+    "basemap": {
+      "bytes": 14184448,
+      "path": "releases/blue-mountains/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2c48e5917defa7d2203bd8bb2efbcb3fd0b5382a9417ff6e572cd030f710326a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2bee9a2615612cc00b21acf9eaf6b17e0d7cba2b54f65f777e8e675b4efac53d",
+        "tile_count": 924
+      }
+    },
+    "grid": {
+      "bytes": 352256,
+      "path": "releases/blue-mountains/2.0.0/maps/grid.mbtiles",
+      "sha256": "d5e3e5ebff5c5ac87a7693abea7d15c771545522f3390e7b566e443129724815",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5541ed065a60d657d709a1c0bcf584606d7032a4e149e0a2d4a4ae2070399e69",
+        "tile_count": 912
+      }
+    },
+    "hillshade": {
+      "bytes": 3047424,
+      "path": "releases/blue-mountains/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3011a30ac1952430bddbedc10fe1e5c25bac1ff9adc6853963c6410ea519f23a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "70b4c0eaf96fa0e785f6fc37b1541a3786fcf630477a115ffe8d5d0718be36af",
+        "tile_count": 75
+      }
+    },
+    "topography": {
+      "bytes": 19329024,
+      "path": "releases/blue-mountains/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a2978d19cfbd2a77037b56d1208ff07fc8ec321aa6c1d57f85495afbf8cd4c98",
+      "validation": {
+        "empty_tile_count": 23823,
+        "logical_tiles_sha256": "8a057e14a882f84959ca33bd21972a843050fbd121d634b72d2742bbda33bdb3",
+        "tile_count": 26336
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9621504,
+    "path": "regions/blue-mountains/garmin/dist/OpenBareMap-Blue-Mountains.img",
+    "sha256": "2398a81512377b64d9a405440c32916625c7ba3d270cc7f7e271c30d6bc09e51"
+  },
+  "geometryReport": {
+    "path": "build/blue-mountains-geometry/geometry-report.json",
+    "sha256": "a6c828109d9af25e78a107a3b9e93fd18c27c20b13847a991facee00e9786f22"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9681289,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/blue-mountains/new-south-wales-261127.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-27T21:21:21Z",
+    "sha256": "bceb380b6d6eee673c2dba4b17ed389681b849739a353152f053620827884292",
+    "snapshot_date": "2026-11-27",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/new-south-wales/new-south-wales-261127.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 41242754,
+        "path": "regions/blue-mountains/android/OpenBareMap-Android.zip",
+        "sha256": "813f47f7995cbcc3101e857bf2cad673b85c243cecfce92358e0cd132340b21e"
+      },
+      "checksumsSHA256": "7f41ca4607c24a134a7f967ef0e13c9d2ad3422569ef2f3039609c63152f84a3",
+      "manifestSHA256": "e158eeed93d260ec54be2b815a46a62b4c1bf6994fdda4d37cbebee2540379fe",
+      "path": "regions/blue-mountains/android",
+      "validationSHA256": "1996c4bebbcb0b85d992b40dab8d367068fb2b503b20344b9569ea2d6912f9db"
+    },
+    "ios": {
+      "checksumsSHA256": "563e2338755315eba9bd7381f88ef0eb2942a3547d6274c21503771f43483052",
+      "manifestSHA256": "c2e6949b092616f5d58f44bb1abf1c9a86d5fd9b5a0974dc5fea4fbb4324074a",
+      "path": "regions/blue-mountains/ios",
+      "validationSHA256": "e09c049e538e76fe1d55bb3fba897e1f0ed195b48849840e36daf8b9ea19e024"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "blue-mountains",
+  "styleSHA256": "e4fb7d8ffdeb2cbb6638d5782fbbe9397df55c6807ecc43136993f98fe74bfd2",
+  "terrainLockSHA256": "5079e089ea45f456061943f62742d5ecb39c0e03f0a75838bb2106ba7dd637a6",
+  "validation": "validation.json"
+}
