@@ -114,6 +114,52 @@ SPECS = {
         'road_labels': [('I-81', -78.67, 38.71), ('Skyline Drive', -78.56, 38.22)],
         'scale': 20,
     },
+    'tongariro': {
+        'labels': [('whakapapa', -180, 22), ('mangatepopo', -136, -15), ('ketetahi', 10, -14),
+                   ('ruapehu', 10, -13), ('ohakune', 10, 23)],
+        'road_refs': ('1', '4', '47', '48', '49'), 'road_names': ('Ohakune Mountain Road',), 'scale': 10,
+    },
+    'saxon-bohemian-switzerland': {
+        'labels': [('bastei', 12, -12), ('konigstein', -104, 23), ('schmilka', -94, -15),
+                   ('hrensko', -86, 25), ('pravcicka', 12, -15), ('tisa', 12, 23), ('jetrichovice', 10, 23)],
+        'road_refs': ('B 172', 'B172', '62'), 'river_names': ('Elbe', 'Labe', 'Elbe River'), 'scale': 5,
+    },
+    'hornstrandir': {
+        'labels': [('isafjordur', 12, -13), ('hesteyri', -94, -13), ('hornvik', -90, 25),
+                   ('hornbjarg', 10, 24), ('drangajokull', -142, -15)],
+        'road_refs': ('61', '630', '635'), 'scale': 10,
+    },
+    'abel-tasman-coast-track': {
+        'labels': [('marahau', -94, -12), ('anchorage', 10, 23), ('awaroa', 10, 24),
+                   ('totaranui', 10, -14), ('wainui', -151, -13), ('kaiteriteri', 10, 23)],
+        'road_refs': ('60',), 'road_names': ('Totaranui Road', 'Marahau Road', 'Kaiteriteri-Sandy Bay Road'),
+        'scale': 5,
+    },
+    'blue-mountains': {
+        'labels': [('mount-victoria', -147, -13), ('blackheath', 10, -11), ('katoomba', -101, -13),
+                   ('wentworth-falls', 10, 25), ('glenbrook', -118, 24)],
+        'road_refs': ('A32', 'B59'), 'road_names': ('Megalong Road',),
+        'river_names': ('Grose River', 'Nepean River', 'Coxs River'), 'scale': 10,
+    },
+    'larapinta-trail': {
+        'land_fill': '#eee3cd',
+        'labels': [('mount-sonder', 10, -12), ('ormiston', 10, 22), ('ellery-creek', 10, 25),
+                   ('simpsons-gap', -143, -17), ('telegraph', -152, 23), ('alice-springs', -116, 35)],
+        'road_refs': ('87', '4'), 'road_names': ('Namatjira Drive', 'Larapinta Drive', 'Stuart Highway'),
+        'river_names': ('Finke River', 'Todd River'), 'scale': 30,
+    },
+    'chianti-via-romea-sanese': {
+        'labels': [('florence', 10, 24), ('passignano', -182, -15), ('greve', 10, -13),
+                   ('radda', 10, -15), ('gaiole', 12, 24), ('castellina', -96, 24), ('siena', 10, 23)],
+        'road_refs': ('RA3', 'RA 3', 'SR222', 'SR 222', 'SR2', 'SR 2'),
+        'river_names': ('Arno', 'Pesa'), 'scale': 10,
+    },
+    'manaslu-circuit': {
+        'labels': [('arughat', -170, -12), ('soti-khola', -108, -14), ('jagat', -62, 24), ('samagaon', 15, 24),
+                   ('samdo', 15, -14), ('larkya-la', -94, -12), ('bimthang', -108, 24), ('dharapani', 10, 24)],
+        'road_refs': (), 'road_names': ('Besisahar-Chame Road',),
+        'river_names': ('Budhi Gandaki', 'Budi Gandaki', 'Marsyangdi River', 'Dudh Khola'), 'scale': 10,
+    },
 }
 
 

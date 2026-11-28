@@ -16,7 +16,7 @@ DEVANAGARI = re.compile(r'[\u0900-\u097f]')
 LABEL_FIELDS = ('name', 'official_name', 'short_name')
 TRANSLITERATION = 'Devanagari-Latin; Latin-ASCII'
 ARABIC = re.compile(r'[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]')
-LABEL_REGIONS = (*NEPAL_REGIONS, 'high-atlas-toubkal')
+LABEL_REGIONS = (*NEPAL_REGIONS, 'manaslu-circuit', 'high-atlas-toubkal')
 
 
 def prepare(region):

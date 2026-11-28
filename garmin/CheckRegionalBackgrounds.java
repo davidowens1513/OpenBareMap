@@ -95,6 +95,14 @@ public class CheckRegionalBackgrounds {
    case "us-sequoia-kings-canyon" -> new double[][]{{-119.38,36.68},{-117.90,36.68},{-118.65,37.43},{-118.65,35.93}};
    case "us-shenandoah" -> new double[][]{{-79.14,38.46},{-77.88,38.46},{-78.51,39.16},{-78.51,37.77}};
    case "tasman-peninsula-three-capes" -> new double[][]{{147.39,-43.06},{148.26,-43.06},{147.83,-42.70},{147.83,-43.43}};
+   case "tongariro" -> new double[][]{{175.10,-39.20},{175.98,-39.20},{175.55,-38.81},{175.55,-39.59}};
+   case "saxon-bohemian-switzerland" -> new double[][]{{13.82,50.88},{14.79,50.88},{14.32,51.17},{14.32,50.60}};
+   case "hornstrandir" -> new double[][]{{-23.85,66.25},{-21.40,66.25},{-22.55,66.61},{-22.55,65.82}};
+   case "abel-tasman-coast-track" -> new double[][]{{172.63,-40.92},{173.40,-40.92},{173.02,-40.56},{173.02,-41.27}};
+   case "blue-mountains" -> new double[][]{{149.98,-33.70},{150.81,-33.70},{150.40,-33.36},{150.40,-34.05}};
+   case "larapinta-trail" -> new double[][]{{132.23,-23.76},{134.11,-23.76},{133.17,-23.31},{133.17,-24.22}};
+   case "chianti-via-romea-sanese" -> new double[][]{{10.88,43.53},{11.73,43.53},{11.31,43.95},{11.31,43.12}};
+   case "manaslu-circuit" -> new double[][]{{84.10,28.45},{85.14,28.45},{84.62,28.94},{84.62,27.97}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

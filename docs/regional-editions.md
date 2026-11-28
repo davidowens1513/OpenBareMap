@@ -338,6 +338,39 @@ python3 scripts/stage_five_map_release.py \
   --worldwide ../BareGPS-Worldwide/Distribution/worldwide-catalog-v1.json
 ```
 
+## Tongariro and seven walking areas
+
+The next collection adds eight editions to the 81-map catalogue. The coverage
+below defines the first build footprints. Check the actual trails, endpoints and
+access points against the source maps before approving the release.
+
+| Edition | Coverage review | OSM snapshot |
+| --- | --- | --- |
+| Tongariro National Park | [Alpine Crossing](https://www.doc.govt.nz/tongariroalpinecrossing), [Northern Circuit](https://www.doc.govt.nz/tongarironortherncircuit), and the [Ruapehu Round the Mountain Track](https://www.doc.govt.nz/roundthemountain) | New Zealand, 19 November 2026 |
+| Saxon & Bohemian Switzerland | Both national parks and the [Schmilka–Hřensko cross-border area](https://nationalpark-saechsische-schweiz.de/en/cross-border-activities), including the Elbe, Bastei, Pravčická brána and Tisá | Saxony and Czechia, 27 November 2026 |
+| Hornstrandir & Drangajökull | [Hornstrandir trails](https://www.ust.is/english/visiting-iceland/protected-areas/westfjords/hornstrandir/hiking-trails/), ferry access from Ísafjörður and the glacier immediately south of the reserve | Iceland, 21 November 2026 |
+| Abel Tasman Coast Track | [DOC Coast Track](https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/) from Mārahau to Wainui, including the water-taxi landings | New Zealand, 19 November 2026 |
+| Blue Mountains & Grand Cliff Top Walk | Glenbrook to Mount Victoria, with the [Grand Cliff Top Walk](https://www.nationalparks.nsw.gov.au/things-to-do/experiences/grand-cliff-top-walk), Jamison, Grose and Megalong valleys | New South Wales, 27 November 2026 |
+| Larapinta Trail | [All 12 trail sections](https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail/sections-of-the-larapinta-trail), Alice Springs Telegraph Station to Mount Sonder, with road access and trailheads | Northern Territory, 27 November 2026 |
+| Chianti Hills & Via Romea Sanese | [All four Florence–Siena stages](https://www.visittuscany.com/en/itineraries/via-romea-sanese/), and the walking country around Greve, Radda, Castellina and Gaiole | Central Italy, 27 November 2026 |
+| Manaslu Circuit | The Arughat and Soti Khola approaches via Machhakhola, Samagaon and Larkya La to Dharapani in the [Manaslu Conservation Area](https://ntb.gov.np/manaslu-conservation-area) | Nepal, 22 November 2026 |
+
+Before accepting the map layers, compare glacier and permanent snowfield
+classes around Ruapehu, Drangajökull and Manaslu with independent inventories.
+References include the [Ruapehu glacier survey](https://www.doc.govt.nz/documents/science-and-technical/SRIR24.pdf),
+[Iceland IS 50V](https://www.natt.is/en/resources/geospatial-data/base-map-data),
+[ICIMOD Nepal glaciers](https://geoapps.icimod.org/glacier/nepalglacier/) and the
+[Randolph Glacier Inventory](https://rgidata.org/). Record imagery dates and
+review separately where the source inventory distinguishes permanent snow.
+Check Czech and Māori labels in the mobile archive and preview, and verify the
+Latin label preparation for Manaslu. Review the coastline, landings and any
+ferry approaches in Hornstrandir and Abel Tasman. Check the Larapinta and Via
+Romea Sanese stage endpoints individually and compare the Manaslu pass and
+approach tracks with the published itinerary.
+
+Use `scripts/prepare_next_walking_maps.py` for the regional profiles and
+`scripts/stage_next_walking_maps.py` with the collection workflow below.
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution
