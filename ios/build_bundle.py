@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 import sys
 sys.path.insert(0,str(ROOT/"scripts"))
-from package_resources import build_capped_coast, copy_map_file
+from package_resources import build_capped_coast, copy_map_file, copy_regional_fonts
 from regions import REGIONS,terrain_file,apply_terrain_notice,profile, active_map, region_style, provenance_files, region_path, basemap_attribution, coverage_notice
 def sha(path):
     with path.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
@@ -29,6 +29,7 @@ def assemble(destination, region='ireland'):
     build_capped_coast(top, coast)
     source_files['coast']='maps/coast.mbtiles';records['coast']={'path':'maps/coast.mbtiles','sha256':sha(coast),'derived_from':active['datasets']['topography']['sha256'],'maxzoom':12,'operation':'Preserve land-layer MVT bytes only through zoom 12; omit other layers.'}
     for source,target in [('viewer/fonts','fonts'),('viewer/sprites','sprites'),('app-legend' if region=='ireland' else 'regions/'+region+'/legend','legend')]:shutil.copytree(ROOT/source,bundle/target)
+    copy_regional_fonts(region, bundle/'fonts')
     if edition['townlands']:shutil.copyfile(ROOT/'viewer/townlands.geojson',bundle/'townlands.geojson')
     shutil.copyfile(terrain_file(region,'terrain-attribution.html'),bundle/'terrain-attribution.html')
     (bundle/'provenance').mkdir()

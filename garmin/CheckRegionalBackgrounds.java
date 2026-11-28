@@ -90,6 +90,11 @@ public class CheckRegionalBackgrounds {
    case "cordillera-blanca" -> new double[][]{{-78.05,-9.25},{-76.95,-9.25},{-77.50,-8.20},{-77.50,-10.20}};
    case "cordillera-huayhuash" -> new double[][]{{-77.45,-10.25},{-76.45,-10.25},{-76.95,-9.70},{-76.95,-10.85}};
    case "cerro-castillo" -> new double[][]{{-72.65,-46.00},{-71.55,-46.00},{-72.10,-45.45},{-72.10,-46.55}};
+   case "northern-japan-alps" -> new double[][]{{137.20,36.45},{138.16,36.45},{137.68,37.04},{137.68,35.90}};
+   case "cradle-mountain-overland-track" -> new double[][]{{145.66,-41.86},{146.46,-41.86},{146.07,-41.37},{146.07,-42.36}};
+   case "us-sequoia-kings-canyon" -> new double[][]{{-119.38,36.68},{-117.90,36.68},{-118.65,37.43},{-118.65,35.93}};
+   case "us-shenandoah" -> new double[][]{{-79.14,38.46},{-77.88,38.46},{-78.51,39.16},{-78.51,37.77}};
+   case "tasman-peninsula-three-capes" -> new double[][]{{147.39,-43.06},{148.26,-43.06},{147.83,-42.70},{147.83,-43.43}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

@@ -148,13 +148,13 @@ def package(root,platform,region="england-wales"):
         if not source['url'].startswith('mbtiles://{'):raise ValueError('Nonlocal runtime source')
     return {'checkedFiles':checked,'sourceFiles':manifest['sourceFiles'],'nativeDeviceRenderingTested':False}
 
-def label_glyphs(region):
+def label_glyphs(region, fonts=None):
     result={}
     glyphs_for_region=profile(region).get('labelGlyphs')
     if not glyphs_for_region:
         glyphs_for_region='ÆæØøÅåÁáČčĐđŊŋŠšŦŧŽž' if region.startswith('norway-') else 'ÁáÆæÐðÍíÓóØøÚúÝý' if region=='faroe-islands' else 'ÀàÈèÉéÌìÒòÙùÄäÖöÜüß' if region=='dolomites' else 'ÀàÂâÇçÈèÉéÊêËëÎîÏïÔôÙùÛûÜüŸÿÁáÍíÓóÚúÑñ' if region=='pyrenees' else 'ÁáÉéÍíÓóÚúÑñÜü' if region=='sierra-nevada' else 'ÀàÈèÌìÒòÙùÁáÉéÓó' if region=='scotland' else 'ŴŵŶŷ'
     required={ord(c) for c in glyphs_for_region}
-    for font in (ROOT/'viewer/fonts').iterdir():
+    for font in (fonts or ROOT/'viewer/fonts').iterdir():
         if not font.is_dir():continue
         glyphs=set()
         for group in sorted({code//256 for code in required}):
@@ -202,7 +202,8 @@ def validate(region):
         if digest(ROOT/relative)!=expected:raise ValueError('Ireland baseline changed: '+relative)
     output['irelandPreserved']=True
     output['irelandGarminPackageRevision']=baseline.get('garminPackageRevision','2.0.0-20m')
-    output['labelGlyphs']=label_glyphs(region)
+    output['labelGlyphs']=label_glyphs(region, region_path(region, 'ios/OpenBareMap.bundle/fonts'))
+    label_glyphs(region, region_path(region, 'android/OpenBareMap/fonts'))
     geometry_path=ROOT/'releases'/region/p['mapVersion']/'build-records'/(region+'-geometry')/'geometry-report.json'
     if not geometry_path.exists():geometry_path=ROOT/'build'/(region+'-geometry')/'geometry-report.json'
     geometry=json.loads(geometry_path.read_text())

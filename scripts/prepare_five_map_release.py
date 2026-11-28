@@ -18,8 +18,8 @@ REGIONS = {
         'date': '2026-11-26', 'sources': ['chubu'],
         'base': 'https://download.geofabrik.de/asia/japan/chubu/',
         'language': 'ja', 'ice': True, 'required_ice': ['glacier'],
-        'ice_note': 'Mapped glaciers and permanent snowfields: OpenStreetMap contributors. '
-                    'Glacier occurrence documented by field studies in the Hida Mountains.',
+        'ice_note': 'Ice outlines from OpenStreetMap contributors, classified against published '
+                    'glacier and perennial snowfield research in the Hida Mountains.',
         'glyphs': 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz上高地白馬立山剱岳室堂槍ヶ穂北奥乗鞍',
         'coverage': 'The Hida Mountains from Hakuba, Mount Tsurugi and Tateyama to Kamikochi, the Yari–Hotaka range and Mount Norikura.',
         'destinations': {
@@ -55,8 +55,8 @@ REGIONS = {
         'date': '2026-11-20', 'sources': ['california'], 'base': US + 'california/',
         'cache': 'us-national-parks', 'terrain_cache': 'us-national-parks',
         'language': 'en', 'ice': True, 'required_ice': ['glacier'],
-        'ice_note': 'Mapped glaciers and permanent snowfields: OpenStreetMap contributors. '
-                    'Glacier occurrence documented by the U.S. National Park Service.',
+        'ice_note': 'Glacier outlines: Fountain, Glenn and McNeil inventory, from imagery '
+                    'collected in 2013–2014 (CC0).',
         'coverage': 'Sequoia and Kings Canyon national parks and their main approaches, including Giant Forest, Grant Grove, Cedar Grove, Mineral King and Mount Whitney.',
         'destinations': {
             'three-rivers': ('Three Rivers', -118.904, 36.438),
@@ -93,11 +93,19 @@ REGIONS = {
         'coverage': 'The Tasman Peninsula, including Port Arthur, the Three Capes Track from Denmans Cove to Fortescue Bay via Cape Pillar and Cape Hauy, and the separate Cape Raoul walk.',
         'destinations': {
             'port-arthur': ('Port Arthur', 147.852, -43.149),
-            'denmans-cove': ('Denmans Cove', 147.899, -43.151),
-            'fortescue-bay': ('Fortescue Bay', 147.963, -43.127),
-            'cape-pillar': ('Cape Pillar', 148.006, -43.226),
-            'cape-hauy': ('Cape Hauy', 148.012, -43.137),
-            'cape-raoul': ('Cape Raoul', 147.761, -43.233),
+            'denmans-cove': ('Denmans Cove', 147.8908, -43.1389),
+            'fortescue-bay': ('Fortescue Bay', 147.9619, -43.1421),
+            'cape-pillar': ('Cape Pillar', 148.0107, -43.2215),
+            'cape-hauy': ('Cape Hauy', 148.0051, -43.1389),
+            'cape-raoul': ('Cape Raoul', 147.7991, -43.2419),
+        },
+        'overview_land': {
+            'port-arthur': [147.852, -43.149],
+            'denmans-cove': [147.899, -43.151],
+            'fortescue-bay-coast': [147.959, -43.123],
+            'cape-pillar-headland': [148.003, -43.221],
+            'cape-hauy-headland': [147.999, -43.140],
+            'cape-raoul-lookout': [147.7965, -43.2395],
         },
         'inspection': ['Port Arthur'],
     },
