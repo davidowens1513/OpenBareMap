@@ -68,8 +68,7 @@ def fetch(region,padding=False):
    else:
     from shapely.geometry import shape,box
     from shapely.ops import unary_union
-    land_path=ROOT/'build'/(region+'-topography')/'land.geojson'
-    if not land_path.exists():land_path=ocean_check_land(region)
+    land_path=ocean_check_land(region)
     cell=box(lo,la,lo+1,la+1)
     if not box(*p['coastContextBounds']).covers(cell):raise ValueError('Ocean cell extends outside checked coastal context')
     land=unary_union([shape(f['geometry']) for f in json.loads(land_path.read_text())['features']])
