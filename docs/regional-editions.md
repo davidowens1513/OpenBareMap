@@ -291,6 +291,11 @@ Review glacier and permanent-snowfield counts separately for each locked source.
 Check mapped ice in the Northern Japan Alps and Sequoia & Kings Canyon against
 [Hida Mountains glacier research](https://www.jstage.jst.go.jp/article/grj/91/1/91_910103/_article/-char/en)
 and [National Park Service glacier information](https://www.nps.gov/seki/glaciers.htm).
+Cross-check the two US footprints against the
+[glacier and perennial snowfield inventory](https://pubs.usgs.gov/publication/70249503).
+The preliminary Sequoia & Kings Canyon OSM extract contains 109 glacier
+polygons and no features tagged as permanent snowfields. Compare the source
+classifications and outlines with the inventory before accepting the map.
 Only include documented permanent ice. Verify the Japanese label glyphs in
 the offline packages and preview and check the labels rendered by the Garmin build.
 
