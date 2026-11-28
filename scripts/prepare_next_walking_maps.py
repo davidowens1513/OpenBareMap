@@ -7,6 +7,7 @@ from openbaremap import ROOT
 from prepare_eight_map_release import prepare
 from prepare_nine_map_release import validate
 from regions import NEXT_WALKING_MAPS
+from stage_mountain_editions import preview_url
 
 
 GEOFABRIK = 'https://download.geofabrik.de/'
@@ -130,6 +131,14 @@ GROUPS = {
 }
 
 
+def prepare_previews():
+    path = ROOT / 'config/preview-regions.json'
+    catalogue = {entry['id']: entry for entry in json.loads(path.read_text())}
+    for region, edition in REGIONS.items():
+        catalogue[region] = {'id': region, 'label': edition['label'], 'url': preview_url(region)}
+    path.write_text(json.dumps(list(catalogue.values()), ensure_ascii=False, indent=2) + '\n')
+
+
 def main():
     registry = ROOT / 'garmin/map-identities.json'
     identities = json.loads(registry.read_text())
@@ -155,6 +164,7 @@ def main():
                 record['regions'].extend(region for region in additions if region not in record['regions'])
     lines = ['  ' + json.dumps(record, ensure_ascii=False, separators=(',', ':')) for record in groups]
     path.write_text('[\n' + ',\n'.join(lines) + '\n]\n')
+    prepare_previews()
 
 
 if __name__ == '__main__':
