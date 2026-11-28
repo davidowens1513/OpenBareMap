@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Generate contextual coverage SVGs for the November 2026 nine-map release."""
+"""Generate contextual SVGs for OpenBareMap area pages."""
 
 from html import escape
 import json
 import math
 
-from shapely.geometry import shape
+from shapely.geometry import box, shape
+from shapely.ops import linemerge, unary_union
 
-from openbaremap import ROOT
+from openbaremap import ROOT, digest
 from regions import profile
 
 
@@ -74,7 +75,107 @@ SPECS = {
         'waters': [[(-72.20, -46.10), (-72.16, -46.10), (-72.14, -46.07), (-72.18, -46.05)], [(-72.10, -45.98), (-72.05, -45.98), (-72.04, -45.95), (-72.08, -45.94)]],
         'road_labels': [('Carretera Austral · Route 7', -72.12, -45.78)], 'scale': 20,
     },
+    'northern-japan-alps': {
+        'labels': [('hakuba', 10, -12), ('tsurugi', -158, -10), ('tateyama', -115, 22),
+                   ('yarigatake', 10, -10), ('kamikochi', 10, 24), ('norikura', -153, 24)],
+        'road_refs': ('147', '148', '158', '41'),
+        'river_names': ('Kurobe River', 'Azusa River', '姫川'),
+        'road_labels': [('Route 148', 137.848, 36.826), ('Route 158', 137.789, 36.165)],
+        'scale': 10,
+    },
+    'cradle-mountain-overland-track': {
+        'labels': [('dove-lake', 10, -22), ('cradle-mountain', 10, 23), ('mount-ossa', 10, -10),
+                   ('narcissus', -168, -14), ('cynthia-bay', -130, 24)],
+        'road_refs': ('A10', 'B12', 'C132'), 'road_names': ('Lake St Clair Road',),
+        'river_names': ('Mersey River', 'River Forth', 'River Derwent'),
+        'road_labels': [('Cradle Mountain Rd', 145.852, -41.566), ('Lyell Highway', 145.944, -42.185)],
+        'scale': 10,
+    },
+    'tasman-peninsula-three-capes': {
+        'labels': [('denmans-cove', -133, -16), ('fortescue-bay', 8, -22), ('cape-hauy', 8, 23),
+                   ('port-arthur', -126, 28), ('cape-pillar', -117, 27), ('cape-raoul', -110, 24)],
+        'road_refs': ('A9', 'B37'), 'road_names': ('Fortescue Bay Road', 'Stormlea Road'),
+        'road_labels': [('Arthur Highway', 147.763, -42.993)], 'scale': 10,
+    },
+    'us-sequoia-kings-canyon': {
+        'labels': [('grant-grove', -126, -12), ('cedar-grove', 10, -12), ('giant-forest', 10, -12),
+                   ('three-rivers', 10, 23), ('mineral-king', 10, 24), ('mount-whitney', 10, -13)],
+        'road_refs': ('CA 180', 'CA 198', 'US 395'),
+        'road_names': ('Generals Highway', 'Mineral King Road', 'Whitney Portal Road'),
+        'river_names': ('South Fork Kings River', 'Middle Fork Kings River', 'Kaweah River'),
+        'road_labels': [('CA 180', -119.13, 36.87), ('CA 198', -119.09, 36.32), ('US 395', -118.24, 36.90)],
+        'scale': 20,
+    },
+    'us-shenandoah': {
+        'labels': [('front-royal', 10, 23), ('thornton-gap', 10, -14), ('old-rag', 12, 23),
+                   ('big-meadows', -145, -12), ('swift-run-gap', -150, 24), ('rockfish-gap', 10, 24)],
+        'road_refs': ('I 81', 'US 211', 'US 33'), 'road_names': ('Skyline Drive',),
+        'river_names': ('South Fork Shenandoah River', 'North Fork Shenandoah River'),
+        'road_labels': [('I-81', -78.67, 38.71), ('Skyline Drive', -78.56, 38.22)],
+        'scale': 20,
+    },
 }
+
+
+def geometry_parts(geometry, kind):
+    if geometry.is_empty:
+        return
+    if geometry.geom_type == kind:
+        yield geometry
+    elif hasattr(geometry, 'geoms'):
+        for part in geometry.geoms:
+            yield from geometry_parts(part, kind)
+
+
+def mapped_context(region, frame, spec):
+    """Read the map build's coastline and selected features from its locked OSM extract."""
+    import osmium
+
+    directory = ROOT / 'regions' / region
+    source = json.loads((directory / 'sources.lock.json').read_text())['osm']
+    extract = ROOT / source['path']
+    if digest(extract) != source['sha256']:
+        raise ValueError(f'Coverage context source changed for {region}')
+    topography = ROOT / 'build' / f'{region}-topography' / 'land.geojson'
+    coastline = json.loads(topography.read_text())
+    land = unary_union([shape(feature['geometry']).intersection(frame)
+                        for feature in coastline['features']])
+    refs = set(spec['road_refs'])
+    road_names = set(spec.get('road_names', ()))
+    river_names = set(spec.get('river_names', ()))
+    tolerance = max(frame.bounds[2] - frame.bounds[0], frame.bounds[3] - frame.bounds[1]) / 950
+    roads, rivers, waters = [], [], []
+    factory = osmium.geom.GeoJSONFactory()
+
+    class Context(osmium.SimpleHandler):
+        def way(self, way):
+            tags = way.tags
+            name = tags.get('name:en') or tags.get('name')
+            if tags.get('highway') and (name in road_names or refs.intersection(tags.get('ref', '').split(';'))):
+                target = roads
+            elif tags.get('waterway') == 'river' and name in river_names:
+                target = rivers
+            else:
+                return
+            line = shape(json.loads(factory.create_linestring(way)))
+            target.extend(geometry_parts(line.intersection(frame), 'LineString'))
+
+        def area(self, area):
+            if area.tags.get('natural') != 'water' and area.tags.get('landuse') != 'reservoir':
+                return
+            geometry = shape(json.loads(factory.create_multipolygon(area)))
+            if geometry.area >= frame.area / 3000 and geometry.is_valid:
+                waters.extend(p for p in geometry_parts(geometry.intersection(frame), 'Polygon')
+                              if p.area >= frame.area / 3000)
+
+    Context().apply_file(str(extract), locations=True, idx='flex_mem')
+
+    def merged_lines(lines):
+        if len(lines) > 1:
+            lines = list(geometry_parts(linemerge(lines), 'LineString'))
+        return [line.simplify(tolerance).coords for line in lines if line.length > tolerance]
+
+    return land, waters, merged_lines(rivers), merged_lines(roads)
 
 
 def coverage_svg(region):
@@ -95,9 +196,8 @@ def coverage_svg(region):
     def geometry_path(geometry):
         tolerance = max(east - west, north - south) / 700
         geometry = geometry.simplify(tolerance, preserve_topology=True)
-        polygons = geometry.geoms if geometry.geom_type == 'MultiPolygon' else (geometry,)
         pieces = []
-        for polygon in polygons:
+        for polygon in geometry_parts(geometry, 'Polygon'):
             pieces.append(path_line(polygon.exterior.coords, True))
             pieces.extend(path_line(ring.coords, True) for ring in polygon.interiors)
         return ' '.join(pieces)
@@ -106,14 +206,22 @@ def coverage_svg(region):
     label = escape(metadata['label'])
     background = spec.get('land_fill', '#f5f3e9')
     layers = [f'<rect width="840" height="450" fill="#d7e9ef"/>']
-    land = spec.get('land')
-    if land:
+    if 'road_refs' in spec:
+        x_margin = pad_x * (east - west) / map_width
+        y_margin = pad_y * (north - south) / map_height
+        frame = box(west - x_margin, south - y_margin, east + x_margin, north + y_margin)
+        land, waters, rivers, roads = mapped_context(region, frame, spec)
+        layers.append(f'<path d="{geometry_path(land)}" fill="{background}" stroke="#8faab1" stroke-width="1.7" fill-rule="evenodd"/>')
+        layers.extend(f'<path d="{geometry_path(water)}" fill="#b9dce8" stroke="#88b7c7" stroke-width="1.6" fill-rule="evenodd"/>' for water in waters)
+    elif land := spec.get('land'):
         layers.extend(f'<path d="{path_line(polygon, True)}" fill="{background}" stroke="#8faab1" stroke-width="1.7"/>' for polygon in land)
     else:
         layers.append(f'<rect x="0" y="0" width="840" height="450" fill="{background}"/>')
+    if 'road_refs' not in spec:
+        rivers, roads = spec.get('rivers', []), spec.get('roads', [])
     layers.extend(f'<path d="{path_line(polygon, True)}" fill="#b9dce8" stroke="#88b7c7" stroke-width="1.6"/>' for polygon in spec.get('waters', []))
-    layers.extend(f'<path d="{path_line(line)}" fill="none" stroke="#9bc8d7" stroke-width="5" stroke-linecap="round"/>' for line in spec.get('rivers', []))
-    for road in spec.get('roads', []):
+    layers.extend(f'<path d="{path_line(line)}" fill="none" stroke="#9bc8d7" stroke-width="5" stroke-linecap="round"/>' for line in rivers)
+    for road in roads:
         road_path = path_line(road)
         layers.append(f'<path d="{road_path}" fill="none" stroke="#fffefa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
         layers.append(f'<path d="{road_path}" fill="none" stroke="#b68a57" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>')
