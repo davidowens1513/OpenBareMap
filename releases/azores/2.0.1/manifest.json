@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "All nine Azores islands in one offline map: S\u00e3o Miguel, Santa Maria, Terceira, Graciosa, S\u00e3o Jorge, Pico, Faial, Flores and Corvo.",
+  "datasets": {
+    "basemap": {
+      "bytes": 31744000,
+      "path": "releases/azores/2.0.1/maps/basemap.mbtiles",
+      "sha256": "34068305f7ef4e8e26ab2e5d9790841caea47e2322cc2ea2c22e77e4495f1e40",
+      "validation": {
+        "empty_tile_count": 940,
+        "logical_tiles_sha256": "61d4f52135b9a3677b872f5c8d53972f9a2ad56dab415efe2784b918bf63ab23",
+        "tile_count": 3116
+      }
+    },
+    "grid": {
+      "bytes": 24903680,
+      "path": "releases/azores/2.0.1/maps/grid.mbtiles",
+      "sha256": "e34d1ec966c1800886e83a5809c848e0b72fff7311ee87090347d23174d5ef0e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2feff8256c7dace6f5cb9236be6e67c0cf5824e71924e2988f6f5a84e7c9fa2a",
+        "tile_count": 67116
+      }
+    },
+    "hillshade": {
+      "bytes": 3698688,
+      "path": "releases/azores/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "ae45ba7531533aef78be28dc7d858ad44af5e601183d81941bffacd7e96a60b1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "efdb08cc68614a2aebca91664da9c8b862bf0732e215eacdab2f58495238d535",
+        "tile_count": 691
+      }
+    },
+    "topography": {
+      "bytes": 12705792,
+      "path": "releases/azores/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "321aeb846e0635e04caf0d775bbab08346534dcd6dff06869961d44b67a1122b",
+      "validation": {
+        "empty_tile_count": 748,
+        "logical_tiles_sha256": "2b113230ebc91308c7c0db0566f0fe61aa53106969ce1a665c342598de5b1626",
+        "tile_count": 2099
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13995008,
+    "path": "regions/azores/garmin/dist/OpenBareMap-Azores.img",
+    "sha256": "6d41b4881462fd070938a45f2882634c6f8102c4f6862f27c3dc3641a62cd405"
+  },
+  "geometryReport": {
+    "path": "build/azores-geometry/geometry-report.json",
+    "sha256": "83cda37f0db381f2da83c950cd2b48a224d1956282cb4b33cbb300c7cf3c477a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 17975926,
+    "footprintSHA256": "84ebd84cf98610507edcc30e032430b6ed71bb332e12e7de1d9ed631bee08b84",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/azores/azores-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "587ff9660b10944748421b2212e6fb14a9bc4974d4a7f35a67e070d009d36842",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/azores/azores-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 77436177,
+        "path": "regions/azores/android/OpenBareMap-Android.zip",
+        "sha256": "1f73d9aa900bea628b2d7b4ac3bc1196ab6aa0d72dae1f1de3f2bb4088f04c16"
+      },
+      "checksumsSHA256": "a08a91153b2b4c239a74d8fd5c25f615b001aa0f1574d8b2e5558c2654824d31",
+      "manifestSHA256": "737687eb8786ec783af0f297b0d8d8858623bbc61945318fae10c9fac954f9cf",
+      "path": "regions/azores/android",
+      "validationSHA256": "6a3e9806cf61a196fe577f95eff2b5bcbd4f059d31b46a936e798de2a3d06179"
+    },
+    "ios": {
+      "checksumsSHA256": "28dfe1dc20340c018ef570eb0c822538b69274652cf65b9301accfebda746a39",
+      "manifestSHA256": "57e7fec1c79db46de131ba739e1e858eca6cdc357043e028603a20e2cf2c4d5b",
+      "path": "regions/azores/ios",
+      "validationSHA256": "9369fcde505a7c04d536e0c2191144cab0cb5e949fa0daad843385ce4db0ebcd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "azores",
+  "styleSHA256": "d8bedb2f296d361961fe8a939c2cd4ab730da8dce9f8e2f1af4b2bb7ccf26db3",
+  "terrainLockSHA256": "44abdf4e76ef9b64858b7c1520647953675c035b993ede816690c8bff9cbbf19",
+  "validation": "validation.json"
+}

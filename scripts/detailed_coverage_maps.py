@@ -13,6 +13,14 @@ from regions import profile
 
 
 SPECS = {
+    'azores': {
+        'labels': [
+            ('corvo', 10, -10), ('flores', 10, 22), ('faial', -58, -12),
+            ('pico', 10, 23), ('sao-jorge', 12, 7), ('graciosa', 10, -12),
+            ('terceira', 10, -13), ('sao-miguel', -125, -13), ('santa-maria', -132, -9),
+        ],
+        'road_refs': (), 'scale': 50,
+    },
     'north-cascades': {
         'labels': [('marblemount', 10, -10), ('cascade-pass', 10, 34), ('sahale-arm', 10, -22)],
         'roads': [[(-121.55, 48.52), (-121.244, 48.527), (-121.10, 48.57), (-120.75, 48.59)], [(-121.244, 48.527), (-121.17, 48.50), (-121.075, 48.475)]],

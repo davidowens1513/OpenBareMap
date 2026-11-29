@@ -316,7 +316,7 @@ def validate_release(output, website):
     return len(expected)
 
 
-def stage_websites(output, website, entries, countries, groups, count):
+def stage_websites(output, website, entries, countries, groups, count, *, refresh_coverage=()):
     with TemporaryDirectory(prefix='website-', dir=output) as directory:
         prepared = Path(directory)
         # Use tracked files so Finder duplicates and unrelated local files cannot enter either ZIP.
@@ -344,7 +344,9 @@ def stage_websites(output, website, entries, countries, groups, count):
             page = destination / 'index.html'
             page.write_text(area_page(region, downloads, countries, source_note(region)))
             coverage = destination / 'coverage.svg'
-            if not coverage.exists():
+            if region in refresh_coverage:
+                coverage.write_text(coverage_svg(region))
+            elif not coverage.exists():
                 supplied = website / coverage.relative_to(prepared)
                 if supplied.is_file() and not supplied.is_symlink():
                     shutil.copyfile(supplied, coverage)
@@ -382,7 +384,7 @@ def validate_pages_archives(output, website, regions):
                     raise ValueError(f'{archive_path}: {path} differs from the reviewed site. Rerun staging.')
 
 
-def collection_cli(description, output, regions, countries, groups):
+def collection_cli(description, output, regions, countries, groups, *, refresh_coverage=()):
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument('--website-repo', type=Path, required=True,
                         help='AppsByOnzy-Website checkout containing openbaremap/ and site/')
@@ -406,7 +408,8 @@ def collection_cli(description, output, regions, countries, groups):
         parser.error('--website-repo must contain openbaremap/index.html and site/index.html')
 
     def prepare(plan, count):
-        stage_websites(output, website, plan['regions'], countries, groups, count)
+        stage_websites(output, website, plan['regions'], countries, groups, count,
+                       refresh_coverage=refresh_coverage)
 
     def publish_assets():
         manifests = {f'../{region}-release/preview/manifest.json': f'{region}-manifest.json'

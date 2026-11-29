@@ -129,6 +129,12 @@ def verify_site(site, website, output, count, revision):
     ]
     if any(marker.encode() not in home for marker in markers):
         raise ValueError(f'Expected {count} maps in the homepage at {origin}/')
+    if site == 'appsbyonzy':
+        from stage_map_collection import PageLinks
+        for link in PageLinks(website / 'site/index.html').links:
+            href = link.get('href', '')
+            if href.startswith('https://openbaremap.com/maps/') and href.encode() not in home:
+                raise ValueError(f'Missing map area link at {origin}/: {href}')
     if site == 'openbaremap':
         sitemap = read('/sitemap.xml')
         plan = json.loads((output / 'release-plan.json').read_text())

@@ -67,7 +67,7 @@ public class CheckRegionalBackgrounds {
    case "lycian-way" -> new double[][]{{28.70,36.70},{29.72,37.05},{30.80,36.81}};
    case "camino-portugues" -> new double[][]{{-8.41,41.55},{-8.43,42.23},{-8.89,42.67}};
    case "camino-del-norte" -> new double[][]{{-5.67,43.36},{-4.84,42.69},{-7.65,42.86}};
-   case "azores" -> new double[][]{{-27.216,38.65},{-28.052,39.05},{-25.083,36.97}};
+   case "azores" -> new double[][]{{-30.0,39.15},{-26.6,38.2},{-25.2,37.35}};
    case "peaks-of-the-balkans" -> new double[][]{{19.51,42.40},{20.30,42.82},{20.40,42.60}};
    case "durmitor" -> new double[][]{{18.86,43.15},{19.10,43.30},{19.37,43.15}};
    case "zagori-vikos-gorge" -> new double[][]{{20.62,39.95},{20.90,39.74},{21.16,39.90}};

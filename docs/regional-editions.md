@@ -148,7 +148,7 @@ archive or promoting the app and preview catalogues.
 | --- | --- | --- |
 | Camino Portugués | Porto to Santiago de Compostela on the Central and Coastal routes, with 10 km on either side of both alignments | 4883 |
 | Camino del Norte | Irún to Arzúa, then the shared Camino Francés approach to Santiago, with 10 km on either side | 4884 |
-| Azores | São Miguel, Pico, São Jorge and Faial in one download | 4885 |
+| Azores | All nine islands in one download | 4885 |
 
 The two Caminos use Open Pilgrimages 1.13.0 alignments. The Portuguese
 Coastal route uses IGN and FEAACS stages in Galicia and joins the Central
@@ -159,14 +159,15 @@ Each edition records its route and footprint checksums in
 `boundary-source.json`.
 
 The Azores uses the dedicated Geofabrik extract and PTRA08 / UTM 26N.
-The coverage footprint keeps the surrounding seas between the four islands
-and limits detailed mapping to the chosen group. The three editions use
-22 November 2026 OSM snapshots, Copernicus GLO-30 and 20 m contours.
+Azores 2.0.1 covers São Miguel, Santa Maria, Terceira, Graciosa, São Jorge,
+Pico, Faial, Flores and Corvo. Four offshore-buffered polygons cover the
+full coastline of the nine islands. The three editions use 22 November
+2026 OSM snapshots, Copernicus GLO-30 and 20 m contours.
 
 ```sh
 export PYTHONPATH=work/python
 python3 scripts/prepare_iberian_caminos.py
-for edition in camino-portugues camino-del-norte azores; do
+for edition in camino-portugues camino-del-norte; do
   output="work/$edition-release"
   python3 scripts/run_full_region.py --region "$edition" || exit
   python3 scripts/build_app_distribution.py --regions "$edition" \
@@ -174,7 +175,24 @@ for edition in camino-portugues camino-del-norte azores; do
   python3 scripts/build_web_previews.py --regions "$edition" --output "$output/preview" \
     --origin "https://downloads.appsbyonzy.dev/OpenBareMap/$edition/2.0.0/preview" || exit
 done
-python3 scripts/stage_iberian_caminos_azores.py --website /path/to/AppsByOnzy-Website/site/index.html
+```
+
+For Azores 2.0.1, use the checked-in Azores profile and footprint, and use
+an isolated checkout with empty Azores build and package directories
+when rebuilding. After the regional build and validation, package and
+stage the release using the existing catalogue and website checkouts.
+
+```sh
+export PYTHONPATH=work/python
+edition=azores
+output="work/$edition-release"
+python3 scripts/run_full_region.py --region "$edition"
+python3 scripts/build_app_distribution.py --regions "$edition" \
+  --output "$output/kits" --catalog "$output/catalog.json"
+python3 scripts/build_web_previews.py --regions "$edition" --output "$output/preview" \
+  --origin "https://downloads.appsbyonzy.dev/OpenBareMap/$edition/2.0.1/preview"
+python3 scripts/stage_azores_update.py \
+  --website-repo /path/to/AppsByOnzy-Website --worldwide-repo /path/to/BareGPS-Worldwide
 ```
 
 ## Balkans walking editions
