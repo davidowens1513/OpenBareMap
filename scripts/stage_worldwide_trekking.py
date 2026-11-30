@@ -9,6 +9,7 @@ import re
 from openbaremap import ROOT
 from regions import WORLDWIDE_TREKKING_REGIONS
 from stage_mountain_editions import REPO_LINK, card, publish, stage
+from worldwide_catalogue_groups import grouped_catalogue
 
 OUTPUT = ROOT / 'work/worldwide-trekking-publication'
 ARCHIVE = 'appsbyonzy-worldwide-trekking.zip'
@@ -54,10 +55,7 @@ def merge_worldwide_catalogue(staged, baseline, *, regions=WORLDWIDE_TREKKING_RE
         raise ValueError('The staged Worldwide catalogue differs from the requested editions')
     entries.update((entry['id'], entry) for entry in incoming)
     catalogue['regions'] = list(entries.values())
-    data = json.dumps(catalogue, separators=(',', ':'), ensure_ascii=False) + '\n'
-    if len(data.encode()) > 5_000_000:
-        raise ValueError('The staged Worldwide catalogue exceeds the app’s 5 MB limit')
-    staged.write_text(data)
+    staged.write_text(grouped_catalogue(catalogue), encoding='utf-8')
 
 
 def main():
