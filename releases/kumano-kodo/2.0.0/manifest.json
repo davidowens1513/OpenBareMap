@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The main Kii Peninsula pilgrimage network, including Nakahechi, Kohechi, Iseji, Ohechi and \u014cmine Okugakemichi, the three Kumano grand shrines and approaches from Tanabe, K\u014dyasan, Yoshino and Ise.",
+  "datasets": {
+    "basemap": {
+      "bytes": 126337024,
+      "path": "releases/kumano-kodo/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c8332a257cc6ba3d0c87e42da241b14246c359c09cec78854d04a35c87e79743",
+      "validation": {
+        "empty_tile_count": 1997,
+        "logical_tiles_sha256": "3485f8fd9bdc4486fed42c81455e26edb06f488aa212acc98e3095ce4d793572",
+        "tile_count": 7379
+      }
+    },
+    "grid": {
+      "bytes": 2838528,
+      "path": "releases/kumano-kodo/2.0.0/maps/grid.mbtiles",
+      "sha256": "561880e26a60168ff6edd28cee453ac802ded36dd0b76e5b61630109a006f5ad",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7eb8016084dd6fafc375367182f704befb254e5542df10d2916566b1a74cf930",
+        "tile_count": 7636
+      }
+    },
+    "hillshade": {
+      "bytes": 16519168,
+      "path": "releases/kumano-kodo/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2d973cf703fe37f152e9add8ecab65f0257c71b08333ef46c789ffcffd967bc3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "369c52dccc4efbf0ee77bcee483653705ae61e559dcec701c669a0be2653261d",
+        "tile_count": 347
+      }
+    },
+    "topography": {
+      "bytes": 137666560,
+      "path": "releases/kumano-kodo/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e537bb7d5c0e4d9fce7164afbd4e08d65400b901bc96059052b38bda4c9e6112",
+      "validation": {
+        "empty_tile_count": 21728,
+        "logical_tiles_sha256": "20087fa5da55ce613fbe48bc8b562409ed87b52fbd921ff2e2d87a8f588c2b84",
+        "tile_count": 27399
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 80117760,
+    "path": "regions/kumano-kodo/garmin/dist/OpenBareMap-Kumano-Kodo.img",
+    "sha256": "339709ffc5261add6418355058c37176dd7d96a6824c0a411013448834ab96bd"
+  },
+  "geometryReport": {
+    "path": "build/kumano-kodo-geometry/geometry-report.json",
+    "sha256": "b4873a39cc10279079382ec4a0e35d92bf9d1138f90fe970b401481324f36a8c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 98668156,
+    "operation": "Complete-feature bbox extraction with nested relation references, then libosmium sorted merge; duplicate OSM objects resolved by version",
+    "path": "data/regions/kumano-kodo/kumano-kodo-261129.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "9b700956ae3b7745b7876b2db02278fedb32827c2e54508342ab4efd92c3b2d0",
+    "snapshot_date": "2026-11-29",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 358695170,
+        "path": "regions/kumano-kodo/android/OpenBareMap-Android.zip",
+        "sha256": "5fd8666fdd29517106ef4d24a6172605f58f69c70be432f35abda542a9dcf012"
+      },
+      "checksumsSHA256": "2fdbe4ed9602718540c0b9440309393e3bb610f0ac9888b22e23df00ea6c4a1f",
+      "manifestSHA256": "899de65de53748ba4ed3acb907965f247067ef64944cd17712b07f2c78173251",
+      "path": "regions/kumano-kodo/android",
+      "validationSHA256": "3808532206022b566c309d9b59d1d37710d50f6bf3638ce88daaebc06467ee3f"
+    },
+    "ios": {
+      "checksumsSHA256": "dea54d5cf052c8d1cf8d12bb798b6f3293d3ec4655998d8bc1986a8843659066",
+      "manifestSHA256": "d86f75e8b016dfa5f684af9199ea965497365793172a4f68f985ffcbd59d0042",
+      "path": "regions/kumano-kodo/ios",
+      "validationSHA256": "a8263dba0cb287b24e4a7d9e7c9bc9eb8578fc42061270c7309d62859df28cb4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "kumano-kodo",
+  "styleSHA256": "63839673670a10ffb01fe71f8f521471a5efbd8b9fbd78790d86328b8fb3dc80",
+  "terrainLockSHA256": "5aa03abb3badeb8745b3474c0443db4f4c1bddbcf5729613479822e555a8759a",
+  "validation": "validation.json"
+}
