@@ -50,21 +50,24 @@ class CollectionPublicationTests(unittest.TestCase):
 
     def test_failed_website_validation_preserves_both_public_catalogues(self):
         originals = {
-            publisher.APP_CATALOGUE: b'{"regions": {"old": {}}, "mapVersions": {"old": "1"}}\n',
-            publisher.WORLDWIDE_CATALOGUE: b'{"schemaVersion": 1, "regions": [{"id": "old"}]}\n',
+            publisher.APP_CATALOGUE: b'{"regions": {"ireland": {}}, "mapVersions": {"ireland": "1"}}\n',
+            publisher.WORLDWIDE_CATALOGUE: b'{"schemaVersion": 1, "regions": [{"id": "ireland"}]}\n',
         }
         with TemporaryDirectory() as temp:
             output = Path(temp)
             (output / 'app-bundles-catalog.json').write_text(json.dumps({
-                'regions': {'new': {}}, 'mapVersions': {'new': '1'},
+                'regions': {'cyclades': {}}, 'mapVersions': {'cyclades': '1'},
             }))
             (output / 'worldwide-catalog-v1.json').write_text(json.dumps({
-                'schemaVersion': 1, 'regions': [{'id': 'new'}],
+                'schemaVersion': 1, 'regions': [{'id': 'cyclades'}],
             }))
-            (output / 'release-plan.json').write_text(json.dumps({'assets': [], 'regions': {'new': {}}}))
+            (output / 'release-plan.json').write_text(json.dumps({'assets': [], 'regions': {'cyclades': {}}}))
 
             def validate(_plan, count):
                 self.assertEqual(count, 2)
+                regions = json.loads((output / 'worldwide-catalog-v1.json').read_text())['regions']
+                self.assertEqual([region['group']['id'] for region in regions],
+                                 ['ireland-british-isles', 'mediterranean-islands'])
                 raise ValueError('invalid website')
 
             with (
@@ -74,7 +77,7 @@ class CollectionPublicationTests(unittest.TestCase):
                 patch.object(publisher, 'transfer_asset') as transfer,
             ):
                 with self.assertRaisesRegex(ValueError, 'invalid website'):
-                    publisher.publish(output, None, regions=('new',), prepare_release=validate)
+                    publisher.publish(output, None, regions=('cyclades',), prepare_release=validate)
                 upload.assert_not_called()
                 publish_preview.assert_not_called()
                 transfer.assert_not_called()

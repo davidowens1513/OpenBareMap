@@ -25,6 +25,7 @@ from openbaremap import ROOT, digest, write
 from publish_preview_ui import publish as publish_preview_ui, stage as stage_preview_ui
 from regions import US_PARK_REGIONS, profile
 from verify_app_distribution import read_hash
+from worldwide_catalogue_groups import grouped_catalogue
 
 VERSION = '2.0.0'
 PUBLIC = 'https://downloads.appsbyonzy.dev/'
@@ -315,10 +316,7 @@ def prepare_catalogues(output, regions, backup):
             live['regions'].update({region: staged['regions'][region] for region in regions})
             live['mapVersions'].update({region: staged['mapVersions'][region] for region in regions})
         if isinstance(live['regions'], list):
-            data = json.dumps(live, separators=(',', ':'), ensure_ascii=False) + '\n'
-            if len(data.encode()) > 5_000_000:
-                raise ValueError('The merged Worldwide app catalogue exceeds its 5 MB limit')
-            path.write_text(data)
+            path.write_text(grouped_catalogue(live), encoding='utf-8')
         else:
             write(path, live)
         prepared.append((path, key, previous))

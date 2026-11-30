@@ -1,0 +1,68 @@
+"""Apply map selector groups to the BareGPS Worldwide catalogue."""
+
+import argparse
+import json
+from pathlib import Path
+import re
+import subprocess
+
+from openbaremap import ROOT, digest
+
+
+def grouped_catalogue(catalogue):
+    groups = json.loads((ROOT / 'config/preview-region-groups.json').read_text())
+    by_region = {}
+    for order, group in enumerate(groups):
+        title = group['label']
+        group_id = re.sub(r'[^a-z0-9]+', '-', title.lower().replace('ü', 'u')).strip('-')
+        metadata = {'id': group_id, 'title': title, 'order': order}
+        for region_id in group['regions']:
+            if region_id in by_region:
+                raise ValueError(f'Duplicate selector group for {region_id}')
+            by_region[region_id] = metadata
+
+    regions = catalogue['regions']
+    ids = {region['id'] for region in regions}
+    if len(ids) != len(regions) or not 0 < len(ids) <= 256:
+        raise ValueError('Worldwide catalogue requires 1–256 unique map IDs')
+    missing = ids - by_region.keys()
+    if missing:
+        raise ValueError(f'Missing selector groups for: {", ".join(sorted(missing))}')
+    document = {**catalogue, 'regions': [{**region, 'group': by_region[region['id']]} for region in regions]}
+    data = json.dumps(document, separators=(',', ':'), ensure_ascii=False) + '\n'
+    if len(data.encode('utf-8')) > 5_000_000:
+        raise ValueError('The grouped Worldwide catalogue exceeds the app’s 5 MB limit')
+    return data
+
+
+def main():
+    from stage_us_national_parks import (REMOTE, WORLDWIDE_CATALOGUE, public_catalogue,
+                                         record_receipt, transfer_asset)
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('release', type=Path, help='Staged release directory for the repair and verification receipt')
+    args = parser.parse_args()
+    output = args.release.resolve()
+    path = output / 'worldwide-catalog-v1.json'
+    receipt_path = output / 'public-verification.json'
+    receipts = json.loads(receipt_path.read_text())
+    remote = REMOTE + WORLDWIDE_CATALOGUE
+
+    def read_origin():
+        return subprocess.check_output(['rclone', 'cat', remote, '--s3-no-check-bucket'])
+
+    previous = read_origin()
+    data = grouped_catalogue(json.loads(previous)).encode('utf-8')
+    if read_origin() != previous:
+        raise ValueError('The R2 catalogue changed during preparation. Retry the repair.')
+    path.write_bytes(data)
+    item = {'key': WORLDWIDE_CATALOGUE, 'path': str(path.relative_to(ROOT)),
+            'bytes': len(data), 'sha256': digest(path)}
+    record_receipt(receipts, receipt_path, *transfer_asset(item, receipts))
+    if read_origin() != data or public_catalogue(WORLDWIDE_CATALOGUE) != data:
+        raise ValueError('The R2 origin or the app’s public URL differs from the repaired catalogue.')
+    print(f'Verified groups for all {len(json.loads(data)["regions"])} maps at the app’s catalogue URL.')
+
+
+if __name__ == '__main__':
+    main()
