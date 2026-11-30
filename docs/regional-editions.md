@@ -410,6 +410,43 @@ approach tracks with the published itinerary.
 Use `scripts/prepare_next_walking_maps.py` for the regional profiles and
 `scripts/stage_next_walking_maps.py` with the collection workflow below.
 
+### Camino Primitivo
+
+The map follows the main route from Oviedo/Uviéu to Melide via Pola de
+Allande and Lugo, then uses the accepted Camino Francés alignment from
+Melide to Santiago de Compostela. The Hospitales variant has its own
+overlay. The 10 km corridor covers both alignments and also contains the
+A Pobra de Burón and Porta de Santiago alternatives in the Spain extract.
+The route uses ETRS89 / UTM 29N and Garmin family 4921.
+
+The route stage relations, cutline and source hashes are recorded in
+[boundary-source.json](../regions/camino-primitivo/boundary-source.json).
+Compare stages against [Turismo Asturias](https://www.turismoasturias.es/documents/39908/2503751/CaminoSantiago_ES.pdf/e3048e60-2cb9-2b39-a441-055f4f2287b7)
+and the [Xunta de Galicia](https://www.caminodesantiago.gal/documents/17639/885417/Camino%20Primitivo?version=1.3).
+Reuse the pinned Spain extract, its checksum, the Geofabrik outline and
+the Copernicus source cache from Camino del Norte.
+
+The clipped snapshot has zero glacier polygons and zero permanent
+snowfield polygons. The [Iberian glacier review](https://doi.org/10.1016/j.earscirev.2019.03.006)
+places active glaciers in the Pyrenees, outside this footprint.
+
+```sh
+export PYTHONPATH=work/python
+python3 scripts/prepare_camino_primitivo.py
+python3 scripts/run_full_region.py --region camino-primitivo
+python3 scripts/build_app_distribution.py --regions camino-primitivo \
+  --output work/camino-primitivo-release/kits --catalog work/camino-primitivo-release/catalog.json
+python3 scripts/build_web_previews.py --regions camino-primitivo \
+  --output work/camino-primitivo-release/preview \
+  --cached-preview work/camino-frances-release/preview \
+  --origin https://downloads.appsbyonzy.dev/OpenBareMap/camino-primitivo/2.0.0/preview
+```
+
+Use `scripts/stage_camino_primitivo.py` for preflight, staging and publication.
+When committing and pushing in GitHub Desktop, pass `--git-with-desktop`
+with `--publish-release`. The published catalogue is imported into the
+Worldwide checkout ready for review in GitHub Desktop.
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution

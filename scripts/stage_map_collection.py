@@ -37,8 +37,14 @@ def preview_url(region):
 
 
 def ice_note(region):
-    if not profile(region).get('permanentIce'):
+    metadata = profile(region)
+    if not metadata.get('permanentIce'):
         return ''
+    validation = ROOT / 'releases' / region / metadata['mapVersion'] / 'validation.json'
+    if validation.is_file():
+        counts = json.loads(validation.read_text()).get('permanentIceSourceCounts')
+        if counts and not any(counts.values()):
+            return ''
     return '<p>Glaciers are shown in blue. The map key includes a separate symbol for permanent snowfields.</p>'
 
 
@@ -390,11 +396,15 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
                         help='AppsByOnzy-Website checkout containing openbaremap/ and site/')
     parser.add_argument('--worldwide', type=Path, help='Existing Worldwide catalogue or a staging copy')
     parser.add_argument('--worldwide-repo', type=Path, help='BareGPS Worldwide release checkout')
+    parser.add_argument('--git-with-desktop', action='store_true',
+                        help='With --publish-release, prepare all Git changes for GitHub Desktop')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--preflight', action='store_true', help='Check network and credentials before acquiring inputs')
     mode.add_argument('--publish-assets', action='store_true', help='Publish downloads and catalogues only')
     mode.add_argument('--publish-release', action='store_true', help='Publish the reviewed collection, deploy Pages and push Git')
     args = parser.parse_args()
+    if args.git_with_desktop and not args.publish_release:
+        parser.error('--git-with-desktop requires --publish-release')
     website = args.website_repo.resolve()
     worldwide_repo = args.worldwide_repo.resolve() if args.worldwide_repo else None
     if (args.preflight or args.publish_release) and not worldwide_repo:
@@ -419,7 +429,7 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
 
     if args.preflight or args.publish_release:
         from collection_delivery import (assets_already_published, deploy_sites, phase, preflight,
-                                         record_and_push, verify_catalogues)
+                                         record_and_push, record_worldwide, verify_catalogues)
         if args.publish_release:
             plan = json.loads((output / 'release-plan.json').read_text())
             require_ids('Staged collection', plan['regions'].keys(), set(regions))
@@ -432,7 +442,11 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
             phase('Publish Cloudflare R2 assets and catalogues', publish_assets)
         phase('Verify live download catalogues', verify_catalogues, output)
         phase('Deploy and verify production Pages', deploy_sites, output, website, wrangler, projects)
-        phase('Record and push the published release', record_and_push, output, website, worldwide_repo, regions)
+        if args.git_with_desktop:
+            phase('Prepare the published Worldwide catalogue for GitHub Desktop', record_worldwide, output, worldwide_repo)
+            print('Commit and push the release changes in the three checkouts using GitHub Desktop.')
+        else:
+            phase('Record and push the published release', record_and_push, output, website, worldwide_repo, regions)
     elif args.publish_assets:
         publish_assets()
     else:

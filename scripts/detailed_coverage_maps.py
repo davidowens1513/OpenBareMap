@@ -13,6 +13,16 @@ from regions import profile
 
 
 SPECS = {
+    'camino-primitivo': {
+        'labels': [('oviedo', -83, -27), ('grado', -24, 31), ('tineo', -30, -14),
+                   ('hospitales', -183, -19), ('pola-de-allande', 12, 13),
+                   ('grandas-de-salime', 12, 32), ('a-fonsagrada', -105, -18),
+                   ('lugo', -15, -13), ('melide', -5, 26), ('santiago', -18, 35)],
+        'road_refs': ('A-63', 'N-634', 'A-6', 'A-54', 'LU-530', 'AS-14'),
+        'river_names': ('Río Nalón', 'Río Narcea', 'Río Navia', 'Río Miño', 'Río Ulla'),
+        'scale': 20,
+        'route': 'regions/camino-primitivo/camino-route.geojson', 'route_label': 'Camino Primitivo',
+    },
     'azores': {
         'labels': [
             ('corvo', 10, -10), ('flores', 10, 22), ('faial', -58, -12),
@@ -305,7 +315,7 @@ def coverage_svg(region):
     scale_start = min(590, 750 - scale_pixels)
     footer_route = ''
     if spec.get('route'):
-        footer_route = '<path d="M315 474H355" stroke="#7337a8" stroke-width="5" stroke-linecap="round"/><text x="368" y="483">Jordan Trail</text>'
+        footer_route = f'<path d="M315 474H355" stroke="#7337a8" stroke-width="5" stroke-linecap="round"/><text x="368" y="483">{escape(spec.get("route_label", "Jordan Trail"))}</text>'
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img">
 <title>{label} map coverage</title>

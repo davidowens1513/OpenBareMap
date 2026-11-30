@@ -176,10 +176,14 @@ def deploy_sites(output, website, wrangler, projects):
         print(f'Verified live Pages site {SITES[site]}', flush=True)
 
 
-def record_and_push(output, website, worldwide, regions):
+def record_worldwide(output, worldwide):
     distribution = worldwide / 'Distribution/worldwide-catalog-v1.json'
     shutil.copyfile(output / CATALOGUES[1][0], distribution)
     subprocess.run([sys.executable, worldwide / 'Scripts/import_worldwide_catalog.py'], check=True)
+
+
+def record_and_push(output, website, worldwide, regions):
+    record_worldwide(output, worldwide)
     jobs = (
         (ROOT, 'Record published map collection', [
             'distribution/app-bundles-v1/catalog.json', 'distribution/r2-assets.json', 'config/preview-regions.json',
