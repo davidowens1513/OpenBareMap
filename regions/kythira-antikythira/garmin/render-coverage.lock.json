@@ -1,0 +1,42 @@
+{
+  "bounds": [
+    22.86,
+    35.81,
+    23.37,
+    36.43
+  ],
+  "contextEnvelope": [
+    22.86,
+    35.81,
+    23.37,
+    36.43
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 752,
+    "path": "regions/kythira-antikythira/garmin/render-coverage.geojson",
+    "sha256": "3ed759e97e5d03755ba5cdbc74bb5e6e3fdb290109bd906ca4e7133fc06a1fb9"
+  },
+  "inputs": [
+    {
+      "bytes": 12694,
+      "path": "data/regions/kythira-antikythira/greece.poly",
+      "sha256": "037f2c4c8babbe9d34998ab9022f68d751151a8bb079709cd97cf5cbaaadde0f",
+      "url": "https://download.geofabrik.de/europe/greece/greece.poly"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "Antikythira": [
+      23.306,
+      35.861
+    ],
+    "Kythira": [
+      22.963,
+      36.21
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "kythira-antikythira",
+  "transparentNativeMap": true
+}

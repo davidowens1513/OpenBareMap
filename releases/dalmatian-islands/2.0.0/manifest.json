@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Dalmatian Islands, Croatia. Includes Hvar, Bra\u010d, Vis, \u0160olta, Kor\u010dula, Lastovo, Mljet, \u0160ipan, Lopud, Kolo\u010dep, Dugi Otok, Ugljan, Pa\u0161man, Kornat, \u017dut, Murter, \u017dirje, Prvi\u0107, Zlarin, I\u017e, Molat, Ist, Olib, Silba, Premuda and Bi\u0161evo.",
+  "datasets": {
+    "basemap": {
+      "bytes": 91033600,
+      "path": "releases/dalmatian-islands/2.0.0/maps/basemap.mbtiles",
+      "sha256": "066d099732e8a84560251db87cf8fd4a9a7af951c041f462b8fb2b225cbd56e5",
+      "validation": {
+        "empty_tile_count": 1032,
+        "logical_tiles_sha256": "c0e5ed273651814974bf997969d4ace9aa146cd226e1a8aadc642c7eddbc2855",
+        "tile_count": 11334
+      }
+    },
+    "grid": {
+      "bytes": 8921088,
+      "path": "releases/dalmatian-islands/2.0.0/maps/grid.mbtiles",
+      "sha256": "81e1b162f06a7d19ad4cc4b71af5ceb974513a10fb4a8d4c601b45756e2da044",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fb67b482c814c3a2b1fb6ae41775b743c0c5f8e0c6c73b7d8124a6f1795e0d13",
+        "tile_count": 25669
+      }
+    },
+    "hillshade": {
+      "bytes": 38273024,
+      "path": "releases/dalmatian-islands/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d32c9b7efec8526499aabaaf63ea7aa818c3f24898291e4ac98f636a565e8cea",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d82fb8c6996d60ba7249b7f3d9db3f5f0090222952960df385e96b238238c1d6",
+        "tile_count": 1087
+      }
+    },
+    "topography": {
+      "bytes": 162054144,
+      "path": "releases/dalmatian-islands/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ce927f17b10e1480513f21693d3fb1aa45167063e115f4ca1a9d316efbbd2cfc",
+      "validation": {
+        "empty_tile_count": 81626,
+        "logical_tiles_sha256": "3c575f728637da84d3054bb03ef4cd99c87b1e146dbf5422cd2191fa52c60aec",
+        "tile_count": 100834
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 81586176,
+    "path": "regions/dalmatian-islands/garmin/dist/OpenBareMap-Dalmatian-Islands.img",
+    "sha256": "41e0d8f1be9bcf08ff3d7a138f92767f40efce09623ccc50e4e0e23bd947bdac"
+  },
+  "geometryReport": {
+    "path": "build/dalmatian-islands-geometry/geometry-report.json",
+    "sha256": "b16dac3e3ee9920cc33cb061abf60b489556cb5350c1865d0fb348714f04cdc8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 52425731,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/dalmatian-islands/croatia-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "ee679d3d3cc1b359c3430ad0b90d4017ea2d15e50f270d3e3f2fc710ffc8e3c8",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/croatia/croatia-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 306863931,
+        "path": "regions/dalmatian-islands/android/OpenBareMap-Android.zip",
+        "sha256": "09b654f605cdbdcbe2abb4b47c0e2de5121f72c70ffaccc8690312431726078c"
+      },
+      "checksumsSHA256": "b5846ed9533db0a0586396b25a895decf4967dcc5b4212ddde00f58db2d79e49",
+      "manifestSHA256": "1fc30c526f8203deb688299c492649ff99800912252a66eba5e11e7ea3cdc2ed",
+      "path": "regions/dalmatian-islands/android",
+      "validationSHA256": "ba9bad3eabb088cf5e833ebd6fc943943473a372957f1351257850fac3ae8315"
+    },
+    "ios": {
+      "checksumsSHA256": "9a6e783ec16c5cba7939e9bacc21fd6c387fb2468636882110f171859bb71a5b",
+      "manifestSHA256": "bbb48af47c5257e9065ba14d8d4af001ff5fa1306566d9e74bf30f79ceee7073",
+      "path": "regions/dalmatian-islands/ios",
+      "validationSHA256": "89ada3534b8f9cf059588ab129fce60f9f30acccd4a4ec450d0bee1eeab46c26"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "dalmatian-islands",
+  "styleSHA256": "c8bf06a57a5842172a9f426d9ad8048a68d142181a733807fe35eb8b4853f90a",
+  "terrainLockSHA256": "ff6dda63f0582fef31712697a4c501dd349d4048e117c6509ee06abff815c045",
+  "validation": "validation.json"
+}

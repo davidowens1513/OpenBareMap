@@ -182,13 +182,14 @@ def record_worldwide(output, worldwide):
     subprocess.run([sys.executable, worldwide / 'Scripts/import_worldwide_catalog.py'], check=True)
 
 
-def record_and_push(output, website, worldwide, regions):
+def record_and_push(output, website, worldwide, regions, project_paths=()):
     record_worldwide(output, worldwide)
     jobs = (
         (ROOT, 'Record published map collection', [
             'distribution/app-bundles-v1/catalog.json', 'distribution/r2-assets.json', 'config/preview-regions.json',
             *(f'distribution/app-bundles-v1/garmin/{region}/manifest.json' for region in regions),
             *(f'web-preview/{region}-manifest.json' for region in regions),
+            *project_paths,
         ]),
         (website, 'Publish OpenBareMap collection pages', [
             'openbaremap/index.html', 'openbaremap/maps/index.html', 'openbaremap/sitemap.xml', 'site/index.html',

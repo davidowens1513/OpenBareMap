@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Cyclades, Greece. Includes Naxos, Andros, Tinos, Mykonos, Delos, Rineia, Syros, Kea, Kythnos, Serifos, Sifnos, Milos, Kimolos, Polyaigos, Paros, Antiparos, Despotiko, Amorgos, Donousa, Pano Koufonisi, Kato Koufonisi, Schinoussa, Iraklia, Keros, Ios, Sikinos, Folegandros, Santorini, Thirasia and Anafi.",
+  "datasets": {
+    "basemap": {
+      "bytes": 21393408,
+      "path": "releases/cyclades/2.0.0/maps/basemap.mbtiles",
+      "sha256": "017b22cf1e5e810e321d04d1b605138848346885b631be786c3eb64756ca5d8e",
+      "validation": {
+        "empty_tile_count": 804,
+        "logical_tiles_sha256": "1cbaf724fcfb0b641c210d25a5762e850191636988559456ea8cd8d0181b98a4",
+        "tile_count": 7039
+      }
+    },
+    "grid": {
+      "bytes": 4780032,
+      "path": "releases/cyclades/2.0.0/maps/grid.mbtiles",
+      "sha256": "4d8cd7d124aaea3b68a154f4b0ced154c4351df4531b1a59c61ed4d857a6c945",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5ccccd184d56f33b578abd566c31094a20a995639d4ea76a7a7526a727227ff9",
+        "tile_count": 12894
+      }
+    },
+    "hillshade": {
+      "bytes": 4526080,
+      "path": "releases/cyclades/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9efda08b6440f94fdefc07d270d3b154ec05fef8733e46d1b46d294d34ca7c08",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ab5fd5f8993c9a1ee903ef8e34179fdbf19764ab6b16b80eefafca3193f1d8f3",
+        "tile_count": 335
+      }
+    },
+    "topography": {
+      "bytes": 25636864,
+      "path": "releases/cyclades/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d8ea7d21a871563b91ed305687d0dc689b6a610abcdf5e2b072a3b08176e76b7",
+      "validation": {
+        "empty_tile_count": 34266,
+        "logical_tiles_sha256": "4872054dfd405a06e77e178ec09bf873c46862f8ac9a6a4c2728f5c6e6b05b7a",
+        "tile_count": 38873
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12308480,
+    "path": "regions/cyclades/garmin/dist/OpenBareMap-Cyclades.img",
+    "sha256": "6027e4530d3b27936f5d3dea7e837f8730549e5b85997f7a70d9116454946e72"
+  },
+  "geometryReport": {
+    "path": "build/cyclades-geometry/geometry-report.json",
+    "sha256": "5341fdd3602f58341038e4a4d241773eae151b5136968048c75d663cbfb281aa"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 19722233,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/cyclades/greece-261117.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-17T21:24:30Z",
+    "sha256": "07ca414102070244214a094d10375536dfc4c6b5e562cfdb94b79805599cfb44",
+    "snapshot_date": "2026-11-17",
+    "url": "https://download.geofabrik.de/europe/greece/greece-261117.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64298970,
+        "path": "regions/cyclades/android/OpenBareMap-Android.zip",
+        "sha256": "9ff6dce1068a968bee1918af409099100fd67f6896afec7be469a191a4c3baa9"
+      },
+      "checksumsSHA256": "f1f9d96c22471bcfbf95d4af59b1b78d1b6261cf70f2115b0274d76651e2a391",
+      "manifestSHA256": "4a3e4d33ede1de6bf2144b5c99d58c7ebf90301deaba374b1c0b1ad31a05c2ed",
+      "path": "regions/cyclades/android",
+      "validationSHA256": "9a8d529ad8193e1ca85cf205c36c629d144c1719e2f2000f493a951aef96ac25"
+    },
+    "ios": {
+      "checksumsSHA256": "9d9f40141b07f0f57ae2528003872e4438fd3960dd124c217b792859cf6db498",
+      "manifestSHA256": "7f13244d464f301eba494de215ed9c7b38e0d90152a17653d316005f61d1f7c8",
+      "path": "regions/cyclades/ios",
+      "validationSHA256": "0d2f351c00e8e94a4717a230ea581cbf852bfeb3e648456ad0c27a7b4cf2e546"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "cyclades",
+  "styleSHA256": "3c37f2d66dc4ed31ef4401da4a6558cac00b8ebbccf78b769331bd75f07e6922",
+  "terrainLockSHA256": "a7f0f11e078b178bd8121a9974826019779b4a7a53c56f9a37dc9b3bf8e8e07a",
+  "validation": "validation.json"
+}

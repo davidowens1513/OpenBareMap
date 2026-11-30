@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Saronic Islands, Greece. Includes Aegina, Agistri, Salamis, Poros, Hydra, Dokos, Spetses, Spetsopoula, Moni and Aponissos.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16506880,
+      "path": "releases/saronic-islands/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7bd771927f3f29325b8874a1e23681959f92d8da97626682a79aa622d3bd893e",
+      "validation": {
+        "empty_tile_count": 72,
+        "logical_tiles_sha256": "19a5e33e546b4afb888261c63a94d42a9af0bc196cf26201e0538fa5311ec8ff",
+        "tile_count": 1550
+      }
+    },
+    "grid": {
+      "bytes": 761856,
+      "path": "releases/saronic-islands/2.0.0/maps/grid.mbtiles",
+      "sha256": "80026fb8a4275591c34a2a3d64bfd85136f8994f8338685380bd81b083f71f21",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f8fd06fff16570d9e0769d711476d0022b939472785ff520c2a70f6fa70d0eb0",
+        "tile_count": 2032
+      }
+    },
+    "hillshade": {
+      "bytes": 2387968,
+      "path": "releases/saronic-islands/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2eb32077713ca98c19391eb31fe1ad8e6381e0b2f19854ef45fdad34667be076",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ac4c3960ea5715551c828785e26081ff4d9d54f7ee0b4cf1cd62dae9f0b2043d",
+        "tile_count": 120
+      }
+    },
+    "topography": {
+      "bytes": 12673024,
+      "path": "releases/saronic-islands/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6c0cb248e3f1309b07b23f51ac4d3bc26777bb8366b665deb6396cb5ba46de69",
+      "validation": {
+        "empty_tile_count": 21205,
+        "logical_tiles_sha256": "e3231c9b78e308904483f21816ae1c592b874011f125e2148a20607d50282f48",
+        "tile_count": 23648
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7014400,
+    "path": "regions/saronic-islands/garmin/dist/OpenBareMap-Saronic-Islands.img",
+    "sha256": "c605107b486902d9e4f8ccdf8f5a532aa6b6b790d9de5d6e0cd85f13d70db304"
+  },
+  "geometryReport": {
+    "path": "build/saronic-islands-geometry/geometry-report.json",
+    "sha256": "9b0e940ac7dc89aa12edb49037cb37a7d90df233dbf5fa7de0b0016d2c2e540b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 24500585,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/saronic-islands/greece-261117.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-17T21:24:30Z",
+    "sha256": "f0ad0f07bcbc8c4ed50e5064709d1ee1b1344899ee77dcd073b52fbb22f21c78",
+    "snapshot_date": "2026-11-17",
+    "url": "https://download.geofabrik.de/europe/greece/greece-261117.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 38279630,
+        "path": "regions/saronic-islands/android/OpenBareMap-Android.zip",
+        "sha256": "7b7590c66dc461f9c63ffd62f899f3ecbaead3221799d68b38bbc21e29311d12"
+      },
+      "checksumsSHA256": "5578eb15b138fc77f3a362b06d8b32de60283113038f767893e27188d09976e7",
+      "manifestSHA256": "25838633424c01d8e816e66529170991bebd061dea0d01099dc84591256b83da",
+      "path": "regions/saronic-islands/android",
+      "validationSHA256": "0a2fd27431ac66aa989b04bf851034047d1a48abd738c472060607b2e488fb79"
+    },
+    "ios": {
+      "checksumsSHA256": "1a83a2c029f973dfd646beb008c4fbfa1f57de1fbd60a152b16cdecae50ab9a8",
+      "manifestSHA256": "15c7f60a9345d44232f761e453e48478cd48944827c2248bf8488c03e15feaca",
+      "path": "regions/saronic-islands/ios",
+      "validationSHA256": "e12724fa17af12717f9713f85118132a49ba108f6409a1a4be6004b7ecbb7d4c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "saronic-islands",
+  "styleSHA256": "1f0d59f78633515e8a7edd82b0e1c6bf4a234cc766107e7badba011bf775de6d",
+  "terrainLockSHA256": "bc5ee7ff0879513c97f73060564caf6592e50b51c080efb42c70f56c09889259",
+  "validation": "validation.json"
+}

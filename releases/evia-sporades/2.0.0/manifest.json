@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Evia & Sporades, Greece. Includes Evia, Skiathos, Skopelos, Alonissos, Skyros, Peristera, Kyra Panagia, Gioura, Psathoura, Piperi and Skantzoura.",
+  "datasets": {
+    "basemap": {
+      "bytes": 96317440,
+      "path": "releases/evia-sporades/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5bf59718857ae5175e9d81a54951af13e95e097018aefef30bc16ac2416fb70b",
+      "validation": {
+        "empty_tile_count": 2029,
+        "logical_tiles_sha256": "80fd9d84fe2119bb8855272ae9d9ac1906c169393eb19028b66948a54c630169",
+        "tile_count": 9211
+      }
+    },
+    "grid": {
+      "bytes": 4366336,
+      "path": "releases/evia-sporades/2.0.0/maps/grid.mbtiles",
+      "sha256": "06118202549ffa203f901680b5e9d01f5ec450f9d29ed30c12c73328a1c0ebac",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bf409e63c1efafa7dd83b2baf0500c34138fe147a112a8ea2fb5265b118bf4c8",
+        "tile_count": 11537
+      }
+    },
+    "hillshade": {
+      "bytes": 14843904,
+      "path": "releases/evia-sporades/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0d8cec576ba45a89f4b9833bb2dfdacfa9f9dad0cd82d84ddf0ecb6b14a8559b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f93647dd2c30dc402a44495bb4c679940e19bcef26d84b8c8e8e9536eaba8c16",
+        "tile_count": 534
+      }
+    },
+    "topography": {
+      "bytes": 69218304,
+      "path": "releases/evia-sporades/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "47381f32a294aa81133dece68036fa579c4329f01b8b0006969deb4cdebaacc9",
+      "validation": {
+        "empty_tile_count": 42432,
+        "logical_tiles_sha256": "9692e83e3ed579bf6af731940c37882fd82a621c0789e5289c39705462cac7f3",
+        "tile_count": 50729
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 44703744,
+    "path": "regions/evia-sporades/garmin/dist/OpenBareMap-Evia-Sporades.img",
+    "sha256": "65c310042f774ce8721a89adad9c8b636122ca3af826382bdc923dc42dd3a99d"
+  },
+  "geometryReport": {
+    "path": "build/evia-sporades-geometry/geometry-report.json",
+    "sha256": "0dd9dbd8a33f5419ad560b38f6e2806fc94a71df1db91a09a9cfc2af7425a2e3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 76574718,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/evia-sporades/greece-261117.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-17T21:24:30Z",
+    "sha256": "e472dba3c085965ec6d092753b79bd198f609a99c4ed908f7de4acc37e11f42d",
+    "snapshot_date": "2026-11-17",
+    "url": "https://download.geofabrik.de/europe/greece/greece-261117.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 192011504,
+        "path": "regions/evia-sporades/android/OpenBareMap-Android.zip",
+        "sha256": "8ed745c6854d7589ee334b74d8acec03229a0122481d5085ad668ae8a54800e3"
+      },
+      "checksumsSHA256": "3cbc68b4751da401250de981574f669abf88f3de3fbc3732bfa3ee76a6a20bba",
+      "manifestSHA256": "59d167f3afaaec6a307dcad36dd3e29879d5ff0d550fa1680e2add809d7cf925",
+      "path": "regions/evia-sporades/android",
+      "validationSHA256": "ae14ce32fa03a060c854d8fa1388cf7361512bee1139c1953ea8078cf4c7946b"
+    },
+    "ios": {
+      "checksumsSHA256": "6f875bc86b33d36c142635f76ef6b0e5021ec9d4962495452fbed58d33dbf57d",
+      "manifestSHA256": "d6a356525fdff630bd3ae0c7a416034a480faafbc84c19fe0c6061b8e67f766f",
+      "path": "regions/evia-sporades/ios",
+      "validationSHA256": "bdfc4e00dc7e498328d7066f670b137ca3cc5297222e8ba003d2206729bd5c0b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "evia-sporades",
+  "styleSHA256": "81dd1686cb50b281f96d3e965c7d65175a7faa75b86a1bd1fe5a10dd6450ba1d",
+  "terrainLockSHA256": "140283837e524500e35af9cc7ee5411acd19b8b9d650a1f31a86559492dea873",
+  "validation": "validation.json"
+}

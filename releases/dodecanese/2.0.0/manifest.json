@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Dodecanese, Greece. Includes Rhodes, Kos, Kalymnos, Leros, Patmos, Lipsi, Agathonisi, Arki, Marathi, Nisyros, Tilos, Symi, Chalki, Alimia, Astypalaia, Karpathos, Kasos, Saria, Telendos, Pserimos, Kastellorizo, Ro and Strongyli.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18575360,
+      "path": "releases/dodecanese/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6db1ec8048d581086ebb9c2a2c6a981cd921efb5cd189b2418b77b8dd70f5d79",
+      "validation": {
+        "empty_tile_count": 1069,
+        "logical_tiles_sha256": "790a773f434c4493f509f464b949ec13c341d714650772eeb7cf5158d740edd2",
+        "tile_count": 7364
+      }
+    },
+    "grid": {
+      "bytes": 10014720,
+      "path": "releases/dodecanese/2.0.0/maps/grid.mbtiles",
+      "sha256": "a76219b5e73b11c7ff3ab39ac1435eb04f433092398e84d2e4ce3be45095fcf5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dbb49b28c0aab9d09d60d512273179c7f1ec8c278e1d7095743bbafe5036af75",
+        "tile_count": 27275
+      }
+    },
+    "hillshade": {
+      "bytes": 27230208,
+      "path": "releases/dodecanese/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b358994dbdd17170425c5aa13e5f4c43be25852056885a3ba0ca318d3c542695",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8a4c7dc17cb5e514d1482c817bdbde3962211f1be03c3b54c522284eb2c87243",
+        "tile_count": 849
+      }
+    },
+    "topography": {
+      "bytes": 143683584,
+      "path": "releases/dodecanese/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8f5bd4d4b10db6ee9bbaf944f558a3cae7ec6d2eec4679753f052dbaa26d2dfd",
+      "validation": {
+        "empty_tile_count": 34703,
+        "logical_tiles_sha256": "dff352a79cb08e6f9880008d312065629ef35cd10d2e57eb2ca73837aaaec7e3",
+        "tile_count": 46301
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 55365632,
+    "path": "regions/dodecanese/garmin/dist/OpenBareMap-Dodecanese.img",
+    "sha256": "afdbc23b13cc97faeffeb2eeea763ce7e07a50b1535783aa4cde1b78c7b86317"
+  },
+  "geometryReport": {
+    "path": "build/dodecanese-geometry/geometry-report.json",
+    "sha256": "82873a9daffbc83022bd1f0ceae0f621e9a6a451d45a9956c9f540e8723c257f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 22175063,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/dodecanese/greece-261117.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-17T21:24:30Z",
+    "sha256": "dcbc7eb05a45de515c1e57501dfa6ae3d527f9d9b5a537b55808dfaf76ef3b53",
+    "snapshot_date": "2026-11-17",
+    "url": "https://download.geofabrik.de/europe/greece/greece-261117.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 206046421,
+        "path": "regions/dodecanese/android/OpenBareMap-Android.zip",
+        "sha256": "68bd28e25fa6e11b36d22e91cb31ed14c952611d230b102573b384a22774f184"
+      },
+      "checksumsSHA256": "ebddc9e52b3de616d58b35a5bd71ed17a0eed228a3e90330f912f82cca95a695",
+      "manifestSHA256": "db039085bbf9e99de5de759b0052d73e26042491927aafcca5d8a49f9c5533f3",
+      "path": "regions/dodecanese/android",
+      "validationSHA256": "3e4883f5eeb05c51a0adb44db900d7d287173861766960206533c9eb6128f851"
+    },
+    "ios": {
+      "checksumsSHA256": "cf4e8cbb9f7b620005c0c2311954a6bb880bb69c33a1a490526bfda7904c40fa",
+      "manifestSHA256": "31ded361378cae56c168abc827d1b09631f4c7580ee1779fd0d2d1cfc393d9ce",
+      "path": "regions/dodecanese/ios",
+      "validationSHA256": "21a127c0cbb542f0fab210aeec501e45329b2cd291e3a8d3a6cc4cfcb3bb3e87"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "dodecanese",
+  "styleSHA256": "5116b9cea94dca5839397cbb11af9268729eee5c4fd417a7ffc1f6e2ffb78864",
+  "terrainLockSHA256": "fc9382de53dc3c4e23c4a1a7b47de75a1ef688170c7e7c66c798732c96982ca7",
+  "validation": "validation.json"
+}

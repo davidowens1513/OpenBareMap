@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pontine Islands, Italy. Includes Ponza, Palmarola, Zannone, Gavi, Ventotene and Santo Stefano.",
+  "datasets": {
+    "basemap": {
+      "bytes": 925696,
+      "path": "releases/pontine-islands/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4d4ae38e085b9ec7cde5a017ceee882947540c06c8c42bf12e97230020c49b25",
+      "validation": {
+        "empty_tile_count": 16,
+        "logical_tiles_sha256": "99cf570948e0c65ad6395900ee1c75b80d30752955bf8a75f21d6cbe4f453061",
+        "tile_count": 220
+      }
+    },
+    "grid": {
+      "bytes": 258048,
+      "path": "releases/pontine-islands/2.0.0/maps/grid.mbtiles",
+      "sha256": "48792e1b3b8330a5a486e67be4cf1b36a663a9d3e72952b4b138dcf30d443089",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3ecfeef37d2adadd7253d2fdce062cefe4a5e03615698ed51fbbe52ad87916c1",
+        "tile_count": 690
+      }
+    },
+    "hillshade": {
+      "bytes": 61440,
+      "path": "releases/pontine-islands/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7f8102ddfa1bfa0ecff827545b4873c5460b6a4a11ac19952d5eb12f97a19ea8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fdcc2a26cee0fc143d6c96cfd23129095ff1b2f921cb4922f3540af39f67a74e",
+        "tile_count": 16
+      }
+    },
+    "topography": {
+      "bytes": 1908736,
+      "path": "releases/pontine-islands/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ee9ac127cc0a7dd9ae75c66f3871a47119f94f3738a69ba1c76d20835cff4cb4",
+      "validation": {
+        "empty_tile_count": 25255,
+        "logical_tiles_sha256": "807ccdb57d93f9325f82152aefe39c8eb32a348a5c5aa6177d369ac163c9f17d",
+        "tile_count": 26769
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 232960,
+    "path": "regions/pontine-islands/garmin/dist/OpenBareMap-Pontine-Islands.img",
+    "sha256": "f73304198cd7b00903230457c5ad922892948bc7e7dbb5f0783895dc2c4e157e"
+  },
+  "geometryReport": {
+    "path": "build/pontine-islands-geometry/geometry-report.json",
+    "sha256": "4ba6728fd59c4c3820c4fb33876b739edc74bba69f12d9514f22206ba974bef9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14650993,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/pontine-islands/italy-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "9818207cf850e9d7c697efffd3e9a73bf277cbb074e7745c14544c39da0dfba1",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/italy/italy-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 7636148,
+        "path": "regions/pontine-islands/android/OpenBareMap-Android.zip",
+        "sha256": "0bceea1cc6b39616b03c8bfe2174d633c181be5788e4e1c72fc8c83ba95d1af1"
+      },
+      "checksumsSHA256": "0fc4242ab8f5ce1db434f3984ddeeb500f0fed4e00c368272822f7ad3a9f0b5c",
+      "manifestSHA256": "77a1412b5538e1df1b3c6f40148d8fb18820d37027cfc05d597f10e5afe16e2f",
+      "path": "regions/pontine-islands/android",
+      "validationSHA256": "ba81d52fcb5f7ee3f506d53e29289584f67220648008399d719b26182efc4dbf"
+    },
+    "ios": {
+      "checksumsSHA256": "04712306f1e8c17d8e84f6cd27fa41b0c076d1e4a6bea1e3cf49d0bfbeb9102b",
+      "manifestSHA256": "b7c0d50cbf4334d79da4d9d021dae459d0408830646c825d91eae2085e9a0a45",
+      "path": "regions/pontine-islands/ios",
+      "validationSHA256": "f22391394149f3bcf0ee2d9958ddb629f7cdb3ef7f7d15273f74d086a040e1b2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pontine-islands",
+  "styleSHA256": "c4df3fdae506ca74e1b8e428b2a6160cd82cc5bb67e56c7dbcf3243fa8ff656d",
+  "terrainLockSHA256": "7c8d1ddc8cad410e1688df508474388c849c40af9e72ce049ead8c5f8b982583",
+  "validation": "validation.json"
+}
