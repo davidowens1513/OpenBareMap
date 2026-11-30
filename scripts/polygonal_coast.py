@@ -44,7 +44,7 @@ def polygonal_coast(path, *, repair_invalid=False):
     if not output:
         raise ValueError('Coastline crop contains no polygon areas')
     if removed or collections or repaired:
-        backup = path.with_name('land-unfiltered.geojson')
+        backup = path.with_name(path.stem + '-unfiltered' + path.suffix)
         if backup.exists():
             raise FileExistsError(backup)
         path.rename(backup)

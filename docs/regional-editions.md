@@ -447,6 +447,41 @@ When committing and pushing in GitHub Desktop, pass `--git-with-desktop`
 with `--publish-release`. The published catalogue is imported into the
 Worldwide checkout ready for review in GitHub Desktop.
 
+### Réunion and seven worldwide walking editions
+
+The eight editions use the regional build workflow and Garmin families
+4922–4929. Each has its own OpenStreetMap and Copernicus DEM source locks.
+Heaphy reuses the checked 19 November 2026 New Zealand snapshot. The other
+editions use Geofabrik's 29 November 2026 snapshots.
+
+| Edition | Coverage review |
+| --- | --- |
+| Réunion | Whole island, the three cirques, GR R1, GR R2 and GR R3, and the volcano trailheads. [Réunion Tourism](https://en.reunion.fr/discover/hiking-on-reunion-island-explore-the-islands-footpaths/) |
+| Gros Morne National Park | Western Brook Pond and its access, Long Range Traverse, Gros Morne Mountain trailhead, Tablelands, Green Gardens and Trout River. [Parks Canada](https://www.parks.canada.ca/pn-np/nl/grosmorne/activ/experiences/arriere-pays-backcountry/longrange) |
+| Chapada Diamantina | Vale do Pati and its Guiné, Capão and Andaraí approaches, Lençóis, Palmeiras, Mucugê and the Ibicoara waterfall approaches. [ICMBio](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/travessias-uma-aventura-pelos-parques-nacionais-do-brasil-pdf) |
+| Northern Kungsleden | Abisko to the Nikkaluokta approach via the chain of huts and Kebnekaise, extending south via Vakkotavare to Saltoluokta. [Swedish Tourist Association](https://www.swedishtouristassociation.com/trails/signature-trail-kungsleden-abisko/) |
+| Kumano Kodo | Kii Peninsula routes including Nakahechi, Kohechi, Iseji, Ohechi and Ōmine Okugakemichi, and the three grand shrines. [Tanabe City Kumano Tourism Bureau](https://www.tb-kumano.jp/en/kumano-kodo/) |
+| Grampians (Gariwerd) | Mount Zero to Dunkeld on the Grampians Peaks Trail, including Halls Gap and the main park approaches. [Parks Victoria](https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/things-to-do/grampians-peaks-trail/the-full-grampians-peaks-trail) |
+| Heaphy Track & Northwest Kahurangi | Brown Hut to Kōhaihai, both road approaches, Karamea, Golden Bay and the Cobb Valley. [New Zealand Department of Conservation](https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/kahurangi-national-park/things-to-do/tracks/heaphy-track) |
+| Rila Mountains | Musala and the Borovets approach, Panichishte and the Seven Rila Lakes, Malyovitsa, Rila Monastery, Ribni Lakes and Belmeken. [Rila National Park](https://rilanationalpark.bg/en/) |
+
+Use `scripts/prepare_worldwide_walking_batch.py` for the regional profiles and
+`scripts/stage_worldwide_walking_batch.py` for preflight, staging and publication.
+Kumano Kodo uses the pinned Japanese Noto Sans CJK JP fallback. Rila includes
+regional Cyrillic glyphs in all three Open Sans weights.
+
+The [Northern Kungsleden ice review](../regions/northern-kungsleden/ice-review.json)
+compares the 637 mapped glacier polygons with the historical Randolph Glacier
+Inventory 7.0 Scandinavia outlines. Of the 52 inventory features over 1 km²
+inside the footprint, 51 overlap the mapped ice by at least half. The source
+snapshot contains zero features classified as permanent snowfields. The glacier
+inventory provides no independent permanent-snowfield counts.
+
+The [Rila ice review](../regions/rila-bulgaria/ice-review.json) records six
+OpenStreetMap polygons excluded from the permanent-ice layers. Published field
+observations identify seasonal snow patches in Rila. The two Bulgarian
+microglaciers documented in those studies are in the Pirin Mountains.
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution

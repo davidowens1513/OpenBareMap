@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Rila Mountains in Bulgaria, including Musala and the Borovets approach, the Seven Rila Lakes, Malyovitsa, Rila Monastery, Ribni Lakes, Belmeken and the eastern ridge approaches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 47882240,
+      "path": "releases/rila-bulgaria/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bf588d01c1c91439a0615f604c3124428dee2dc0463a4c5c3a02001e637b9e8e",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "6e18ac640798b8cdfe9d7ab885fbbe8af034da9afd882559d5d5a7119628cdb4",
+        "tile_count": 2602
+      }
+    },
+    "grid": {
+      "bytes": 937984,
+      "path": "releases/rila-bulgaria/2.0.0/maps/grid.mbtiles",
+      "sha256": "fe5b49b42250ac9adba6fbfff89d89ccb47646f6a2a06a669feeeb3637d89de9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "18c4b441e2c6e10214a12ee6e771e83a84ddf86d8f10863afdb668e168c048cc",
+        "tile_count": 2588
+      }
+    },
+    "hillshade": {
+      "bytes": 8269824,
+      "path": "releases/rila-bulgaria/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "451c03f89a533242eb5f7df77759f474c9b80e0c2b6a1e0d5d60fed2042d737b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0da358b96c253337d89ee8043ae4fa61eadec7ccfb6fd119ddad483c2c5f2ce",
+        "tile_count": 206
+      }
+    },
+    "topography": {
+      "bytes": 46747648,
+      "path": "releases/rila-bulgaria/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "aea31ab82bedceff935b4be87d157a7dc309ce68e5423ffdc77aa397e4f07051",
+      "validation": {
+        "empty_tile_count": 64085,
+        "logical_tiles_sha256": "d463148266e5e6b7ae941f47f8914424f55db59bf15ff92bc367f9ce7a37fe7c",
+        "tile_count": 70997
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28485632,
+    "path": "regions/rila-bulgaria/garmin/dist/OpenBareMap-Rila-Bulgaria.img",
+    "sha256": "4bb7d58e31971813e547701bb3fa354a8cc0924042086d6e1ed455eeb7c305f9"
+  },
+  "geometryReport": {
+    "path": "build/rila-bulgaria-geometry/geometry-report.json",
+    "sha256": "efba3a5246a621f8ea48573f75b5a2de7bf5dba02eff3c463d6fa4dc8187d966"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26057922,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/rila-bulgaria/bulgaria-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "30cd0fb5a638c4519a08c7db8263f35db1f3789994a57467189ee08926284aa5",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/bulgaria/bulgaria-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 109006484,
+        "path": "regions/rila-bulgaria/android/OpenBareMap-Android.zip",
+        "sha256": "a6fa9bba69ea48d7b02362ba1795cdf8356f70484657699d9e6d987ec1e37375"
+      },
+      "checksumsSHA256": "5f3678b1d4a68920a4cf723ecd68a9ae07d8628fd36797bb3817a0c00f85a89c",
+      "manifestSHA256": "1127d865437dc7aa8e0600928e6a5734c4d0e26a2507d839699caa24fad30112",
+      "path": "regions/rila-bulgaria/android",
+      "validationSHA256": "2d155412a4ed05d4e06974800b1fb3053c1c3011efc4b9705286ad3bf3c2082f"
+    },
+    "ios": {
+      "checksumsSHA256": "35105ba4aa3f97f5fc55825364cfc5b11ecaf5ebccef413159a0068b00044233",
+      "manifestSHA256": "9640831ca3458afd9c010e382c62ac1b9a2a33295d29087abbd48d232150fe7e",
+      "path": "regions/rila-bulgaria/ios",
+      "validationSHA256": "9cb77c24e5095c3edf83233f2561bfeb0f464f969cd177794921932d82603830"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "rila-bulgaria",
+  "styleSHA256": "6ef29cf6f3e260d321069b463098d25efd6a712932718dc64e135008a1225740",
+  "terrainLockSHA256": "dd8ac90b2c7f6ffc53a13dfefaec552d0db7ac861e03592231183abcacebe17b",
+  "validation": "validation.json"
+}

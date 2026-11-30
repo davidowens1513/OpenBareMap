@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The main hiking areas of Chapada Diamantina in Bahia, including Vale do Pati, Vale do Cap\u00e3o, Cachoeira da Fuma\u00e7a, Morro do Pai In\u00e1cio, Len\u00e7\u00f3is, Palmeiras, Andara\u00ed, Mucug\u00ea and the Ibicoara waterfall approaches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11456512,
+      "path": "releases/chapada-diamantina/2.0.0/maps/basemap.mbtiles",
+      "sha256": "804d61c7e4db560caf2c256b7bd22e7de92f1bc43d5cfcd697dd63e22acf726a",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "71529002e4c36f8f4227ff482b6e9a989eb12e3b20a9bc67235c61625d577124",
+        "tile_count": 2823
+      }
+    },
+    "grid": {
+      "bytes": 1134592,
+      "path": "releases/chapada-diamantina/2.0.0/maps/grid.mbtiles",
+      "sha256": "32a89ffe062e3ec841276987e2d0df6e2dc30374529fe65e42a1c6cd44952f9d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1ffd84c7057930ee4ded5ac398a61b3afd3f08f4f227259b52d4775c73027ab2",
+        "tile_count": 2847
+      }
+    },
+    "hillshade": {
+      "bytes": 7729152,
+      "path": "releases/chapada-diamantina/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "177a0321933a773da94e59ff8746da44ef370667c2612d34f3fc2806d60357db",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "83ba705095f4d8f76ee4c71d85e664420b078783d1e15a8455d0a9a9ea76a0e0",
+        "tile_count": 196
+      }
+    },
+    "topography": {
+      "bytes": 34676736,
+      "path": "releases/chapada-diamantina/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7275457a938638db346aa973954bea085501fdc444e31903d43ac0142f30bf7f",
+      "validation": {
+        "empty_tile_count": 29652,
+        "logical_tiles_sha256": "bb3e02ac11fd685d8b72c99b8468fb991db106ef663c02b0392988d181d7fb48",
+        "tile_count": 34635
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17719296,
+    "path": "regions/chapada-diamantina/garmin/dist/OpenBareMap-Chapada-Diamantina.img",
+    "sha256": "2345db2e412abf07794d9ffd732871e0924db694b5bc4e748d1494bfc72f8f5d"
+  },
+  "geometryReport": {
+    "path": "build/chapada-diamantina-geometry/geometry-report.json",
+    "sha256": "e2250452d8ffcbcc98a39df40cf50b577ddd32f122660ab26ad62474f10a8d08"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5700782,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/chapada-diamantina/nordeste-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "a31de66690d79d40afd29c55bc52a041d60f6eff2e594ee37e5236723912d3a4",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/south-america/brazil/nordeste/nordeste-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 59249973,
+        "path": "regions/chapada-diamantina/android/OpenBareMap-Android.zip",
+        "sha256": "95add5c31aa9e2df6e5bd4b6f273b99e638bf028fcd824ef6888a35e8eaa7cd4"
+      },
+      "checksumsSHA256": "42caf7fae1607e17659516b545c3c0405c9601c703a0177a0f9d72587a68b435",
+      "manifestSHA256": "7a8acbefb19c23cafbbf3ac8c961dd6d2f260b59ece1ac15e5c277fcb14fbd91",
+      "path": "regions/chapada-diamantina/android",
+      "validationSHA256": "017f597b2e72b9a0cda22f190574b7ca53cdc807a3c39f17c58e000d77a03947"
+    },
+    "ios": {
+      "checksumsSHA256": "5fa082db10f87dc6d7caf363f05c4a0edd435fd4591a44e59d9cbb233595eae7",
+      "manifestSHA256": "6cad960eb029a7cbbbd7c73770c078fefbc6193967d7e7e393eabe5edfd637b3",
+      "path": "regions/chapada-diamantina/ios",
+      "validationSHA256": "eab1feebad7889a401694616a0555a9207aad0bb88c645c337bc65c5bc0efebe"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "chapada-diamantina",
+  "styleSHA256": "6fffb16570e9aae8c4c02f75d74659d7ac79b75ba2bb7148329a26a8d68e0254",
+  "terrainLockSHA256": "a1cf6685f97da9bec8002e6f230a4cf11c7a3a1071246fd97798acebca85044f",
+  "validation": "validation.json"
+}

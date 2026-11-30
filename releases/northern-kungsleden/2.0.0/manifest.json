@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The northern Kungsleden from Abisko through Alesjaure and S\u00e4lka to the Kebnekaise and Nikkaluokta approach, continuing via Kaitumjaure, Teusajaure and Vakkotavare to Saltoluokta.",
+  "datasets": {
+    "basemap": {
+      "bytes": 44785664,
+      "path": "releases/northern-kungsleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6e222bfd80cad8aaaef7f0f54ed7ede13fee6e9f0d5c64f43396493f5e2be68e",
+      "validation": {
+        "empty_tile_count": 1799,
+        "logical_tiles_sha256": "824a29b42264fa553474bead15f889ff8def9f5db567c6e3c00284c837f8f32e",
+        "tile_count": 20188
+      }
+    },
+    "grid": {
+      "bytes": 5394432,
+      "path": "releases/northern-kungsleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "9a3b586bbfcc07c7305f7df46643e4b3b8f1cfa68b0508535859039837eec39a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c4e935ad416df596434f529a37683333e711bc3cac5f6378156fad20ad73b579",
+        "tile_count": 21353
+      }
+    },
+    "hillshade": {
+      "bytes": 29347840,
+      "path": "releases/northern-kungsleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "dcbb73c91d35ca1fc30d4f083cffcd49024aa005dba034012e16e8c0c937a6b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a3edec48208cc789a43b202a77aa74e187dbb537db99a290dfdee67eb452d011",
+        "tile_count": 1452
+      }
+    },
+    "topography": {
+      "bytes": 73592832,
+      "path": "releases/northern-kungsleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "43739f38b8cc6231891679ffd49c26946924ce2747921100cc3634406c0d2d03",
+      "validation": {
+        "empty_tile_count": 109488,
+        "logical_tiles_sha256": "52e57ca979b3cf8d8d0dd3fdeb8697898d1c157be8da45876a5c19d0fb193ab2",
+        "tile_count": 137367
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 36354048,
+    "path": "regions/northern-kungsleden/garmin/dist/OpenBareMap-Northern-Kungsleden.img",
+    "sha256": "1d94316b5c76c381723c56a290c8172037a6c5b809596c5809d31807118cd06b"
+  },
+  "geometryReport": {
+    "path": "build/northern-kungsleden-geometry/geometry-report.json",
+    "sha256": "f2a5549dda3fbcec9dd70ccaa477c32913bcad9b03518224ab4c2dceee1c51dd"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 24745143,
+    "operation": "Complete-feature bbox extraction with nested relation references, then libosmium sorted merge; duplicate OSM objects resolved by version",
+    "path": "data/regions/northern-kungsleden/northern-kungsleden-261129.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "69a0bdd78e9b982a50934e3d6ae119aec6f21eeb3b97255a317da9d782a36fa3",
+    "snapshot_date": "2026-11-29",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 160343597,
+        "path": "regions/northern-kungsleden/android/OpenBareMap-Android.zip",
+        "sha256": "ba78339e09040adddac1e3fe8a96537c51df3d8d5c8627cd594b795c368fa47b"
+      },
+      "checksumsSHA256": "3433c4d54d9e20d66087285e2bde02ee95fb0c92efa67a2633ab9a004ebcb8ab",
+      "manifestSHA256": "71972c77c6f4c9a4a938cb6c5f67b836743ba68b80ab342b9d813a70f770bac0",
+      "path": "regions/northern-kungsleden/android",
+      "validationSHA256": "193f416dd20a0d283086e3e2d1d400cc1896de34f036cbc13fca739bd485739b"
+    },
+    "ios": {
+      "checksumsSHA256": "bf33e4854f978e0552dd33947b5fb4606967e4becd2ae5731583426486005b04",
+      "manifestSHA256": "fd6e8dc5ca14942725d273ffb0479bad501f47b8cedec53978c8bf7ab64e9386",
+      "path": "regions/northern-kungsleden/ios",
+      "validationSHA256": "165cd930e94a20fd51f70569ecdced217680a96860bf6b11fe55e7c4e028cf73"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "northern-kungsleden",
+  "styleSHA256": "04c34b6dc746801a4e624d234d8e7997852d83446e67981a4d5ef2c81b6c5388",
+  "terrainLockSHA256": "86be9ef0baf4914dbaef0c2714301597e686605be1eaa1b28ed7f8e420ffc93d",
+  "validation": "validation.json"
+}

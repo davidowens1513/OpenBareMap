@@ -68,6 +68,14 @@ public class CheckRegionalBackgrounds {
    case "camino-portugues" -> new double[][]{{-8.41,41.55},{-8.43,42.23},{-8.89,42.67}};
    case "camino-del-norte" -> new double[][]{{-5.67,43.36},{-4.84,42.69},{-7.65,42.86}};
    case "camino-primitivo" -> new double[][]{{-8.30,43.20},{-7.15,42.87},{-6.50,43.45},{-5.67,43.36}};
+   case "reunion" -> new double[][]{{55.10,-21.08},{55.97,-21.08},{55.50,-20.76},{55.50,-21.50}};
+   case "gros-morne" -> new double[][]{{-58.34,49.68},{-57.28,49.68},{-57.82,49.25},{-57.82,50.12}};
+   case "chapada-diamantina" -> new double[][]{{-42.04,-12.98},{-41.07,-12.98},{-41.55,-13.67},{-41.55,-12.30}};
+   case "northern-kungsleden" -> new double[][]{{17.57,67.87},{20.05,67.87},{18.81,67.17},{18.81,68.56}};
+   case "kumano-kodo" -> new double[][]{{135.02,34.00},{137.01,34.00},{136.02,33.30},{136.02,34.69}};
+   case "grampians-gariwerd" -> new double[][]{{142.11,-37.27},{142.89,-37.27},{142.49,-37.86},{142.49,-36.69}};
+   case "heaphy-northwest-kahurangi" -> new double[][]{{171.88,-40.98},{172.92,-40.98},{172.40,-41.47},{172.40,-40.49}};
+   case "rila-bulgaria" -> new double[][]{{22.84,42.16},{24.17,42.16},{23.50,41.78},{23.50,42.53}};
    case "azores" -> new double[][]{{-30.0,39.15},{-26.6,38.2},{-25.2,37.35}};
    case "peaks-of-the-balkans" -> new double[][]{{19.51,42.40},{20.30,42.82},{20.40,42.60}};
    case "durmitor" -> new double[][]{{18.86,43.15},{19.10,43.30},{19.37,43.15}};
