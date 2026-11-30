@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Heaphy Track from Brown Hut to K\u014dhaihai and northwest Kahurangi, including Karamea, the \u014cp\u0101rara Basin, the Golden Bay approaches and the Cobb Valley.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8085504,
+      "path": "releases/heaphy-northwest-kahurangi/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b8c192d946c43d908c7fe1c61a7e0ef17a8835fac34b02be3a51526f29bc98ce",
+      "validation": {
+        "empty_tile_count": 670,
+        "logical_tiles_sha256": "79e3f11f43618c4d39ba6eceb462d689c6e073e8b566086863ab13c58fa58cc2",
+        "tile_count": 2748
+      }
+    },
+    "grid": {
+      "bytes": 966656,
+      "path": "releases/heaphy-northwest-kahurangi/2.0.0/maps/grid.mbtiles",
+      "sha256": "33efc5d1a6a5631e0bd3120b88f92f47c38b97fcc1dd9635e51c0409cef3d632",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e981207a64a4da5540f8b89eca52dbd036da32960c8cb88553e3885346530241",
+        "tile_count": 2731
+      }
+    },
+    "hillshade": {
+      "bytes": 6807552,
+      "path": "releases/heaphy-northwest-kahurangi/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e4da57bb9ffef78e2b585701cfdcfc5fcbb1e63314b2bd45630023ab2afe602b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a91ac97903735b18630c42d016ddeeacc844e66143caed6d70dff7015508c2b6",
+        "tile_count": 167
+      }
+    },
+    "topography": {
+      "bytes": 51449856,
+      "path": "releases/heaphy-northwest-kahurangi/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "63583cf8d29741c2fc86860d2fd667069828419039dbb3b1c1bd0dfc1f923e70",
+      "validation": {
+        "empty_tile_count": 20209,
+        "logical_tiles_sha256": "677968b6bd611577fa19789f4d1b4f584be0c43e5573fe8a76e1494d25074fd3",
+        "tile_count": 23340
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17238016,
+    "path": "regions/heaphy-northwest-kahurangi/garmin/dist/OpenBareMap-Heaphy-Northwest-Kahurangi.img",
+    "sha256": "e2d711c7c59e35daf8a75d86d747ca7b3321ac9b3dc3938944330ca7acc557bf"
+  },
+  "geometryReport": {
+    "path": "build/heaphy-northwest-kahurangi-geometry/geometry-report.json",
+    "sha256": "bc36503114750a0cf26bd92f0a03212e0ffb12d7067168a822bf9d54187f8ef6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5636189,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/heaphy-northwest-kahurangi/new-zealand-261119.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-19T21:22:20Z",
+    "sha256": "70717d1a16507c08a3acaa86f51ba986961809a1f3717543d1e7d20bd8cae225",
+    "snapshot_date": "2026-11-19",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261119.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 71890814,
+        "path": "regions/heaphy-northwest-kahurangi/android/OpenBareMap-Android.zip",
+        "sha256": "09b1696c0e1c0a2097b6b767df20ab5482a2a2a4396e1f0564cf603f072da9db"
+      },
+      "checksumsSHA256": "304d3a128c700a732311f14469a09da1886662f58827a66f79496899e26cc192",
+      "manifestSHA256": "16e23efbbc0ef04437580e1c6ab5d1ee675c4b0d0414379fcc17f6111e3e00b0",
+      "path": "regions/heaphy-northwest-kahurangi/android",
+      "validationSHA256": "f7393d0795532a6a2baac1d3e33297a256349e5fe48d4e31f1a98efcc85970a6"
+    },
+    "ios": {
+      "checksumsSHA256": "2cae8507ed5c02d1a6a11760e361b6f9cb3df6b2cbe08801dbd4d51d46fa8597",
+      "manifestSHA256": "eef5b1a02384c48587c6f2c785be9ea1c8792967d230cc2a4aeba1dc620785c9",
+      "path": "regions/heaphy-northwest-kahurangi/ios",
+      "validationSHA256": "8b5cdb559e0169e3228793e785b44a2cd4c979c6b593cad8d023cee402a26026"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "heaphy-northwest-kahurangi",
+  "styleSHA256": "8b0ff803b453f9610e72597cb9db189e7b4057d44407faa964467893554c13d3",
+  "terrainLockSHA256": "52bc36fa40b5d0ce5799079e3490d621ef80153411e87fc04c9e5d4c59f20f9d",
+  "validation": "validation.json"
+}

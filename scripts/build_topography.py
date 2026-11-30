@@ -78,6 +78,8 @@ def build(args):
         elif region_id!='ireland' and p.get('clipTerrainToBounds'):
             cutline=dest/'terrain-land.geojson'
             run('ogr2ogr','-f','GeoJSON',cutline,coastfile,'-clipsrc',*p['bounds'])
+            if repair_coastline:
+                record['terrainCutlineFiltering']=polygonal_coast(cutline, repair_invalid=True)
         alignment=['-tap'] if region_id!='ireland' and p.get('alignedTerrainPixels') else []
         run('gdalwarp','-t_srs',config['projected_crs'],'-tr',config['ground_resolution_m'],config['ground_resolution_m'],*alignment,'-r','bilinear','-dstnodata','-32768','-cutline',cutline,*crop,'-co','COMPRESS=DEFLATE','-co','TILED=YES',dest/'elevation.vrt',dest/'elevation-itm.tif')
         run('gdal_contour','-i',config['contour_interval_m'],'-a','elevation','-snodata','-32768','-f','GPKG',dest/'elevation-itm.tif',dest/'contours.gpkg')

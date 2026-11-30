@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Grampians (Gariwerd) National Park in Victoria and the full Grampians Peaks Trail from Mount Zero to Dunkeld, including Halls Gap, Mount William and the Major Mitchell Plateau.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8359936,
+      "path": "releases/grampians-gariwerd/2.0.0/maps/basemap.mbtiles",
+      "sha256": "afbaf2548a37cd2d435fca64dc05ec91496b23d2f41cffdeddc2c4ba67acdc25",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "800719bff4e8221a2bc17e578277370c120f8ce9ad0a5870dda17105b7abdbfe",
+        "tile_count": 2214
+      }
+    },
+    "grid": {
+      "bytes": 811008,
+      "path": "releases/grampians-gariwerd/2.0.0/maps/grid.mbtiles",
+      "sha256": "2c1276db34cfda795d856b424bd233a56d2fd20faa4be14f87715e69afd317ab",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "145c6c7e6de4756346d15e9ceffaeaba23a5ccd3dc0652d180349fcdba7ea2d7",
+        "tile_count": 2206
+      }
+    },
+    "hillshade": {
+      "bytes": 4874240,
+      "path": "releases/grampians-gariwerd/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8b5bda34cda3a174d3d160ebe0f56a5f076ebf642e87ae1b8fb1abd0beeb1576",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "abeedfd0fd9a546f6fadbf8b844fd1b91d3dc0c2a52c35a3f406843a47d0e581",
+        "tile_count": 184
+      }
+    },
+    "topography": {
+      "bytes": 13131776,
+      "path": "releases/grampians-gariwerd/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "19944ab73f5f3ccf8e2659048d7a330e98f00cbb52ef8ffa3f5673433304d37f",
+      "validation": {
+        "empty_tile_count": 33916,
+        "logical_tiles_sha256": "9d810da4ca3a0b0a7a63327d15bfb5891ed2cf4a789a65a43e04129474b29638",
+        "tile_count": 38243
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8142848,
+    "path": "regions/grampians-gariwerd/garmin/dist/OpenBareMap-Grampians-Gariwerd.img",
+    "sha256": "231ef8f2a2dd157d1a112eae4678a6fe2e619bb16e8467ed60d61948c1ec8e53"
+  },
+  "geometryReport": {
+    "path": "build/grampians-gariwerd-geometry/geometry-report.json",
+    "sha256": "a9514dc6ae43b68b29915e7e71a71b1ad809e1df264a369beeff78701c652c0b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3528758,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/grampians-gariwerd/victoria-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "d2c0e8f0f20951b352cdd49aa3083a3b8909bbdaedecad046b58b9a50dff332b",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/victoria/victoria-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 31511592,
+        "path": "regions/grampians-gariwerd/android/OpenBareMap-Android.zip",
+        "sha256": "b2e292a94fd10b6868a4a609325c394ab6a4c428f951145212b5feee9954e7fd"
+      },
+      "checksumsSHA256": "43f725cddaad57e18be57b9d3aca0cfeb5e05fa0324ce07232e10a73c201a147",
+      "manifestSHA256": "58dfc3133ceca96065480cf8f59a4339adee170651dd424aed828421da26c7b8",
+      "path": "regions/grampians-gariwerd/android",
+      "validationSHA256": "66c7ffedae782ebd2cadae9e32458481d1c3fe51e5d2dec500b54faf8ea1ac6c"
+    },
+    "ios": {
+      "checksumsSHA256": "135ec95841279c3ea69e4bc6884b63f26eebe11ac0173735b3a74d5a429749c6",
+      "manifestSHA256": "83b57045237a98806c5cfa91fd4dba03436001a3bbed80dc1d6a80b67ac3097c",
+      "path": "regions/grampians-gariwerd/ios",
+      "validationSHA256": "57867f7856ff2c87cf0f4e8c2a865fa8f1a9f74a3aa9416029bd9957b6d1e4b8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "grampians-gariwerd",
+  "styleSHA256": "2554f4387853f0df8dd9cd4f09b48f3f867537d7d2d5daaf298a4b6f99b09a20",
+  "terrainLockSHA256": "e26ba511ff003bb99cf8fb1d30a1785d7f35c4406178daf7c2df0d1154ffacb4",
+  "validation": "validation.json"
+}

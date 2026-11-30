@@ -1,0 +1,205 @@
+{
+  "accessed_utc": "2026-11-30T09:10:27.254636+00:00",
+  "assets": [
+    {
+      "bytes": 2819208,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/heaphy-northwest-kahurangi/elevation/S42E171.hgt.gz",
+      "sha256": "671d65aea6035548efd1ef4b1a54896ed8d2d552ab60425a2e95ee043d644c9b",
+      "url": null
+    },
+    {
+      "bytes": 15689562,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/heaphy-northwest-kahurangi/elevation/S42E172.hgt.gz",
+      "sha256": "9088977bc03a24412a64b23ed4e0370112fe267d4f932dec6e97afa234e20167",
+      "url": null
+    },
+    {
+      "bytes": 25239,
+      "operation": "Zero ocean cell: no tile in the pinned official GLO-30 public inventory",
+      "path": "data/regions/heaphy-northwest-kahurangi/elevation/S41E171.hgt.gz",
+      "sha256": "ef878716b82ba575fc448ca49fae2f720981192a09f3cb94ba95a759e62e0767",
+      "url": null
+    },
+    {
+      "bytes": 4144133,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/heaphy-northwest-kahurangi/elevation/S41E172.hgt.gz",
+      "sha256": "80f2c376da6bd47e8981d450358bad64fd02c2d6b184e3ceff4dbcc0f883cdf1",
+      "url": null
+    }
+  ],
+  "commands": [
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/source.vrt",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/new-zealand/copernicus/Copernicus_DSM_COG_10_S42_00_E171_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/new-zealand/copernicus/Copernicus_DSM_COG_10_S42_00_E172_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/new-zealand/copernicus/Copernicus_DSM_COG_10_S41_00_E172_00_DEM.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "170.9998611111111",
+      "-42.00013888888889",
+      "172.0001388888889",
+      "-40.99986111111111",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S42E171.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S42E171.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S42E171.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "171.9998611111111",
+      "-42.00013888888889",
+      "173.0001388888889",
+      "-40.99986111111111",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S42E172.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S42E172.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S42E172.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "171.9998611111111",
+      "-41.00013888888889",
+      "173.0001388888889",
+      "-39.99986111111111",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S41E172.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S41E172.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-mu7jfu4v/S41E172.hgt"
+    ]
+  ],
+  "coverage": [
+    171,
+    -42,
+    173,
+    -40
+  ],
+  "dataset": "Copernicus DEM GLO-30 Public, AWS 2021 release",
+  "fallbackDocumentation": null,
+  "grid": "3601 by 3601 signed 16-bit point-aligned HGT cells; ocean cells zero",
+  "oceanCellReview": [
+    {
+      "cell": "S41E171.hgt",
+      "coastalLandSHA256": "88c04f328637804accd8b48c53be9115d58a6def1624b5abec6429b9af6ff301",
+      "landIntersectionSquareDegrees": 0
+    }
+  ],
+  "sourceAssets": [
+    {
+      "bytes": 1110900,
+      "path": "data/regions/new-zealand/copernicus/tileList.txt",
+      "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt"
+    },
+    {
+      "bytes": 9209753,
+      "path": "data/regions/new-zealand/copernicus/Copernicus_DSM_COG_10_S42_00_E171_00_DEM.tif",
+      "sha256": "c5357e743a7daf6963a4319c0b2291741d9ae874bdfec298214dbb7164460c6a",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S42_00_E171_00_DEM/Copernicus_DSM_COG_10_S42_00_E171_00_DEM.tif"
+    },
+    {
+      "bytes": 44383160,
+      "path": "data/regions/new-zealand/copernicus/Copernicus_DSM_COG_10_S42_00_E172_00_DEM.tif",
+      "sha256": "48b50ab6d8e41b0185344eefc78313b4fe0cf9051f8d2f64411c2c54b5084dfd",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S42_00_E172_00_DEM/Copernicus_DSM_COG_10_S42_00_E172_00_DEM.tif"
+    },
+    {
+      "bytes": 12812052,
+      "path": "data/regions/new-zealand/copernicus/Copernicus_DSM_COG_10_S41_00_E172_00_DEM.tif",
+      "sha256": "c402119447ec955085c3aa48dbbdde889e153f50a58fbd0f221410ded14366e3",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S41_00_E172_00_DEM/Copernicus_DSM_COG_10_S41_00_E172_00_DEM.tif"
+    }
+  ],
+  "sourceDocumentation": "https://registry.opendata.aws/copernicus-dem/",
+  "toolchain": {
+    "gdal_translate": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "sha256": "20bee1aad39868f3aa506312cad8415bbe12fa004cbf75b27114f527178b632a"
+    },
+    "gdalbuildvrt": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "sha256": "5694fb873506db8342bedbf18635fe6d3dbf97971dc25f2ea7f94ff4f6f77b30"
+    },
+    "gdalwarp": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "sha256": "da68256b5787bd76d876a409fd452cc8290be13c6f28aece569242682a003057"
+    }
+  },
+  "verticalDatum": "EGM2008 orthometric metres"
+}

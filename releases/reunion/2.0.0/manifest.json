@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The whole island of R\u00e9union, including Mafate, Cilaos and Salazie, Piton des Neiges, Piton de la Fournaise and the GR R1, GR R2 and GR R3.",
+  "datasets": {
+    "basemap": {
+      "bytes": 37978112,
+      "path": "releases/reunion/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9adc739eca29e7212398bfdd6ca16e4c4530a26a98aa38a9cd1d0c0857bcd0f2",
+      "validation": {
+        "empty_tile_count": 316,
+        "logical_tiles_sha256": "952412a1b8624eeab9e5af4b15396127e2fe0bcf57d180776ae368838a2f68b7",
+        "tile_count": 1111
+      }
+    },
+    "grid": {
+      "bytes": 532480,
+      "path": "releases/reunion/2.0.0/maps/grid.mbtiles",
+      "sha256": "3d29e3309458de7878b865aee0f173af48b377e86e2b7836d73a7e0bd10f5738",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9d51bf1490f2d7b42c6fc5b57e49acc9ad0a7d637abea04fde510cacffe22659",
+        "tile_count": 1342
+      }
+    },
+    "hillshade": {
+      "bytes": 2363392,
+      "path": "releases/reunion/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c6af274aaca737331fc747f5de7197c5ab6febeff2704b181e0deed3881614b5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7614ca8f5405a15e1fc14efd697af6d60bcd09eb40ac2ba76e11614d40bb8a8d",
+        "tile_count": 71
+      }
+    },
+    "topography": {
+      "bytes": 16359424,
+      "path": "releases/reunion/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3bd40ccd1faca3bca460ebf49a8cc82614b5e2ef92b45946adc5e33101d5f295",
+      "validation": {
+        "empty_tile_count": 266,
+        "logical_tiles_sha256": "134ad65a568f9646cb0b0636042096955ca8b0910d887ecaeb029784abfef5c3",
+        "tile_count": 1014
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15361024,
+    "path": "regions/reunion/garmin/dist/OpenBareMap-Reunion.img",
+    "sha256": "3cc6cd9e52b7407b8007fdcc570896ac0eec4f8690386639461c4e9fe65efdc0"
+  },
+  "geometryReport": {
+    "path": "build/reunion-geometry/geometry-report.json",
+    "sha256": "09de3b0cebd4866e54f2fa030b000dbdbe08a5442a1b5f69964799a145ddbb67"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 34613984,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/reunion/reunion-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "668827cc671a5c97b940a61897cdcb459567b1c13ae6ad3c6be53149f1fec101",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/france/reunion/reunion-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 61316994,
+        "path": "regions/reunion/android/OpenBareMap-Android.zip",
+        "sha256": "bf6d3808912a6be72f033b18d3d7aaecd43c69c1caea97fc3fb8273f174f6784"
+      },
+      "checksumsSHA256": "4aa2e08642182878ceeb43a694a26d01e94b89c9a80629ef71b5122fa0b75d45",
+      "manifestSHA256": "76bdad3b7693e243cb94bef53aef6e1a2714b639dad6b37dbd11d867aa9c40ad",
+      "path": "regions/reunion/android",
+      "validationSHA256": "affec5399067924eb64edd662b9bdc048ae15a575ac044625ec7ce33d85d6160"
+    },
+    "ios": {
+      "checksumsSHA256": "2fb4c1150912f3c56c86f605ab18fcc72c6293524341958db4baf7730f19769b",
+      "manifestSHA256": "e0aef5d41aa96e035eaf51e4af916450ba299ee604e482f899d6ab46f1e89a89",
+      "path": "regions/reunion/ios",
+      "validationSHA256": "b39b39b9a0dcac7f5231d9098584f5afa2265677450e9da400b7200369e2d0bf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "reunion",
+  "styleSHA256": "255d472871b39c64df4d3266a558c30d5e0269f2797d051d5bb228bfe5e977b3",
+  "terrainLockSHA256": "4403c96d5aad1013eaf0f36af194ac01efbbea4b1602addbe86673f39f4920ac",
+  "validation": "validation.json"
+}

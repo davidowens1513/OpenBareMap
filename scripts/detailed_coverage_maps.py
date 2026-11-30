@@ -13,6 +13,63 @@ from regions import profile
 
 
 SPECS = {
+    'reunion': {
+        'labels': [('saint-denis', -53, -12), ('hell-bourg', 10, -12), ('la-nouvelle', -153, -12),
+                   ('cilaos', -71, 23), ('piton-des-neiges', 14, 6),
+                   ('piton-de-la-fournaise', -3, -12), ('saint-philippe', -125, 26)],
+        'road_refs': ('N1', 'N2', 'N3', 'N5', 'N 1', 'N 2', 'N 3', 'N 5', 'RN1', 'RN2', 'RN3', 'RN5'),
+        'river_names': ('Rivière des Galets', 'Rivière du Mât', 'Rivière Saint-Étienne'), 'scale': 10,
+    },
+    'gros-morne': {
+        'labels': [('cow-head', 10, -9), ('western-brook-pond', 10, -12), ('rocky-harbour', -155, -12),
+                   ('gros-morne-mountain', 10, -12), ('tablelands', 10, 29), ('trout-river', -54, 26)],
+        'road_refs': ('430', '431', 'NL 430', 'NL 431'), 'river_names': ('Trout River',), 'scale': 10,
+    },
+    'chapada-diamantina': {
+        'labels': [('pai-inacio', -75, -10), ('lencois', 10, -11), ('palmeiras', -113, -10),
+                   ('capao', -139, 23), ('guine', -70, 4), ('vale-do-pati', -103, 29),
+                   ('andarai', 10, -12), ('mucuge', 10, -12), ('ibicoara', 9, -12)],
+        'road_refs': ('BR-242', 'BA-142'), 'river_names': ('Rio Paraguaçu', 'Rio Una', 'Rio Santo Antônio'), 'scale': 20,
+    },
+    'northern-kungsleden': {
+        'labels': [('abisko', 11, -12), ('alesjaure', 11, -12), ('salka', -55, -13),
+                   ('singi', -58, 20), ('kebnekaise', 13, -14), ('nikkaluokta', 12, -12),
+                   ('teusajaure', 13, 3), ('vakkotavare', -121, 23), ('saltoluokta', 12, -10)],
+        'road_refs': ('E 10', 'E10', '872', '870', '827'),
+        'river_names': ('Abiskojåkka', 'Rautasälven', 'Kaitumälven'), 'scale': 20,
+    },
+    'kumano-kodo': {
+        'labels': [('tanabe', -73, 23), ('takijiri', -104, -11), ('hongu', 9, -13), ('nachi', -185, 23),
+                   ('hayatama', 12, -15), ('koyasan', -94, -12), ('yoshino', 10, -11), ('ise', -160, -12)],
+        'road_refs': ('42', '168', '169', '311', '371', '425', 'E42'),
+        'river_names': ('熊野川', '日置川', '紀ノ川'), 'scale': 20,
+    },
+    'grampians-gariwerd': {
+        'labels': [('mount-zero', 10, -12), ('mackenzie-falls', -166, -12), ('halls-gap', 10, -12),
+                   ('mount-william', -22, -12), ('major-mitchell', -176, 29),
+                   ('mount-abrupt', 13, -12), ('dunkeld', 10, 27)],
+        'road_refs': ('A8', 'B160', 'C216', 'C217', 'C222'),
+        'road_names': ('Grampians Road', 'Mount Victory Road'),
+        'river_names': ('Wannon River', 'MacKenzie River'), 'scale': 10,
+    },
+    'heaphy-northwest-kahurangi': {
+        'labels': [('collingwood', -140, -12), ('brown-hut', 11, -12), ('perry-saddle', -113, -11),
+                   ('gouland-downs', 11, 23), ('heaphy-hut', 11, -11), ('kohaihai', -82, -12),
+                   ('oparara', 11, 21), ('karamea', 11, 17), ('cobb-valley', 11, -12)],
+        'road_refs': ('60', 'SH 60'),
+        'road_names': ('Karamea Highway', 'Kohaihai Road', 'Aorere Valley Road', 'Cobb Dam Road'),
+        'river_names': ('Aorere River', 'Heaphy River', 'Karamea River'), 'scale': 10,
+    },
+    'rila-bulgaria': {
+        'labels': [('borovets', 11, -12), ('musala', 11, -12), ('panichishte', -110, -12),
+                   ('seven-lakes', -226, 24), ('malyovitsa', 11, -11), ('rila-monastery', -205, 25),
+                   ('ribni-lakes', 11, 19), ('belmeken', 11, -13)],
+        'label_text': {'borovets': 'Borovets', 'musala': 'Musala', 'panichishte': 'Panichishte',
+                       'seven-lakes': 'Seven Rila Lakes', 'malyovitsa': 'Malyovitsa',
+                       'rila-monastery': 'Rila Monastery', 'ribni-lakes': 'Ribni Lakes', 'belmeken': 'Belmeken'},
+        'road_refs': ('62', '82', '84', '107'),
+        'river_names': ('Рилска река', 'Искър', 'Бели Искър'), 'scale': 10,
+    },
     'camino-primitivo': {
         'labels': [('oviedo', -83, -27), ('grado', -24, 31), ('tineo', -30, -14),
                    ('hospitales', -183, -19), ('pola-de-allande', 12, 13),
@@ -302,7 +359,8 @@ def coverage_svg(region):
     labels = []
     for key, dx, dy in spec['labels']:
         x, y = point(destinations[key][:2])
-        labels.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5"/><text x="{x + dx:.1f}" y="{y + dy:.1f}">{escape(destination_labels[key])}</text>')
+        label_text = spec.get('label_text', {}).get(key, destination_labels[key])
+        labels.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5"/><text x="{x + dx:.1f}" y="{y + dy:.1f}">{escape(label_text)}</text>')
     road_labels = []
     for text, longitude, latitude in spec.get('road_labels', []):
         x, y = point((longitude, latitude))
