@@ -390,7 +390,8 @@ def validate_pages_archives(output, website, regions):
                     raise ValueError(f'{archive_path}: {path} differs from the reviewed site. Rerun staging.')
 
 
-def collection_cli(description, output, regions, countries, groups, *, refresh_coverage=()):
+def collection_cli(description, output, regions, countries, groups, *, refresh_coverage=(),
+                   record_project=None):
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument('--website-repo', type=Path, required=True,
                         help='AppsByOnzy-Website checkout containing openbaremap/ and site/')
@@ -442,11 +443,12 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
             phase('Publish Cloudflare R2 assets and catalogues', publish_assets)
         phase('Verify live download catalogues', verify_catalogues, output)
         phase('Deploy and verify production Pages', deploy_sites, output, website, wrangler, projects)
+        project_paths = phase('Update the OpenBareMap README and release records', record_project, output) if record_project else []
         if args.git_with_desktop:
             phase('Prepare the published Worldwide catalogue for GitHub Desktop', record_worldwide, output, worldwide_repo)
             print('Commit and push the release changes in the three checkouts using GitHub Desktop.')
         else:
-            phase('Record and push the published release', record_and_push, output, website, worldwide_repo, regions)
+            phase('Record and push the published release', record_and_push, output, website, worldwide_repo, regions, project_paths)
     elif args.publish_assets:
         publish_assets()
     else:

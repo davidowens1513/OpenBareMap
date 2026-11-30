@@ -112,6 +112,18 @@ public class CheckRegionalBackgrounds {
    case "larapinta-trail" -> new double[][]{{132.23,-23.76},{134.11,-23.76},{133.17,-23.31},{133.17,-24.22}};
    case "chianti-via-romea-sanese" -> new double[][]{{10.88,43.53},{11.73,43.53},{11.31,43.95},{11.31,43.12}};
    case "manaslu-circuit" -> new double[][]{{84.10,28.45},{85.14,28.45},{84.62,28.94},{84.62,27.97}};
+   case "tuscan-archipelago" -> new double[][]{{9.680,42.825},{11.190,42.825},{10.435,42.140},{10.435,43.510}};
+   case "pontine-islands" -> new double[][]{{12.780,40.880},{13.520,40.880},{13.150,40.710},{13.150,41.050}};
+   case "tremiti-islands" -> new double[][]{{15.410,42.170},{15.810,42.170},{15.610,42.050},{15.610,42.290}};
+   case "dalmatian-islands" -> new double[][]{{14.490,43.510},{18.120,43.510},{16.305,42.540},{16.305,44.480}};
+   case "kvarner-islands" -> new double[][]{{14.100,44.760},{15.360,44.760},{14.730,44.210},{14.730,45.310}};
+   case "ionian-islands" -> new double[][]{{19.260,38.795},{21.270,38.795},{20.265,37.560},{20.265,40.030}};
+   case "cyclades" -> new double[][]{{24.110,37.175},{26.210,37.175},{25.160,36.240},{25.160,38.110}};
+   case "dodecanese" -> new double[][]{{26.150,36.410},{29.740,36.410},{27.945,35.270},{27.945,37.550}};
+   case "evia-sporades" -> new double[][]{{22.750,38.725},{24.790,38.725},{23.770,37.880},{23.770,39.570}};
+   case "saronic-islands" -> new double[][]{{22.990,37.600},{23.740,37.600},{23.365,37.150},{23.365,38.050}};
+   case "north-east-aegean-islands" -> new double[][]{{24.430,39.220},{27.170,39.220},{25.800,37.460},{25.800,40.980}};
+   case "kythira-antikythira" -> new double[][]{{22.820,36.120},{23.410,36.120},{23.115,35.770},{23.115,36.470}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

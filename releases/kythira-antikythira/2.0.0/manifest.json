@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Kythira & Antikythira, Greece. Includes Kythira and Antikythira.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1531904,
+      "path": "releases/kythira-antikythira/2.0.0/maps/basemap.mbtiles",
+      "sha256": "eb16d3f1633955995c4bb9bf5e5babd1de3e455a38059057f9abe56392fb7d02",
+      "validation": {
+        "empty_tile_count": 63,
+        "logical_tiles_sha256": "57ad59ca1135987075ce168413e2b59f596913b7df58ff9802a9188d68184cfe",
+        "tile_count": 573
+      }
+    },
+    "grid": {
+      "bytes": 442368,
+      "path": "releases/kythira-antikythira/2.0.0/maps/grid.mbtiles",
+      "sha256": "20b0bdfca8385bc5a38e9c0147ef8271289d23502ce0a943f302c850a3a74913",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8fb34fa34fcb1084cca891bcd1a3b92c2f6187f460d332e402a675486fc78b44",
+        "tile_count": 1173
+      }
+    },
+    "hillshade": {
+      "bytes": 462848,
+      "path": "releases/kythira-antikythira/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f94727f487117801e4236a5928916f950795fd1cf8a65b167e406eb5a1c5767c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3b603d99a32677eaf89d2c6960ef318ffe27685ec4805ff4ac186acb5a1b50eb",
+        "tile_count": 34
+      }
+    },
+    "topography": {
+      "bytes": 3854336,
+      "path": "releases/kythira-antikythira/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "63966ae3591eb1ef1828a9fa08e621901fc914e8b68ab25ce750005b5a969b91",
+      "validation": {
+        "empty_tile_count": 15321,
+        "logical_tiles_sha256": "4594a24c74e71ee4f6d0691fe3463b85cf9c380dc17f8433e07ecfa3291b9223",
+        "tile_count": 16574
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 958464,
+    "path": "regions/kythira-antikythira/garmin/dist/OpenBareMap-Kythira-Antikythira.img",
+    "sha256": "7fc9350c3ad46a723f017358be5b937a588d32864db7a06677132ca1826a359b"
+  },
+  "geometryReport": {
+    "path": "build/kythira-antikythira-geometry/geometry-report.json",
+    "sha256": "420ae8806dfe8e86a777da8fa8457d4c5f3ce1f3e05f50664346cefee5704106"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11100201,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/kythira-antikythira/greece-261117.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-17T21:24:30Z",
+    "sha256": "8f06465e00bad8cd59fa74a33cb72756825c08b16dc63c0eb73b9853e5976706",
+    "snapshot_date": "2026-11-17",
+    "url": "https://download.geofabrik.de/europe/greece/greece-261117.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 11754730,
+        "path": "regions/kythira-antikythira/android/OpenBareMap-Android.zip",
+        "sha256": "96e8dbe241ac4a255d34d1bdf480ee98795aa3cb2ceabe40ae1daa399a6b9291"
+      },
+      "checksumsSHA256": "2b54604c8e15f299dd3bb952683a451dd3c0776755c2f6f3be196ba026744025",
+      "manifestSHA256": "394206938a32c9759a0132c4cb585e69313de47b10c869f3d3c8f4eb7618bb49",
+      "path": "regions/kythira-antikythira/android",
+      "validationSHA256": "12dcc875a9a46db899989e204c0df47b2fbe305285d98bcdc37af9c4a5961fa7"
+    },
+    "ios": {
+      "checksumsSHA256": "3f527a9b5333eccb62e8e6d4442bf89cab312c0016428924ee6526cc91c8927d",
+      "manifestSHA256": "4530b6029c4fc13dc54128d91b838a83855bca6b09790111f49700b33b959707",
+      "path": "regions/kythira-antikythira/ios",
+      "validationSHA256": "4b71b33f4bf584d0e25dda54b7306bc8fb7fce1d6305e52b8aa6e7e6aa863239"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "kythira-antikythira",
+  "styleSHA256": "48e840d6b2197aae2c2b87279cbb4360fb7cc61f778c4ac423e72dba08eeaba7",
+  "terrainLockSHA256": "13f7c80e5e9babd566b767f444da4085294e614e1572e77e0f9d5f35ba3d5ed3",
+  "validation": "validation.json"
+}

@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ionian Islands, Greece. Includes Corfu, Paxos, Antipaxos, Lefkada, Meganisi, Ithaca, Kefalonia, Zakynthos, Othoni, Erikoussa, Mathraki, Kalamos and Kastos.",
+  "datasets": {
+    "basemap": {
+      "bytes": 58966016,
+      "path": "releases/ionian-islands/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2cfad972780e09dfb9e8d8fa3a1b265e5514df4d51e1516db19b1d2f1846777b",
+      "validation": {
+        "empty_tile_count": 964,
+        "logical_tiles_sha256": "dbfd90c202647e619ec6a30c83ef4116ebed4a45c952b6bd4168a61e3f2c2990",
+        "tile_count": 8751
+      }
+    },
+    "grid": {
+      "bytes": 6000640,
+      "path": "releases/ionian-islands/2.0.0/maps/grid.mbtiles",
+      "sha256": "2bab3554c9a2f40bcf719a643e09aa9a423171bcb49a9e8a49e092095691c8cc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8a60e1dfac533bfa32cb488893d5f4fdb4e8c5322b8246e4ee1b41abdc85d18f",
+        "tile_count": 16769
+      }
+    },
+    "hillshade": {
+      "bytes": 17235968,
+      "path": "releases/ionian-islands/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9d7cab8c2dbeed447d1a9d27ad5d4686eec5921cb694788dafcd2d56a530e82f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "078f692ef4770b2ea1d3a0e9acb029b5fe82697b84c60abddffb50721c8b832d",
+        "tile_count": 542
+      }
+    },
+    "topography": {
+      "bytes": 92422144,
+      "path": "releases/ionian-islands/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5bcb19dd51a36753b8a379c0cfccfb13fb533135b087a017fac5740a86d972a4",
+      "validation": {
+        "empty_tile_count": 37066,
+        "logical_tiles_sha256": "b7aad19b0e9917faeb1ccac1d31d41e277de302e32ced26106f1df656e2c800a",
+        "tile_count": 45124
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 44113920,
+    "path": "regions/ionian-islands/garmin/dist/OpenBareMap-Ionian-Islands.img",
+    "sha256": "32e38f562efdca4dfaae07a392434da1a943d565cf8131fff6fd88c77b36b773"
+  },
+  "geometryReport": {
+    "path": "build/ionian-islands-geometry/geometry-report.json",
+    "sha256": "9ab76a3bd9d30ff9d9f3046f99a77496ae079ca68eafd0283105346d5d06d586"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 45319289,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ionian-islands/greece-261117.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-17T21:24:30Z",
+    "sha256": "76a025974631fa0a5c44bafda7d8d0cea8c2b95ea512355e414bf64045faa625",
+    "snapshot_date": "2026-11-17",
+    "url": "https://download.geofabrik.de/europe/greece/greece-261117.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 180159458,
+        "path": "regions/ionian-islands/android/OpenBareMap-Android.zip",
+        "sha256": "1cebba43c527d711930b8fa2f5ea6dc3ba07a126944a47de6b74a8b009aa4fbb"
+      },
+      "checksumsSHA256": "11ae502c9c0990db3db8567e10bbcd1333575e2496899dd47feb00a5c6142ede",
+      "manifestSHA256": "4da0d6621b0252fbefd4e65d06385781b1df380a2fe12f6a39b61dcd8aaa7345",
+      "path": "regions/ionian-islands/android",
+      "validationSHA256": "8104a1ff05bd537178e2ea9d78b27287ca8c28af3de40c72fc1bc5b7961f40be"
+    },
+    "ios": {
+      "checksumsSHA256": "04705223830b2ab4a9a69fef0723c248ee1fc7239b0388fd6c225cbe62e43f46",
+      "manifestSHA256": "c53ca73fd20c51154e88bd5530e606b0dafedc0c47053a12d53ebbfd3717e335",
+      "path": "regions/ionian-islands/ios",
+      "validationSHA256": "1a79f5e8c81034656cfce1b5703ffb7b4d15752c5375af4ddc4f5e7441617200"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ionian-islands",
+  "styleSHA256": "7b198556a244d7655fd292496c1ea3e0c15c4cce9a2e8b1f60a3877d885fc790",
+  "terrainLockSHA256": "b930961443a661572964026d198124da97e7593b64f3779a4082cdb7ad02d5f9",
+  "validation": "validation.json"
+}

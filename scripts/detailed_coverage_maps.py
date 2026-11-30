@@ -238,6 +238,43 @@ SPECS = {
 }
 
 
+# Archipelago cards use the pinned coastline and representative island labels.
+ISLAND_LABELS = {
+    'tuscan-archipelago': (25, [('Elba', 12, -13), ('Giglio', -65, -16), ('Giannutri', -94, 25),
+                                ('Capraia', 12, -12), ('Pianosa', -79, -12), ('Montecristo', 11, 22),
+                                ('Gorgona', 12, 22)]),
+    'pontine-islands': (10, [('Ponza', -82, 23), ('Palmarola', 10, -15), ('Zannone', 11, -12),
+                             ('Gavi', 10, 23), ('Ventotene', -125, 22), ('Santo Stefano', -145, -13)]),
+    'tremiti-islands': (5, [('San Domino', -83, 27), ('San Nicola', 12, 24),
+                            ('Capraia', 11, -16), ('Cretaccio', -89, -15), ('Pianosa', -72, 24)]),
+    'dalmatian-islands': (50, [('Hvar', 10, 24), ('Brač', 9, -12), ('Vis', -47, 22),
+                               ('Korčula', 10, -14), ('Lastovo', -40, 24), ('Mljet', 10, 25),
+                               ('Dugi Otok', -72, -17), ('Kornat', 10, 22), ('Murter', 10, -15)]),
+    'kvarner-islands': (20, [('Krk', 10, -12), ('Cres', -52, -12), ('Lošinj', 12, 23),
+                             ('Rab', 10, -12), ('Pag', -14, 25), ('Susak', -74, 12), ('Unije', 12, -12)]),
+    'ionian-islands': (40, [('Corfu', 13, -12), ('Paxos', 10, -12), ('Lefkada', 10, -12),
+                            ('Ithaca', 10, -12), ('Kefalonia', -62, 25), ('Zakynthos', 10, -12),
+                            ('Othoni', 10, -12)]),
+    'cyclades': (40, [('Naxos', 12, -12), ('Andros', 11, -12), ('Tinos', -58, -12), ('Mykonos', 12, -12),
+                      ('Syros', -64, 22), ('Kea', 12, -12), ('Milos', -55, -12), ('Paros', -63, -12),
+                      ('Amorgos', 11, -13), ('Ios', -34, 24), ('Santorini', -50, 26), ('Anafi', 12, -12)]),
+    'dodecanese': (50, [('Rhodes', 10, -13), ('Kos', 11, 20), ('Kalymnos', -108, 12), ('Patmos', 11, -13),
+                        ('Astypalaia', 12, 22), ('Karpathos', 12, -13), ('Kasos', -40, 24),
+                        ('Kastellorizo', -117, 21)]),
+    'evia-sporades': (30, [('Evia', 12, 22), ('Skiathos', -86, 22), ('Skopelos', 12, 24),
+                           ('Alonissos', -104, -12), ('Skyros', 12, -12), ('Kyra Panagia', 12, -12)]),
+    'saronic-islands': (10, [('Aegina', 12, -12), ('Salamis', 11, -12), ('Agistri', -66, 16),
+                             ('Poros', 10, -12), ('Hydra', 12, -12), ('Dokos', -62, -12), ('Spetses', 12, 22)]),
+    'north-east-aegean-islands': (50, [('Lesvos', 10, -13), ('Thasos', 10, -12), ('Samothrace', 10, -12),
+                                       ('Limnos', 10, -12), ('Agios Efstratios', 10, -12),
+                                       ('Chios', 10, -12), ('Psara', -57, -12), ('Samos', -60, -12),
+                                       ('Ikaria', -58, -12), ('Fourni', 12, 22)]),
+    'kythira-antikythira': (10, [('Kythira', 12, -12), ('Antikythira', -118, 22)]),
+}
+SPECS.update({region: {'scale': scale, 'labels': labels, 'coast_only': True, 'road_refs': ()}
+              for region, (scale, labels) in ISLAND_LABELS.items()})
+
+
 def geometry_parts(geometry, kind):
     if geometry.is_empty:
         return
@@ -252,15 +289,17 @@ def mapped_context(region, frame, spec):
     """Read the map build's coastline and selected features from its locked OSM extract."""
     import osmium
 
+    topography = ROOT / 'build' / f'{region}-topography' / 'land.geojson'
+    coastline = json.loads(topography.read_text())
+    land = unary_union([shape(feature['geometry']).intersection(frame)
+                        for feature in coastline['features']])
+    if spec.get('coast_only'):
+        return land, [], [], []
     directory = ROOT / 'regions' / region
     source = json.loads((directory / 'sources.lock.json').read_text())['osm']
     extract = ROOT / source['path']
     if digest(extract) != source['sha256']:
         raise ValueError(f'Coverage context source changed for {region}')
-    topography = ROOT / 'build' / f'{region}-topography' / 'land.geojson'
-    coastline = json.loads(topography.read_text())
-    land = unary_union([shape(feature['geometry']).intersection(frame)
-                        for feature in coastline['features']])
     refs = set(spec['road_refs'])
     road_names = set(spec.get('road_names', ()))
     river_names = set(spec.get('river_names', ()))
@@ -346,7 +385,12 @@ def coverage_svg(region):
         road_path = path_line(road)
         layers.append(f'<path d="{road_path}" fill="none" stroke="#fffefa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
         layers.append(f'<path d="{road_path}" fill="none" stroke="#b68a57" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>')
-    layers.append(f'<path d="{geometry_path(coverage)}" fill="#55a265" fill-opacity=".26" stroke="#146b35" stroke-width="3.3" stroke-linejoin="round" fill-rule="evenodd"/>')
+    if spec.get('coast_only'):
+        covered_land = geometry_path(land.intersection(coverage))
+        layers.append(f'<path d="{covered_land}" fill="#55a265" fill-opacity=".31" fill-rule="evenodd"/>')
+        layers.append(f'<path d="{geometry_path(coverage)}" fill="none" stroke="#146b35" stroke-width="2.6" stroke-dasharray="8 5" stroke-linejoin="round"/>')
+    else:
+        layers.append(f'<path d="{geometry_path(coverage)}" fill="#55a265" fill-opacity=".26" stroke="#146b35" stroke-width="3.3" stroke-linejoin="round" fill-rule="evenodd"/>')
     if spec.get('route'):
         route = json.loads((ROOT / spec['route']).read_text())
         for feature in route['features']:

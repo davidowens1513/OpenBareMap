@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Tremiti Islands, Italy. Includes San Domino, San Nicola, Capraia, Cretaccio and Pianosa.",
+  "datasets": {
+    "basemap": {
+      "bytes": 483328,
+      "path": "releases/tremiti-islands/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b1984142a5955d00e544b8c52a06f46cc9a3ebadf2def80c7f7b6a6d9f412707",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "8bc2016a5a6ba2301f261a1f52df33d00907087782011fc4ef54716e2321ebd6",
+        "tile_count": 53
+      }
+    },
+    "grid": {
+      "bytes": 90112,
+      "path": "releases/tremiti-islands/2.0.0/maps/grid.mbtiles",
+      "sha256": "7bcd2e467977f7b3cf887a7bb777b6023b9ea036f3d1e5d789f11fcb57a37479",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5e2a9400331486a73e49d1f9604fabf31c53f60f19c953bb627ffbe52d87b85f",
+        "tile_count": 241
+      }
+    },
+    "hillshade": {
+      "bytes": 28672,
+      "path": "releases/tremiti-islands/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "292c51455f8200fcb5480cf90572c2d06c3043e40f06112fa6b0e89217e38c47",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b9a5be33e7e0006d428bd8e2d7e53de091d138ff6665b774328e2d1f246e12c2",
+        "tile_count": 7
+      }
+    },
+    "topography": {
+      "bytes": 1703936,
+      "path": "releases/tremiti-islands/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "05500ea72ccba00b9894414fdf38793b84ccc78c867402dfd1d1bd759a17b000",
+      "validation": {
+        "empty_tile_count": 16471,
+        "logical_tiles_sha256": "9fb338149444be29d7a21595c63f3bb416cf22c5b913fbe4f8efd9ae3dfd47cd",
+        "tile_count": 17574
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 91648,
+    "path": "regions/tremiti-islands/garmin/dist/OpenBareMap-Tremiti-Islands.img",
+    "sha256": "3d77d4fdadb6c88682908fc692222f3551b3c7fd7dddd1ad518dcbdaf617b83d"
+  },
+  "geometryReport": {
+    "path": "build/tremiti-islands-geometry/geometry-report.json",
+    "sha256": "d97c965e4c93361dfee40624ef4243e65d92e65a9ebea743ebf69eb072216c99"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14494269,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/tremiti-islands/italy-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "af7df453a3181ae790cbbaa844ce63f35bcd9bdb6157a95981946fd54b357b97",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/italy/italy-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 7143050,
+        "path": "regions/tremiti-islands/android/OpenBareMap-Android.zip",
+        "sha256": "3c8e4e0dc64f7557f93920fccd9b5a6d9ab50b5b92edc1aa6ab5a9dd8978141a"
+      },
+      "checksumsSHA256": "7e051105055db52c91a292741762e35e8b563c69527821d59e76d1223f6bfee0",
+      "manifestSHA256": "fcb9c8ce8275abec3a50c9e7b7c7474591849e20a4568616be5d9e5190980dea",
+      "path": "regions/tremiti-islands/android",
+      "validationSHA256": "a5ae71152d7fde792b096e0376b046920aebd45c78c2d0b14bd88407c48b16b2"
+    },
+    "ios": {
+      "checksumsSHA256": "17bf9fe7258b3fec404f7ba25b4e927ff5b36559b9a06bca61ad95888ececefa",
+      "manifestSHA256": "1f43514b28a306ff6790aafb6134468ce220e0fe4689625c08c621d67952bf0a",
+      "path": "regions/tremiti-islands/ios",
+      "validationSHA256": "9eca8ea36d1e2173909b7cb36183d2804fccd27892bf096c435030cd69536290"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "tremiti-islands",
+  "styleSHA256": "0866b418854e1d044da039d0b05f7411b5b54392606e8fac6b9a54b467c4b9dc",
+  "terrainLockSHA256": "6aa299222c2bac555bd6c077cad01ee7155753bddd18fe2ac8bb8c37b8d0ffaa",
+  "validation": "validation.json"
+}

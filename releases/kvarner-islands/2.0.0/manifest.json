@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Kvarner Islands, Croatia. Includes Krk, Cres, Lo\u0161inj, Rab, Pag, Susak, Unije, Ilovik, Vele Srakane, Male Srakane and Prvi\u0107.",
+  "datasets": {
+    "basemap": {
+      "bytes": 40910848,
+      "path": "releases/kvarner-islands/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d5c15d4661840eca7aed5bdbef483616e52cf1e32311a67c633a42f9e5315864",
+      "validation": {
+        "empty_tile_count": 521,
+        "logical_tiles_sha256": "3fdc8a22d119be908e8034759b81588f6cf62e8504f66d134d3afea1b9c3c05e",
+        "tile_count": 4132
+      }
+    },
+    "grid": {
+      "bytes": 1638400,
+      "path": "releases/kvarner-islands/2.0.0/maps/grid.mbtiles",
+      "sha256": "bc46f1b7b842ead565379f5667fcd700f942747234e43644fd5af518c353c0f2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "08e752f80baf40b0d4cd3c507050f2d466b5225f0117c85c4e0cf659734b06a0",
+        "tile_count": 4901
+      }
+    },
+    "hillshade": {
+      "bytes": 7028736,
+      "path": "releases/kvarner-islands/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2b51da4e6ab22ed0a07dc0f915b42d9b4e28d345d32a4518e9cff60a625fef0e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c49ca652c8add0c1f55090272da040d4bea841190e9c930d9374865cf7125e3f",
+        "tile_count": 298
+      }
+    },
+    "topography": {
+      "bytes": 29061120,
+      "path": "releases/kvarner-islands/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8a0f88dbfe0232781744f21786ee2a3ca3722d1a3654f6359927c4d26d5d9241",
+      "validation": {
+        "empty_tile_count": 44146,
+        "logical_tiles_sha256": "c9992c6e0d5adf0e9d6b3727f2f222e769b18599c2329c6c3be2bd7bd660bc83",
+        "tile_count": 50037
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20226048,
+    "path": "regions/kvarner-islands/garmin/dist/OpenBareMap-Kvarner-Islands.img",
+    "sha256": "25efc2e9171f9fef5f0bc8dac1c8febd0e71ec489662c054bfb5b49ca343df79"
+  },
+  "geometryReport": {
+    "path": "build/kvarner-islands-geometry/geometry-report.json",
+    "sha256": "3b409332d246be6e3e771b8b361b8e351618bd15d21492db0ca36cc768d272d8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 24908908,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/kvarner-islands/croatia-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "760ea8098d90f1611523af117063e7c7ffc32482063d4505b1f3b48ab4d130e9",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/croatia/croatia-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 84375707,
+        "path": "regions/kvarner-islands/android/OpenBareMap-Android.zip",
+        "sha256": "228988dcb2c2d99bc187a3a8edb7d6fa78ee547fb18957de3a72f38d07c62701"
+      },
+      "checksumsSHA256": "7b33907907975eea0a17e0d6e7695c60146a554ffd6e6e4d65be26ce742a983e",
+      "manifestSHA256": "b078354a4233e73c5f69979b150946e5d0179de41ba93dba2b15fee58a1cb407",
+      "path": "regions/kvarner-islands/android",
+      "validationSHA256": "c1422bd3cfdc2efc3d74d007e0c588672f61fc0bde5e683784ae460031f6839b"
+    },
+    "ios": {
+      "checksumsSHA256": "c37e25829d8f7e7bd654e3ea137414b2ad4a6b82b37b614b431206fbd21ae7e1",
+      "manifestSHA256": "b9de9a2a713fc26f7dea6323b2ca18ef7d0480061e88b6bdda54c9b7f4596b68",
+      "path": "regions/kvarner-islands/ios",
+      "validationSHA256": "2bf5ec4af526fccc315744ebfccb2afb88c47bc87890f8935008dcd9fcf8ad4b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "kvarner-islands",
+  "styleSHA256": "21ed5c132a51ba31f4bf156741058248f1bdbeaa1774cec47f73fd295253db36",
+  "terrainLockSHA256": "9bc82e6ff8c9139c8addf80ef6c9cd7109a3b7b4f84ffba1b74dffd1246675fc",
+  "validation": "validation.json"
+}
