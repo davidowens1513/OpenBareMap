@@ -21,16 +21,17 @@ def add_rows(text, header, rows):
     return text[:start] + '\n'.join([*table, *rows]) + text[end:]
 
 
-def record_project(output):
+def record_editions(output, regions):
     plan = json.loads((output / 'release-plan.json').read_text())
-    count = len(json.loads((output / 'app-bundles-catalog.json').read_text())['regions'])
+    catalogue = json.loads((output / 'app-bundles-catalog.json').read_text())
+    count = len(catalogue['regions'])
     path = ROOT / 'README.md'
     text, changes = re.subn(r'(?<=available in \*\*)\d+(?= regional editions\*\*)',
                             str(count), path.read_text())
     if changes != 1:
         raise ValueError('Expected one README edition count')
     downloads, coverage, previews = [], [], []
-    for region in MEDITERRANEAN_ISLANDS_BATCH:
+    for region in regions:
         edition = profile(region)
         label = edition['label']
         entries = plan['regions'][region]
@@ -51,7 +52,11 @@ def record_project(output):
     ):
         text = add_rows(text, header, rows)
     path.write_text(text)
-    return ['README.md', '.gitignore', 'config/preview-region-groups.json',
+    return ['README.md']
+
+
+def record_project(output):
+    return record_editions(output, MEDITERRANEAN_ISLANDS_BATCH) + ['.gitignore', 'config/preview-region-groups.json',
             'garmin/map-identities.json', 'garmin/CheckRegionalBackgrounds.java',
             'scripts/regions.py', 'scripts/detailed_coverage_maps.py', 'scripts/stage_map_collection.py',
             'scripts/collection_delivery.py', 'scripts/prepare_mediterranean_islands_batch.py',

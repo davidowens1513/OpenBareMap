@@ -482,6 +482,38 @@ OpenStreetMap polygons excluded from the permanent-ice layers. Published field
 observations identify seasonal snow patches in Rila. The two Bulgarian
 microglaciers documented in those studies are in the Pirin Mountains.
 
+### Western Europe walking editions
+
+| Edition | Coverage checked | Garmin family |
+| --- | --- | --- |
+| Camino Inglés | Ferrol and A Coruña to Santiago via Bruma and Sigüeiro. [Turismo de Galicia stages](https://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0049/ruta-camino-ingles) | 4942 |
+| Camino de Invierno | Ponferrada, Las Médulas, the Sil valley, Monforte de Lemos and A Laxe, then the shared Camino Sanabrés approach to Santiago. [DGT route guide](https://caminodesantiago.dgt.es/caminos/camino-de-invierno/) | 4943 |
+| Serra da Estrela | Torre, the Zêzere glacial valley, Manteigas, Seia and Covilhã. [ICNF natural park](https://www.icnf.pt/conservacao/rnapareasprotegidas/parquesnaturais/pnserradaestrela) | 4944 |
+| Montserrat & Sant Llorenç del Munt | Montserrat and Sant Llorenç del Munt i l’Obac, including Sant Jeroni, La Mola, Montcau and the walking links. [Montserrat park](https://www.turismobaixllobregat.cat/en/get-organised/nature/parc-natural-de-la-muntanya-de-montserrat) · [Sant Llorenç park access](https://parcs.diba.cat/en/web/santllorenc/com-s-hi-arriba) | 4945 |
+| Vosges & Hautes Chaumes | Main High Vosges crest and high pastures, including the Route des Crêtes, Lac Blanc, the Hohneck, Grand Ballon and Ballon d’Alsace. [Visit Grand Est](https://visitgrandest.fr/en/lieux/route-des-cretes/) | 4946 |
+
+Both Camino editions use a 10 km corridor around the connected OSM route
+network. Their boundary-source records pin the route relations and Spain
+extract, including the shared Sanabrés section used by the Invierno edition.
+The four Iberian editions use the pinned 22 November 2026 Spain and Portugal
+snapshots. The Vosges combines the 29 November Alsace, Lorraine and
+Franche-Comté extracts. All five use Copernicus GLO-30 and 20 m contours.
+
+The map extents contain the complete mapped boundaries of the three Iberian
+natural parks and the Vosges reserves of Rothenbach and Tanet–Gazon-du-Faing.
+The [University of Lisbon's Serra da Estrela glaciation study](https://researchportal.ulisboa.pt/en/publications/the-glaciers-of-serra-da-estrela-3/)
+and the [École normale supérieure's Vosges glaciation review](https://geographie.ens.psl.eu/Glaciers-et-glaciations-des-Vosges.html)
+describe the past glaciers that shaped these landscapes. Each edition's
+validation record reports glaciers and permanent snowfields separately.
+
+Use `scripts/prepare_western_europe_walking.py` to prepare profiles,
+`scripts/build_western_europe_walking.py` to lock sources and build,
+and `scripts/stage_western_europe_walking.py` to stage the collection. After
+fetching current `main` in GitHub Desktop, `--check-network --sources-only`
+on the build script checks Geofabrik and authenticated R2 and Pages, then
+locks inputs. Use separate website and Worldwide release checkouts and the
+website publisher for Pages and download stats after publication approval.
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution

@@ -64,17 +64,26 @@ def public_bytes(url):
 
 def preflight(website, worldwide, *, sources):
     if sources:
-        phase('Check Geofabrik', public_bytes, 'https://download.geofabrik.de/')
+        check_geofabrik()
     for repository in (ROOT, website, worldwide):
         phase(f'Check GitHub main for {repository}', check_git, repository)
+    return check_cloudflare()
+
+
+def check_geofabrik():
+    phase('Check Geofabrik', public_bytes, 'https://download.geofabrik.de/')
+
+
+def check_cloudflare(wrangler=None):
     phase('Check authenticated Cloudflare R2 read', capture, 'rclone', 'cat',
           REMOTE + CATALOGUES[1][1], '--s3-no-check-bucket')
-    if shutil.which('wrangler'):
-        wrangler = ['wrangler']
-    elif shutil.which('npx'):
-        wrangler = ['npx', '--yes', 'wrangler']
-    else:
-        raise ValueError('Install Wrangler or Node.js/npx and log in to Cloudflare before publishing')
+    if wrangler is None:
+        if shutil.which('wrangler'):
+            wrangler = ['wrangler']
+        elif shutil.which('npx'):
+            wrangler = ['npx', '--yes', 'wrangler']
+        else:
+            raise ValueError('Install Wrangler or Node.js/npx and log in to Cloudflare before publishing')
 
     def lookup():
         return pages_projects(json.loads(capture(*wrangler, 'pages', 'project', 'list', '--json')))
