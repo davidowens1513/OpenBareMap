@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Denali\u2019s entrance trail network and the eastern Park Road corridor, including Horseshoe Lake, Mount Healy, Savage River, Teklanika and the East Fork River.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2101248,
+      "path": "releases/us-denali-park-road/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f8fc2d0d299f7ea8f87433a5102ac03c72d144e0f3350e2293f720e579dad9dd",
+      "validation": {
+        "empty_tile_count": 458,
+        "logical_tiles_sha256": "462f4244d401fbd32bb00f611c80ac5bc039b9ca8eedb1522c474ad057d514b1",
+        "tile_count": 3185
+      }
+    },
+    "grid": {
+      "bytes": 1228800,
+      "path": "releases/us-denali-park-road/2.0.0/maps/grid.mbtiles",
+      "sha256": "be76a679a39fe25dde584e30d051ac6b65269ae06e584c3da5ab27388bce8cee",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f346fffc354ea8ad48807d0783f768131665ef4e3af7507f6a535e8246d11a6e",
+        "tile_count": 4456
+      }
+    },
+    "hillshade": {
+      "bytes": 8089600,
+      "path": "releases/us-denali-park-road/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ae694578ea9882a015fbe0147c0f48ed717e7ac0702c1e532a7b9cfb754061e5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0d4bcd39e7cea4ec9fc5d741d4c14f6e63be1960c24008e9028451ff0d59aadf",
+        "tile_count": 357
+      }
+    },
+    "topography": {
+      "bytes": 31838208,
+      "path": "releases/us-denali-park-road/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "44a8b23e8b3bbc73b3743612b1756af3560a781f1311857bd37e5cd3f55a00e5",
+      "validation": {
+        "empty_tile_count": 83781,
+        "logical_tiles_sha256": "25bcddfff05e7884ee5ced946084e59089b6cf525caddb7d662f5500c2784a5f",
+        "tile_count": 94003
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9312256,
+    "path": "regions/us-denali-park-road/garmin/dist/OpenBareMap-US-Denali-Park-Road.img",
+    "sha256": "46f9253f819fa0d8b60f504ba3f9f388bb490fbf0e8d9939d6d770960d06aad4"
+  },
+  "geometryReport": {
+    "path": "build/us-denali-park-road-geometry/geometry-report.json",
+    "sha256": "f3b7a38729f13a723bd7c604a86a38d5aeb9d8846180b1416f6c306267d8b6a7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 888668,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/us-denali-park-road/alaska-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "056489c8cf909c8e311d5d5266116b0021510a8efdf3a6996c3c446ca4afed20",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/north-america/us/alaska/alaska-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47848599,
+        "path": "regions/us-denali-park-road/android/OpenBareMap-Android.zip",
+        "sha256": "ed45c9cc8613f39effa67a707d7638e64c46193cc7ed9dc4dd205b3255fef99e"
+      },
+      "checksumsSHA256": "6ab2437824ae1009e97df07e1f72988ef26695369cf1c66ace59467f691c15a7",
+      "manifestSHA256": "ab82357f3e93849b69673bac7a58c108acfbd4d911a4b02bde254ea4dca68dab",
+      "path": "regions/us-denali-park-road/android",
+      "validationSHA256": "330206f9a8c846ece371cc9423858fdc9fe4ca7f3eceb93d83a90ed4f692bf4d"
+    },
+    "ios": {
+      "checksumsSHA256": "17e93a223b97843f64c6b8ab330a4985a524d32301c6be7f580900a74a8ffe9d",
+      "manifestSHA256": "e902d252db6d8d6d1e890daa55b64b64ee686842dd7a679e2cd8245c29bcc959",
+      "path": "regions/us-denali-park-road/ios",
+      "validationSHA256": "0eca723cda7e5601358790b11141560b1693dc5134980714378f73b626046d6b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "us-denali-park-road",
+  "styleSHA256": "feb2108c539a5fef250488f215508d35ba9fbc393800887fa0f7a40a863811aa",
+  "terrainLockSHA256": "7d54c19592fb50f20ad7333afe1b9563014e778dc2a36d5871006b42557de8e0",
+  "validation": "validation.json"
+}

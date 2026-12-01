@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Fruita and the Scenic Drive, the main canyon trailheads and the Waterpocket Fold walks including the Burr Trail, Strike Valley and Halls Creek.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8957952,
+      "path": "releases/us-capitol-reef/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9f6079c6589fa3ac129c7c610a43885d966e7281132d8124ec77886c582d7dd5",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "1f5886c4ccc111e1ca7f29b0a18d4dc1d1e82cd7ac108d067fe3c1ad5d3b012c",
+        "tile_count": 3007
+      }
+    },
+    "grid": {
+      "bytes": 1101824,
+      "path": "releases/us-capitol-reef/2.0.0/maps/grid.mbtiles",
+      "sha256": "2a66f646cc2b17b7f69a474a9c47678d50127fc18fba8b95fce397e2471e704b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a2c205caf61eacdbe8e76d6d70694b454485b6c14019b52a0a601ab99c317440",
+        "tile_count": 3118
+      }
+    },
+    "hillshade": {
+      "bytes": 10067968,
+      "path": "releases/us-capitol-reef/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "254d219d2899289e4638dde4d9f1ee58f3a434f67fb9838f8a99ae5bd8fc641c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "50d06074bf63c41b2d05ca7cfd2a9a0a1573323390ac6d9c54fd6b3b835a30ca",
+        "tile_count": 229
+      }
+    },
+    "topography": {
+      "bytes": 44359680,
+      "path": "releases/us-capitol-reef/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a39d10a3168b1299ad6bf5eacc395d71a810ece9d33b0551ef063abcc1cc2ebb",
+      "validation": {
+        "empty_tile_count": 50227,
+        "logical_tiles_sha256": "e7f02640cfaf4420c6836574234d3d2704cc35dc0d90b4495ca2ccd0a459f9d7",
+        "tile_count": 56815
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18411520,
+    "path": "regions/us-capitol-reef/garmin/dist/OpenBareMap-US-Capitol-Reef.img",
+    "sha256": "779229adcdf4b1b539a6ac66d8d513cbbe026977fa60853d2ad11c0d494145ca"
+  },
+  "geometryReport": {
+    "path": "build/us-capitol-reef-geometry/geometry-report.json",
+    "sha256": "90eaed2d7c74e11e55f7992492842f979abe829edd18fe2588fc6928092c842d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4604386,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/us-capitol-reef/utah-261120.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-20T21:21:21Z",
+    "sha256": "035f491765e4704126247eb860fb8a95976fac32ef5e57b71c4a1f6de90d9e02",
+    "snapshot_date": "2026-11-20",
+    "url": "https://download.geofabrik.de/north-america/us/utah/utah-261120.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 68862631,
+        "path": "regions/us-capitol-reef/android/OpenBareMap-Android.zip",
+        "sha256": "d209bc4d250d02db0f515c30483834f5591eecd6959692c70ff58ae6c21ce539"
+      },
+      "checksumsSHA256": "ca0d0b48375fbb31910e205387c71e41522fd665163de512fe4ab0d8fd3df2e5",
+      "manifestSHA256": "36b75f32e17fa8c2093b2d94fb4989ebfba1bc654c998df5a625e338aea21f00",
+      "path": "regions/us-capitol-reef/android",
+      "validationSHA256": "d4284191030e58cf5414756718ba3bc6d1818bb9e5be7d4542544e895c20135b"
+    },
+    "ios": {
+      "checksumsSHA256": "d8d927c2f767ef79e5221cbea9174f4670c037da67c506a470c08cd68b2beff8",
+      "manifestSHA256": "9a236828399511169353714e10bce26dfaabda153f6ae0b62582cef55bf0ea1a",
+      "path": "regions/us-capitol-reef/ios",
+      "validationSHA256": "e3363d341927cd87db7a308499ac32d46c90a32d947fe5f833349e747d681643"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "us-capitol-reef",
+  "styleSHA256": "fffcf3a892606a3cd51a9258203184851614e0302a3971359687055e29a1c245",
+  "terrainLockSHA256": "192d56d84eadd856d5ce36f576dd2986092f9b258d323c72b040a2b7d1db90f7",
+  "validation": "validation.json"
+}

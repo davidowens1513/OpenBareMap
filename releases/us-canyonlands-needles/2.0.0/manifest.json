@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Needles district of Canyonlands, including the UT-211 approach, Elephant Hill, the Needles campground, Chesler Park, the Joint Trail and Confluence Overlook.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12685312,
+      "path": "releases/us-canyonlands-needles/2.0.0/maps/basemap.mbtiles",
+      "sha256": "428ffd7c0bb5e66f569ff383337c5ea677deb3c7194af52bd47f57cc3aef5115",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "fbcf2fcf252ca6183feba2ddf63102110014695d575d4380b046bf6f645d86fc",
+        "tile_count": 1006
+      }
+    },
+    "grid": {
+      "bytes": 364544,
+      "path": "releases/us-canyonlands-needles/2.0.0/maps/grid.mbtiles",
+      "sha256": "4e75f9f49a7e2a1b198bcfbe89ea0256bd8cecde3407522479ec0b596ad92f11",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bf394d38d5179dd40ec6747bf1594a93f2608dfba4ab0b4f302a99279927e518",
+        "tile_count": 994
+      }
+    },
+    "hillshade": {
+      "bytes": 3186688,
+      "path": "releases/us-canyonlands-needles/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7d795171ce56c07e315beba43cdc96675f02b2871f2f86075dfbb915ca888434",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bec8beb6855af34d780baf36c9d9bbeb24d78215a17b67abacc9da9e11bd87c1",
+        "tile_count": 91
+      }
+    },
+    "topography": {
+      "bytes": 18685952,
+      "path": "releases/us-canyonlands-needles/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bb317b67b660a4e10bbe322b9719fca2f0a49687ea36f26a85ad73913b788077",
+      "validation": {
+        "empty_tile_count": 52216,
+        "logical_tiles_sha256": "b81b606621a3d263ac312a60418e00c3eafa2c9ee0fe2851183a1dc19d90824a",
+        "tile_count": 56906
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9210880,
+    "path": "regions/us-canyonlands-needles/garmin/dist/OpenBareMap-US-Canyonlands-Needles.img",
+    "sha256": "6cb2ad129281cdd2ce4a6a4e6f0666a6d23578f73d4ba5a7eaf32dd76c2342a4"
+  },
+  "geometryReport": {
+    "path": "build/us-canyonlands-needles-geometry/geometry-report.json",
+    "sha256": "3b6e86e90c7e6410c110addd4b00ce140e7dc6fe503750bb82d4e8bab2999260"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8263734,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/us-canyonlands-needles/utah-261120.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-20T21:21:21Z",
+    "sha256": "0728ec809a632f6fe80737343373a8b5af09980dd594e30436974480ef11b3f8",
+    "snapshot_date": "2026-11-20",
+    "url": "https://download.geofabrik.de/north-america/us/utah/utah-261120.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 39309849,
+        "path": "regions/us-canyonlands-needles/android/OpenBareMap-Android.zip",
+        "sha256": "b054a197c3a35876af47aba30c76d9aac56d19e905bd8e48f6107b5dc8b160f0"
+      },
+      "checksumsSHA256": "ee703500fff0c1d98e410408c977ba2ab5dbb05737445cd246e66a37ee78c61b",
+      "manifestSHA256": "e0749b4e73f0de0bd9661dff7914b37e90270aecf17e3c6c23b493cfe5574fe7",
+      "path": "regions/us-canyonlands-needles/android",
+      "validationSHA256": "b40654e73d5ccb81e0b3b3558a3bc16242d2de7194c7bc15718cef3f888a4d84"
+    },
+    "ios": {
+      "checksumsSHA256": "35a32d1d0d0566ac3696bdaaab99bbd32603000d19b735902b316607d1508b82",
+      "manifestSHA256": "4669d3a8f63a6417ad4a0206d8ae17c509e698458772c3d86b97cdb2eef6d58e",
+      "path": "regions/us-canyonlands-needles/ios",
+      "validationSHA256": "9238eae42f2bcf9d3a8024a1110f257f7aa0a302fbb3b5f59964b4ada55b6e0e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "us-canyonlands-needles",
+  "styleSHA256": "3fba4c086dff3e1522fccf948d9162651bf5bd57602ed2f5202175ac4c3478ee",
+  "terrainLockSHA256": "2209361027a3f9a0ed57e8c65490206f4606e452685d7fde9ed2567c50b5e1a7",
+  "validation": "validation.json"
+}

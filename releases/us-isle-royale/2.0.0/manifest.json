@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Isle Royale from Windigo/Ozaagaateng to Rock Harbor, including Greenstone Ridge, Mount Desor, the campgrounds and the island ferry landings.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3059712,
+      "path": "releases/us-isle-royale/2.0.0/maps/basemap.mbtiles",
+      "sha256": "37abca275226f301ac440757e135b17a3a86a11fca9a7407fbdb7cb1dee5e634",
+      "validation": {
+        "empty_tile_count": 44,
+        "logical_tiles_sha256": "b38592e7a4cdd7541d2269243c0242a75035744540568746763874ae907d1bcb",
+        "tile_count": 2095
+      }
+    },
+    "grid": {
+      "bytes": 700416,
+      "path": "releases/us-isle-royale/2.0.0/maps/grid.mbtiles",
+      "sha256": "3bd717ae9a2dd2c8e2bdcc293a66240cef9ada274031c70340b8589ad9843987",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3bdefb3acf97fe8b084900906625a106eb3f1b235c2fc8315392833b3b80a67e",
+        "tile_count": 2078
+      }
+    },
+    "hillshade": {
+      "bytes": 1323008,
+      "path": "releases/us-isle-royale/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8bf6a0ff3e5e8e902810df44cb4d526a654817e8be14885822e3b159f21299c2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "41969c964284af4ae4107d56e6f57c0d2fbfaec110313b314f5a3192596f603d",
+        "tile_count": 167
+      }
+    },
+    "topography": {
+      "bytes": 6107136,
+      "path": "releases/us-isle-royale/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "75cd902b383196b3daed9e0edfc0f92214ad5756b358c6b914ae63c7bc8428e7",
+      "validation": {
+        "empty_tile_count": 62057,
+        "logical_tiles_sha256": "7190e1cbff5a8356599a3454dee9ed672878f66e73ff3a25aa0a34938c89efe3",
+        "tile_count": 66975
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 1876992,
+    "path": "regions/us-isle-royale/garmin/dist/OpenBareMap-US-Isle-Royale.img",
+    "sha256": "c566332852c67f2028d2203729dbda3a933bc6502f4e21126095589ce9d4ec26"
+  },
+  "geometryReport": {
+    "path": "build/us-isle-royale-geometry/geometry-report.json",
+    "sha256": "88e8b0d5f65565bc7f6cdc7ad4de8ac476d731d899b14b02e4be49ed6fb9e059"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7633725,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/us-isle-royale/michigan-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "a6a627cc9848f98d34d272ac9825694129ff092a6825ca1022e795657d828a93",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/north-america/us/michigan/michigan-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15635289,
+        "path": "regions/us-isle-royale/android/OpenBareMap-Android.zip",
+        "sha256": "f6196204be6cffb9e5f2364d29b5a070f15f79a39f8b915a44bd11fdae912855"
+      },
+      "checksumsSHA256": "4728990f370b6a4397b2b9b084f785b8ad7336ed9d045f876c937475fcd39637",
+      "manifestSHA256": "eeed0ff7fbd9c586a526b871e494acc6933ad3e5bb19f44a84bd9ec5605f5af8",
+      "path": "regions/us-isle-royale/android",
+      "validationSHA256": "943a58d4ca217515b46e77e945f3cdbe8db7f5c0892fbf36a0947e1b2889d017"
+    },
+    "ios": {
+      "checksumsSHA256": "b92d4902f88d1823ff69c8c7f8a43d3a628fd9775c882f40709fe6c69238be6a",
+      "manifestSHA256": "762867aa307b41061e53f8b8d1f77fc428fd730ccdca1e8688a4dc6c8c3d8b32",
+      "path": "regions/us-isle-royale/ios",
+      "validationSHA256": "f27a0b240d46a9498b3537eadf89083b7f2ee1fc092fb327f3cb6a08a3cd857b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "us-isle-royale",
+  "styleSHA256": "516440bb20387e5113f66dbba9a99e614e65f2ecfd22e1b78c07cae6bf502912",
+  "terrainLockSHA256": "4a39691ac074e870a0f5daaf6c64dbe055348b856ffdf6e8ee2a59f9956754eb",
+  "validation": "validation.json"
+}
