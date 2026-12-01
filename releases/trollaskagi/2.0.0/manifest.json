@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Northern Iceland\u2019s Tr\u00f6llaskagi peninsula, including Dalv\u00edk, \u00d3lafsfj\u00f6r\u00f0ur, H\u00e9\u00f0insfj\u00f6r\u00f0ur, Siglufj\u00f6r\u00f0ur, Hofs\u00f3s and the interior valleys and ridges.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11161600,
+      "path": "releases/trollaskagi/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f81163775b3c56768fde65f4a0b4a90cc90b6c722635270c841585d741b5d7d5",
+      "validation": {
+        "empty_tile_count": 1068,
+        "logical_tiles_sha256": "4a5b24ada19cc887fa535cb793432786f5e0322c8afa0f301518d8c6b53149a8",
+        "tile_count": 5961
+      }
+    },
+    "grid": {
+      "bytes": 1564672,
+      "path": "releases/trollaskagi/2.0.0/maps/grid.mbtiles",
+      "sha256": "0ecaeda2f82529e90adf5677b6af6102bc49735c1bc61e5bd221f4b7644ebd35",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7ebf74541a66aea5b53748593e2bbbd1aedf35207c39cfcb702269e8ff095d4d",
+        "tile_count": 5942
+      }
+    },
+    "hillshade": {
+      "bytes": 7856128,
+      "path": "releases/trollaskagi/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d33bdbdfe8f17f016af99fa2eb58fbb45ba89d4aeab90ebc0b90413297aeeebb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bf2e907b5e225cd1a1426255b52e7107178516f55f89eaaf4524f01169536042",
+        "tile_count": 366
+      }
+    },
+    "topography": {
+      "bytes": 29646848,
+      "path": "releases/trollaskagi/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1f2b11b87b8a670b27019a63c0ef462d82025de8cded9b35bd09c0555460e192",
+      "validation": {
+        "empty_tile_count": 48422,
+        "logical_tiles_sha256": "6a3c44db41a562187ae072eb90c68c164105be6bb4e3f7cbbe8d983d6ff11e3c",
+        "tile_count": 56260
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11020288,
+    "path": "regions/trollaskagi/garmin/dist/OpenBareMap-Iceland-Trollaskagi.img",
+    "sha256": "909fc21090abd9c824f17cb5695fb9704658503162f31ff45cb130601556dcdc"
+  },
+  "geometryReport": {
+    "path": "build/trollaskagi-geometry/geometry-report.json",
+    "sha256": "2e672a0da4c3504124f69295e10ac2aea25e912f8c94097c25dd27f660f26ac3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4350692,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/trollaskagi/iceland-261121.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-21T21:20:51Z",
+    "sha256": "1480491a8fdecca34216a81b6c1b68ccf39cdd873f84d78a75b741aa174a2a31",
+    "snapshot_date": "2026-11-21",
+    "url": "https://download.geofabrik.de/europe/iceland/iceland-261121.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54760853,
+        "path": "regions/trollaskagi/android/OpenBareMap-Android.zip",
+        "sha256": "411f7e074be4cfa126bd2ff8c4394ff5bb490e52925b93adb387182023ab1238"
+      },
+      "checksumsSHA256": "53c5465f41712f34c0fe5965d6973c57396eb51264a80f38b560a0c1d61dee13",
+      "manifestSHA256": "9babf9748cd51cea76d39f776ead29de28be1c4d5d6b107db3c75f44a77043ca",
+      "path": "regions/trollaskagi/android",
+      "validationSHA256": "52804048a873f6f64b684cb39b33e210620623a410b78ec4d6cbab43e9b31024"
+    },
+    "ios": {
+      "checksumsSHA256": "09a85ccf36281770bf6ce8c17b298d3effc8b252b7b9507cd1668e2958403451",
+      "manifestSHA256": "e6af8fbbc74bac81f88bfe8f9a2ec6af55aa62ed5908aa1ae2d264b41ba6ae48",
+      "path": "regions/trollaskagi/ios",
+      "validationSHA256": "7d12034b10501c05bdf832f7ae804682cece6bd1272e64f24f733f5b5fadd890"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "trollaskagi",
+  "styleSHA256": "a277962aee8b46bd4ca4da9909e74f4ac1e3775442b4d1aa5dbc36bb3e712f12",
+  "terrainLockSHA256": "d99420937617edc3c055acdc78264477a26bbd03caa96e3ca08e3e87cb02948c",
+  "validation": "validation.json"
+}

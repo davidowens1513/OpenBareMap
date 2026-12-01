@@ -143,6 +143,13 @@ public class CheckRegionalBackgrounds {
    case "us-guadalupe-mountains" -> new double[][]{{-105.130,31.985},{-104.420,31.985},{-104.775,31.690},{-104.775,32.280}};
    case "us-isle-royale" -> new double[][]{{-89.430,48.025},{-88.280,48.025},{-88.855,47.710},{-88.855,48.340}};
    case "us-denali-park-road" -> new double[][]{{-150.380,63.735},{-148.580,63.735},{-149.480,63.450},{-149.480,64.020}};
+   case "central-kungsleden" -> new double[][]{{15.70,66.66},{18.88,66.66},{17.29,65.72},{17.29,67.60}};
+   case "southern-kungsleden" -> new double[][]{{14.82,65.915},{16.44,65.915},{15.63,65.61},{15.63,66.22}};
+   case "sarek-padjelanta" -> new double[][]{{16.04,67.335},{18.55,67.335},{17.30,66.76},{17.30,67.91}};
+   case "oulanka-karhunkierros" -> new double[][]{{28.77,66.34},{29.71,66.34},{29.24,66.02},{29.24,66.66}};
+   case "east-iceland-viknaslodir" -> new double[][]{{-14.38,65.385},{-13.41,65.385},{-13.895,65.07},{-13.895,65.70}};
+   case "trollaskagi" -> new double[][]{{-19.60,65.86},{-18.27,65.86},{-18.935,65.42},{-18.935,66.30}};
+   case "greenland-arctic-circle-trail" -> new double[][]{{-54.03,66.985},{-50.35,66.985},{-52.19,66.67},{-52.19,67.30}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

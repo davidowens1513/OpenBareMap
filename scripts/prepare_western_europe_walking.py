@@ -107,8 +107,10 @@ EDITIONS = {
 }
 
 
-def route_lines(source, ids):
-    members = {r.id: tuple(dict.fromkeys(m.ref for m in r.members if m.type == 'w'))
+def route_lines(source, ids, *, exclude_roles=(), exclude_ways=()):
+    members = {r.id: tuple(dict.fromkeys(m.ref for m in r.members
+                                        if m.type == 'w' and m.role not in exclude_roles
+                                        and m.ref not in exclude_ways))
                for r in osmium.FileProcessor(str(source), osmium.osm.RELATION)
                .with_filter(osmium.filter.IdFilter(ids))}
     if set(members) != set(ids):

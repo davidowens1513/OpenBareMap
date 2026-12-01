@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The southern section of Sweden\u2019s main Kungsleden from Ammarn\u00e4s to Hemavan, including the Aigert, T\u00e4rnasj\u00f6 and Viterskalet mountain huts.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15777792,
+      "path": "releases/southern-kungsleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b6628c96bda1358320e8c1798647cafc5f2f43eb205b577ef68d782b5f26fa52",
+      "validation": {
+        "empty_tile_count": 111,
+        "logical_tiles_sha256": "139ba325bfe30beeef1e9c578a733f25bb3f48cec1d54c0b662b2457c71e0151",
+        "tile_count": 4526
+      }
+    },
+    "grid": {
+      "bytes": 1286144,
+      "path": "releases/southern-kungsleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "7daa907b9345c251870cea0588f9a86e53aaceed033b32bb34a2cc51fe161c27",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0649698c9ef9b15205d280fdc32a77466fc903cb978c47a9067067544ea9873",
+        "tile_count": 4637
+      }
+    },
+    "hillshade": {
+      "bytes": 7806976,
+      "path": "releases/southern-kungsleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "542b0cceffcd193d2728397cf941d16155ad97ff1c48161b1c2ec747172bbad6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "581cefea0f7e9649219f2cf740ec4d2ab0f312cc4dcd9c0cec1f15539048b9ed",
+        "tile_count": 354
+      }
+    },
+    "topography": {
+      "bytes": 23932928,
+      "path": "releases/southern-kungsleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ca66d84046e7238279ebf1cb98e856479966c08e1dfdc28cc372e73743653780",
+      "validation": {
+        "empty_tile_count": 115676,
+        "logical_tiles_sha256": "ca19e049d0d17e7c82514186395d81ff0b20b684936b3f2b4b280181b1cf60ac",
+        "tile_count": 128254
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10016768,
+    "path": "regions/southern-kungsleden/garmin/dist/OpenBareMap-Southern-Kungsleden.img",
+    "sha256": "3bb2f655f9a8cc7cbb391376a60cf871fd3a8559407c1129fca55ba10fee9e2b"
+  },
+  "geometryReport": {
+    "path": "build/southern-kungsleden-geometry/geometry-report.json",
+    "sha256": "749e9ddb438c452c3c3df10c75436835c83033a0eb1c800861a46ab0ecf2b85d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6711548,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/southern-kungsleden/sweden-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "90329b9a5f8ac1be2a07a6a9c5d8b3e9d5f2ad48dc000cfc6273f06a14936d9c",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/sweden/sweden-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 56467800,
+        "path": "regions/southern-kungsleden/android/OpenBareMap-Android.zip",
+        "sha256": "66a4208309772fc6d4fc889a42a61057380826c7190b5f93d2b8fa3336e807d1"
+      },
+      "checksumsSHA256": "9a0dbbe27950e69e4da701eb48bfb28f36d1d14241877c9f6a2b5c78ea66c293",
+      "manifestSHA256": "17a92d23456a88c4b1056ae522633b1850d393751d9f9f56a71a32215a1c4af9",
+      "path": "regions/southern-kungsleden/android",
+      "validationSHA256": "45dfbfecf7943ae98695fca8f38535e75c1bda367c6f74404d469f60726a2f53"
+    },
+    "ios": {
+      "checksumsSHA256": "cb4290120e9fa3b6964530601fe39b8c68ea0c51f3befcef9f9a36091db89cbf",
+      "manifestSHA256": "a2f99004c64d2507e8bca5f2a22533b58232ed98549f040a069e20ec2362467c",
+      "path": "regions/southern-kungsleden/ios",
+      "validationSHA256": "96baf72cb116d9ccfc736f55e70fb19d9b7136b23ca81a07ffccbd599e46214e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "southern-kungsleden",
+  "styleSHA256": "dde5960c1c1d15ee9850c277c5027497520e0511a1ca5ce978ce8b59f538834d",
+  "terrainLockSHA256": "f9d6eb16e3fe4bf8f75b3661462ef5bf898deab3c6a5068aa673d4baffd5f18c",
+  "validation": "validation.json"
+}

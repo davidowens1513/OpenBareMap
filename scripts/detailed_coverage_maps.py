@@ -9,10 +9,49 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import US_PARK_WALKING, profile
+from regions import NORDIC_ATLANTIC_WALKING, US_PARK_WALKING, profile
 
 
 SPECS = {
+    'central-kungsleden': {
+        'labels': [('saltoluokta', 12, 4), ('aktse', 12, 8), ('kvikkjokk', 12, 10),
+                   ('vuonatjviken', 12, 1), ('jakkvik', 12, 12), ('adolfstrom', -132, 20),
+                   ('ammarnas', 12, 26)],
+        'road_refs': ('95',), 'scale': 30, 'reviewed_trail': 'Kungsleden',
+    },
+    'southern-kungsleden': {
+        'labels': [('hemavan', -26, 28), ('viterskalet', -120, -9), ('tarnasjo', -43, -15),
+                   ('aigert', -40, 26), ('ammarnas', 12, -9)],
+        'road_refs': ('E12',), 'scale': 10, 'reviewed_trail': 'Kungsleden',
+    },
+    'sarek-padjelanta': {
+        'labels': [('ritsem', 11, -9), ('kisuris', -74, -12), ('arasluokta', -113, -10),
+                   ('staloluokta', -131, 18), ('sarek', 12, -11), ('skierffe', 12, 14), ('kvikkjokk', 12, 19)],
+        'road_refs': (), 'scale': 15, 'reviewed_trail': 'Padjelantaleden',
+    },
+    'oulanka-karhunkierros': {
+        'labels': [('hautajarvi', 12, -12), ('oulanka', -163, -11), ('juuma', 12, -9),
+                   ('ruka', -67, 25), ('saarua', 12, -9)],
+        'label_text': {'hautajarvi': 'Hautajärvi', 'oulanka': 'Oulanka Visitor Centre'},
+        'road_refs': ('5', '950'), 'river_names': ('Oulankajoki', 'Kitkajoki'),
+        'scale': 10, 'reviewed_trail': 'Karhunkierros',
+    },
+    'east-iceland-viknaslodir': {
+        'labels': [('storurd', -79, -16), ('borgarfjordur', -159, 33), ('brunavik', 12, -10),
+                   ('husavik', 12, 6), ('seydisfjordur', 12, 12)],
+        'label_text': {'borgarfjordur': 'Borgarfjörður Eystri'},
+        'road_refs': ('93', '94'), 'scale': 10,
+    },
+    'trollaskagi': {
+        'labels': [('hofsos', -73, 24), ('holar', -65, 16), ('siglufjordur', -108, -12),
+                   ('hedinsfjordur', -159, 24), ('olafsfjordur', 12, -8), ('dalvik', 12, 16)],
+        'road_refs': ('76', '82'), 'scale': 10,
+    },
+    'greenland-arctic-circle-trail': {
+        'labels': [('sisimiut', 12, -15), ('itinneqq', -65, -12), ('kellyville', -115, -12),
+                   ('kangerlussuaq', -100, 48)],
+        'road_refs': (), 'scale': 20, 'reviewed_trail': 'Arctic Circle Trail',
+    },
     'us-canyonlands-needles': {
         'labels': [('visitor-center', 12, -13), ('campground', 16, 29),
                    ('elephant-hill', -238, -11), ('chesler', -145, 22), ('druid', 12, 24),
@@ -475,8 +514,14 @@ def mapped_context(region, frame, spec):
         def area(self, area):
             if area.tags.get('natural') != 'water' and area.tags.get('landuse') != 'reservoir':
                 return
-            geometry = shape(json.loads(factory.create_multipolygon(area)))
-            if not area.from_way() and area.orig_id() == lake_relation:
+            required_lake = not area.from_way() and area.orig_id() == lake_relation
+            try:
+                geometry = shape(json.loads(factory.create_multipolygon(area)))
+            except RuntimeError as error:
+                if required_lake or not str(error).startswith('invalid area'):
+                    raise
+                return
+            if required_lake:
                 shoreline_water.append(geometry.intersection(frame))
                 return
             if geometry.area >= frame.area / 3000 and geometry.is_valid:
@@ -505,7 +550,7 @@ def coverage_svg(region):
     pad_x, pad_y, map_width, map_height = 50, 30, 740, 390
     middle_latitude = (south + north) / 2
     longitude_scale = math.cos(math.radians(middle_latitude))
-    if region in US_PARK_WALKING:
+    if region in (*US_PARK_WALKING, *NORDIC_ATLANTIC_WALKING):
         aspect = (east - west) * longitude_scale / (north - south)
         map_width, map_height = min(map_width, map_height * aspect), min(map_height, map_width / aspect)
         pad_x, pad_y = (840 - map_width) / 2, (450 - map_height) / 2
@@ -557,8 +602,13 @@ def coverage_svg(region):
         layers.append(f'<path d="{geometry_path(coverage)}" fill="none" stroke="#146b35" stroke-width="2.6" stroke-dasharray="8 5" stroke-linejoin="round"/>')
     else:
         layers.append(f'<path d="{geometry_path(coverage)}" fill="#55a265" fill-opacity=".26" stroke="#146b35" stroke-width="3.3" stroke-linejoin="round" fill-rule="evenodd"/>')
-    if spec.get('route'):
-        route = json.loads((ROOT / spec['route']).read_text())
+    route_path = spec.get('route')
+    route_label = spec.get('route_label', 'Jordan Trail')
+    if reviewed_trail := spec.get('reviewed_trail'):
+        route_path = f'regions/{region}/reviewed-trail.geojson'
+        route_label = reviewed_trail
+    if route_path:
+        route = json.loads((ROOT / route_path).read_text())
         for feature in route['features']:
             geometry = shape(feature['geometry']).simplify(.001, preserve_topology=True)
             lines = geometry.geoms if geometry.geom_type == 'MultiLineString' else (geometry,)
@@ -581,8 +631,8 @@ def coverage_svg(region):
     scale_pixels = map_width * scale_km / width_km
     scale_start = min(590, 750 - scale_pixels)
     footer_route = ''
-    if spec.get('route'):
-        footer_route = f'<path d="M315 474H355" stroke="#7337a8" stroke-width="5" stroke-linecap="round"/><text x="368" y="483">{escape(spec.get("route_label", "Jordan Trail"))}</text>'
+    if route_path:
+        footer_route = f'<path d="M315 474H355" stroke="#7337a8" stroke-width="5" stroke-linecap="round"/><text x="368" y="483">{escape(route_label)}</text>'
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img">
 <title>{label} map coverage</title>
