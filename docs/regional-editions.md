@@ -1322,3 +1322,13 @@ The storage and publication workflows follow the existing island editions.
 Git keeps configuration, verification and provenance. Rebuildable inputs
 and working databases stay local. Cloudflare R2 serves the integration kits,
 Garmin images and browser previews.
+
+## Nordic and Atlantic walking editions
+
+Central Kungsleden extends the existing Northern Kungsleden at Saltoluokta. It runs via Kvikkjokk and Jäkkvik to Ammarnäs, where Southern Kungsleden continues to Hemavan. The two downloads use the same checked Swedish OpenStreetMap snapshot. The route audit checks the summer stage relations, including the mapped crossings within those relations.
+
+Sarek & Padjelanta covers the Padjelantaleden between Ritsem and Kvikkjokk and the backcountry of both parks. The marked route overlay in the coverage graphic represents the Padjelantaleden. Sarek coverage includes off-trail mountain terrain. Oulanka & Karhunkierros covers the full trail to the Saarua trailhead in eastern Ruka and the shorter walks from Juuma.
+
+East Iceland & Víknaslóðir and Iceland – Tröllaskagi are grouped with the existing Iceland editions under Western Europe. Greenland – Arctic Circle Trail is filed under Atlantic Islands and covers the main Kangerlussuaq–Sisimiut route. The coverage graphic follows the overland route through the new Itinneq bridge. It omits the canoe crossing, ford, old bridge and parallel ATV detours from the highlight.
+
+Run `PYTHONPATH=work/python python3 -u scripts/build_nordic_atlantic_walking.py` to acquire inputs and build, or add `--sources-only` to lock sources and audit the trail relations. Stage with `scripts/stage_nordic_atlantic_walking.py` and the current website and Worldwide release checkouts. Review the coverage graphics, Garmin background, ice and the staged release before publishing.

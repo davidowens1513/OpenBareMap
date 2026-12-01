@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Oulanka National Park and the full Karhunkierros from Hautaj\u00e4rvi to Saarua in eastern Ruka, including the Ristikallio approach, Kiutak\u00f6ng\u00e4s and the Pieni Karhunkierros loop from Juuma.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11255808,
+      "path": "releases/oulanka-karhunkierros/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f167912f79d18b0fc16cbd603260da9c688f6e660ec3941f89d6cb55e20a1283",
+      "validation": {
+        "empty_tile_count": 13,
+        "logical_tiles_sha256": "e4865556bcd66df6838a0b39a70191a9d3890599e294d3a5f4925e77b5d12837",
+        "tile_count": 2699
+      }
+    },
+    "grid": {
+      "bytes": 724992,
+      "path": "releases/oulanka-karhunkierros/2.0.0/maps/grid.mbtiles",
+      "sha256": "bfa797b41bf93c27f4d602d7ae7b362393da36e613b623ff03c1943519a2d155",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b26fc9bbb41192507101bbda88650cda8d40f6dcaf72e4d5abfd0e5f72191370",
+        "tile_count": 2749
+      }
+    },
+    "hillshade": {
+      "bytes": 3723264,
+      "path": "releases/oulanka-karhunkierros/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d416095a595e4a065c7f29327b1acdafb75b43dc8bb9a2ad15d43ed656ce45f2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1c4715e828a65b0f1728caff6a6bbda2330a240cd48e6cda5747d2289eb0255f",
+        "tile_count": 199
+      }
+    },
+    "topography": {
+      "bytes": 8314880,
+      "path": "releases/oulanka-karhunkierros/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c5d9bdee3b516caee440b6d995f344681c087fb1a071ccf1a837c9fd88a076a9",
+      "validation": {
+        "empty_tile_count": 76473,
+        "logical_tiles_sha256": "5b32d574b8b6edc9b61655d7c2b96ddc5d64b46ae4eb5b24ebd468efa231fb9e",
+        "tile_count": 84176
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5141504,
+    "path": "regions/oulanka-karhunkierros/garmin/dist/OpenBareMap-Oulanka-Karhunkierros.img",
+    "sha256": "7ae57209d85cc4706e8f1877a1af2219a09145207a2267f28429e60c89f8b887"
+  },
+  "geometryReport": {
+    "path": "build/oulanka-karhunkierros-geometry/geometry-report.json",
+    "sha256": "a62490188bfe35829756d018d5be828a20eae808c47bb1381fc8bdce14014d36"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9379906,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/oulanka-karhunkierros/finland-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "32eb67d2da080b1dc52d28df2e905c2f5d6b0be6e29b275a3101ff957ef7f92d",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/finland/finland-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 28529539,
+        "path": "regions/oulanka-karhunkierros/android/OpenBareMap-Android.zip",
+        "sha256": "f22a53e6f66cd80b4dc0061d45721cddc6109e56fee827d9ea042b931d1a3a55"
+      },
+      "checksumsSHA256": "2af15fc4ccb5e1c92db6bbad794e4387583f973bd8986ffdccc87fcc80747d90",
+      "manifestSHA256": "4eae95c716862c6075bd041648169cd43775297fa1afec06bcbf1a14820656b4",
+      "path": "regions/oulanka-karhunkierros/android",
+      "validationSHA256": "7607274765a903680a3ddfe92253c4f8ebcfe3c10f9917189ce99c5e7d263071"
+    },
+    "ios": {
+      "checksumsSHA256": "baf4d5cf8a198a0721119709e7e08d25ba09f2c6137e5b09bc826b129c71d380",
+      "manifestSHA256": "a72f5d82f4dbf529a7832a7754df70c5cdaaf2e140156745dbe7a85707ec6a66",
+      "path": "regions/oulanka-karhunkierros/ios",
+      "validationSHA256": "29f3fa9a338af36fd0b929b78891713ed7b85ca61ebbd3be23516329d73add35"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "oulanka-karhunkierros",
+  "styleSHA256": "26cfedf1804c939b9c072ded0e39fec487f1b37a79ab32ad383447500d9e7bc7",
+  "terrainLockSHA256": "98b0ec3e0bd13bcee01cc3a522a31390a63a951ec6d0e33cc361ee6cc5f33dac",
+  "validation": "validation.json"
+}

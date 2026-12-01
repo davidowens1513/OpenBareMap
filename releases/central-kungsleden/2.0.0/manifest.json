@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Kungsleden from Saltoluokta to Ammarn\u00e4s via Sitojaure, Aktse, Kvikkjokk, Vuonatjviken, J\u00e4kkvik and Adolfstr\u00f6m, including the lake crossings.",
+  "datasets": {
+    "basemap": {
+      "bytes": 93270016,
+      "path": "releases/central-kungsleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e4eea49215f23a2b385c0246a4c6a4da353f8369cea8e569794971e3da8e8956",
+      "validation": {
+        "empty_tile_count": 1742,
+        "logical_tiles_sha256": "4e6d85cf0de1df600909f8c665671086c2914d0c13094dfd0d203c740c037ca3",
+        "tile_count": 34117
+      }
+    },
+    "grid": {
+      "bytes": 9818112,
+      "path": "releases/central-kungsleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "ae8a39a529aff2c0ca1924b08cb2456691eb170c074919aa3b57ed46edc648b2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "027067d38442cb8f25897880651b6d306f623dceee3042af953e9bc49d71f2be",
+        "tile_count": 36727
+      }
+    },
+    "hillshade": {
+      "bytes": 55042048,
+      "path": "releases/central-kungsleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ac6937c2d3f925176be8d93cea3fa847170cf2c2d066035662fd8c5dab9d7fad",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d6298f0a72b859ba06c30b2dfc59aaae6d04ac23eb8ae825b5e7a8a78c32981f",
+        "tile_count": 2448
+      }
+    },
+    "topography": {
+      "bytes": 115101696,
+      "path": "releases/central-kungsleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "94f6b2c93b85a12cda15dcae71f06bc5b6b2349d103c30acb7511929f25a6c50",
+      "validation": {
+        "empty_tile_count": 156610,
+        "logical_tiles_sha256": "423a4a864582ccd617acfd55f9b498220db6c9546eaa90914afe0acc714d9e38",
+        "tile_count": 202660
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 69382144,
+    "path": "regions/central-kungsleden/garmin/dist/OpenBareMap-Central-Kungsleden.img",
+    "sha256": "13eb117f8e0496a49b882829754f6a6ee661d00f15969a51494cfc66800914ce"
+  },
+  "geometryReport": {
+    "path": "build/central-kungsleden-geometry/geometry-report.json",
+    "sha256": "2f63621d7efde9a8524669f1570243900bce21749ea5e42cbd0c838043e8a9ac"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 36619509,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/central-kungsleden/sweden-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "0ec08c785f0a95ecaaa30bbac325e23043be187b69fe25b381eff4b1a625cec0",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/sweden/sweden-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 283213534,
+        "path": "regions/central-kungsleden/android/OpenBareMap-Android.zip",
+        "sha256": "406e176a8bfa0d02f41b3bcc606c2094b6956ed93c308108f53fe63bd444b1c1"
+      },
+      "checksumsSHA256": "eac26c6a8c20fc3342bb75090a4ec85de5edbb3da647107905a2bbdbd6c39f4c",
+      "manifestSHA256": "1e2f5bc9fb28cae750aa19296310aec8b153dabd7b0be72399c4fc7e8045f1eb",
+      "path": "regions/central-kungsleden/android",
+      "validationSHA256": "6a137b9f6b8db0639c7436007d4ed7d1316f22aabeda2cb58abf2dfa1c51d9f3"
+    },
+    "ios": {
+      "checksumsSHA256": "a88e28aac4209970d6c733a813280c0a4891229490a6941c813eb495da7344e8",
+      "manifestSHA256": "b6308753b51eea29a5a481891267e6c0b3e5c14a02d22d90a2a6b9aeb6ab0e08",
+      "path": "regions/central-kungsleden/ios",
+      "validationSHA256": "423a3b31f442807aba99060578ed2563f601f9f755fa93ec8e4310a476724f18"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "central-kungsleden",
+  "styleSHA256": "2bf2e09323ec25fafed7db12c2d6c13e3baa681ac8abfe5376305b53b2145477",
+  "terrainLockSHA256": "2c8c9a36faa3e71b2e18ce325abbcb6f3051a07418c24e176347724f0ca07bc6",
+  "validation": "validation.json"
+}

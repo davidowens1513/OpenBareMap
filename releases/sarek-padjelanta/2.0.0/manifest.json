@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Sarek and Padjelanta/Badjel\u00e1nnda, with the Padjelantaleden from Ritsem to Kvikkjokk, the St\u00e1loluokta and \u00c1rasluokta huts and Sarek\u2019s largely unmarked backcountry.",
+  "datasets": {
+    "basemap": {
+      "bytes": 25153536,
+      "path": "releases/sarek-padjelanta/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0a7581face50b19e0326440a1d05062402e737e0ea1db195115723c4ae2b1b8e",
+      "validation": {
+        "empty_tile_count": 1670,
+        "logical_tiles_sha256": "bfaf12ae3b18d6b608d7a63ff30b7e4f956df83a1267a3dcad7d42293af667de",
+        "tile_count": 16609
+      }
+    },
+    "grid": {
+      "bytes": 4513792,
+      "path": "releases/sarek-padjelanta/2.0.0/maps/grid.mbtiles",
+      "sha256": "14da2f695fdee2c2783a79808085bae0ca07166b900c3c547b67537a38ce5c3e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "35cca81b437d7b5f9d4a383b43d04a2118bc9927a710cc58046de480f7ae06fa",
+        "tile_count": 17167
+      }
+    },
+    "hillshade": {
+      "bytes": 26091520,
+      "path": "releases/sarek-padjelanta/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "242f1c039cc0799b1cba45ea462fdd89c77ecad11f5ca189da2ad1835b75de58",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ef5af9b13000cff28b8f4a117013d653ad5b7ec45cadfd4ce1eecd7f6e7b7933",
+        "tile_count": 1179
+      }
+    },
+    "topography": {
+      "bytes": 69398528,
+      "path": "releases/sarek-padjelanta/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3ac5d4041e86abbe7e82ecdc31bab6186f0a3881809f2a153ef1dcda76c9f9e0",
+      "validation": {
+        "empty_tile_count": 117414,
+        "logical_tiles_sha256": "6e9491b3a112b81a32709566df2c9f00ba8867d15e10eceffd0deb757dedd9f3",
+        "tile_count": 142015
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28192768,
+    "path": "regions/sarek-padjelanta/garmin/dist/OpenBareMap-Sarek-Padjelanta.img",
+    "sha256": "df19759da1a26cff5bd5b66e49f31119308167434802d8a8313afc18d637a401"
+  },
+  "geometryReport": {
+    "path": "build/sarek-padjelanta-geometry/geometry-report.json",
+    "sha256": "4f38e2e4b52dafe76dfd3cec384935d43e24c2f07c1986939ee69a77cac70fa8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16850838,
+    "operation": "Complete-feature bbox extraction with nested relation references, then libosmium sorted merge; duplicate OSM objects resolved by version",
+    "path": "data/regions/sarek-padjelanta/sarek-padjelanta-261129.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "6a55538adf8f360cd630c1ff66e552715d56361f46bbf00c168a3074497c00c5",
+    "snapshot_date": "2026-11-29",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 132626064,
+        "path": "regions/sarek-padjelanta/android/OpenBareMap-Android.zip",
+        "sha256": "0335e1214fcb66fc53a64f496c90b24d512845dc849f74272a43d77eebafe4de"
+      },
+      "checksumsSHA256": "24a93eb48a77736a7da4066a363e1bbb4c3ab506fb49eb193ee9f0921670e101",
+      "manifestSHA256": "998ade7afa540da4d23e23c3be84246d66d1db95ede29f405993705c12c13b0d",
+      "path": "regions/sarek-padjelanta/android",
+      "validationSHA256": "258cf6f73702e310344c324ad1a369b8b4a6dd611884d4585244cb3220fd63e8"
+    },
+    "ios": {
+      "checksumsSHA256": "67035dcbac8ad3e3d33e19ff668fecbb60bbddcd6e75db4d78c5cf1446d9dea0",
+      "manifestSHA256": "ddab300cfe3c3220ff8f6767abc08fa0d2c301b5651649524ed40c957424bf52",
+      "path": "regions/sarek-padjelanta/ios",
+      "validationSHA256": "7754eae42738af510a2f0abd17b382a6dca04471a0fa6cfcc8cf2357b6363bc6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "sarek-padjelanta",
+  "styleSHA256": "c52e5e30ef5c586266d476cc0b2d5a5e2e82b4da4866a3bf8d4cb82917c2d1a6",
+  "terrainLockSHA256": "92628fddb6b30368e4a2b4540eb02513be2927b7ee03c7f0fecdb7173c49aa61",
+  "validation": "validation.json"
+}
