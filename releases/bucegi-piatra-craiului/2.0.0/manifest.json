@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Bucegi plateau and Piatra Craiului ridge, with Omu, Padina, Bu\u0219teni, Sinaia, Z\u0103rne\u0219ti, Curm\u0103tura, Plaiul Foii and Bran.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18259968,
+      "path": "releases/bucegi-piatra-craiului/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1d152bf82a8f7160f16f10f7c132554b3ff8e539b1887809faa338d7ea1406f5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "142ad8e050054d3973587eb86030e1442bdddb088777d3fb40fb6ce011b484f4",
+        "tile_count": 1083
+      }
+    },
+    "grid": {
+      "bytes": 380928,
+      "path": "releases/bucegi-piatra-craiului/2.0.0/maps/grid.mbtiles",
+      "sha256": "7594a27b77f4408956d8ab1e5659305c9f63ff6ed4b38836891ebcb3e369a873",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8555ee78790783f446fc733390234242d77b4713495b562603a5cbaadef0f1a3",
+        "tile_count": 1072
+      }
+    },
+    "hillshade": {
+      "bytes": 3522560,
+      "path": "releases/bucegi-piatra-craiului/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e46b26acd725c58f62f11ddc66c2e4eb70c51ed844de4d3ecc95c54f5e2b7f39",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "19821c56b41fe533dc4f9b605f79d8c60d6e311b90b883a557bcba15778b58a8",
+        "tile_count": 86
+      }
+    },
+    "topography": {
+      "bytes": 22069248,
+      "path": "releases/bucegi-piatra-craiului/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "161b13d0187e49d12add656170778c054a41bebe89b0a98dfe473faf6e8fa277",
+      "validation": {
+        "empty_tile_count": 32625,
+        "logical_tiles_sha256": "4672a9190136bd4c2087bae0718b6f81f371145833fabc4b07002c98d0471a67",
+        "tile_count": 35986
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10259456,
+    "path": "regions/bucegi-piatra-craiului/garmin/dist/OpenBareMap-Bucegi-Piatra-Craiului.img",
+    "sha256": "74aaf5d91d38984befe3425f992a4af62bf7ede89e7f5fc7c8d4457bb0bbdf42"
+  },
+  "geometryReport": {
+    "path": "build/bucegi-piatra-craiului-geometry/geometry-report.json",
+    "sha256": "bb0f6c1cf942658d0e35bedc9ddd18829bc3001fc25e0de5143b53157fac570b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 31156739,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/bucegi-piatra-craiului/romania-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "a453ba3c740f83c979567c7bd2a81029ad17faf444214c6d0da4df5171f48678",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/romania/romania-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 48496119,
+        "path": "regions/bucegi-piatra-craiului/android/OpenBareMap-Android.zip",
+        "sha256": "c8d6ca1f40b2865a8755ee104ccc3884b9dca66d5d818acb6bd3b343b7a7bb14"
+      },
+      "checksumsSHA256": "63a9c00ba7ca5bc75252ff08b5ac60945d2293cb8c24e4526a57d58db79f72c8",
+      "manifestSHA256": "9d7a4f4243f91efc87dbc6aab6d767b9f08a68966165db94924ae0dd29920077",
+      "path": "regions/bucegi-piatra-craiului/android",
+      "validationSHA256": "566562f0c667545ca4c0060a3221c58626a5d670cd9ab964068f901afccb4481"
+    },
+    "ios": {
+      "checksumsSHA256": "1098a9ce17661913416213adc11c9e3e62cdd3d4b8115726198823c2b6683535",
+      "manifestSHA256": "a1632455c83a0200878f8187ff4a5d44d7c6d06f4c500159fa7200d716dced17",
+      "path": "regions/bucegi-piatra-craiului/ios",
+      "validationSHA256": "e0d76a8561406a1664f6a4b0d1281ef3607c710c99ba4981a3b0b033075a3698"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "bucegi-piatra-craiului",
+  "styleSHA256": "9f4ea45988bf973f32ed373dbc69e0704dcdd04953c94e2ac72a49373ce09016",
+  "terrainLockSHA256": "ef180bd462f721260b27af6134991572488d6f66abf16b196a12d10ea1006c93",
+  "validation": "validation.json"
+}

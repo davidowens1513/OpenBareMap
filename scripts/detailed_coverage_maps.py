@@ -13,6 +13,68 @@ from regions import profile
 
 
 SPECS = {
+    'via-dinarica-bosnia': {
+        'labels': [('blidinje', 10, -13), ('cvrsnica', -49, 25), ('konjic', -37, -15),
+                   ('prenj', -73, 21), ('lukomir', 12, 21), ('bjelasnica', 11, -16),
+                   ('kalinovik', -45, 28), ('tjentiste', -99, -13)],
+        'label_text': {'prenj': 'Prenj'},
+        'road_refs': ('M17', 'M-17', 'M18', 'M-18', 'R435', 'R-435'),
+        'river_names': ('Neretva', 'Rakitnica', 'Sutjeska'), 'scale': 20,
+    },
+    'velebit-paklenica': {
+        'labels': [('senj', 10, -13), ('zavizan', -110, -12), ('alan', 12, 12),
+                   ('baske-ostarije', -76, 26), ('gospić', 11, -13),
+                   ('vaganski-vrh', 12, -12), ('starigrad', -86, 23)],
+        'road_refs': ('D8', 'D 8', 'D25', 'D 25', 'D50', 'D 50', 'A1'),
+        'river_names': ('Lika', 'Novčica'), 'scale': 15,
+    },
+    'llogara-karaburun': {
+        'labels': [('vlore', 11, -12), ('karaburun', -126, -19), ('orikum', 11, -8),
+                   ('dukati', 11, -11), ('llogara', -119, -9), ('cika', 10, -11), ('dhermi', -30, 30)],
+        'label_text': {'karaburun': 'Karaburun'},
+        'road_refs': ('SH8', 'SH 8', 'A2', 'A 2'), 'river_names': ('Shushicë', 'Vjosë'), 'scale': 5,
+    },
+    'kackar-mountains': {
+        'labels': [('camlihemsin', 10, -15), ('ayder', -71, -9), ('yukari-kavrun', -140, -8),
+                   ('kackar', -127, 21), ('olgunlar', 12, -9), ('yusufeli', -96, 32),
+                   ('deniz-golu', 11, 25)],
+        'road_refs': ('D010', 'D 010', 'D925', 'D 925', 'D050', 'D 050'),
+        'river_names': ('Fırtına Deresi', 'Çoruh Nehri', 'Barhal Çayı'), 'scale': 10,
+    },
+    'pirin': {
+        'labels': [('razlog', -79, -12), ('bansko', 10, -10), ('dobrinishte', 10, 20),
+                   ('yavorov', -132, -12), ('koncheto', -110, 0), ('vihren', -80, 20),
+                   ('demyanitsa', 9, -15), ('bezbog', 12, 12), ('tevno', -114, 28), ('popovo', 11, 26)],
+        'label_text': {'razlog': 'Razlog', 'bansko': 'Bansko', 'dobrinishte': 'Dobrinishte',
+                       'yavorov': 'Yavorov Hut', 'koncheto': 'Koncheto', 'vihren': 'Vihren',
+                       'demyanitsa': 'Demyanitsa Hut', 'bezbog': 'Bezbog Hut',
+                       'tevno': 'Tevno Ezero', 'popovo': 'Popovo Lake'},
+        'road_refs': ('19', '1', '108', '1903'), 'river_names': ('Места', 'Струма'), 'scale': 10,
+    },
+    'fagaras-mountains': {
+        'labels': [('avrig', 12, -9), ('victoria', 12, -9), ('suru', -59, -17), ('negoiu', -72, 22),
+                   ('balea', -46, -23), ('podragu', -70, 39), ('moldoveanu', 12, 7),
+                   ('sambata', 12, -7), ('burnei', 13, 30)],
+        'label_text': {'sambata': 'Valea Sâmbetei', 'burnei': 'Stâna lui Burnei'},
+        'road_refs': ('DN1', 'DN 1', 'DN7C', 'DN 7C', 'E68', 'E 68'),
+        'river_names': ('Olt', 'Râul Avrig', 'Argeș'), 'scale': 15,
+    },
+    'bucegi-piatra-craiului': {
+        'labels': [('plaiul-foii', -53, -15), ('zarnesti', 12, -13), ('curmatura', -106, -13),
+                   ('la-om', -47, 21), ('bran', 8, 24), ('omu', -53, -10),
+                   ('busteni', 12, -12), ('padina', -67, 25), ('sinaia', 11, 20)],
+        'label_text': {'curmatura': 'Curmătura'},
+        'road_refs': ('DN1', 'DN 1', 'DN73', 'DN 73', 'DJ713', 'DJ 713'),
+        'river_names': ('Prahova', 'Ialomița', 'Bârsa Mare'), 'scale': 10,
+    },
+    'via-transilvanica-terra-saxonum': {
+        'labels': [('micasasa', -92, 28), ('axente-sever', 0, 27), ('medias', 4, -15),
+                   ('bazna', -45, -16), ('biertan', 10, -14), ('malancrav', -73, 23),
+                   ('sighisoara', -45, -15), ('saschiz', 10, 20), ('archita', -57, -29)],
+        'route': 'regions/via-transilvanica-terra-saxonum/terra-saxonum-route.geojson',
+        'route_label': 'Via Transilvanica', 'road_refs': ('DN14', 'DN 14', 'DN13', 'DN 13', 'E60', 'E 60'),
+        'river_names': ('Târnava Mare', 'Târnava Mică'), 'scale': 15,
+    },
     'camino-ingles': {
         'labels': [('ferrol', 10, -12), ('a-coruna', -87, -13), ('betanzos', 12, 0),
                    ('bruma', 12, 0), ('sigueiro', 12, -9), ('santiago', 12, 25)],

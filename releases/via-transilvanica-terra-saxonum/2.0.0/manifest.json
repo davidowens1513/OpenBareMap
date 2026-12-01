@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Terra Saxonum section of Via Transilvanica from Archita through Sighi\u0219oara and Biertan to Mic\u0103sasa, including the intervening stage villages.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11186176,
+      "path": "releases/via-transilvanica-terra-saxonum/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6b3bef4530ea295beb8ea72f8939c80de0239ab6dd3e5c3c481fe9788b340e6d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "68bf46c9703646ca436433e87f71932273428d414b7d032941729ff4a015c07a",
+        "tile_count": 1419
+      }
+    },
+    "grid": {
+      "bytes": 487424,
+      "path": "releases/via-transilvanica-terra-saxonum/2.0.0/maps/grid.mbtiles",
+      "sha256": "b819f0d0fd65bad8bb153d3b258d4290f1dcc12f5c171065a4818656013e3683",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "eb7e7ce9134ffb7e3f9103d04d3a5230e279dc2b81a53a8a7b17ff6caa945f89",
+        "tile_count": 1398
+      }
+    },
+    "hillshade": {
+      "bytes": 3780608,
+      "path": "releases/via-transilvanica-terra-saxonum/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "683cafdfc138b2a23b6e57d7ae724e908813e00fdca971efadd24cbbd08f4501",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b95375f76361645ebc58c483538cb461d59421a187ac1cb34da85e1682edb748",
+        "tile_count": 119
+      }
+    },
+    "topography": {
+      "bytes": 17235968,
+      "path": "releases/via-transilvanica-terra-saxonum/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f4bcc41268b79409d49b75ea625b3a172836a330fa274615403d4151530fee09",
+      "validation": {
+        "empty_tile_count": 73852,
+        "logical_tiles_sha256": "5f8d6f2911ee674845b8ae3bcbd5fbde38cbfd088384d3e53479465a19e0ebad",
+        "tile_count": 80413
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8077312,
+    "path": "regions/via-transilvanica-terra-saxonum/garmin/dist/OpenBareMap-Via-Transilvanica-Terra-Saxonum.img",
+    "sha256": "08439a68cbc4342accda6861113306030601787e484ef44a56f0a7d8d33b1319"
+  },
+  "geometryReport": {
+    "path": "build/via-transilvanica-terra-saxonum-geometry/geometry-report.json",
+    "sha256": "0b9d1699e0f6930804ea1b315c3befffec460e4eedeea685bff4d310a375c934"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23169243,
+    "footprintSHA256": "ad5f50bbddd6fc345ad6a77a55443afe157ae92d71a0da42a91adc4c939cc1cf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-transilvanica-terra-saxonum/romania-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "35f3cc79e2f77c52f5d351a9f4a6a56fab8bcd6ca748bc82cd20e35ad7d3bee4",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/romania/romania-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 37881495,
+        "path": "regions/via-transilvanica-terra-saxonum/android/OpenBareMap-Android.zip",
+        "sha256": "1f6533108acb63a7a784dcfb8d8344f748338774c579936452dba1b9092ba11f"
+      },
+      "checksumsSHA256": "62be6e64d1162a22b4a210da714bf13722dc03e18aad0f0a93ee06d9be4cd891",
+      "manifestSHA256": "15935720ef662cf6505c38f540151c1c8bc9c64ccb73b5a439498db282a359a9",
+      "path": "regions/via-transilvanica-terra-saxonum/android",
+      "validationSHA256": "74828d0b280b55a8de39815748f630c3e8be4729198c3a7153d731c55dced8f4"
+    },
+    "ios": {
+      "checksumsSHA256": "f24ec8eef743dcc4b56d8e8afd9d22cbb073db8c838e76d97536543fbcbb0a1f",
+      "manifestSHA256": "5e397c4710e8082bd997a6a2111771b9b790c896d4489516fae2ea12b4448da9",
+      "path": "regions/via-transilvanica-terra-saxonum/ios",
+      "validationSHA256": "793ed17de96c0c5f138d359aceab2a453703e939a0f9e3880561bb250189d91f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-transilvanica-terra-saxonum",
+  "styleSHA256": "779a5ec149daae5038205ddb165147c4fcfb56cabd19f1380fdaadf8ab2b1541",
+  "terrainLockSHA256": "bc5cbfd342d743ab107fbb29e844d57f1b00393b319280148ea8c3cec77cabf2",
+  "validation": "validation.json"
+}
