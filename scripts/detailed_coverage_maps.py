@@ -13,6 +13,44 @@ from regions import profile
 
 
 SPECS = {
+    'camino-ingles': {
+        'labels': [('ferrol', 10, -12), ('a-coruna', -87, -13), ('betanzos', 12, 0),
+                   ('bruma', 12, 0), ('sigueiro', 12, -9), ('santiago', 12, 25)],
+        'route': 'regions/camino-ingles/camino-route.geojson', 'route_label': 'Camino Inglés',
+        'road_refs': ('AP-9', 'N-550', 'AC-542'),
+        'river_names': ('Río Mero', 'Río Tambre'), 'scale': 10,
+    },
+    'camino-de-invierno': {
+        'labels': [('ponferrada', -111, -18), ('las-medulas', -100, 26), ('o-barco', -118, 38),
+                   ('quiroga', 12, -9), ('monforte', -68, 32), ('chantada', 8, -15),
+                   ('a-laxe', 10, -14), ('ponte-ulla', 10, 10), ('santiago', 12, -8)],
+        'route': 'regions/camino-de-invierno/camino-route.geojson', 'route_label': 'Camino de Invierno',
+        'road_refs': ('N-120', 'N-536', 'N-540', 'N-525', 'AP-53'),
+        'river_names': ('Río Sil', 'Río Miño', 'Río Ulla'), 'scale': 25,
+    },
+    'serra-da-estrela': {
+        'labels': [('torre', 11, 23), ('manteigas', 10, -12), ('seia', -52, -13),
+                   ('covilha', 10, 20), ('gouveia', 10, -12), ('guarda', 12, -12),
+                   ('celorico', 12, -12), ('loriga', -60, 16)],
+        'road_refs': ('EN 17', 'N 17', 'EN 231', 'N 231', 'EN 339', 'N 339', 'A 23'),
+        'river_names': ('Rio Zêzere', 'Rio Mondego'), 'scale': 10,
+    },
+    'montserrat-sant-llorenc-del-munt': {
+        'labels': [('sant-jeroni', -86, -15), ('monastery', 8, 24), ('can-macana', -50, 23),
+                   ('collbato', 12, 19), ('vacarisses', 10, 24), ('la-mola', 10, 0),
+                   ('montcau', 10, -9), ('estenalles', -153, -8), ('mura', 10, -10)],
+        'label_text': {'monastery': 'Montserrat', 'estenalles': 'Coll d’Estenalles'},
+        'road_refs': ('A-2', 'C-55', 'C-58', 'BP-1101', 'BV-1221'),
+        'river_names': ('Llobregat', 'Riu Llobregat'), 'scale': 5,
+    },
+    'vosges-hautes-chaumes': {
+        'labels': [('sainte-marie', -179, -13), ('lac-blanc', 12, -17), ('gazon-du-faing', 13, 3),
+                   ('schlucht', -123, -32), ('hohneck', -20, 25), ('gerardmer', -93, -13),
+                   ('munster', 12, 14), ('markstein', -111, -6), ('grand-ballon', 12, 17),
+                   ('ballon-alsace', -94, 24), ('cernay', 10, 21)],
+        'road_refs': ('D 430', 'D 431', 'D 61', 'D 417', 'D 415', 'N 66', 'D 465'),
+        'river_names': ('La Moselle', 'La Fecht', 'La Thur', 'La Meurthe'), 'scale': 10,
+    },
     'reunion': {
         'labels': [('saint-denis', -53, -12), ('hell-bourg', 10, -12), ('la-nouvelle', -153, -12),
                    ('cilaos', -71, 23), ('piton-des-neiges', 14, 6),

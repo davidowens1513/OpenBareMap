@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The main High Vosges crest and Hautes Chaumes, including the Route des Cr\u00eates, Lac Blanc, the Hohneck, Grand Ballon and Ballon d\u2019Alsace.",
+  "datasets": {
+    "basemap": {
+      "bytes": 121016320,
+      "path": "releases/vosges-hautes-chaumes/2.0.0/maps/basemap.mbtiles",
+      "sha256": "fa077113b897bc58c5d682f88ba9e7fbc6abd60602781a50e542522841ee08d6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0834f26f77d86d6d6f6c5b81058b30be21099e143939640a9255a5c43b23a95",
+        "tile_count": 3257
+      }
+    },
+    "grid": {
+      "bytes": 1105920,
+      "path": "releases/vosges-hautes-chaumes/2.0.0/maps/grid.mbtiles",
+      "sha256": "b577d8589212b112bedeeca3149c7133de574f8b6465517fce9e87eea5c00a69",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9a0251770c949b6c23586400b05690a4a1c2142d6a4b0c875e9e75746fad6c89",
+        "tile_count": 3245
+      }
+    },
+    "hillshade": {
+      "bytes": 9154560,
+      "path": "releases/vosges-hautes-chaumes/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7980b21426fe8ac5a77dd1ac0f7bf21953f4b6fc29ca32554ab59d2096df5287",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "884a3bbc4beb3e538fcd60b17b82c7f7662872996f48e04f3039e3bc0794272c",
+        "tile_count": 231
+      }
+    },
+    "topography": {
+      "bytes": 36323328,
+      "path": "releases/vosges-hautes-chaumes/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e4a935c651e782543e8f2a28bf9e57a7c191dcf26fc2e97db43f84245671e059",
+      "validation": {
+        "empty_tile_count": 59605,
+        "logical_tiles_sha256": "f3495d387a81682a41b3939c9bbbb6685b6660710d9294f7dbeb1c9f6883dddd",
+        "tile_count": 66962
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 37158912,
+    "path": "regions/vosges-hautes-chaumes/garmin/dist/OpenBareMap-Vosges-Hautes-Chaumes.img",
+    "sha256": "75dbb5b753206dd23dd5cf5fa4b516087990fc73abbef884b24f2c32bdfcad6e"
+  },
+  "geometryReport": {
+    "path": "build/vosges-hautes-chaumes-geometry/geometry-report.json",
+    "sha256": "56212dded78e8b27fdc4d25fbda3a84dc430af57e91007e2d25f6d435b3a0538"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 86274868,
+    "operation": "Complete-feature bbox extraction with nested relation references, then libosmium sorted merge; duplicate OSM objects resolved by version",
+    "path": "data/regions/vosges-hautes-chaumes/vosges-hautes-chaumes-261129.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "3cc4039bf5fce7071487dd27d4f4b86624b20f3b4496af2e465e5f5c54d15c2c",
+    "snapshot_date": "2026-11-29",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 172037891,
+        "path": "regions/vosges-hautes-chaumes/android/OpenBareMap-Android.zip",
+        "sha256": "bc8fef7b29b03230909384f2e5ad41cb0084f00bf85e62a10eb3ab6955c9f2ed"
+      },
+      "checksumsSHA256": "d8535b9f4f9ddfc634cd5ced0d5f864285d3d09c8a16f73253df402be10673d4",
+      "manifestSHA256": "a1b01930368c9878deac3394f20c735c4a545250dfadf660e9978cb22d292a7f",
+      "path": "regions/vosges-hautes-chaumes/android",
+      "validationSHA256": "d9062b9c5fa1393aae71258040c4a446fef50268f1566bff6f573b1bf157e0ef"
+    },
+    "ios": {
+      "checksumsSHA256": "7d8a3557712c1b779873702b9e2bcb7d60a73315133dab3661f5deb851075781",
+      "manifestSHA256": "b3ade89c4e97fa10c2283e448d885cc1ff2daac7278f4c17d78e44aeee14e7ad",
+      "path": "regions/vosges-hautes-chaumes/ios",
+      "validationSHA256": "46ad80e933698da57ff7da9def0f7c7430e21bff065f31f068ee56c12a6c3f06"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "vosges-hautes-chaumes",
+  "styleSHA256": "ca0abd83f07eb98f2aa00032d35842fe687aad08bf97a6b62aa2aa7e1da49b29",
+  "terrainLockSHA256": "90c811d4314c16a1c0ece296cd1ffd2b5a91d2395b75fe533702535c9f6f73d7",
+  "validation": "validation.json"
+}

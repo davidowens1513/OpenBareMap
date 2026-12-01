@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Both starts of the Camino Ingl\u00e9s, from Ferrol and A Coru\u00f1a via Bruma and Sig\u00fceiro to Santiago de Compostela, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 36913152,
+      "path": "releases/camino-ingles/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5bbaad6c0a7a316cdd97869133b3b281dfe57219320c025426076b97941dd68f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "afc0c586eaf737d991763300e9988ddade5e8feac754799c1c425193c7f582e0",
+        "tile_count": 1131
+      }
+    },
+    "grid": {
+      "bytes": 405504,
+      "path": "releases/camino-ingles/2.0.0/maps/grid.mbtiles",
+      "sha256": "1a9e5371e33ed0d0edc0c173c74c45682bb5bc3127cfa8bc19a999f443d72889",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1fc92db8d233a4d48940d4ac50af21e126c50e39ee35f44ea1d10c70407e2bb2",
+        "tile_count": 1170
+      }
+    },
+    "hillshade": {
+      "bytes": 2916352,
+      "path": "releases/camino-ingles/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f694e3b6d40357f46b0f6a9f8573d8cdc09a24f2de5e4c6fe1c087645644c29b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6a96c4bb466e23aa0854a9a22c7ce23269eb54d34db9d64e323e79fa0559419f",
+        "tile_count": 116
+      }
+    },
+    "topography": {
+      "bytes": 10539008,
+      "path": "releases/camino-ingles/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4312d33793923b21c8c54996528df37f4ce9dc97c1f1cfd0fd7f20489ad62507",
+      "validation": {
+        "empty_tile_count": 19084,
+        "logical_tiles_sha256": "3b72149a49528d8047ed0f6a10f021849f9a40ecf59dd6d1ab74771d3646c5a4",
+        "tile_count": 21395
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12728320,
+    "path": "regions/camino-ingles/garmin/dist/OpenBareMap-Camino-Ingles.img",
+    "sha256": "b3a6ff795291d002c267844677b957bfd29d42965f0a358d64926d0cd4f3b306"
+  },
+  "geometryReport": {
+    "path": "build/camino-ingles-geometry/geometry-report.json",
+    "sha256": "fac0d19cf5416e5efd45786ada77e1d01c1366d4b4caff89776ab86d1851e5d5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 44950637,
+    "footprintSHA256": "68f7030340b9405f1686884abbb07bce4c967ebb0ac7d0eb3c32cbf33393490b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-ingles/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "53ff2ec3b43403689689735bdf69ffb8f75d9448b39c85492cfc4529021c7adb",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 56144523,
+        "path": "regions/camino-ingles/android/OpenBareMap-Android.zip",
+        "sha256": "587dc51c075a546af87daace45b1f13bcb13e3ab0449049a0fa65e7bb5b4bf55"
+      },
+      "checksumsSHA256": "d531e800633ef2bb8209b377c540f77f4dce116213f96662188b73c994260490",
+      "manifestSHA256": "04995aef52c215cf94aefbbea9dd0e4e44cd591be74fc5d60370bda5bdc31917",
+      "path": "regions/camino-ingles/android",
+      "validationSHA256": "d2e0803d9c50750aa84c4141a4e7816a76684a7da269b601179122d186e39486"
+    },
+    "ios": {
+      "checksumsSHA256": "4d6c499dfbdb37c0e6d4002db934507432a9533e9fb2ce5205d01c78050065e6",
+      "manifestSHA256": "404a8e6abe312d723e6e299b0b62e8e2e618c2ac4ac75312c084a55f536aa8d0",
+      "path": "regions/camino-ingles/ios",
+      "validationSHA256": "72d22c8599454f02decca792aa329940a06ce619369a62a813646cd4c2e9ae7b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "camino-ingles",
+  "styleSHA256": "90547ac0efe4ee26d0bf6e312c74450349c22d3b1b616d5c2b310ebfe094e432",
+  "terrainLockSHA256": "b52f13361f1ea0cf7621da5ec7f21573981ae1c2aab380fdddb9af9adcf32e13",
+  "validation": "validation.json"
+}

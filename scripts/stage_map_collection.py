@@ -185,8 +185,11 @@ def source_note(region):
     boundary = ROOT / 'regions' / region / 'boundary-source.json'
     if boundary.exists():
         for source in json.loads(boundary.read_text()).get('sources', []):
-            if source.get('attribution'):
-                notes.append(source['attribution'])
+            attribution = source.get('attribution')
+            if attribution == 'OpenStreetMap contributors, ODbL':
+                notes[0] = '© OpenStreetMap contributors, ODbL'
+            elif attribution and attribution not in notes:
+                notes.append(attribution)
     return ' · '.join(notes)
 
 
@@ -391,7 +394,7 @@ def validate_pages_archives(output, website, regions):
 
 
 def collection_cli(description, output, regions, countries, groups, *, refresh_coverage=(),
-                   record_project=None):
+                   record_project=None, record_staged_project=False):
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument('--website-repo', type=Path, required=True,
                         help='AppsByOnzy-Website checkout containing openbaremap/ and site/')
@@ -458,6 +461,8 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
         plan = json.loads((output / 'release-plan.json').read_text())
         count = len(json.loads((output / 'app-bundles-catalog.json').read_text())['regions'])
         prepare(plan, count)
+        if record_staged_project:
+            record_project(output)
     if args.worldwide and not args.publish_release:
         shutil.copyfile(output / 'worldwide-catalog-v1.json', args.worldwide)
     print(f'Verified Pages archives: {output / "openbaremap-pages.zip"} and {output / "appsbyonzy-pages.zip"}')

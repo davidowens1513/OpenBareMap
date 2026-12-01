@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Montserrat and Sant Lloren\u00e7 del Munt i l\u2019Obac natural parks, including Sant Jeroni, La Mola, Montcau and the walking links between the two areas.",
+  "datasets": {
+    "basemap": {
+      "bytes": 31277056,
+      "path": "releases/montserrat-sant-llorenc-del-munt/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c06b0d58424a4584945e691d02ceaa918929ec1001b7602f988c3b3f7b27fcae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9cf899490f07f02939257e7e2761d9b1e9e007b4b05ca3d376651e9e79f41bc1",
+        "tile_count": 430
+      }
+    },
+    "grid": {
+      "bytes": 159744,
+      "path": "releases/montserrat-sant-llorenc-del-munt/2.0.0/maps/grid.mbtiles",
+      "sha256": "5b2ac6ea0bc31994a2a9eaf92e9e1a76362147c991936272773200e98829decd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "02ac217af382af5b89a10df535f73f468525358741a6bc2d9f9a38a5e6c2359a",
+        "tile_count": 423
+      }
+    },
+    "hillshade": {
+      "bytes": 1351680,
+      "path": "releases/montserrat-sant-llorenc-del-munt/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8fbd7b29bbd68b985d362a6958550b68b251c22b6e6e4aa22e8f82f552e569aa",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aef4560eaf50f23b72fda8d5bf8d438c8bc640b3a8c2dc4228442800ecc4fe91",
+        "tile_count": 39
+      }
+    },
+    "topography": {
+      "bytes": 7979008,
+      "path": "releases/montserrat-sant-llorenc-del-munt/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d422245bc7b604d59f01406f7484e7dbbc2c0448211cb5f4cdc8b41f3caff5b6",
+      "validation": {
+        "empty_tile_count": 24612,
+        "logical_tiles_sha256": "6d0f42937341663df07db984cd01b54e926da95b3c4855b8f686b3f54682c253",
+        "tile_count": 26516
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7865344,
+    "path": "regions/montserrat-sant-llorenc-del-munt/garmin/dist/OpenBareMap-Montserrat-Sant-Llorenc-del-Munt.img",
+    "sha256": "4f28d17a60bccaff3adfeef06d4c80c2a1b487c050a10dee16028857faf6ddd4"
+  },
+  "geometryReport": {
+    "path": "build/montserrat-sant-llorenc-del-munt-geometry/geometry-report.json",
+    "sha256": "061520a0a8e96abc3888316cf78e4855d0a0237f15fa4d5ccebad4252b90f1d9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 43011147,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/montserrat-sant-llorenc-del-munt/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "76bf69242b7626638f1a9827f1cc871d24a32e9b8f96a0e66b381b85e28419fb",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 45342395,
+        "path": "regions/montserrat-sant-llorenc-del-munt/android/OpenBareMap-Android.zip",
+        "sha256": "b3e97c55db46374ff3b90ba5ba2f0cc676e750869964c5db0554c1fa6d685f7b"
+      },
+      "checksumsSHA256": "012ef4635f8d23f7ff551488c5bac36272d381bd4378e82c05f9de862822d1d7",
+      "manifestSHA256": "db353ee8467b8315e435bce9bdff5b0014d199fe358b08a331a98540aed3f27b",
+      "path": "regions/montserrat-sant-llorenc-del-munt/android",
+      "validationSHA256": "00a24670d2d1b8043225477d1878d546f11633fef7b28962aeec8ce86e3b8f55"
+    },
+    "ios": {
+      "checksumsSHA256": "dbcd31bf61334f922243049be1dbf2e464ad73f8e122a6362a0bb943bae3124b",
+      "manifestSHA256": "a1e5eb55e5c3a54588f4083288917e8a779e8a94877a1c7c627a53fc74acad9d",
+      "path": "regions/montserrat-sant-llorenc-del-munt/ios",
+      "validationSHA256": "9f816bfbb40a8cd42e8b4750c05b655e700cada71db2c9dbaea12b3cb3ba2f26"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "montserrat-sant-llorenc-del-munt",
+  "styleSHA256": "177bd84feea45716b876eda3538f33e80e37f63982705babaf69f77a09cd7ce0",
+  "terrainLockSHA256": "d1917a5daff38372d38535d5da1a19f5c43f446b000b4fd273bab2bf74546804",
+  "validation": "validation.json"
+}

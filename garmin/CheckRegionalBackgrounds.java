@@ -124,6 +124,11 @@ public class CheckRegionalBackgrounds {
    case "saronic-islands" -> new double[][]{{22.990,37.600},{23.740,37.600},{23.365,37.150},{23.365,38.050}};
    case "north-east-aegean-islands" -> new double[][]{{24.430,39.220},{27.170,39.220},{25.800,37.460},{25.800,40.980}};
    case "kythira-antikythira" -> new double[][]{{22.820,36.120},{23.410,36.120},{23.115,35.770},{23.115,36.470}};
+   case "camino-ingles" -> new double[][]{{-8.708,43.199},{-7.987,43.199},{-8.348,42.750},{-8.348,43.647},{-8.643,42.825},{-8.052,43.572}};
+   case "camino-de-invierno" -> new double[][]{{-8.708,42.633},{-6.428,42.633},{-7.568,42.256},{-7.568,43.010},{-8.643,42.331},{-6.493,42.935}};
+   case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
+   case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
+   case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

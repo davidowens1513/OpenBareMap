@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Serra da Estrela Natural Park and its main approaches, including Torre, the Z\u00eazere glacial valley, Manteigas, Seia and Covilh\u00e3.",
+  "datasets": {
+    "basemap": {
+      "bytes": 31252480,
+      "path": "releases/serra-da-estrela/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e604f719e9c3c41cfdecb9227ed531aa455851531d7f05ac6189da545a3840c4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cdb4135b3000ce53c31ffee65e2541ccf949eeca2205602c949bd8a00ca1f9c8",
+        "tile_count": 1744
+      }
+    },
+    "grid": {
+      "bytes": 626688,
+      "path": "releases/serra-da-estrela/2.0.0/maps/grid.mbtiles",
+      "sha256": "93af8aff0027ae5b8a5c07fc3a5db47e2509a675e6d36500ad848547a151a843",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fcb865c6198c73481e6acff1e5345a6c04488e3e87fce99b907ff956b2940c37",
+        "tile_count": 1734
+      }
+    },
+    "hillshade": {
+      "bytes": 5210112,
+      "path": "releases/serra-da-estrela/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9d232c06a9d8910f90bdb59cca7f39805fd6172b487a79b2fd3e47e9e026b3dc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a6337d940d90ec46e4885ad1f2c061b3aac488db53075421cdaddafdc72d9941",
+        "tile_count": 120
+      }
+    },
+    "topography": {
+      "bytes": 22700032,
+      "path": "releases/serra-da-estrela/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "eaaf938f10d875b8d83d9c7ec2ff35ca9e4f5f7d3f246f6ed9e2d9f7d41c2b60",
+      "validation": {
+        "empty_tile_count": 28589,
+        "logical_tiles_sha256": "2d89b661eb7c4b370b94b623a854b91c67180fbf8ff67cdcf7623abfdbb95e32",
+        "tile_count": 32295
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15226880,
+    "path": "regions/serra-da-estrela/garmin/dist/OpenBareMap-Serra-da-Estrela.img",
+    "sha256": "d5feeab24d55b7df4e0d5b741dc645bd1ea5ffc8f6db78f3d49aca63ad395512"
+  },
+  "geometryReport": {
+    "path": "build/serra-da-estrela-geometry/geometry-report.json",
+    "sha256": "3e3f9e7fc974e06788473c6cce7b9446095ef80ecef7943795dcdcbc7b554028"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23512978,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/serra-da-estrela/portugal-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "df0135f735b3e7688114821ab8b957b26509ea08333876794ac761490722701e",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/portugal/portugal-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64054387,
+        "path": "regions/serra-da-estrela/android/OpenBareMap-Android.zip",
+        "sha256": "432996b21ca341bc4ed7e15ddc2c2fc2580460f8c082d016a9414644f3228f27"
+      },
+      "checksumsSHA256": "33be88d708bec428f0e4f3f6d95939ff5f512d9b8b717af8275e96be3eac4d64",
+      "manifestSHA256": "84b327ae98c0dd958e195dac3fa93e7bdfeda26cf796b23edb2a9c264a382030",
+      "path": "regions/serra-da-estrela/android",
+      "validationSHA256": "9da9d4e26a040c3795aa8019ca2f035025dc410f55b8d91945af9a4c78a38eca"
+    },
+    "ios": {
+      "checksumsSHA256": "c2aba0b6b7714f4c765720f311ed05cc46039928d582eb5f7d16a4b3173fda75",
+      "manifestSHA256": "859a7f1369bbfa272b0fc8ec469aa8b77a940f29e394a5920a7ea74a2b53d792",
+      "path": "regions/serra-da-estrela/ios",
+      "validationSHA256": "ff9ca75a05cd63162154e9be60df4a6537f49b01729ca64ba808203eb01f1c06"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "serra-da-estrela",
+  "styleSHA256": "54981c68f6486696d0b4ec440c576d4379774e1e9141567d6b4ded9b5674cc47",
+  "terrainLockSHA256": "25f00c470a5341ad52ea0aaf1f1e76477e1002fde6d1d112dcf194bcffa4c102",
+  "validation": "validation.json"
+}

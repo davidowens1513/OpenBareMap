@@ -96,7 +96,9 @@ def prepare(region='ireland'):
   route=json.loads(region_path(region,route_overlay_id(p)+'.geojson').read_text())
   for feature in route['features']:
    label=feature['properties'].get('name',p.get('routeOverlayLabel','Camino Francés'))
-   line(feature['geometry']['coordinates'],{'obm:camino_route':'yes','name':label})
+   geometry=feature['geometry']
+   parts=[geometry['coordinates']] if geometry['type']=='LineString' else geometry['coordinates']
+   for part in parts:line(part,{'obm:camino_route':'yes','name':label})
  west,south,east,north=counts['coverage']
  polygon([[[west,south],[east,south],[east,north],[west,north],[west,south]]],{'obm:sea':'yes'})
  if p['townlands']:
