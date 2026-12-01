@@ -34,11 +34,15 @@ MEDITERRANEAN_ISLANDS_BATCH = (
 )
 WESTERN_EUROPE_WALKING = ('camino-ingles', 'camino-de-invierno', 'serra-da-estrela',
                           'montserrat-sant-llorenc-del-munt', 'vosges-hautes-chaumes')
+BALKANS_EASTERN_EUROPE = (
+    'via-dinarica-bosnia', 'velebit-paklenica', 'llogara-karaburun', 'kackar-mountains',
+    'pirin', 'fagaras-mountains', 'bucegi-piatra-craiului', 'via-transilvanica-terra-saxonum',
+)
 PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE
 
 
 def clips_to_coverage(edition):

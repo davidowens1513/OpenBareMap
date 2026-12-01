@@ -28,8 +28,8 @@ def link_input(source, target):
             pass
 
 
-def cache_inputs(regions):
-    cache = DATA / 'western-europe-walking-inputs/copernicus'
+def cache_inputs(regions, cache_region='western-europe-walking-inputs'):
+    cache = DATA / cache_region / 'copernicus'
     wanted = {'tileList.txt'}
     for region in regions:
         edition = profile(region)

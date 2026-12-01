@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pirin National Park from Bansko and Dobrinishte, including Vihren, Koncheto, the northern huts, Bezbog, Popovo Lake and Tevno Ezero.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15867904,
+      "path": "releases/pirin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b49b2827aad43e233a61b484d34a2285e8315feeda26acf934bee778a470ea30",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9654d50665acc23a650c98fe7cd02a42c698a4db2513de019e13436fb9f8d518",
+        "tile_count": 1405
+      }
+    },
+    "grid": {
+      "bytes": 507904,
+      "path": "releases/pirin/2.0.0/maps/grid.mbtiles",
+      "sha256": "a5a3de3ddd93c49c30347bd3caf573312318374595464bb30a27447657a0a45a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1c63a2446eb9f6af9c0be0d4bc27cafe23468dbd642d75270be42588a1160b80",
+        "tile_count": 1396
+      }
+    },
+    "hillshade": {
+      "bytes": 4780032,
+      "path": "releases/pirin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "92f5ed3e01a8ba998d7a7c87977c3da2c9fc17d374aa1e08244f5882d7db2dc1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5ff5567d1188984ff15e2441ed2cb227e1168cb141210b64c10e4a5b9fc22571",
+        "tile_count": 111
+      }
+    },
+    "topography": {
+      "bytes": 28626944,
+      "path": "releases/pirin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "09c4c71ee319f9f128dfefea6ce6ce7e4560037d07b440b53e7568a0740d7c85",
+      "validation": {
+        "empty_tile_count": 28458,
+        "logical_tiles_sha256": "aad5e3c704b366a186f8adef6c5666215195e60a000f57f31ea9af889aa40397",
+        "tile_count": 31754
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13005824,
+    "path": "regions/pirin/garmin/dist/OpenBareMap-Pirin-Mountains.img",
+    "sha256": "e77cb81246d4c84d90fb7081b92ea7cb4cbeb63e2506e0850456fbef069dc9be"
+  },
+  "geometryReport": {
+    "path": "build/pirin-geometry/geometry-report.json",
+    "sha256": "10feb31748ee3f5c18ebfcfe032c4698c50d520851188e4bae516d0ff10e5ba3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14907812,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/pirin/bulgaria-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "88ae16259277eef097b4a633c34bb7da7fe5651016698b29c4ecbddb3735faf2",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/bulgaria/bulgaria-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54657545,
+        "path": "regions/pirin/android/OpenBareMap-Android.zip",
+        "sha256": "217ecc8147082b92572a3ea0f0f68ef80397f2f4584f307d117a129eca38beca"
+      },
+      "checksumsSHA256": "b117f2534793372cb31346594508a6ad35a60bdb82760bee174b422dda0bffeb",
+      "manifestSHA256": "3021e9f0604dddb8d0c84a4ecb9d1457d7afc299b81690e04e13b90ebd791cd0",
+      "path": "regions/pirin/android",
+      "validationSHA256": "77d5ab565fc6649f1e27101e2ad9aafddf7507caf3d01ae46d2d41c4e387a88e"
+    },
+    "ios": {
+      "checksumsSHA256": "2ea057ce53d1e22f961d0efc88589b5c36bb70448e78df936606b8c3f7665964",
+      "manifestSHA256": "562d1229693d713920cad45eec713635700840fd5a671726ee7451a0a82541e4",
+      "path": "regions/pirin/ios",
+      "validationSHA256": "22cef2e1a40b2c31850ce24057707ae15c899f14953e098199cedc0376317fa9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pirin",
+  "styleSHA256": "69ff23f62238c17c481fb11ba106f2f3da58d4569469a8344b81bd7795a2130d",
+  "terrainLockSHA256": "24cc0a9f535ce7343ec3e6214029dd8206fb07611c924fcd134f9853b6247caa",
+  "validation": "validation.json"
+}

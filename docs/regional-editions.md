@@ -514,6 +514,49 @@ on the build script checks Geofabrik and authenticated R2 and Pages, then
 locks inputs. Use separate website and Worldwide release checkouts and the
 website publisher for Pages and download stats after publication approval.
 
+### Balkans, Türkiye and Eastern Europe walking editions
+
+| Edition | Coverage checked | Garmin family |
+| --- | --- | --- |
+| Via Dinarica – Bosnia & Herzegovina | The core Bosnian mountain sections around Čvrsnica, Prenj, Bjelašnica, Visočica, Zelengora and the Sutjeska approaches. [Via Dinarica](https://www.viadinarica.com/en/) | 4947 |
+| Velebit & Paklenica | Zavižan, the Premužić Trail, Alan, Baške Oštarije, the southern ridge and the Velika and Mala Paklenica canyons. [Paklenica National Park](https://mail.np-paklenica.hr/en/hiking/hiking-trails-en) | 4948 |
+| Llogara & Karaburun | Llogara Pass, the coastal ridge, Karaburun Peninsula, and approaches from Vlorë, Orikum and Dhërmi. [Albanian National Agency of Protected Areas](https://akzm.gov.al/parku-kombetar-i-llogarase/) | 4949 |
+| Kaçkar Mountains | Ayder, both Kavrun valleys, Kaçkar Dağı, Olgunlar, Dilberdüzü and Deniz Gölü. [Türkiye Ministry of Culture and Tourism](https://www.ktb.gov.tr/EN-99416/rize---kackar-mountain-range.html) | 4950 |
+| Pirin Mountains | Bansko, Dobrinishte, Vihren, Koncheto, the northern huts, Bezbog, Popovo Lake and Tevno Ezero. [Bansko walking routes](https://www.banskocity.bg/en/activities-bansko/summer-activities/461-hiking-trails) | 4951 |
+| Făgăraș Mountains | The main ridge, Bâlea Lake, Negoiu, Podragu, Moldoveanu and valley approaches. [Salvamont Sibiu](https://www.salvamontsibiu.ro/?wildworld-tours=fagaras) | 4952 |
+| Bucegi & Piatra Craiului | The plateau and the ridge, with Omu, Padina, Plaiul Foii, Curmătura and the main valley trailheads. [Salvamont Prahova](https://salvamontprahova.ro/trasee-bucegi/) | 4953 |
+| Via Transilvanica – Terra Saxonum | Archita to Micăsasa, through Sighișoara and Biertan, with a 10 km route corridor. [Via Transilvanica](https://www.viatransilvanica.com/en/regions/terra-saxonum) | 4954 |
+
+The Bosnia edition contains the complete mapped White Trail stages BH-W-05
+through BH-W-11 and the approach to Prijevor on BH-W-12. Northern Velebit
+and Paklenica both have complete mapped park boundaries within the Croatia
+footprint. The Albania edition contains the mapped land boundaries of
+Llogara National Park and the Karaburun Managed Nature Reserve.
+
+The Terra Saxonum overlay uses OSM relation 12168502. It joins the gap near
+Biertan with ways in the pinned Romania extract. The checked map footprint
+contains the operator's complete reference track; the package contains the OSM
+overlay. The boundary source record gives both hashes and the connector ways.
+The map covers the Terra Saxonum section of the national trail.
+
+All eight editions use Copernicus GLO-30 and 20 m contours. See the separate
+[Kaçkar ice review](../regions/kackar-mountains/ice-review.json) and
+[Pirin ice review](../regions/pirin/ice-review.json) for source counts and the
+limits of the independent comparisons. Pirin reuses the pinned Cyrillic glyph
+ranges from Rila. The three Romanian maps include the pinned Open Sans
+range with Ș and Ț in all three font weights.
+
+Follow the collection preflight below, or verify current GitHub branches in
+GitHub Desktop and run `scripts/acquire_balkans_eastern_europe.py` in the
+publishing shell. The latter checks Geofabrik, R2 and both Pages projects
+before acquiring the pinned Bosnia and Romania extracts. Prepare the profiles
+with `scripts/prepare_balkans_eastern_europe.py`, then run
+`scripts/prepare_terra_saxonum.py --reference /path/to/terra-saxonum.gpx` with
+the operator's August 2026 reference track. The route and footprint checks
+must pass before fetching Terra Saxonum's clipped source. Lock sources and
+build with `scripts/build_balkans_eastern_europe.py`, then stage the collection
+with `scripts/stage_balkans_eastern_europe.py`.
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution

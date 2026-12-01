@@ -129,6 +129,14 @@ public class CheckRegionalBackgrounds {
    case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
    case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
    case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};
+   case "via-dinarica-bosnia" -> new double[][]{{17.340,43.515},{18.900,43.515},{18.120,43.120},{18.120,43.910}};
+   case "velebit-paklenica" -> new double[][]{{14.600,44.620},{16.000,44.620},{15.300,44.080},{15.300,45.160}};
+   case "llogara-karaburun" -> new double[][]{{19.170,40.340},{19.770,40.340},{19.470,40.010},{19.470,40.670}};
+   case "kackar-mountains" -> new double[][]{{40.540,40.930},{41.630,40.930},{41.085,40.580},{41.085,41.280}};
+   case "pirin" -> new double[][]{{22.970,41.720},{23.870,41.720},{23.420,41.400},{23.420,42.040}};
+   case "fagaras-mountains" -> new double[][]{{24.030,45.560},{25.300,45.560},{24.665,45.260},{24.665,45.860}};
+   case "bucegi-piatra-craiului" -> new double[][]{{24.970,45.470},{25.740,45.470},{25.355,45.180},{25.355,45.760}};
+   case "via-transilvanica-terra-saxonum" -> new double[][]{{23.960,46.175},{25.370,46.175},{24.665,45.920},{24.665,46.430}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

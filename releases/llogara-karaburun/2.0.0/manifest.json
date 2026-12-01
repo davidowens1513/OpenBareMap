@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Llogara National Park and the Karaburun Peninsula, with the Llogara Pass, coastal ridge paths, Orikum, Dh\u00ebrmi and the Vlor\u00eb approaches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3760128,
+      "path": "releases/llogara-karaburun/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f9099602cb3e3298102a3fb44db981a166ebda9763b6a285a3010bbffbb03373",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "955fab0f9c5414836c240953ab37cdcef981730780474fe71c8c195e624b9e58",
+        "tile_count": 618
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/llogara-karaburun/2.0.0/maps/grid.mbtiles",
+      "sha256": "658a68e07fd30544dc7110d7b637120cd3f47778f35b2b5d80576f0d232ef311",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d6e10a01843e76bb0e3d0ffd1567ccd3c251f2e47106f13742115cb3855e5e46",
+        "tile_count": 908
+      }
+    },
+    "hillshade": {
+      "bytes": 1462272,
+      "path": "releases/llogara-karaburun/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a95a37c7c06403c0f3c80c05485284914b3d1c238a4cf97ce9807f593e8c1d62",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "80c8216e47f5f03edaca7340833f12edae9009210ba389ab3644cd04c4a733c3",
+        "tile_count": 69
+      }
+    },
+    "topography": {
+      "bytes": 8556544,
+      "path": "releases/llogara-karaburun/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b3678b3444b7b9998df622a4488928d5532c01f802ad1726954e23b0cd8ec811",
+      "validation": {
+        "empty_tile_count": 17777,
+        "logical_tiles_sha256": "360dadd72c9244eb31fca6939dfb0be8967ad007e6ecb658804d6a94e9773524",
+        "tile_count": 19410
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3257344,
+    "path": "regions/llogara-karaburun/garmin/dist/OpenBareMap-Llogara-Karaburun.img",
+    "sha256": "fcf8b278b315ef1d86761dc7636866314088249f770138982b128fbcd5b2f23c"
+  },
+  "geometryReport": {
+    "path": "build/llogara-karaburun-geometry/geometry-report.json",
+    "sha256": "b08718678c56155949879444d6de9159a9e8c5afff8937299a72d1967ce7531f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 2681271,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/llogara-karaburun/albania-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "04c45190cecad5f402122668398a1f4a5b27b127af2af62914000fb089d09e23",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/albania/albania-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 18630314,
+        "path": "regions/llogara-karaburun/android/OpenBareMap-Android.zip",
+        "sha256": "e7ff03e5c8f226a564b8528fc58e72d380e33d1a2f9e93e8b37db787d7af1b89"
+      },
+      "checksumsSHA256": "3e8748d61a06c7548cd0c00ac2d119dba6ef5a6c9b2666bf329b797033922d3d",
+      "manifestSHA256": "bd25864a0cce5e0efab859e2569863284f76084fab38ac3242ff517226529d72",
+      "path": "regions/llogara-karaburun/android",
+      "validationSHA256": "a05b2041f1e802efb33ea31a482822a72acccb7ba23ed8cd1970461b1df3da56"
+    },
+    "ios": {
+      "checksumsSHA256": "44d447b4d707db7f0403fbf21b4f72ba2437a47d8bf7eb84694e17d7982fd03f",
+      "manifestSHA256": "8a2361c608074221d592cad9dcac704fac811f2682507db4162b939a61cb12bb",
+      "path": "regions/llogara-karaburun/ios",
+      "validationSHA256": "d5c6449342b6b62a1ce1d5c8a4a494c43c7bf71f4e2ffd06728d359ba027f06c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "llogara-karaburun",
+  "styleSHA256": "1caae1a2ff628f4671ee49191252a3f497fe22f503e92a66c471212f9b626293",
+  "terrainLockSHA256": "73746d8aa7fc0ebb8ed54cd755e5d646b3f93cbcd08fedf13d438d8f946b0bc3",
+  "validation": "validation.json"
+}

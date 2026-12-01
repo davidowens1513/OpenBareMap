@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The main F\u0103g\u0103ra\u0219 ridge and valley approaches, including B\u00e2lea Lake, Negoiu, Moldoveanu, Podragu and the S\u00e2mb\u0103ta and St\u00e2na lui Burnei trailheads.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19742720,
+      "path": "releases/fagaras-mountains/2.0.0/maps/basemap.mbtiles",
+      "sha256": "33f020b096cae67b2668bc23e9b6c103ff70ca91c2482d51d1ea99dfb27ea014",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "992c6798fbce706fab2a9b25faf93107b72f1ba34359fd7f2342640af607654f",
+        "tile_count": 2018
+      }
+    },
+    "grid": {
+      "bytes": 712704,
+      "path": "releases/fagaras-mountains/2.0.0/maps/grid.mbtiles",
+      "sha256": "211592981959313ace26e215e81a0154ee6ef084819735d98fe5d7ea3176dd58",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "14cc6ea83f211a6460433da6dfbeac1a5a119e6b0b158befc1c2362ff500282b",
+        "tile_count": 2009
+      }
+    },
+    "hillshade": {
+      "bytes": 6320128,
+      "path": "releases/fagaras-mountains/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ace03c617201ae910981eb5b53e73df5d6e303b74d1781e4d5a6a40ec3241f61",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ac8a3b4e2ad47c405902ec2a9f47f5a77e2f24d64681698c47cb4ea9fe5bfa15",
+        "tile_count": 146
+      }
+    },
+    "topography": {
+      "bytes": 41254912,
+      "path": "releases/fagaras-mountains/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "572e2d26b31627c24709340987019b7c39a2d2eb7e831b82e840f50adc8ea9e9",
+      "validation": {
+        "empty_tile_count": 43018,
+        "logical_tiles_sha256": "ea269f597d7b15ccfe9f6027d57728d2022ddcb80a01b3459419a1df6ec485e8",
+        "tile_count": 48063
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16232448,
+    "path": "regions/fagaras-mountains/garmin/dist/OpenBareMap-Fagaras-Mountains.img",
+    "sha256": "f9ef8f64ce909fe3dcdeef02fd8b1122d626d7d1584bd48dbf56f91db7bbfb67"
+  },
+  "geometryReport": {
+    "path": "build/fagaras-mountains-geometry/geometry-report.json",
+    "sha256": "f4a6939f3aeb06d0bc912e451ea5a76c7a854694d74f6e5538c691bd555548a6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 29761484,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/fagaras-mountains/romania-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "9084b5230352d0d762570b7fc2a08d1748a98854eb447fbcee0117c329c9fb32",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/europe/romania/romania-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 72365424,
+        "path": "regions/fagaras-mountains/android/OpenBareMap-Android.zip",
+        "sha256": "b02993b6fda7cd4187cf0304dee7374e74b224071661cd5f17835bf0cb8cb6d7"
+      },
+      "checksumsSHA256": "0975a9c63c104f125177b6330b87edfd192a2edd25a540dc06bd2b869f67ed2b",
+      "manifestSHA256": "d5c1230ad0572b2d00e6bd1991de2248b20d81200d473f89cff8339be8269521",
+      "path": "regions/fagaras-mountains/android",
+      "validationSHA256": "c741c335a01f7fceb2ce6cd9f57b21c7272fa4bcaa0a07b201719b0008316630"
+    },
+    "ios": {
+      "checksumsSHA256": "fa5bc61f0c065057359e5a22ae971faffdfef92629f266c941b834c2264932e6",
+      "manifestSHA256": "6d00df317212b7a7c612353ef09b1ed0beb1a774630d505679b1cbf038077b88",
+      "path": "regions/fagaras-mountains/ios",
+      "validationSHA256": "1bc8ff675076df3f103b6b66b7c04352baa60a47d2a513415c61d92488bcd86d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "fagaras-mountains",
+  "styleSHA256": "6fa9822823eb70086de43a74ee706a00645645b41e715f5950f66d0095cf3fa3",
+  "terrainLockSHA256": "afa6bfddb05b3016605d3e068826bd40e827ca891417790e945f185b3c3ba263",
+  "validation": "validation.json"
+}
