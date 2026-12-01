@@ -1,0 +1,71 @@
+{
+  "areaCRS": "EPSG:32606",
+  "bounds": [
+    -150.3,
+    63.53,
+    -148.66,
+    63.94
+  ],
+  "crossChecks": [
+    {
+      "dataset": "GLIMS Glacier Outlines",
+      "outlines": [
+        {
+          "analysisId": 398546,
+          "areaInsideFootprintKm2": 0.03724,
+          "glimsId": "G211049E63528N",
+          "observationDate": "2004-08-14"
+        },
+        {
+          "analysisId": 398611,
+          "areaInsideFootprintKm2": 0.03818,
+          "glimsId": "G211081E63534N",
+          "observationDate": "2004-08-14"
+        },
+        {
+          "analysisId": 398656,
+          "areaInsideFootprintKm2": 0.06566,
+          "glimsId": "G211100E63539N",
+          "observationDate": "2004-08-14"
+        }
+      ],
+      "query": "https://glims.org/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=GLIMS%3AGLIMS_Glacier_Outlines&outputFormat=application%2Fjson&bbox=-150.3%2C63.53%2C-148.66%2C63.94%2Curn%3Aogc%3Adef%3Acrs%3AOGC%3A%3ACRS84&srsName=urn%3Aogc%3Adef%3Acrs%3AOGC%3A%3ACRS84",
+      "responseSHA256": "75e7c876b23e1bd1c3ffc13b7fa3591a2940f3dcb8e74fc5c1e678fc07fc4c13"
+    },
+    {
+      "dataset": "Randolph Glacier Inventory 6.0 (GLIMS WFS Alaska layer)",
+      "outlines": [
+        {
+          "areaInsideFootprintKm2": 0.03724,
+          "glimsId": "G211049E63528N",
+          "observationDate": "2004-08-14",
+          "rgiId": "RGI60-01.22438"
+        },
+        {
+          "areaInsideFootprintKm2": 0.03827,
+          "glimsId": "G211081E63534N",
+          "observationDate": "2004-08-14",
+          "rgiId": "RGI60-01.22440"
+        },
+        {
+          "areaInsideFootprintKm2": 0.06566,
+          "glimsId": "G211100E63539N",
+          "observationDate": "2004-08-14",
+          "rgiId": "RGI60-01.22442"
+        }
+      ],
+      "query": "https://glims.org/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=GLIMS%3ARGI_Alaska&outputFormat=application%2Fjson&bbox=-150.3%2C63.53%2C-148.66%2C63.94%2Curn%3Aogc%3Adef%3Acrs%3AOGC%3A%3ACRS84&srsName=urn%3Aogc%3Adef%3Acrs%3AOGC%3A%3ACRS84",
+      "responseSHA256": "62c033b8b2cfe9af73cfbb963dc13abc364ac8db5ad5562b2b5282f042a493c3"
+    }
+  ],
+  "decision": "Use the pinned OpenStreetMap ice classification. The two inventories use the same August 2004 observations and provide historical context for three polygons along the southern edge.",
+  "reviewDate": "2026-12-01",
+  "source": {
+    "mappedPolygons": {
+      "glacier": 0,
+      "permanent_snow": 0
+    },
+    "sha256": "056489c8cf909c8e311d5d5266116b0021510a8efdf3a6996c3c446ca4afed20",
+    "snapshotDate": "2026-11-29"
+  }
+}

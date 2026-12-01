@@ -9,10 +9,61 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import profile
+from regions import US_PARK_WALKING, profile
 
 
 SPECS = {
+    'us-canyonlands-needles': {
+        'labels': [('visitor-center', 12, -13), ('campground', 16, 29),
+                   ('elephant-hill', -238, -11), ('chesler', -145, 22), ('druid', 12, 24),
+                   ('confluence', -49, -19), ('newspaper', -117, -14)],
+        'road_refs': ('SR 211', 'CR 1291'), 'river_names': ('Colorado River', 'Green River'), 'scale': 10,
+    },
+    'us-capitol-reef': {
+        'labels': [('torrey', -80, 20), ('fruita', -15, -20), ('cathedral', 12, -12),
+                   ('hickman', 12, 15), ('capitol-gorge', 12, 15), ('strike-valley', 12, -12),
+                   ('burr-trail', 12, 20), ('halls-creek', -193, 22)],
+        'label_text': {'hickman': 'Hickman Bridge', 'capitol-gorge': 'Capitol Gorge',
+                       'burr-trail': 'Burr Trail'},
+        'road_refs': ('SR 24',), 'road_names': ('Capitol Reef Scenic Drive', 'Burr Trail Road', 'Notom-Bullfrog Road'),
+        'river_names': ('Fremont River', 'Sulphur Creek'), 'scale': 15,
+    },
+    'us-big-bend': {
+        'labels': [('study-butte', -90, -15), ('panther', 12, -12), ('chisos', 57, -13),
+                   ('emory', 12, 13), ('south-rim', -118, 22), ('santa-elena', -165, 29),
+                   ('rio-grande', 12, 15), ('persimmon', 12, -13)],
+        'label_text': {'santa-elena': 'Santa Elena Canyon'},
+        'road_refs': ('TX 118', 'TX-118', 'US 385', 'US-385'),
+        'road_names': ('Ross Maxwell Scenic Drive', 'Chisos Basin Road'), 'river_names': ('Rio Grande',),
+        'scale': 15,
+    },
+    'us-guadalupe-mountains': {
+        'labels': [('pine-springs', 12, 21), ('peak', -181, 28), ('bowl', 12, -14),
+                   ('mckittrick', 12, -12), ('dog-canyon', -142, 22), ('salt-basin', -185, 20),
+                   ('slaughter', -149, -12)],
+        'label_text': {'pine-springs': 'Pine Springs', 'mckittrick': 'McKittrick Canyon',
+                       'dog-canyon': 'Dog Canyon', 'salt-basin': 'Salt Basin Dunes',
+                       'slaughter': 'Slaughter Canyon'},
+        'road_refs': ('US 62', 'US 180', 'US-62', 'US-180', 'NM 137'), 'scale': 10,
+    },
+    'us-isle-royale': {
+        'labels': [('windigo', -120, 26), ('desor', -89, -12), ('hatchet', 12, 23),
+                   ('chickenbone', -15, 28), ('mccargoe', -175, -8),
+                   ('rock-harbor', -102, 24), ('lookout', -81, -15)],
+        'label_text': {'windigo': 'Windigo / Ozaagaateng', 'hatchet': 'Hatchet Lake',
+                       'chickenbone': 'Chickenbone Lake', 'mccargoe': 'McCargoe Cove',
+                       'rock-harbor': 'Rock Harbor'},
+        'road_refs': (), 'lake_relation': 4039486, 'scale': 10,
+    },
+    'us-denali-park-road': {
+        'labels': [('healy', 12, -12), ('visitor-center', -35, 33), ('horseshoe', -5, -12),
+                   ('mount-healy', -240, -48), ('mountain-vista', -11, 39), ('savage', -86, -15),
+                   ('sanctuary', -174, 28), ('teklanika', -105, 23), ('east-fork', -104, -13)],
+        'label_text': {'visitor-center': 'Denali Visitor Center', 'savage': 'Savage River',
+                       'sanctuary': 'Sanctuary River', 'teklanika': 'Teklanika River'},
+        'road_refs': ('AK 3', 'AK-3'), 'road_names': ('Denali Park Road', 'George Parks Highway'),
+        'river_names': ('Nenana River', 'Savage River', 'Teklanika River', 'East Fork Toklat River'), 'scale': 15,
+    },
     'via-dinarica-bosnia': {
         'labels': [('blidinje', 10, -13), ('cvrsnica', -49, 25), ('konjic', -37, -15),
                    ('prenj', -73, 21), ('lukomir', 12, 21), ('bjelasnica', 11, -16),
@@ -403,8 +454,9 @@ def mapped_context(region, frame, spec):
     refs = set(spec['road_refs'])
     road_names = set(spec.get('road_names', ()))
     river_names = set(spec.get('river_names', ()))
+    lake_relation = spec.get('lake_relation')
     tolerance = max(frame.bounds[2] - frame.bounds[0], frame.bounds[3] - frame.bounds[1]) / 950
-    roads, rivers, waters = [], [], []
+    roads, rivers, waters, shoreline_water = [], [], [], []
     factory = osmium.geom.GeoJSONFactory()
 
     class Context(osmium.SimpleHandler):
@@ -424,11 +476,19 @@ def mapped_context(region, frame, spec):
             if area.tags.get('natural') != 'water' and area.tags.get('landuse') != 'reservoir':
                 return
             geometry = shape(json.loads(factory.create_multipolygon(area)))
+            if not area.from_way() and area.orig_id() == lake_relation:
+                shoreline_water.append(geometry.intersection(frame))
+                return
             if geometry.area >= frame.area / 3000 and geometry.is_valid:
                 waters.extend(p for p in geometry_parts(geometry.intersection(frame), 'Polygon')
                               if p.area >= frame.area / 3000)
 
     Context().apply_file(str(extract), locations=True, idx='flex_mem')
+    if lake_relation:
+        lake = unary_union(shoreline_water)
+        if lake.is_empty:
+            raise ValueError(f'{region}: missing lake shoreline from OSM relation {lake_relation}')
+        land = land.difference(lake)
 
     def merged_lines(lines):
         if len(lines) > 1:
@@ -443,6 +503,12 @@ def coverage_svg(region):
     spec = SPECS[region]
     west, south, east, north = metadata['bounds']
     pad_x, pad_y, map_width, map_height = 50, 30, 740, 390
+    middle_latitude = (south + north) / 2
+    longitude_scale = math.cos(math.radians(middle_latitude))
+    if region in US_PARK_WALKING:
+        aspect = (east - west) * longitude_scale / (north - south)
+        map_width, map_height = min(map_width, map_height * aspect), min(map_height, map_width / aspect)
+        pad_x, pad_y = (840 - map_width) / 2, (450 - map_height) / 2
 
     def point(coordinate):
         x = pad_x + (coordinate[0] - west) / (east - west) * map_width
@@ -485,7 +551,7 @@ def coverage_svg(region):
         road_path = path_line(road)
         layers.append(f'<path d="{road_path}" fill="none" stroke="#fffefa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
         layers.append(f'<path d="{road_path}" fill="none" stroke="#b68a57" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>')
-    if spec.get('coast_only'):
+    if spec.get('coast_only') or spec.get('lake_relation'):
         covered_land = geometry_path(land.intersection(coverage))
         layers.append(f'<path d="{covered_land}" fill="#55a265" fill-opacity=".31" fill-rule="evenodd"/>')
         layers.append(f'<path d="{geometry_path(coverage)}" fill="none" stroke="#146b35" stroke-width="2.6" stroke-dasharray="8 5" stroke-linejoin="round"/>')
@@ -510,8 +576,7 @@ def coverage_svg(region):
         x, y = point((longitude, latitude))
         road_labels.append(f'<text x="{x:.1f}" y="{y:.1f}" transform="rotate(-8 {x:.1f} {y:.1f})">{escape(text)}</text>')
 
-    middle_latitude = (south + north) / 2
-    width_km = (east - west) * 111.32 * math.cos(math.radians(middle_latitude))
+    width_km = (east - west) * 111.32 * longitude_scale
     scale_km = spec['scale']
     scale_pixels = map_width * scale_km / width_km
     scale_start = min(590, 750 - scale_pixels)

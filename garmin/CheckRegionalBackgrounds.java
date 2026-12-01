@@ -137,6 +137,12 @@ public class CheckRegionalBackgrounds {
    case "fagaras-mountains" -> new double[][]{{24.030,45.560},{25.300,45.560},{24.665,45.260},{24.665,45.860}};
    case "bucegi-piatra-craiului" -> new double[][]{{24.970,45.470},{25.740,45.470},{25.355,45.180},{25.355,45.760}};
    case "via-transilvanica-terra-saxonum" -> new double[][]{{23.960,46.175},{25.370,46.175},{24.665,45.920},{24.665,46.430}};
+   case "us-canyonlands-needles" -> new double[][]{{-110.270,38.140},{-109.370,38.140},{-109.820,37.890},{-109.820,38.390}};
+   case "us-capitol-reef" -> new double[][]{{-111.610,38.170},{-110.610,38.170},{-111.110,37.590},{-111.110,38.750}};
+   case "us-big-bend" -> new double[][]{{-104.100,29.350},{-102.720,29.350},{-103.410,28.870},{-103.410,29.830}};
+   case "us-guadalupe-mountains" -> new double[][]{{-105.130,31.985},{-104.420,31.985},{-104.775,31.690},{-104.775,32.280}};
+   case "us-isle-royale" -> new double[][]{{-89.430,48.025},{-88.280,48.025},{-88.855,47.710},{-88.855,48.340}};
+   case "us-denali-park-road" -> new double[][]{{-150.380,63.735},{-148.580,63.735},{-149.480,63.450},{-149.480,64.020}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Big Bend\u2019s Chisos Mountains, South Rim, Emory Peak and the main desert and river approaches, including Santa Elena Canyon, Panther Junction and Rio Grande Village.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4169728,
+      "path": "releases/us-big-bend/2.0.0/maps/basemap.mbtiles",
+      "sha256": "8ff063c279ceaacdc4123305570a8b0586a69a7288e039a648eee3583119f7a1",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "a5629cdc1853792fdc9de3f8631b3469c30a517981ad8e8db6c68e593a07c226",
+        "tile_count": 2629
+      }
+    },
+    "grid": {
+      "bytes": 1261568,
+      "path": "releases/us-big-bend/2.0.0/maps/grid.mbtiles",
+      "sha256": "ad57ffd51eaaf7c121b93181efe4e3a501edae0fc584466d1f725124f6db4d29",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9c250d90c0636120cfb4744f1bd219668a6722aae68055286185a376c9c1598f",
+        "tile_count": 3314
+      }
+    },
+    "hillshade": {
+      "bytes": 9797632,
+      "path": "releases/us-big-bend/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6a941c855a39478ae6b4224b0fc7f53f312cb9350cfc71db29e7e0c1f379ebd0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "39f8b982420086daabe26374012cc81d1aebb6e83b8362e74ac7228008047036",
+        "tile_count": 234
+      }
+    },
+    "topography": {
+      "bytes": 43220992,
+      "path": "releases/us-big-bend/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7d631211507bf3248d3ff064bb9dbde040994bd3183e011e35be484dfa503496",
+      "validation": {
+        "empty_tile_count": 57080,
+        "logical_tiles_sha256": "6838c81904278e7526470a1b4c6be7a8a9a5d6b31b222cef29a8ca04c3fad9a7",
+        "tile_count": 64364
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18126848,
+    "path": "regions/us-big-bend/garmin/dist/OpenBareMap-US-Big-Bend.img",
+    "sha256": "f1988a7c7eac6ba4dbe50a48e5ffa39e50d13a0a0480ef7822a0b581e00bdf6f"
+  },
+  "geometryReport": {
+    "path": "build/us-big-bend-geometry/geometry-report.json",
+    "sha256": "e018f7773f1cb6dbe231005ce67fde498a1c6316d6fd32f3682697544c55a028"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1957928,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/us-big-bend/texas-261129.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-29T21:21:19Z",
+    "sha256": "91a8c03516329819926efebbc20485f29c92f73a6637266ef6403133c26eb81c",
+    "snapshot_date": "2026-11-29",
+    "url": "https://download.geofabrik.de/north-america/us/texas/texas-261129.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 62882318,
+        "path": "regions/us-big-bend/android/OpenBareMap-Android.zip",
+        "sha256": "c9a28bc80f6f3df29eb36f011ca05ae223ba09425be5b9c85f8b96df3d7a636c"
+      },
+      "checksumsSHA256": "3fef8cee1d8d30a48402d0ffe31bddb008c7f317ee031cee029b268ad4fae51a",
+      "manifestSHA256": "94b27a9b033f2801561452dea856bdff3c34c93bb9c0b360478bd9843f96c85e",
+      "path": "regions/us-big-bend/android",
+      "validationSHA256": "7d5cd7d3e9da6876e90708a2014b727ee43c28075abd5a0791c52484f91e9c1d"
+    },
+    "ios": {
+      "checksumsSHA256": "adc1bf36ab9f20291df160c6aef46fa4cb0b7e0cf0d8ca6a5717d149cf551c49",
+      "manifestSHA256": "f3a38409cfd5c4787dadece0d19ed03fe30a50dd24d1841872dff7ce50eab3b7",
+      "path": "regions/us-big-bend/ios",
+      "validationSHA256": "4fd33f443860c01ad6e4e67e39e38d013cbfa8401d12a96eb75144335d9bc617"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "us-big-bend",
+  "styleSHA256": "a4ea257c3e51eb0f315d4dbcd16fe53f748beff6d8a94c9ec3ac1959305caed7",
+  "terrainLockSHA256": "dbade1bf8bbf2a0a0eeb775eb7de723d05cc19a03725d39571eb52ee73cf9116",
+  "validation": "validation.json"
+}

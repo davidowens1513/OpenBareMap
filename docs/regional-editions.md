@@ -557,6 +557,37 @@ must pass before fetching Terra Saxonum's clipped source. Lock sources and
 build with `scripts/build_balkans_eastern_europe.py`, then stage the collection
 with `scripts/stage_balkans_eastern_europe.py`.
 
+### US park walking editions
+
+| Edition | Mapped walking area | Garmin family |
+| --- | --- | --- |
+| Canyonlands – The Needles | UT 211, Elephant Hill, Chesler Park, the Joint Trail, Druid Arch and Confluence Overlook. [National Park Service](https://www.nps.gov/cany/planyourvisit/needles.htm) | 4955 |
+| Capitol Reef National Park | Fruita, the Scenic Drive, Cathedral Valley and the Waterpocket Fold, including the Burr Trail and Halls Creek. [National Park Service](https://www.nps.gov/care/planyourvisit/trailguide.htm) | 4956 |
+| Big Bend National Park | The Chisos Mountains, South Rim, Emory Peak and the Rio Grande approaches from Santa Elena Canyon to Rio Grande Village. [National Park Service](https://www.nps.gov/bibe/planyourvisit/maps.htm) | 4957 |
+| Guadalupe Mountains National Park | Guadalupe Peak, the Bowl, McKittrick Canyon, Dog Canyon, Salt Basin Dunes and the adjoining New Mexico approach to Slaughter Canyon. [National Park Service](https://www.nps.gov/gumo/planyourvisit/maps.htm) | 4958 |
+| Isle Royale National Park | Windigo / Ozaagaateng, Greenstone Ridge, Mount Desor, Rock Harbor and the island ferry landings. [National Park Service](https://www.nps.gov/isro/planyourvisit/maps.htm) | 4959 |
+| Denali – Park Road & Entrance Trails | The entrance trails, Savage River, Teklanika and the eastern Park Road through the East Fork River area. [National Park Service](https://www.nps.gov/places/east-fork-river.htm) | 4960 |
+
+These are walking footprints with trailhead and road context. All six use
+Copernicus GLO-30 and 20 m contours. The Utah editions reuse the pinned
+20 November 2026 Utah extract. The other editions use the 29 November 2026
+Texas, New Mexico, Michigan and Alaska extracts. The releases appear under
+North America alongside the existing US park editions.
+
+The Isle Royale footprint contains the main island, both ferry landings and
+64.2 km of mapped Greenstone Ridge Trail. Its coverage graphic uses the pinned
+Lake Superior multipolygon for the shoreline. The
+[Denali ice review](../regions/us-denali-park-road/ice-review.json) records
+zero mapped ice polygons in the pinned OSM extract and three historical
+GLIMS outlines from 2004 along the southern edge.
+
+Run `scripts/prepare_us_park_walking.py` to prepare the profiles. Run
+`scripts/build_us_park_walking.py --check-network --sources-only` from the
+publishing shell to verify Geofabrik and authenticated Cloudflare access and
+lock the inputs. The same build script with no flags builds the locked
+editions. Use `scripts/stage_us_park_walking.py` with separate website and
+Worldwide checkouts from GitHub Desktop to prepare the collection for review.
+
 ### Publishing a collection after the domain move
 
 Use the current `main` of AppsByOnzy-Website and the current Worldwide distribution
