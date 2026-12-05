@@ -4,15 +4,21 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 import collection_delivery as delivery
-from stage_map_collection import PageLinks, validate_coverage_graphic
+from stage_map_collection import APP_COUNT_PATTERNS, PageLinks, update_counts, validate_coverage_graphic
 import stage_us_national_parks as publisher
 
 
 class CollectionPublicationTests(unittest.TestCase):
+    def test_apps_homepage_current_map_count_wording(self):
+        page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'
+        self.assertEqual(update_counts(page, 137, *APP_COUNT_PATTERNS),
+                         '<p>Explore 137 offline hiking maps with contours and hillshade.</p>')
+
     def test_pages_project_lookup_does_not_require_a_production_branch_column(self):
         rows = [
             {'Project Name': 'maps-production', 'Project Domains': 'maps-production.pages.dev, openbaremap.com'},
@@ -41,12 +47,36 @@ class CollectionPublicationTests(unittest.TestCase):
         with TemporaryDirectory() as temp:
             output = Path(temp)
             (output / delivery.CATALOGUES[0][0]).write_text('{"regions":{"one":{}}}')
-            (output / 'openbaremap-pages.zip').write_bytes(b'staged site')
+            with ZipFile(output / 'openbaremap-pages.zip', 'w') as archive:
+                archive.writestr('index.html', 'staged site')
             with (patch.object(delivery, 'verify_site') as verify,
                   patch.object(delivery.subprocess, 'run') as deploy):
                 delivery.deploy_sites(output, output, ['wrangler'], {'openbaremap': 'maps-production'})
                 verify.assert_called_once()
                 deploy.assert_not_called()
+
+    def test_post_deploy_check_uses_a_fresh_cache_buster(self):
+        with TemporaryDirectory() as temp:
+            output = Path(temp)
+            (output / delivery.CATALOGUES[0][0]).write_text('{"regions":{"one":{}}}')
+            with ZipFile(output / 'openbaremap-pages.zip', 'w') as archive:
+                archive.writestr('index.html', 'staged site')
+            with (patch.object(delivery, 'verify_site', side_effect=[ValueError('old page'), None]) as verify,
+                  patch.object(delivery.subprocess, 'run') as deploy):
+                delivery.deploy_sites(output, output, ['wrangler'], {'openbaremap': 'maps-production'})
+                deploy.assert_called_once()
+                before = verify.call_args_list[0].args[-1]
+                after = verify.call_args_list[1].args[-1]
+                self.assertEqual(after, before + '-1')
+
+    def test_apps_site_verification_uses_current_homepage_copy(self):
+        with TemporaryDirectory() as temp:
+            website = Path(temp)
+            (website / 'site').mkdir()
+            (website / 'site/index.html').write_text(
+                '<p>Explore 137 offline hiking maps with contours and hillshade.</p>')
+            with patch.object(delivery, 'public_bytes', return_value=(website / 'site/index.html').read_bytes()):
+                delivery.verify_site('appsbyonzy', website, website, 137, 'release')
 
     def test_failed_website_validation_preserves_both_public_catalogues(self):
         originals = {

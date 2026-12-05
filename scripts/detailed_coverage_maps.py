@@ -180,6 +180,15 @@ SPECS = {
         'road_refs': ('N-120', 'N-536', 'N-540', 'N-525', 'AP-53'),
         'river_names': ('Río Sil', 'Río Miño', 'Río Ulla'), 'scale': 25,
     },
+    'camino-sanabres': {
+        'labels': [('granja', 10, -12), ('tabara', -62, 24), ('puebla', -116, 28),
+                   ('lubian', 10, -12), ('a-gudina', -97, -12), ('laza', -48, 26),
+                   ('verin', -61, 26), ('allariz', 10, -12), ('ourense', 10, -12),
+                   ('a-laxe', 10, -13), ('santiago', 10, 23)],
+        'route': 'regions/camino-sanabres/camino-route.geojson', 'route_label': 'Camino Sanabrés',
+        'road_refs': ('A-52', 'A-6', 'N-525', 'N-631', 'OU-0102', 'OU-0515', 'AG-53', 'AP-53'),
+        'river_names': ('Río Tera', 'Río Támega', 'Río Miño', 'Río Ulla'), 'scale': 25,
+    },
     'serra-da-estrela': {
         'labels': [('torre', 11, 23), ('manteigas', 10, -12), ('seia', -52, -13),
                    ('covilha', 10, 20), ('gouveia', 10, -12), ('guarda', 12, -12),

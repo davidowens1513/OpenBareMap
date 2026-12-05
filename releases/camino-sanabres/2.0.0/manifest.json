@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Granja de Moreruela to Santiago de Compostela via Puebla de Sanabria and Ourense, including both the Laza and Ver\u00edn/Monterrei variants, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 40030208,
+      "path": "releases/camino-sanabres/2.0.0/maps/basemap.mbtiles",
+      "sha256": "766628847bb63b59522bc4ceb848b0e2d287cb1e1a27930d500ef39480d2d8b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c8ca19fb8a5435e87ed4fc2e486311e9d2e661a3816dead11ac3bb5b23f4ef6d",
+        "tile_count": 3439
+      }
+    },
+    "grid": {
+      "bytes": 1179648,
+      "path": "releases/camino-sanabres/2.0.0/maps/grid.mbtiles",
+      "sha256": "b881ba9e1eb352148f5fbd02640abf2deceff4a8bbfe187e268c560c4e60e07e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b597fadd76894b20c9ee9fc5f478b351d25550a0d075be11148e6fbe9ed750ff",
+        "tile_count": 3375
+      }
+    },
+    "hillshade": {
+      "bytes": 8867840,
+      "path": "releases/camino-sanabres/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d8d723ee3acd5ed6ec2e209359fced19172165f46aec99f467191beb1cb2b402",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "30fb7b60191737efac4b1842cfd49a954e09690a86fcb0d1647c19d4ae932337",
+        "tile_count": 307
+      }
+    },
+    "topography": {
+      "bytes": 32022528,
+      "path": "releases/camino-sanabres/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "48bb40f64b40de27ccce81026cbda712f2ad38394a02c70f18de8173cd083504",
+      "validation": {
+        "empty_tile_count": 60917,
+        "logical_tiles_sha256": "bf7fc7b1840ddf9ea8a960a30dad9d3dd59b2380e52f0c9df001159f536d05d6",
+        "tile_count": 68284
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27908096,
+    "path": "regions/camino-sanabres/garmin/dist/OpenBareMap-Camino-Sanabres.img",
+    "sha256": "4acbe7698a68dbfbc09bf76ee787b8fddc068b20802a5bcda0a91429dd2dd9a7"
+  },
+  "geometryReport": {
+    "path": "build/camino-sanabres-geometry/geometry-report.json",
+    "sha256": "b98a61fdf60069340b1b9e1c078d21fc2623d25db097c74311a6f710fb8c1907"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39889406,
+    "footprintSHA256": "164e8680cd5599fd4b2c32ede7024f0d8a1856cf06dbe552e738865678658acb",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-sanabres/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "999b67a1509bb01c84634ad1cca30e2f0a3f3fdf861e97a671a37849f2fa6050",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 89200727,
+        "path": "regions/camino-sanabres/android/OpenBareMap-Android.zip",
+        "sha256": "fb20304653186933882d28e2f6a45681382979886defc291b0aee76b3efdb8c4"
+      },
+      "checksumsSHA256": "2033bf2360928f9c017ffb2e3138edb41b519afada1c7e98c385ef2a1b55b7d1",
+      "manifestSHA256": "d42fc761e101ba3d4e0230d81ac4cff891c6e7035dd8f060914864852ba69b3b",
+      "path": "regions/camino-sanabres/android",
+      "validationSHA256": "f227b681701ef76204cb6e2a398add50efab3f8fc0a2009d1b904c3fe77a8660"
+    },
+    "ios": {
+      "checksumsSHA256": "bf062ce9a6e41f9b0c1e1925e1dc74ddbc3f52758ed8ebddace408212c4b6d71",
+      "manifestSHA256": "ec4f4d5b4898423eb8f5f36107c784c71d5d5904a1bfbdf45dc9c7abad8ac13d",
+      "path": "regions/camino-sanabres/ios",
+      "validationSHA256": "8bacba743ae7b5722200d8439f31f0910d0e4cc6918f32fad83e381adf6d34b0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "camino-sanabres",
+  "styleSHA256": "a9d0273127ccc1a6553321fad863d325797ea2c3f76618586a9f6e44f97a2dc7",
+  "terrainLockSHA256": "98a8f4d1098457ad4df3abcf7720faf4fbbcf265b2214910c535a0c440d3aa1a",
+  "validation": "validation.json"
+}

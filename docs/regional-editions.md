@@ -514,6 +514,36 @@ on the build script checks Geofabrik and authenticated R2 and Pages, then
 locks inputs. Use separate website and Worldwide release checkouts and the
 website publisher for Pages and download stats after publication approval.
 
+#### Camino Sanabrés
+
+The Camino Sanabrés edition covers the complete route from Granja de Moreruela
+to Santiago de Compostela with a 10 km corridor. It contains both the Laza and
+Verín/Monterrei variants described by Turismo de Galicia. The displayed route
+uses pinned OpenStreetMap relations 2164353, 2164354 and 7542876. A 106 m break
+at the ZA-106/N-525 junction near Lubián is joined using the recorded accessible
+OSM ways, while the Verín relation meets the shared route at Pereiras.
+
+The combined network contains about 533 km of distinct mapped linework because
+it includes both variants and mapped branches; this is not the end-to-end
+walking distance. The published Castilla y León guide gives 373.3 km from
+Granja de Moreruela to Santiago. The footprint covers about 7,325 km² and uses
+the pinned 22 November 2026 Spain extract, Copernicus GLO-30, 20 m contours and
+ETRS89 / UTM 29N. Its Garmin family ID is 4968.
+
+```sh
+export PYTHONPATH=work/python:scripts
+python3 scripts/prepare_camino_sanabres.py
+python3 scripts/build_camino_sanabres.py
+python3 scripts/stage_camino_sanabres.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide-Release
+```
+
+Review the two separately named route overlays, the Lubián join, the Pereiras
+meeting point and all platform packages before publication. Publication still
+requires the normal approval, live-catalogue backup and post-release device
+checks.
+
 ### Balkans, Türkiye and Eastern Europe walking editions
 
 | Edition | Coverage checked | Garmin family |

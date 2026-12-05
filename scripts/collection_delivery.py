@@ -132,10 +132,8 @@ def verify_site(site, website, output, count, revision):
         return public_bytes(f'{origin}{path}?release={revision}')
 
     home = read('/')
-    markers = [f'Explore {count} maps with'] if site == 'openbaremap' else [
-        f'{count} OpenBareMap editions from within the app', f'{count} offline hiking maps with',
-        f'selected areas (currently {count})',
-    ]
+    markers = ([f'Explore {count} maps with'] if site == 'openbaremap' else
+               [f'Explore {count} offline hiking maps with'])
     if any(marker.encode() not in home for marker in markers):
         raise ValueError(f'Expected {count} maps in the homepage at {origin}/')
     if site == 'appsbyonzy':
@@ -176,7 +174,10 @@ def deploy_sites(output, website, wrangler, projects):
                                cwd=directory, check=True)
             for attempt in range(3):
                 try:
-                    verify_site(site, website, output, count, revision)
+                    # Do not reuse the pre-deployment cache-buster. A Pages
+                    # Worker can briefly retain that response while the new
+                    # production deployment is propagating.
+                    verify_site(site, website, output, count, f'{revision}-{attempt + 1}')
                     break
                 except (ValueError, subprocess.CalledProcessError):
                     if attempt == 2:

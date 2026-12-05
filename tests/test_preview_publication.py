@@ -9,7 +9,10 @@ class PreviewPublicationTests(unittest.TestCase):
    self.assertEqual({p.name for p in files},{'index.html','preview.js','preview.css','region.json'})
    metadata=[p for p in files if p.name=='region.json']
    route_labels={json.loads(p.read_text())['routeOverlayLabel'] for p in metadata}
-   self.assertEqual(route_labels,{'Rota Vicentina','Lycian Way','Camino Portugués','Camino del Norte','Camino Primitivo','Jordan Trail'})
+   self.assertEqual(route_labels,{
+    'Rota Vicentina','Lycian Way','Camino Portugués','Camino del Norte','Camino Primitivo',
+    'Jordan Trail','Via Transilvanica','Camino Inglés','Camino de Invierno','Camino Sanabrés',
+   })
    legacy=out/'OpenBareMap/preview-v2/england-wales/index.html';catalog=json.loads((ROOT/'config/preview-regions.json').read_text());latest=next(e['url'] for e in catalog if e['id']=='england-wales')
    self.assertEqual(len([p for p in files if p.name=='index.html']),len(catalog)+1)
    self.assertIn('http-equiv="refresh"',legacy.read_text());self.assertIn(latest,legacy.read_text())
