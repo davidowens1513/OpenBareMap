@@ -30,6 +30,7 @@ class PreviewPublicationTests(unittest.TestCase):
     'Pacific Crest Trail 8/10 Willamette Pass–Cascade Locks',
     'Pacific Crest Trail 9/10 Cascade Locks–Snoqualmie Pass',
     'Pacific Crest Trail 10/10 Snoqualmie Pass–Canada Border',
+    'John Muir Trail',
    })
    legacy=out/'OpenBareMap/preview-v2/england-wales/index.html';catalog=json.loads((ROOT/'config/preview-regions.json').read_text());latest=next(e['url'] for e in catalog if e['id']=='england-wales')
    self.assertEqual(len([p for p in files if p.name=='index.html']),len(catalog)+1)

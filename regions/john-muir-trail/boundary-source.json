@@ -1,0 +1,154 @@
+{
+  "assemblyAudit": {
+    "connectorLimitMetres": 200,
+    "largestSourceGapMetres": 187.8,
+    "materialGapTraces": [
+      {
+        "endOffsetMetres": 3.7,
+        "reference": "Yosemite National Park JMT/PCT",
+        "referenceTraceMetres": 123.8,
+        "sourceGapMetres": 187.8,
+        "startOffsetMetres": 64.8
+      },
+      {
+        "endOffsetMetres": 2.6,
+        "reference": "Yosemite National Park JMT/PCT",
+        "referenceTraceMetres": 141.0,
+        "sourceGapMetres": 125.4,
+        "startOffsetMetres": 45.9
+      },
+      {
+        "endOffsetMetres": 11.0,
+        "reference": "Pacific Crest Trail Association centerline",
+        "referenceTraceMetres": 164.2,
+        "sourceGapMetres": 150.4,
+        "startOffsetMetres": 2.0
+      },
+      {
+        "endOffsetMetres": 0.8,
+        "reference": "Pacific Crest Trail Association centerline",
+        "referenceTraceMetres": 102.6,
+        "sourceGapMetres": 95.5,
+        "startOffsetMetres": 1.9
+      },
+      {
+        "endOffsetMetres": 0.0,
+        "reference": "Pacific Crest Trail Association centerline",
+        "referenceTraceMetres": 205.1,
+        "sourceGapMetres": 186.0,
+        "startOffsetMetres": 0.8
+      }
+    ],
+    "note": "The shortest Happy Isles-to-Mount Whitney path excludes source branches. Five source gaps over 10 m are traced with official Yosemite or PCTA geometry; only sub-10 m source joins remain straight.",
+    "selectedSourceParts": 114,
+    "sourceGapCount": 64,
+    "sourceGapStraightTotalMetres": 770.4,
+    "sourceParts": 120
+  },
+  "attribution": "National Park Service; Pacific Crest Trail Association, CC BY 4.0",
+  "authoritativeRoute": {
+    "arcgisItem": "38dfd522304741bb8d1e4881f354a821",
+    "attribution": "National Park Service",
+    "bytes": 3522987,
+    "coordinateCount": 111378,
+    "partCount": 120,
+    "path": "data/regions/john-muir-trail-inputs/nps-john-muir-trail-modern.geojson",
+    "publishedPartsLengthKilometres": 341.411,
+    "sha256": "1faa99c749434a75f3ccbfc08cd15e519353d92f6fc52793bb814f5ba0da1191",
+    "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/John_Muir_Trail_(Modern)/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson"
+  },
+  "bufferCRS": "EPSG:5070",
+  "bufferMetres": 10000,
+  "coverageSHA256": "5bdd81b8985be19c05f5ba210bca2867d9c3f59be72ed7a8b51a928b44669aa8",
+  "coverageSquareKilometres": 4960.0,
+  "displaySimplificationMetres": 10,
+  "format": "openbaremap-route-corridor-v1",
+  "note": "The map ends at the summit of Mount Whitney; the Whitney Portal exit is not part of the John Muir Trail. Temporary closures and operational detours are not baked into the permanent alignment. Consult current NPS and US Forest Service alerts.",
+  "officialNPSMileage": {
+    "kilometres": 338.6,
+    "miles": 210.4
+  },
+  "references": [
+    {
+      "purpose": "NPS route overview, official mileage and alerts",
+      "url": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+    },
+    {
+      "purpose": "NPS trailhead and permit-planning context",
+      "url": "https://www.nps.gov/yose/planyourvisit/trailheads.htm"
+    }
+  ],
+  "routeItemMetadata": {
+    "accessInformation": "National Park Service",
+    "bytes": 3045,
+    "modifiedEpochMilliseconds": 1745176734000,
+    "owner": "ecahoon@nps.gov_nps",
+    "path": "data/regions/john-muir-trail-inputs/nps-item.json",
+    "sha256": "717cc053fbe218e4515f60f66576345008e03c68bd4c45d83176765953666d09",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/38dfd522304741bb8d1e4881f354a821?f=json"
+  },
+  "routeLayerMetadata": {
+    "bytes": 7643,
+    "lastEditEpochMilliseconds": 1619539521288,
+    "path": "data/regions/john-muir-trail-inputs/nps-layer.json",
+    "sha256": "b01750f3e1eb6d56ce90f32eb221f2270001a054d7cdfd10c34b8ecb4e055d19",
+    "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/John_Muir_Trail_(Modern)/FeatureServer/0?f=json"
+  },
+  "routeLengthKilometres": 340.3,
+  "routeSHA256": "73ba8afabe10b8918eadab80e91215ff310fbba536bce4ddfd35e1df6546acd4",
+  "routeSnapshot": "Pinned NPS modern John Muir Trail acquired 5 December 2026",
+  "sources": [
+    {
+      "attribution": "National Park Service",
+      "role": "Primary modern John Muir Trail geometry"
+    },
+    {
+      "attribution": "Pacific Crest Trail Association, CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "role": "Short gap traces on shared JMT/PCT alignment"
+    }
+  ],
+  "supplementaryGapReferences": {
+    "pcta": {
+      "layerMetadata": {
+        "bytes": 7656,
+        "path": "data/regions/john-muir-trail-inputs/pcta-layer.json",
+        "sha256": "71644d873d8b4d597c4bd4298e4978b8a393cbac78fbc4a75e0ea03e2516df81",
+        "url": "https://services5.arcgis.com/ZldHa25efPFpMmfB/ArcGIS/rest/services/PCTA_Centerline/FeatureServer/0?f=json"
+      },
+      "note": "Official PCTA centerline used only to trace short gaps where the JMT and PCT share the same trail.",
+      "route": {
+        "attribution": "Pacific Crest Trail Association, CC BY 4.0",
+        "bytes": 35659269,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "path": "data/regions/john-muir-trail-inputs/pcta-centerline-2026.geojson",
+        "sha256": "bfd3f8afa69dd8df2b9d4f13c4ecdbbee6924ee48f21538cb353b510a82ab581",
+        "url": "https://services5.arcgis.com/ZldHa25efPFpMmfB/ArcGIS/rest/services/PCTA_Centerline/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson"
+      }
+    },
+    "yosemite": {
+      "itemMetadata": {
+        "arcgisItem": "fd151d9ef53f45408b93b267354090ef",
+        "bytes": 3605,
+        "path": "data/regions/john-muir-trail-inputs/nps-yosemite-item.json",
+        "sha256": "1ce75b4c6446b3eba06ea4c96c73831553e243f2e6d7290521f3f8093e23607f",
+        "url": "https://www.arcgis.com/sharing/rest/content/items/fd151d9ef53f45408b93b267354090ef?f=json"
+      },
+      "layerMetadata": {
+        "bytes": 8505,
+        "path": "data/regions/john-muir-trail-inputs/nps-yosemite-layer.json",
+        "sha256": "b55a71cb74a0e23abd7343d3e9c1ff5a01f90f8dfa3dc5c279d25055c4859190",
+        "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/JMT_PCT_final/FeatureServer/0?f=json"
+      },
+      "note": "Official Yosemite JMT/PCT geometry used only to trace short gaps in the NPS modern route source.",
+      "route": {
+        "attribution": "Yosemite National Park",
+        "bytes": 384119,
+        "path": "data/regions/john-muir-trail-inputs/nps-yosemite-jmt-pct.geojson",
+        "sha256": "f817d29b4f904abafe06aa0c7dd520fc041cd1f70a0bd8e48e1ecaee8ae6cf7c",
+        "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/ArcGIS/rest/services/JMT_PCT_final/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson"
+      }
+    }
+  },
+  "whitneyPortalExcluded": true
+}

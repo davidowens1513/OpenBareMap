@@ -343,6 +343,18 @@ SPECS = {
         'road_refs': ('I 90', 'I-90', 'US 2', 'WA 20'),
         'river_names': ('Snoqualmie River', 'Skykomish River', 'Stehekin River'), 'scale': 10,
     },
+    'john-muir-trail': {
+        'labels': [('happy-isles', 12, 24), ('tuolumne-meadows', -180, 22),
+                   ('reds-meadow', 12, -12), ('muir-trail-ranch', -145, 24),
+                   ('muir-pass', 12, -12), ('mather-pass', -115, 24),
+                   ('rae-lakes', 12, -12), ('forester-pass', -125, 24),
+                   ('mount-whitney', -145, 22)],
+        'route': 'regions/john-muir-trail/camino-route.geojson',
+        'route_label': 'John Muir Trail',
+        'road_refs': ('CA 120', 'US 395'),
+        'river_names': ('Merced River', 'San Joaquin River', 'Kings River', 'Kern River'),
+        'scale': 30,
+    },
     'serra-da-estrela': {
         'labels': [('torre', 11, 23), ('manteigas', 10, -12), ('seia', -52, -13),
                    ('covilha', 10, 20), ('gouveia', 10, -12), ('guarda', 12, -12),

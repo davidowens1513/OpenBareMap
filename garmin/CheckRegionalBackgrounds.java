@@ -145,6 +145,7 @@ public class CheckRegionalBackgrounds {
    case "pacific-crest-trail-8-willamette-cascade-locks" -> new double[][]{{-121.55257,43.50190},{-122.15804,45.76505},{-121.85531,43.50190},{-121.85531,45.76505}};
    case "pacific-crest-trail-9-cascade-locks-snoqualmie" -> new double[][]{{-121.16759,45.56329},{-122.17504,47.51778},{-121.67132,45.56329},{-121.67132,47.51778}};
    case "pacific-crest-trail-10-snoqualmie-canada-border" -> new double[][]{{-120.53004,47.33315},{-121.54693,49.09129},{-121.03849,47.33315},{-121.03849,49.09129}};
+   case "john-muir-trail" -> new double[][]{{-118.17879,36.46961},{-119.67314,37.96133},{-118.92597,36.46961},{-118.92597,37.96133}};
    case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
    case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
    case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};

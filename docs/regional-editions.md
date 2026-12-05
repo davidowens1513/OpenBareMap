@@ -642,6 +642,54 @@ route corridors intentionally overlap some existing Sierra Nevada, Cascade and
 national-park area editions; the overlap is useful rather than an error because
 the editions serve different trip-planning purposes.
 
+#### John Muir Trail
+
+The John Muir Trail is one complete route-based edition rather than a split
+collection. Its 10 km corridor runs from Happy Isles in Yosemite Valley to the
+summit of Mount Whitney:
+
+| Edition | Route | Mapped line | 10 km corridor | Garmin family |
+| --- | --- | ---: | ---: | ---: |
+| John Muir Trail | Happy Isles to Mount Whitney summit | 340.3 km | 4,960.0 km² | 4987 |
+
+The highlighted route is derived from the National Park Service's public
+modern John Muir Trail ArcGIS item, pinned with the item and layer metadata and
+checksums. NPS publishes the geometry as touching line parts rather than one
+ordered line. The preparation audit selects the shortest complete
+terminus-to-terminus path and excludes six non-route source branches. Five
+source gaps over 10 m are filled along separately pinned official Yosemite or
+PCTA geometry; only sub-10 m source joins remain straight. The five material
+gaps total 745.2 m as straight-line gaps and the largest is 187.8 m.
+The resulting horizontal geometry length is 340.3 km, close to the NPS official
+210.4-mile (338.6 km) description without treating that published mileage as a
+geometry checksum.
+
+The map ends at the Mount Whitney summit. The exit to Whitney Portal is useful
+trip context but is not part of the John Muir Trail and is not highlighted.
+Temporary closures, permit rules and operational detours are not baked into
+the permanent route; check current NPS and US Forest Service notices before
+travel and again before publication.
+
+```sh
+export PYTHONPATH=work/python:scripts
+python3 scripts/acquire_john_muir_trail.py
+python3 scripts/prepare_john_muir_trail.py
+python3 scripts/build_john_muir_trail.py --sources-only
+python3 scripts/build_john_muir_trail.py
+python3 scripts/stage_john_muir_trail.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide-Release
+```
+
+Before publication, inspect Happy Isles, the Yosemite source-part connectors,
+the PCT overlap, the Mount Whitney switchbacks and summit endpoint, the on-map
+line and the detailed coverage graphic. The route corridor intentionally
+overlaps the Pacific Crest Trail 3/10, Yosemite and Sequoia/Kings Canyon area
+editions; those maps serve different trip-planning purposes. Based on the two
+adjacent PCT editions, the original estimate was 73–78 MB for mobile and
+18–22 MB for Garmin. The completed build measures 83.3 MB for the Android ZIP,
+83.3 MB for the iOS resource bundle and 22.5 MB for Garmin.
+
 ### Balkans, Türkiye and Eastern Europe walking editions
 
 | Edition | Coverage checked | Garmin family |
