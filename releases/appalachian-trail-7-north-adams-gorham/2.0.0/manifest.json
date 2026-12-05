@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Appalachian Trail from North Adams to Gorham, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 29081600,
+      "path": "releases/appalachian-trail-7-north-adams-gorham/2.0.0/maps/basemap.mbtiles",
+      "sha256": "37df6a8c857c245e537fee70b3e642d1d975bd923991faa6be4cb709cb79e86c",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "221c7a8cf421c4129a3cf55184f620c6fbb468fada6aaafc90cd21e2d0fe400e",
+        "tile_count": 3386
+      }
+    },
+    "grid": {
+      "bytes": 1171456,
+      "path": "releases/appalachian-trail-7-north-adams-gorham/2.0.0/maps/grid.mbtiles",
+      "sha256": "e4cad2ce9ba75f7a755528451913b394069d785442d5bb4039cedf1bedafe4ba",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d14f920f91c7be9ab79fdf315355613367b4886eda26f686ee8dbdba6106fd98",
+        "tile_count": 3324
+      }
+    },
+    "hillshade": {
+      "bytes": 9199616,
+      "path": "releases/appalachian-trail-7-north-adams-gorham/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4cb20e35cebb701c142f56517a1804ee65092b448366ac84c557d00a4b4c6039",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9e85a60cce6446b904e46e1bf810415640c52508e76d759a512a1d8fde7702df",
+        "tile_count": 300
+      }
+    },
+    "topography": {
+      "bytes": 39206912,
+      "path": "releases/appalachian-trail-7-north-adams-gorham/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2cd2c0e25a10d1116ec8b5f75d308c9032a612f6a421d5f0860210288aaee1d7",
+      "validation": {
+        "empty_tile_count": 90403,
+        "logical_tiles_sha256": "6f82233ac6ce7ae3110391418f61a5970746d9c1439145278f887d90425f4c0e",
+        "tile_count": 99781
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 26869760,
+    "path": "regions/appalachian-trail-7-north-adams-gorham/garmin/dist/OpenBareMap-Appalachian-Trail-7-of-8.img",
+    "sha256": "18c11904d252875e984328b72ad617c670864051e6b257c71cccd47439ab7459"
+  },
+  "geometryReport": {
+    "path": "build/appalachian-trail-7-north-adams-gorham-geometry/geometry-report.json",
+    "sha256": "455f809501bfeda91f43cc105eb6ad7d88f750975efa58e25294ae0c6c2917ec"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17137313,
+    "footprintSHA256": "c9fe41e586570d4cbc019c9bb1b6f41439ca8a53be9c95eb53bfa466751b25f8",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/appalachian-trail-7-north-adams-gorham/appalachian-trail-7-north-adams-gorham-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "8355164b12afe4d2da5b43d0a663af8d3fc7b0526023efba6b1ec1fbc2a6b9a5",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87017074,
+        "path": "regions/appalachian-trail-7-north-adams-gorham/android/OpenBareMap-Android.zip",
+        "sha256": "42e509c5f3bddb045a5bc7688f29c6e66f7d59527372ed8a357577f640d7cc25"
+      },
+      "checksumsSHA256": "91c13959122a9cb97f5780bbaadcd39a728e3d984020128e248975941f91b813",
+      "manifestSHA256": "7e8be997261c9dd6214930184d14e7edc6e4313cc92e07da76712714ddf38bfc",
+      "path": "regions/appalachian-trail-7-north-adams-gorham/android",
+      "validationSHA256": "9908f79fc135fc4273c204566b61b89ca8b520a477fc4dcd56d48fc7aadde4d9"
+    },
+    "ios": {
+      "checksumsSHA256": "d819d98198d0a175300395df18ac01a7e24c6b9d8c7a44144eac7a4935d243ef",
+      "manifestSHA256": "4da28230401dceb3724906b2265c7d14ee062cdf05b0ba264e351936c172cfa5",
+      "path": "regions/appalachian-trail-7-north-adams-gorham/ios",
+      "validationSHA256": "a2ee4ccdfb1f6fd0b207b411a600be7a3a32e67dfe61645f888cca4bd20add03"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "appalachian-trail-7-north-adams-gorham",
+  "styleSHA256": "9fec146c334b7d3fbb6d3375edbfa920cb20b1689b1d157e90ce2158d3e6146c",
+  "terrainLockSHA256": "fc36d94d9d21ff61195a86f48d3216adc1c9c0c78b7483c3b2d28b35536933f3",
+  "validation": "validation.json"
+}

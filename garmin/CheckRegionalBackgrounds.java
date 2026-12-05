@@ -127,6 +127,14 @@ public class CheckRegionalBackgrounds {
    case "camino-ingles" -> new double[][]{{-8.708,43.199},{-7.987,43.199},{-8.348,42.750},{-8.348,43.647},{-8.643,42.825},{-8.052,43.572}};
    case "camino-de-invierno" -> new double[][]{{-8.708,42.633},{-6.428,42.633},{-7.568,42.256},{-7.568,43.010},{-8.643,42.331},{-6.493,42.935}};
    case "camino-sanabres" -> new double[][]{{-8.708,42.345},{-5.581,42.345},{-7.145,41.680},{-7.145,43.010},{-8.603,41.795},{-5.686,42.895}};
+   case "appalachian-trail-1-springer-davenport" -> new double[][]{{-83.10833,34.57962},{-84.25018,35.74911},{-83.67925,34.57962},{-83.67925,35.74911}};
+   case "appalachian-trail-2-davenport-damascus" -> new double[][]{{-81.92551,35.75955},{-83.11374,36.58112},{-82.51962,35.75955},{-82.51962,36.58112}};
+   case "appalachian-trail-3-damascus-daleville" -> new double[][]{{-79.96338,36.56485},{-81.85735,37.44553},{-80.91037,36.56485},{-80.91037,37.44553}};
+   case "appalachian-trail-4-daleville-harpers-ferry" -> new double[][]{{-77.80499,37.47449},{-79.81922,39.24402},{-78.81211,37.47449},{-78.81211,39.24402}};
+   case "appalachian-trail-5-harpers-ferry-delaware-water-gap" -> new double[][]{{-75.23423,39.38093},{-77.62001,40.92532},{-76.42712,39.38093},{-76.42712,40.92532}};
+   case "appalachian-trail-6-delaware-water-gap-north-adams" -> new double[][]{{-73.20229,41.03438},{-75.08122,42.64530},{-74.14175,41.03438},{-74.14175,42.64530}};
+   case "appalachian-trail-7-north-adams-gorham" -> new double[][]{{-71.16275,42.77025},{-73.09942,44.34972},{-72.13108,42.77025},{-72.13108,44.34972}};
+   case "appalachian-trail-8-gorham-katahdin" -> new double[][]{{-68.99206,44.45462},{-71.08427,45.86061},{-70.03817,44.45462},{-70.03817,45.86061}};
    case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
    case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
    case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};

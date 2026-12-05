@@ -12,6 +12,14 @@ class PreviewPublicationTests(unittest.TestCase):
    self.assertEqual(route_labels,{
     'Rota Vicentina','Lycian Way','Camino Portugués','Camino del Norte','Camino Primitivo',
     'Jordan Trail','Via Transilvanica','Camino Inglés','Camino de Invierno','Camino Sanabrés',
+    'Appalachian Trail 1/8 Springer Mountain–Davenport Gap',
+    'Appalachian Trail 2/8 Davenport Gap–Damascus',
+    'Appalachian Trail 3/8 Damascus–Daleville',
+    'Appalachian Trail 4/8 Daleville–Harpers Ferry',
+    'Appalachian Trail 5/8 Harpers Ferry–Delaware Water Gap',
+    'Appalachian Trail 6/8 Delaware Water Gap–North Adams',
+    'Appalachian Trail 7/8 North Adams–Gorham',
+    'Appalachian Trail 8/8 Gorham–Katahdin',
    })
    legacy=out/'OpenBareMap/preview-v2/england-wales/index.html';catalog=json.loads((ROOT/'config/preview-regions.json').read_text());latest=next(e['url'] for e in catalog if e['id']=='england-wales')
    self.assertEqual(len([p for p in files if p.name=='index.html']),len(catalog)+1)

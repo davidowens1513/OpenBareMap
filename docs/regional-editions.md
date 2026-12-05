@@ -544,6 +544,53 @@ meeting point and all platform packages before publication. Publication still
 requires the normal approval, live-catalogue backup and post-release device
 checks.
 
+#### Appalachian Trail
+
+The Appalachian Trail collection is divided into eight route-based editions.
+The labels deliberately keep the collection order visible in every catalogue:
+
+| Edition | Route | OSM line | 10 km corridor | Garmin family |
+| --- | --- | ---: | ---: | ---: |
+| Appalachian Trail 1/8 Springer Mountain–Davenport Gap | Springer Mountain to Davenport Gap, including the separately named Appalachian Approach Trail | 374.7 km | 5,479.0 km² | 4969 |
+| Appalachian Trail 2/8 Davenport Gap–Damascus | Davenport Gap to Damascus | 346.1 km | 4,357.8 km² | 4970 |
+| Appalachian Trail 3/8 Damascus–Daleville | Damascus to Daleville | 431.9 km | 5,668.6 km² | 4971 |
+| Appalachian Trail 4/8 Daleville–Harpers Ferry | Daleville to Harpers Ferry | 467.4 km | 6,781.5 km² | 4972 |
+| Appalachian Trail 5/8 Harpers Ferry–Delaware Water Gap | Harpers Ferry to Delaware Water Gap | 424.4 km | 7,163.8 km² | 4973 |
+| Appalachian Trail 6/8 Delaware Water Gap–North Adams | Delaware Water Gap to North Adams | 466.2 km | 6,948.7 km² | 4974 |
+| Appalachian Trail 7/8 North Adams–Gorham | North Adams to Gorham | 449.2 km | 6,852.4 km² | 4975 |
+| Appalachian Trail 8/8 Gorham–Katahdin | Gorham to Katahdin | 434.2 km | 6,531.1 km² | 4976 |
+
+The pinned route snapshot expands OpenStreetMap superroute 156553 and its 12
+ordered state or state-pair relations. The audit requires every relation to be
+one unbranched line and every adjacent relation to share its endpoint. The
+result is one continuous 3,394.2 km mapped line. This is the horizontal OSM
+geometry length, not the Appalachian Trail Conservancy's official 2027 walking
+mileage of 2,198.6 miles. The New Jersey/New York relation's `alternative`
+members are excluded from the highlighted official line. The Georgia
+relation's `approach` members are retained as a separately named access route.
+
+Temporary closures and detours change independently of the permanent route.
+The provenance for every edition links to the current ATC updates and does not
+silently replace the official A.T. alignment with a temporary route. Recheck
+the Nolichucky River, Virginia Creeper Trail and Great Gulf notices immediately
+before staging or publication.
+
+```sh
+export PYTHONPATH=work/python:scripts
+python3 scripts/acquire_appalachian_trail.py
+python3 scripts/prepare_appalachian_trail.py
+python3 scripts/build_appalachian_trail.py --sources-only
+python3 scripts/build_appalachian_trail.py
+python3 scripts/stage_appalachian_trail.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide-Release
+```
+
+Review every shared split point, the Approach Trail distinction, the complete
+on-map line and all eight coverage graphics before publication. Maps 1, 4 and
+7 intentionally overlap the existing Great Smoky Mountains, Shenandoah and
+White Mountains area editions.
+
 ### Balkans, Türkiye and Eastern Europe walking editions
 
 | Edition | Coverage checked | Garmin family |

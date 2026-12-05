@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Appalachian Trail from Delaware Water Gap to North Adams, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 55750656,
+      "path": "releases/appalachian-trail-6-delaware-water-gap-north-adams/2.0.0/maps/basemap.mbtiles",
+      "sha256": "15eece4e1c688abbf4588b4633c16f4f85f09da78e041c3d53134a2a6dfec0cf",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "7165a08cc5aa28fa69b819b9f824f484e9a6141d4d14233b6c32d2aa8f14daa6",
+        "tile_count": 3274
+      }
+    },
+    "grid": {
+      "bytes": 1110016,
+      "path": "releases/appalachian-trail-6-delaware-water-gap-north-adams/2.0.0/maps/grid.mbtiles",
+      "sha256": "3b40b0e36eff0251709cc30f181ba0359cfba6810f886298958ef11682b6a3f6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "54e0612026fa184f3b4de704c45fe23bc81624785fb8a7079a88d51dc21b8f16",
+        "tile_count": 3205
+      }
+    },
+    "hillshade": {
+      "bytes": 9019392,
+      "path": "releases/appalachian-trail-6-delaware-water-gap-north-adams/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "deef556753cc52b93ef0438c263199e64147cd806fba58ee7f41bd8829b4e600",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "477af4795e33befab7ac7529db1b38af4abe48c1bb598950fdd523230b6f6ce4",
+        "tile_count": 301
+      }
+    },
+    "topography": {
+      "bytes": 32419840,
+      "path": "releases/appalachian-trail-6-delaware-water-gap-north-adams/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fc6f771612c07715cc01b5ce25f367047b5021afcb3cf028fe13453c1ec5856b",
+      "validation": {
+        "empty_tile_count": 72825,
+        "logical_tiles_sha256": "edf1b1fc748c55911a2ba4fcee62d330960d764b2dd1bb76ad855f584dc67f86",
+        "tile_count": 80967
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 34566144,
+    "path": "regions/appalachian-trail-6-delaware-water-gap-north-adams/garmin/dist/OpenBareMap-Appalachian-Trail-6-of-8.img",
+    "sha256": "7e9b6a5201b1b9e5761633ac79fbe0085ac57d8bae9a0159ff7e05b77e4e1200"
+  },
+  "geometryReport": {
+    "path": "build/appalachian-trail-6-delaware-water-gap-north-adams-geometry/geometry-report.json",
+    "sha256": "9e21e6fcf79259da641aa6068af15fe0d0630a80f178874caec39fec6730e6ab"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 40426261,
+    "footprintSHA256": "0a2bf361d5c44b9def58b7e279f910166f58d3d6842054da8777192ba1467e21",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/appalachian-trail-6-delaware-water-gap-north-adams/appalachian-trail-6-delaware-water-gap-north-adams-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "ec764113f39729984a7d0ad382973f34a973926fd8d76ddda8b48dea9855b1f4",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 106865661,
+        "path": "regions/appalachian-trail-6-delaware-water-gap-north-adams/android/OpenBareMap-Android.zip",
+        "sha256": "1ddc07ba9595cdd541c15ab71344fd52a23fa3b3e572de55b8b997faab7a5841"
+      },
+      "checksumsSHA256": "2049939966850d7486d9614dc4559501206a417f0bff8c08a4b5c8e353aaa71d",
+      "manifestSHA256": "6e04897426ee8915e8829fe540760d5bc8aa3814b2efa3142796e3d4ba8eb8b0",
+      "path": "regions/appalachian-trail-6-delaware-water-gap-north-adams/android",
+      "validationSHA256": "84497d922d180b0a837504b576732c477b2ff40aa305b93c7943b0738cc624ee"
+    },
+    "ios": {
+      "checksumsSHA256": "5022c87eaaacaecc8d8e97a26bdb0bbd5bf3c8b5c63ec2109970dd8991552ecc",
+      "manifestSHA256": "9e79ea6ef1af831b192820468542ccb3db0cc076bfdb10dc92bc5d9550c9a732",
+      "path": "regions/appalachian-trail-6-delaware-water-gap-north-adams/ios",
+      "validationSHA256": "6f7d0be2ad77d606e2b0a40190659a5fa72993147526273456377d9b9ea20690"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "appalachian-trail-6-delaware-water-gap-north-adams",
+  "styleSHA256": "36479efc96ef10cd814f30f8db6918e3bc3f78aa8df32929a6293224a8c2835d",
+  "terrainLockSHA256": "973d2586dde7f0b76521e49ed8dbfef6d5c1b988035e5477db28bbb9753d4afa",
+  "validation": "validation.json"
+}

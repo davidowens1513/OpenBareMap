@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Appalachian Trail from Harpers Ferry to Delaware Water Gap, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 44380160,
+      "path": "releases/appalachian-trail-5-harpers-ferry-delaware-water-gap/2.0.0/maps/basemap.mbtiles",
+      "sha256": "dd610a355f4f2fa5136d40a44328d53f08585d6514a84866e60dc0f6258f0cf0",
+      "validation": {
+        "empty_tile_count": 22,
+        "logical_tiles_sha256": "3bd1fe3cba185f1f88ef580a72cd8715621c5b9a39b58b9a3681760d95983d64",
+        "tile_count": 3211
+      }
+    },
+    "grid": {
+      "bytes": 1126400,
+      "path": "releases/appalachian-trail-5-harpers-ferry-delaware-water-gap/2.0.0/maps/grid.mbtiles",
+      "sha256": "5513997aad6055d682fdbc1c14c8750a584c40b75a3d134e57e26f995d693b0b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a382fde3a9359e7ce99f0bde62642922fbd0713f91d59d25481088ec0ece5957",
+        "tile_count": 3183
+      }
+    },
+    "hillshade": {
+      "bytes": 8589312,
+      "path": "releases/appalachian-trail-5-harpers-ferry-delaware-water-gap/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a5009a88982135a5292bcdb2fd19b8950d356dee22a9cdb998bc87202329b9d5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "27a5769315ac41ccf6780d2eaf675d1780efc810af47889333f43498b3009a9c",
+        "tile_count": 294
+      }
+    },
+    "topography": {
+      "bytes": 30457856,
+      "path": "releases/appalachian-trail-5-harpers-ferry-delaware-water-gap/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "553d550714d2baa1f5f4a6ba74aec1fafa08b56ac9db1b141ebe23192852cf04",
+      "validation": {
+        "empty_tile_count": 79159,
+        "logical_tiles_sha256": "3301dc6fd66ff500bb6d34271c6b0df80342e07461ae935a1b8049de472b30e2",
+        "tile_count": 87628
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 30978048,
+    "path": "regions/appalachian-trail-5-harpers-ferry-delaware-water-gap/garmin/dist/OpenBareMap-Appalachian-Trail-5-of-8.img",
+    "sha256": "337e31dd597844092320781d41e5930641905cd5a0c45d27bf6aad83d0a0e456"
+  },
+  "geometryReport": {
+    "path": "build/appalachian-trail-5-harpers-ferry-delaware-water-gap-geometry/geometry-report.json",
+    "sha256": "afeabd93ed08c11e377947ac266f1ae589d51cd8367be845aa56967c12e4f7e6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26554480,
+    "footprintSHA256": "76737683d42d72aba438ccf13811958ffc7c13af714eacf57768a5ddbd748467",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/appalachian-trail-5-harpers-ferry-delaware-water-gap/appalachian-trail-5-harpers-ferry-delaware-water-gap-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "0055cb87c5f9b856e212486c770059f30abbd5cf2c1eba4583497f6b47ee7321",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 93431788,
+        "path": "regions/appalachian-trail-5-harpers-ferry-delaware-water-gap/android/OpenBareMap-Android.zip",
+        "sha256": "0ee1e262cbd03782ef199287ab658247743658a816c53d514b848cd072edf535"
+      },
+      "checksumsSHA256": "6e1e3ed1dc7270c9c5b65c41936cf702ed0cb331f7d907cb521210df24e136da",
+      "manifestSHA256": "dbb1972428b807fc6ff9aaaedce82d81662433512b28c5d842849cdc52fb9089",
+      "path": "regions/appalachian-trail-5-harpers-ferry-delaware-water-gap/android",
+      "validationSHA256": "8889f29cf524c6c7e3bc0743b53ce446b07e0fc88caab80d77684cfe19a943fe"
+    },
+    "ios": {
+      "checksumsSHA256": "fc3ccb45384b3f7ee60b72e14bd2798c4b13e86e46e86cb85052e0f4dd4b7751",
+      "manifestSHA256": "9fc740b547d4da37dae96734f6e9adf816ce7d83e7d9cb55bd928a20ebde41a1",
+      "path": "regions/appalachian-trail-5-harpers-ferry-delaware-water-gap/ios",
+      "validationSHA256": "8722534da1f2552dee9c4a0db8f375c3f9efb106ea639d7bdb84a733bd886db0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "appalachian-trail-5-harpers-ferry-delaware-water-gap",
+  "styleSHA256": "26234917be8a3bf8b17a0f371f9f6839eaf7010a3cbc884c692c983544f0a75f",
+  "terrainLockSHA256": "1271b2d10793ab165704896b7b81877b109aca52f511657696e3421dae2aeb0f",
+  "validation": "validation.json"
+}

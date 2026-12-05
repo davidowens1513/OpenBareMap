@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Appalachian Trail from Daleville to Harpers Ferry, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 38092800,
+      "path": "releases/appalachian-trail-4-daleville-harpers-ferry/2.0.0/maps/basemap.mbtiles",
+      "sha256": "438f1511dc23dc0d9961ca5d1f0dcf2c5ecc798d8af9683fba55f5bc06b946b5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8aaf033c6375e9bb1a4d0b5d1d408080974724129e76531ea390041c0b110691",
+        "tile_count": 2926
+      }
+    },
+    "grid": {
+      "bytes": 1040384,
+      "path": "releases/appalachian-trail-4-daleville-harpers-ferry/2.0.0/maps/grid.mbtiles",
+      "sha256": "099c333450362e77e00f7a5d8d6291dc39f84b4e8dc4da92ec6508dcad2a0351",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6826f414e3b64416b9f13e799e77645691059f70def9541410316a42b421a608",
+        "tile_count": 2854
+      }
+    },
+    "hillshade": {
+      "bytes": 8495104,
+      "path": "releases/appalachian-trail-4-daleville-harpers-ferry/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "bc7e14754823fd5799e2debf2ebca648f24470229809503a75f6b3d693575bb2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a82b7d383adb1ae61fbcf8635c5b58ffaa2d0f894346b7ba457cf86dccacec72",
+        "tile_count": 269
+      }
+    },
+    "topography": {
+      "bytes": 42889216,
+      "path": "releases/appalachian-trail-4-daleville-harpers-ferry/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0fd2fd26bcd498b86103016e432340115b204ca9587d1c96a2a103c3dcea5584",
+      "validation": {
+        "empty_tile_count": 96534,
+        "logical_tiles_sha256": "55b4f988c0e9c1976f3a1222d12f285b232f5c5bfd88f25a7eb05178d68b54f9",
+        "tile_count": 106038
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27238400,
+    "path": "regions/appalachian-trail-4-daleville-harpers-ferry/garmin/dist/OpenBareMap-Appalachian-Trail-4-of-8.img",
+    "sha256": "c4e16cfa433032b5653fd796a836cfa9aaec11b0677411d256cb642cf6c125e1"
+  },
+  "geometryReport": {
+    "path": "build/appalachian-trail-4-daleville-harpers-ferry-geometry/geometry-report.json",
+    "sha256": "2e110f13321e3a4840c374b45514494b4a355320b5b6b3994ed9100c852d0cea"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23924877,
+    "footprintSHA256": "6e357c693b618b0d57e4ba3e3a1d67f631b3532840004da1380b8610c90cafe2",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/appalachian-trail-4-daleville-harpers-ferry/appalachian-trail-4-daleville-harpers-ferry-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "6f92f8c8e5418876587b0dda1d9ba904c5e51a34c48d3057b85fee1b53770018",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 98994016,
+        "path": "regions/appalachian-trail-4-daleville-harpers-ferry/android/OpenBareMap-Android.zip",
+        "sha256": "a5c9217cfd5a082c8b7ef33a2f2d4360a7376ac05629c01bc6a1815cc046f9b4"
+      },
+      "checksumsSHA256": "372b9397f134a408189eef947ca9b4f3b7b09574b7e0a62e872dc37f97ec0b2b",
+      "manifestSHA256": "1fc6b83cb87fedaec534ead977b903b5b1c3022d35bd5bd20ce808481e96186d",
+      "path": "regions/appalachian-trail-4-daleville-harpers-ferry/android",
+      "validationSHA256": "9d8dacbfc7678a6dfad6c75e89fedc225004c79e49592fc2b481af6056b0a507"
+    },
+    "ios": {
+      "checksumsSHA256": "b517cf57b82e5e3621a9102d478dd9d1bdeb08e05275df4493861132d9aaa262",
+      "manifestSHA256": "a7da2544e1e7209a223b8fc0918b6932f4742b498463fe521905c2338cf30bad",
+      "path": "regions/appalachian-trail-4-daleville-harpers-ferry/ios",
+      "validationSHA256": "1da46da5f3fd918557da1f9839e5d5c1a424828050c6ccddc17df42fe486d3dd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "appalachian-trail-4-daleville-harpers-ferry",
+  "styleSHA256": "1168fbd1155fe2014093ca286d2e4bb0465129d0db8ef13d6fffb5290292951d",
+  "terrainLockSHA256": "ee73a257b671ae68f72f7bd31f5c7baa6b16da376d95fcde51f6b074cb02b722",
+  "validation": "validation.json"
+}

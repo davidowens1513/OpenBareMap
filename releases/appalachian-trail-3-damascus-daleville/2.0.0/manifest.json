@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Appalachian Trail from Damascus to Daleville, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22835200,
+      "path": "releases/appalachian-trail-3-damascus-daleville/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bf721401aacf64e412d30f84219d5d65c9c2f82e8a218c7deb1f1d0f527d3aac",
+      "validation": {
+        "empty_tile_count": 72,
+        "logical_tiles_sha256": "15b0ba872c37011811b165ac1415a652999f3f06038f7dfcc8f7306a5c751d86",
+        "tile_count": 2329
+      }
+    },
+    "grid": {
+      "bytes": 823296,
+      "path": "releases/appalachian-trail-3-damascus-daleville/2.0.0/maps/grid.mbtiles",
+      "sha256": "1d654a81c08fbf1a778e570ce33d8846c5a37a7484ed9da3c85317bbf6e86e0e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5e458794499eadbc63f57de47996a2adec30e28a3c779f48827a5773f301d6fc",
+        "tile_count": 2296
+      }
+    },
+    "hillshade": {
+      "bytes": 7184384,
+      "path": "releases/appalachian-trail-3-damascus-daleville/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "240b7df6a39aaf6aa2bf9def1df4a4f85423a15714604e7cfc98c02793f027ad",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e45fd72491c022b5899c358415db02a74382d66d9b8fdd1e6ef8504fa319aa07",
+        "tile_count": 218
+      }
+    },
+    "topography": {
+      "bytes": 37416960,
+      "path": "releases/appalachian-trail-3-damascus-daleville/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7aa510c8f2da180e013fa1c5e73477c3f80b401b3db11ef279f7e754e00167b0",
+      "validation": {
+        "empty_tile_count": 76498,
+        "logical_tiles_sha256": "af27f1cbfe84356b55798d6acae4bdfab461adbc4808fe9142514881d966d446",
+        "tile_count": 84059
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22384640,
+    "path": "regions/appalachian-trail-3-damascus-daleville/garmin/dist/OpenBareMap-Appalachian-Trail-3-of-8.img",
+    "sha256": "08a5571d8d3b7ece729e275b2b4a47d1e1bf6b0c4a7a62944c805231143934b2"
+  },
+  "geometryReport": {
+    "path": "build/appalachian-trail-3-damascus-daleville-geometry/geometry-report.json",
+    "sha256": "58adc0cece40e673d36f816651500129a9cc092ca999b6739cfd1687cca20eb6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13002878,
+    "footprintSHA256": "c2b854d97e0e0bd2b730f29688abc4cc7fe899ab134b8777b4a22d9ab1444872",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/appalachian-trail-3-damascus-daleville/virginia-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "2d9b27cc34a985808af0517a2613295fe0feec7d15bcb2fb65c6da936012eba3",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/virginia/virginia-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 74634752,
+        "path": "regions/appalachian-trail-3-damascus-daleville/android/OpenBareMap-Android.zip",
+        "sha256": "faf3cf41b9922491126ff3ff8a9d7d83dafd5de4cba37479c452f9c679f51daf"
+      },
+      "checksumsSHA256": "0605240d4fe09c8bcd63fbb06bcda6967bfc084690ae6e534480cc0df4ffc341",
+      "manifestSHA256": "f13ea665e1e92e01007bc6032fe620ea6832715e0df571b0b952ac97fad84b5a",
+      "path": "regions/appalachian-trail-3-damascus-daleville/android",
+      "validationSHA256": "fe3730d737244c7fc202b44fa9da251c44fa5699881a61d85a19cd80ad467720"
+    },
+    "ios": {
+      "checksumsSHA256": "7c3dc9d429d61c1f5257d7f7b2390c1c277b208e782c7a8fa61e98602ece0f11",
+      "manifestSHA256": "6a2a0eb5cd65ea7d05f4c5abe465c4e679f8e11324b3481d92ce5bc7b43d1ff0",
+      "path": "regions/appalachian-trail-3-damascus-daleville/ios",
+      "validationSHA256": "177a961c7cb1da557b3b7c9dcf8a898682ac7736388b99d556a60079e747657e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "appalachian-trail-3-damascus-daleville",
+  "styleSHA256": "fc7ab33b27b1af8cd2e2c99e13d3cad81ff6fe0e394f79b837347ba8e2d8b3a2",
+  "terrainLockSHA256": "246648b4c7db1ede53210e885a0f488937972cf596a0823a1b90b7deb0bbc144",
+  "validation": "validation.json"
+}
