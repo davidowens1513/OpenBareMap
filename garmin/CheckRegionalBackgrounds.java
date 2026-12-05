@@ -135,6 +135,16 @@ public class CheckRegionalBackgrounds {
    case "appalachian-trail-6-delaware-water-gap-north-adams" -> new double[][]{{-73.20229,41.03438},{-75.08122,42.64530},{-74.14175,41.03438},{-74.14175,42.64530}};
    case "appalachian-trail-7-north-adams-gorham" -> new double[][]{{-71.16275,42.77025},{-73.09942,44.34972},{-72.13108,42.77025},{-72.13108,44.34972}};
    case "appalachian-trail-8-gorham-katahdin" -> new double[][]{{-68.99206,44.45462},{-71.08427,45.86061},{-70.03817,44.45462},{-70.03817,45.86061}};
+   case "pacific-crest-trail-1-campo-cajon" -> new double[][]{{-116.30500,32.50008},{-117.57565,34.43651},{-116.94033,32.50008},{-116.94033,34.43651}};
+   case "pacific-crest-trail-2-cajon-walker" -> new double[][]{{-117.35506,34.19518},{-118.77122,35.75422},{-118.06314,34.19518},{-118.06314,35.75422}};
+   case "pacific-crest-trail-3-walker-tuolumne" -> new double[][]{{-117.87011,35.57361},{-119.46787,37.96677},{-118.66899,35.57361},{-118.66899,37.96677}};
+   case "pacific-crest-trail-4-tuolumne-donner" -> new double[][]{{-119.23836,37.78782},{-120.44431,39.40593},{-119.84133,37.78782},{-119.84133,39.40593}};
+   case "pacific-crest-trail-5-donner-burney" -> new double[][]{{-120.20247,39.22752},{-121.77296,41.10319},{-120.98772,39.22752},{-120.98772,41.10319}};
+   case "pacific-crest-trail-6-burney-ashland" -> new double[][]{{-121.53325,40.92147},{-123.37913,42.17221},{-122.45619,40.92147},{-122.45619,42.17221}};
+   case "pacific-crest-trail-7-ashland-willamette" -> new double[][]{{-121.86196,41.94108},{-122.72446,43.68675},{-122.29321,41.94108},{-122.29321,43.68675}};
+   case "pacific-crest-trail-8-willamette-cascade-locks" -> new double[][]{{-121.55257,43.50190},{-122.15804,45.76505},{-121.85531,43.50190},{-121.85531,45.76505}};
+   case "pacific-crest-trail-9-cascade-locks-snoqualmie" -> new double[][]{{-121.16759,45.56329},{-122.17504,47.51778},{-121.67132,45.56329},{-121.67132,47.51778}};
+   case "pacific-crest-trail-10-snoqualmie-canada-border" -> new double[][]{{-120.53004,47.33315},{-121.54693,49.09129},{-121.03849,47.33315},{-121.03849,49.09129}};
    case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
    case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
    case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};

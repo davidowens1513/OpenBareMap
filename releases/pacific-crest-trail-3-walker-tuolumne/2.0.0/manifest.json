@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Walker Pass to Tuolumne Meadows, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 25714688,
+      "path": "releases/pacific-crest-trail-3-walker-tuolumne/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7c50e44eb3a1babd405e0ceb4ac1bebc7bc50c0f61416f9359e3fcbd208e0d75",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "81ba1bb43044f81b8093d390ce38268f945fb5c7649bcbbe28d8e30892f50635",
+        "tile_count": 2824
+      }
+    },
+    "grid": {
+      "bytes": 1007616,
+      "path": "releases/pacific-crest-trail-3-walker-tuolumne/2.0.0/maps/grid.mbtiles",
+      "sha256": "79dfa17ce40c7cde5cb4c4a6e09f6ec3a4a8b4c5b5cefb55226b98750e376351",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b774cde82be1121a1285e40391e790d6366d56c36f1c1252ad179e0a71792a2f",
+        "tile_count": 2766
+      }
+    },
+    "hillshade": {
+      "bytes": 8855552,
+      "path": "releases/pacific-crest-trail-3-walker-tuolumne/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "82fd0df57e066b3d8390e61d0f00357f20bd1f9f6df01145f4d353fd4890b3be",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5905f438ca55eb443cd5597b53ce46cc7c11531189095f137e67394ff6db4d5e",
+        "tile_count": 266
+      }
+    },
+    "topography": {
+      "bytes": 60395520,
+      "path": "releases/pacific-crest-trail-3-walker-tuolumne/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9758eeb1140362c48175e75a4ebf60b8e0c86c873b300b5d44aa636225408809",
+      "validation": {
+        "empty_tile_count": 76766,
+        "logical_tiles_sha256": "6babd86d4a6d23f74aeab92d62d4e174a5a263b1ff42a5334706b90c435d936f",
+        "tile_count": 84861
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27820032,
+    "path": "regions/pacific-crest-trail-3-walker-tuolumne/garmin/dist/OpenBareMap-Pacific-Crest-Trail-3-of-10.img",
+    "sha256": "60b3bb69be783d6f1247b83004e7ca54544c913eb0d2100eb9acee1e410c4a97"
+  },
+  "geometryReport": {
+    "path": "build/pacific-crest-trail-3-walker-tuolumne-geometry/geometry-report.json",
+    "sha256": "03959c3ba881262b800e7961a9d5045f0aeede2d7c254819e50e1fcbc9bfeb8d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14994889,
+    "footprintSHA256": "9aa673b508e63eb59c1e4e5962cffc4f83c6c72af243173f7b98592d453f953c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-3-walker-tuolumne/california-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "9cde189bf37e29fdde2af377d2ccfc5f8d8858a3a20988f719f5d54ec8bccce2",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 102181008,
+        "path": "regions/pacific-crest-trail-3-walker-tuolumne/android/OpenBareMap-Android.zip",
+        "sha256": "238b29828ae3e79423638cc322a5a72e9e389e03085dbc26ea61ae8fe4f0c51d"
+      },
+      "checksumsSHA256": "b7d3e5fa8784190e8e7a5268d3b8496d78d5f12d5658f813dcab058284ec3751",
+      "manifestSHA256": "c4cc3977c7d89b286ac833daaefeb0a37b89ad410d14d505644385c346611b85",
+      "path": "regions/pacific-crest-trail-3-walker-tuolumne/android",
+      "validationSHA256": "320b7275ed88587a784976b81d48db9e0eef07caac0838f9a83636a909e8bbda"
+    },
+    "ios": {
+      "checksumsSHA256": "49807935e90e5ab3365d733856abff4e46d434281437fbcaf5a63b741ad25b6b",
+      "manifestSHA256": "201879ee00b4f4fbc93e580d501095276b9fd661bad027b54d48d4066433e534",
+      "path": "regions/pacific-crest-trail-3-walker-tuolumne/ios",
+      "validationSHA256": "472e1a85e78e2536285d9a57091ec682f8ea7b02090fcf16dcb1356d35d17d31"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-3-walker-tuolumne",
+  "styleSHA256": "fd095f3ead1a118d6e721e84548201c3a62f1fbf12a2cd8d75b197cbe76f2215",
+  "terrainLockSHA256": "d538ec1ec361965fff4a82c7e2b8e590257e2a7ff1c5db0ebef3e36f49b2b864",
+  "validation": "validation.json"
+}

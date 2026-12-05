@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Cajon Pass to Walker Pass, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18104320,
+      "path": "releases/pacific-crest-trail-2-cajon-walker/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d5cacd1fe4edb135fe2b9d3829790270c8ac59e516e9f04bcffb9e0766a51585",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f666fb06855e8626da5c726e55965fa80dca2074f76261d35285d329bfb82f42",
+        "tile_count": 2408
+      }
+    },
+    "grid": {
+      "bytes": 864256,
+      "path": "releases/pacific-crest-trail-2-cajon-walker/2.0.0/maps/grid.mbtiles",
+      "sha256": "9a758f90d9512adcb2e9bf60b8322ce7da698df590e1a92cbe5f88b326051eb8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "059f30aa846222315991bd73cc1f1c47c67ca2d3b43b497f2007a752b580a4d5",
+        "tile_count": 2360
+      }
+    },
+    "hillshade": {
+      "bytes": 7225344,
+      "path": "releases/pacific-crest-trail-2-cajon-walker/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d60766f1a99ceadba1b3d70d521fd0c4688439110ab39113b3d7889d41b162e1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5d6084aae5ff098667c431dda1505bca9d5642b5cb5b79505d2d75f8dc57d3e8",
+        "tile_count": 232
+      }
+    },
+    "topography": {
+      "bytes": 46981120,
+      "path": "releases/pacific-crest-trail-2-cajon-walker/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "11133a49c6a71ef6b170dd67b52e1748c14e6991155103f2ea643c1a266a8778",
+      "validation": {
+        "empty_tile_count": 43623,
+        "logical_tiles_sha256": "41985d19f99236816d4de7b82ed82ebf603778ccbe3901d31193083e7adfb7cd",
+        "tile_count": 48937
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23265280,
+    "path": "regions/pacific-crest-trail-2-cajon-walker/garmin/dist/OpenBareMap-Pacific-Crest-Trail-2-of-10.img",
+    "sha256": "b2e8b26567b0f7458d23cd9bb390190e4a3380bfd37fe796af6c6d1bf28e6276"
+  },
+  "geometryReport": {
+    "path": "build/pacific-crest-trail-2-cajon-walker-geometry/geometry-report.json",
+    "sha256": "6a172a922395beafc3c5c288ce6815a1bd80b56fcd23860bea0b46b0192ea9be"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17392772,
+    "footprintSHA256": "200ade14a0c2403e2e483f45bdff86e8029e59dfcbeeab114a31e5b0ffe8c0bd",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-2-cajon-walker/california-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "b03992348932ecad8043410d5f8cf1402c7474ec35d99822050e5bd450f11112",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 79266316,
+        "path": "regions/pacific-crest-trail-2-cajon-walker/android/OpenBareMap-Android.zip",
+        "sha256": "5b92f464a8ebb2679b67e37c0e26d6026477db96aa5fad50cb1bfb2142037922"
+      },
+      "checksumsSHA256": "723671248eed593d3bc2fa666b606210538e725de94d931f55b0919529686f79",
+      "manifestSHA256": "bf75035d6d428fa33779ee575cab8335255c04953096f975c495a4acda495f8f",
+      "path": "regions/pacific-crest-trail-2-cajon-walker/android",
+      "validationSHA256": "eafd15ddd38bcb8c81b8306c7eebc10a87b6e4879a94317a878a2a3754d04f40"
+    },
+    "ios": {
+      "checksumsSHA256": "03f7df13079a610729426441c42d3485ce25ba04cfa915c17ef3b69e6457c603",
+      "manifestSHA256": "18c6c519880619fdcf243c9d0d5072d1cf744235685609250bac6636357ec1df",
+      "path": "regions/pacific-crest-trail-2-cajon-walker/ios",
+      "validationSHA256": "48110ea5158ec3e1adbe02af9af5c6c82a93749d1cb23d0bbcede01fa84ad75c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-2-cajon-walker",
+  "styleSHA256": "94b90e8da2f181ac100924dc6b26f6e3e4ddd8e0607ca18270704f0351102d84",
+  "terrainLockSHA256": "9766cb5d922faf1697928debf616dc41c40c88a85680b505b15c8fb9d9f711eb",
+  "validation": "validation.json"
+}

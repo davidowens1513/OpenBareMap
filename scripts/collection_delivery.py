@@ -202,6 +202,7 @@ def record_and_push(output, website, worldwide, regions, project_paths=()):
             *project_paths,
         ]),
         (website, 'Publish OpenBareMap collection pages', [
+            'cloudflare/download-stats/catalog.json',
             'openbaremap/index.html', 'openbaremap/maps/index.html', 'openbaremap/sitemap.xml', 'site/index.html',
             *(f'openbaremap/maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
         ]),

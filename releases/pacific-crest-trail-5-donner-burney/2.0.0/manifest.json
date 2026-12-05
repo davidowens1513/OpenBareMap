@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Donner Summit to Burney Falls, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22245376,
+      "path": "releases/pacific-crest-trail-5-donner-burney/2.0.0/maps/basemap.mbtiles",
+      "sha256": "78d859a9d6f276766aec9d934cc6b8e86affb204b23d563c99fce2d6cea5a263",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "48f0b354255d18a21a04e53072e8f2a93fa0dc6de9a97783b6d48b51babd1fcf",
+        "tile_count": 2629
+      }
+    },
+    "grid": {
+      "bytes": 925696,
+      "path": "releases/pacific-crest-trail-5-donner-burney/2.0.0/maps/grid.mbtiles",
+      "sha256": "e742b578bb7bcd442aa6392e9b7c6ae29d71e48ef7ef74095cf5e6a2e0108840",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "812b7246535dd77c8aebe227ce62038675296a02b08ca6fcb615077fcdcaf521",
+        "tile_count": 2574
+      }
+    },
+    "hillshade": {
+      "bytes": 7667712,
+      "path": "releases/pacific-crest-trail-5-donner-burney/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2fd21cebb06c315dd11764fd034d8047a49ca27807a30df6f23a7a98811a161c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a466fb8307aff090089227b7349d9a54e7746c353a9aaa213cfee26974dc98d1",
+        "tile_count": 242
+      }
+    },
+    "topography": {
+      "bytes": 38047744,
+      "path": "releases/pacific-crest-trail-5-donner-burney/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ef04dca2fe03b61a80e3b31059e8e8135424eb208e7ca379d52da99acd9618cd",
+      "validation": {
+        "empty_tile_count": 66327,
+        "logical_tiles_sha256": "45ce4da666ae1ae55b1b713015fb3f630c489ccb36ccfdbae2161d5d8c5c0d47",
+        "tile_count": 73457
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21731328,
+    "path": "regions/pacific-crest-trail-5-donner-burney/garmin/dist/OpenBareMap-Pacific-Crest-Trail-5-of-10.img",
+    "sha256": "4be7b4d2ddb95aed3f1a599b204c607d88f531f8884b1b219a3155716a41a02d"
+  },
+  "geometryReport": {
+    "path": "build/pacific-crest-trail-5-donner-burney-geometry/geometry-report.json",
+    "sha256": "7b5ba6a9d09aca1bff508b29eeea80c5d07bad6b3133150ede50939c86a2230d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14665389,
+    "footprintSHA256": "5d80c7bcb3808702cd5c7f9efebe802773b75fb2875a53cfc332d61bc2401b6b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-5-donner-burney/california-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "fff9186bd4eeb66b306c5d776ff67877f5b699d28d8ff843e576e32a745fab99",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 74772783,
+        "path": "regions/pacific-crest-trail-5-donner-burney/android/OpenBareMap-Android.zip",
+        "sha256": "21c31e2031dbd3fe64916102854c4f010a849429130299adc713bf5cf98c6389"
+      },
+      "checksumsSHA256": "0a42df2ea24a8d96231a3a5e7658d0953b379af1048f3193444399d1b15371d9",
+      "manifestSHA256": "3ca1a950ab7c8e0f5bad3f35671a946af0e58426cfe9c07dfa90d757cb49d86d",
+      "path": "regions/pacific-crest-trail-5-donner-burney/android",
+      "validationSHA256": "d49cc58e7caff4376d0e5b27c7107cac05ca7eb3a78801bfa157a5454f6acc46"
+    },
+    "ios": {
+      "checksumsSHA256": "0d0b2b91b738376550ff24bc3393965d83678a399c642b2ae70f68ce91d9def6",
+      "manifestSHA256": "cbbcf0a9c48abb2919e355309fec70d1142124d235b590e8eb5559ce523b0779",
+      "path": "regions/pacific-crest-trail-5-donner-burney/ios",
+      "validationSHA256": "3c0a415e1adf2e02754c83aec4b65bef038e30b66ab35679d748fac61ec8f5ec"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-5-donner-burney",
+  "styleSHA256": "4eb8510fbb25be96483f2b980e2bf7555013661f8a29b700e2a55eaa655208c1",
+  "terrainLockSHA256": "0463f32f0ec27d6a727fad1ca7c65f38b01a4888820bac0fe5fb8875b05353e8",
+  "validation": "validation.json"
+}

@@ -255,6 +255,94 @@ SPECS = {
         'road_refs': ('US 2', 'ME 4', 'ME 27', 'ME 15'),
         'river_names': ('Androscoggin River', 'Kennebec River', 'Penobscot River'), 'scale': 30,
     },
+    'pacific-crest-trail-1-campo-cajon': {
+        'labels': [('campo', 12, 24), ('mount-laguna', 12, -12),
+                   ('warner-springs', -145, 24), ('san-gorgonio', 12, -12),
+                   ('big-bear', -95, 24), ('cajon-pass', -125, 22)],
+        'route': 'regions/pacific-crest-trail-1-campo-cajon/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('I 8', 'I-8', 'I 10', 'I-10', 'I 15', 'I-15', 'CA 74', 'CA 18'),
+        'river_names': ('San Jacinto River', 'Deep Creek'), 'scale': 30,
+    },
+    'pacific-crest-trail-2-cajon-walker': {
+        'labels': [('cajon-pass', 12, 24), ('wrightwood', 12, -12),
+                   ('agua-dulce', -100, 24), ('tehachapi', 12, -12),
+                   ('walker-pass', -120, 23)],
+        'route': 'regions/pacific-crest-trail-2-cajon-walker/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('I 15', 'I-15', 'CA 14', 'CA 58', 'CA 178'),
+        'river_names': ('Mojave River',), 'scale': 30,
+    },
+    'pacific-crest-trail-3-walker-tuolumne': {
+        'labels': [('walker-pass', 12, 24), ('kennedy-meadows', 12, -12),
+                   ('forester-pass', -125, 24), ('muir-pass', 12, -12),
+                   ('reds-meadow', -115, 24), ('tuolumne-meadows', -180, 22)],
+        'route': 'regions/pacific-crest-trail-3-walker-tuolumne/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('CA 178', 'US 395', 'CA 120'),
+        'river_names': ('Kern River', 'Kings River', 'San Joaquin River'), 'scale': 30,
+    },
+    'pacific-crest-trail-4-tuolumne-donner': {
+        'labels': [('tuolumne-meadows', 12, 24), ('sonora-pass', -110, 24),
+                   ('echo-lake', 12, -12), ('donner-summit', -155, 22)],
+        'route': 'regions/pacific-crest-trail-4-tuolumne-donner/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('CA 120', 'CA 108', 'US 50', 'I 80', 'I-80'),
+        'river_names': ('Tuolumne River', 'American River'), 'scale': 20,
+    },
+    'pacific-crest-trail-5-donner-burney': {
+        'labels': [('donner-summit', 12, 24), ('sierra-city', 12, -12),
+                   ('belden', -78, 24), ('lassen', 12, -12), ('burney-falls', -130, 23)],
+        'route': 'regions/pacific-crest-trail-5-donner-burney/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('I 80', 'I-80', 'CA 49', 'CA 70', 'CA 44', 'CA 89'),
+        'river_names': ('Feather River', 'Pit River'), 'scale': 30,
+    },
+    'pacific-crest-trail-6-burney-ashland': {
+        'labels': [('burney-falls', 12, 24), ('castle-crags', 12, -12),
+                   ('etna-summit', -110, 24), ('seiad-valley', 12, -12),
+                   ('ashland', -105, 23)],
+        'route': 'regions/pacific-crest-trail-6-burney-ashland/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('CA 89', 'I 5', 'I-5', 'CA 3', 'CA 96'),
+        'river_names': ('Sacramento River', 'Klamath River'), 'scale': 30,
+    },
+    'pacific-crest-trail-7-ashland-willamette': {
+        'labels': [('ashland', 12, 24), ('fish-lake', 12, -12),
+                   ('crater-lake', -145, 24), ('mount-thielsen', 12, -12),
+                   ('willamette-pass', -170, 23)],
+        'route': 'regions/pacific-crest-trail-7-ashland-willamette/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('I 5', 'I-5', 'OR 140', 'OR 62', 'OR 138', 'OR 58'),
+        'river_names': ('Rogue River', 'Umpqua River'), 'scale': 10,
+    },
+    'pacific-crest-trail-8-willamette-cascade-locks': {
+        'labels': [('willamette-pass', 12, 24), ('mckenzie-pass', 12, -12),
+                   ('three-sisters', -125, 24), ('mount-jefferson', 12, -12),
+                   ('mount-hood', -115, 24), ('cascade-locks', -145, 23)],
+        'route': 'regions/pacific-crest-trail-8-willamette-cascade-locks/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('OR 58', 'OR 242', 'US 20', 'US 26', 'I 84', 'I-84'),
+        'river_names': ('Deschutes River', 'Clackamas River', 'Columbia River'), 'scale': 10,
+    },
+    'pacific-crest-trail-9-cascade-locks-snoqualmie': {
+        'labels': [('cascade-locks', 12, 24), ('goat-rocks', 12, 28),
+                   ('white-pass', -105, -12), ('chinook-pass', 12, -12),
+                   ('snoqualmie-pass', -170, 23)],
+        'route': 'regions/pacific-crest-trail-9-cascade-locks-snoqualmie/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('I 84', 'I-84', 'US 12', 'I 90', 'I-90'),
+        'river_names': ('Columbia River', 'Cowlitz River', 'Yakima River'), 'scale': 10,
+    },
+    'pacific-crest-trail-10-snoqualmie-canada-border': {
+        'labels': [('snoqualmie-pass', 12, 24), ('stevens-pass', -125, 24),
+                   ('glacier-peak', 12, -12), ('rainy-pass', -105, 24),
+                   ('harts-pass', 12, -12), ('canada-border', -210, 23)],
+        'route': 'regions/pacific-crest-trail-10-snoqualmie-canada-border/camino-route.geojson',
+        'route_label': 'Pacific Crest Trail',
+        'road_refs': ('I 90', 'I-90', 'US 2', 'WA 20'),
+        'river_names': ('Snoqualmie River', 'Skykomish River', 'Stehekin River'), 'scale': 10,
+    },
     'serra-da-estrela': {
         'labels': [('torre', 11, 23), ('manteigas', 10, -12), ('seia', -52, -13),
                    ('covilha', 10, 20), ('gouveia', 10, -12), ('guarda', 12, -12),
@@ -695,7 +783,18 @@ def coverage_svg(region):
     for key, dx, dy in spec['labels']:
         x, y = point(destinations[key][:2])
         label_text = spec.get('label_text', {}).get(key, destination_labels[key])
-        labels.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5"/><text x="{x + dx:.1f}" y="{y + dy:.1f}">{escape(label_text)}</text>')
+        label_x = x + dx
+        anchor = ''
+        # Keep manually positioned labels inside the clipped map frame. The
+        # conservative width estimate is only used at an edge; interior labels
+        # retain their reviewed offsets.
+        estimated_width = len(label_text) * 11.5
+        if label_x < 10:
+            label_x = x + 12
+        elif label_x + estimated_width > 830:
+            label_x = x - 12
+            anchor = ' text-anchor="end"'
+        labels.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5"/><text x="{label_x:.1f}" y="{y + dy:.1f}"{anchor}>{escape(label_text)}</text>')
     road_labels = []
     for text, longitude, latitude in spec.get('road_labels', []):
         x, y = point((longitude, latitude))

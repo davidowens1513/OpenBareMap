@@ -1,0 +1,37 @@
+{
+  "areaSquareDegrees": 0.9720837935708921,
+  "bounds": [
+    -122.1580449087413,
+    43.50189768516676,
+    -121.55257224605513,
+    45.76504896141229
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/pacific-crest-trail-8-willamette-cascade-locks/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 5423,
+      "path": "data/regions/pacific-crest-trail-8-willamette-cascade-locks/oregon.poly",
+      "sha256": "096b7b714628e4fae8085c561003cfa01dcb34e84fec4daa118c17c99cd48bf5",
+      "url": "https://download.geofabrik.de/north-america/us/oregon/oregon.poly"
+    },
+    {
+      "bytes": 3343,
+      "path": "data/regions/pacific-crest-trail-8-willamette-cascade-locks/washington.poly",
+      "sha256": "9b61b3551b35e747adae77d57a7f299998be331815afbac8ec4dcd44f9dfdd59",
+      "url": "https://download.geofabrik.de/north-america/us/washington/washington.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "cascade-locks",
+    "island",
+    "mckenzie-pass",
+    "mount-hood",
+    "mount-jefferson",
+    "three-sisters",
+    "willamette-pass"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "f3245bff6f2621926bedc62ac271e77567dfedf26f2f7247e5bdd4b3487371ac"
+}

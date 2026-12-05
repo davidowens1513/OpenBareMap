@@ -591,6 +591,57 @@ on-map line and all eight coverage graphics before publication. Maps 1, 4 and
 7 intentionally overlap the existing Great Smoky Mountains, Shenandoah and
 White Mountains area editions.
 
+#### Pacific Crest Trail
+
+The Pacific Crest Trail collection is divided into ten route-based editions.
+Each edition includes the highlighted trail line and a 10 km surrounding
+corridor. The labels keep the south-to-north collection order visible in every
+catalogue:
+
+| Edition | Route | PCTA line | 10 km corridor | Garmin family |
+| --- | --- | ---: | ---: | ---: |
+| Pacific Crest Trail 1/10 Campo–Cajon Pass | Mexican border at Campo to Cajon Pass | 541.3 km | 6,415.3 km² | 4977 |
+| Pacific Crest Trail 2/10 Cajon Pass–Walker Pass | Cajon Pass to Walker Pass | 497.0 km | 6,064.4 km² | 4978 |
+| Pacific Crest Trail 3/10 Walker Pass–Tuolumne Meadows | Walker Pass to Tuolumne Meadows | 477.5 km | 6,849.9 km² | 4979 |
+| Pacific Crest Trail 4/10 Tuolumne Meadows–Donner Summit | Tuolumne Meadows to Donner Summit | 339.6 km | 4,635.9 km² | 4980 |
+| Pacific Crest Trail 5/10 Donner Summit–Burney Falls | Donner Summit to Burney Falls | 427.6 km | 5,848.2 km² | 4981 |
+| Pacific Crest Trail 6/10 Burney Falls–Ashland | Burney Falls to Ashland | 482.6 km | 6,388.0 km² | 4982 |
+| Pacific Crest Trail 7/10 Ashland–Willamette Pass | Ashland to Willamette Pass | 305.0 km | 4,730.8 km² | 4983 |
+| Pacific Crest Trail 8/10 Willamette Pass–Cascade Locks | Willamette Pass to Cascade Locks | 387.7 km | 5,701.4 km² | 4984 |
+| Pacific Crest Trail 9/10 Cascade Locks–Snoqualmie Pass | Cascade Locks to Snoqualmie Pass | 396.9 km | 5,431.5 km² | 4985 |
+| Pacific Crest Trail 10/10 Snoqualmie Pass–Canada Border | Snoqualmie Pass to Monument 78 on the Canadian border | 417.2 km | 4,938.7 km² | 4986 |
+
+The displayed route is the Pacific Crest Trail Association's 2026 centerline,
+licensed CC BY 4.0 and pinned with its ArcGIS layer metadata and checksums. It
+forms one continuous 4,272.4 km line from Campo to Monument 78. The Canadian
+connector to Manning Park is outside the PCT and is deliberately excluded.
+The line length is calculated from the published geometry and is not a claim
+about the current official walking mileage.
+
+For an independent topology check, the source lock also pins OpenStreetMap
+superroute 1225378 and its 29 child relations. The audit requires each child
+relation to form a connected line. It records the known large member-order gap
+in Section G rather than using the OSM relation as the published route.
+Temporary closures and detours are not silently substituted into the permanent
+line; recheck the PCTA closure service immediately before publication.
+
+```sh
+export PYTHONPATH=work/python:scripts
+python3 scripts/acquire_pacific_crest_trail.py
+python3 scripts/prepare_pacific_crest_trail.py
+python3 scripts/build_pacific_crest_trail.py --sources-only
+python3 scripts/build_pacific_crest_trail.py
+python3 scripts/stage_pacific_crest_trail.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide-Release
+```
+
+Review every shared split point, the complete on-map line, all ten coverage
+graphics and the Campo and Monument 78 endpoints before publication. These
+route corridors intentionally overlap some existing Sierra Nevada, Cascade and
+national-park area editions; the overlap is useful rather than an error because
+the editions serve different trip-planning purposes.
+
 ### Balkans, Türkiye and Eastern Europe walking editions
 
 | Edition | Coverage checked | Garmin family |

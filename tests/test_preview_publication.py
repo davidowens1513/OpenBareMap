@@ -20,6 +20,16 @@ class PreviewPublicationTests(unittest.TestCase):
     'Appalachian Trail 6/8 Delaware Water Gap–North Adams',
     'Appalachian Trail 7/8 North Adams–Gorham',
     'Appalachian Trail 8/8 Gorham–Katahdin',
+    'Pacific Crest Trail 1/10 Campo–Cajon Pass',
+    'Pacific Crest Trail 2/10 Cajon Pass–Walker Pass',
+    'Pacific Crest Trail 3/10 Walker Pass–Tuolumne Meadows',
+    'Pacific Crest Trail 4/10 Tuolumne Meadows–Donner Summit',
+    'Pacific Crest Trail 5/10 Donner Summit–Burney Falls',
+    'Pacific Crest Trail 6/10 Burney Falls–Ashland',
+    'Pacific Crest Trail 7/10 Ashland–Willamette Pass',
+    'Pacific Crest Trail 8/10 Willamette Pass–Cascade Locks',
+    'Pacific Crest Trail 9/10 Cascade Locks–Snoqualmie Pass',
+    'Pacific Crest Trail 10/10 Snoqualmie Pass–Canada Border',
    })
    legacy=out/'OpenBareMap/preview-v2/england-wales/index.html';catalog=json.loads((ROOT/'config/preview-regions.json').read_text());latest=next(e['url'] for e in catalog if e['id']=='england-wales')
    self.assertEqual(len([p for p in files if p.name=='index.html']),len(catalog)+1)

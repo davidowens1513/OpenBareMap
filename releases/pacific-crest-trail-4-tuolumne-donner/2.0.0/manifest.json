@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Tuolumne Meadows to Donner Summit, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19804160,
+      "path": "releases/pacific-crest-trail-4-tuolumne-donner/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c7454bbb54fb106a971763c7944db468a2c1b96cb17e16c981d6f1334cb9b7ae",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "ae9bd5f47dfa20a409b78c3d751b970500668ca150c6dd8b02041624c7ce370c",
+        "tile_count": 1993
+      }
+    },
+    "grid": {
+      "bytes": 729088,
+      "path": "releases/pacific-crest-trail-4-tuolumne-donner/2.0.0/maps/grid.mbtiles",
+      "sha256": "4c60b8adcb01fc5f2f73c198cc771c41132d1c888039550315df230d5ea2f819",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ab318055aa9d999d1a8ce9bdc24ee43e65845d7f9080ab31f069eab545a8e82",
+        "tile_count": 1978
+      }
+    },
+    "hillshade": {
+      "bytes": 6074368,
+      "path": "releases/pacific-crest-trail-4-tuolumne-donner/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "28d71eb26468aabcd47f91cf7871a647d8ceb7fc019ed18a8f5750b8f54a9ceb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9d095ba37c7ec72bb047c647ab86dd516b2c06660d192bf4ed18734cba950c3c",
+        "tile_count": 192
+      }
+    },
+    "topography": {
+      "bytes": 35844096,
+      "path": "releases/pacific-crest-trail-4-tuolumne-donner/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9519bbfa775827038996091d7a6f674304d4c674becce959f44ffb58205d2a99",
+      "validation": {
+        "empty_tile_count": 65114,
+        "logical_tiles_sha256": "5934c7710b86b0e1b41785f452a1ba14f5b04b0f3720eac932aeaf8abcf60d66",
+        "tile_count": 71641
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17123328,
+    "path": "regions/pacific-crest-trail-4-tuolumne-donner/garmin/dist/OpenBareMap-Pacific-Crest-Trail-4-of-10.img",
+    "sha256": "5d335f6ad0cbe734a84b51e996d8b54ffe4349ad019b0874500af20c6343163b"
+  },
+  "geometryReport": {
+    "path": "build/pacific-crest-trail-4-tuolumne-donner-geometry/geometry-report.json",
+    "sha256": "211522fa5bb8ac1a3030a126e6a545d3182f78140268172afa7269e81e637de6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12120310,
+    "footprintSHA256": "5dca2338952ceeb983e9156024de5bf8f3d7cc3a5f9cfedbe1432795e894794c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-4-tuolumne-donner/california-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "2684243e22f99d9d7092231ede4ff6350353a98038cd72c8c7e1659d0c2c9b7a",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 68178207,
+        "path": "regions/pacific-crest-trail-4-tuolumne-donner/android/OpenBareMap-Android.zip",
+        "sha256": "7b4f5486e49f8233fd3408c193c65ff2335ad0e60ff0be3eb7bf77adc4c71576"
+      },
+      "checksumsSHA256": "41654f94d5e99db33dfd6bdf7b23b1590b707fcaf9a70d8bd2d809b258f87a81",
+      "manifestSHA256": "1cb5f9b61284e498fbf806d1a2820424d99a5d7025bf506672a38f448f1cb977",
+      "path": "regions/pacific-crest-trail-4-tuolumne-donner/android",
+      "validationSHA256": "ab07711657b940b87adcbd49b1624e1bf29df3f92cf174d7066be4b6f5f00d05"
+    },
+    "ios": {
+      "checksumsSHA256": "9de1dc5cbe1d552409f8bf47f4fe73f269804aa603a94643988a42e1947596c7",
+      "manifestSHA256": "cb99dd342b899cfc7d0791666e4b1bac71b3fa7f3321d8c534a9c68e019f2aa6",
+      "path": "regions/pacific-crest-trail-4-tuolumne-donner/ios",
+      "validationSHA256": "1c494fc8d969ef36e218348996da17998c44f94485740d90e3b97f366849ad75"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-4-tuolumne-donner",
+  "styleSHA256": "1afe82568dda722031802a683613a49955b2e32ecff540159baa91bdb9540d11",
+  "terrainLockSHA256": "b0f497f9d896fb8d086a5e65967071993e9725f4441937445e213eabee2b7e25",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Campo to Cajon Pass, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 17264640,
+      "path": "releases/pacific-crest-trail-1-campo-cajon/2.0.0/maps/basemap.mbtiles",
+      "sha256": "22c70780dbd331b6bde5428d14a61cd1daf84f6ad0a1b84d00bc08c30affd309",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "5f7a3a64a3e9a0ccbead198b1df760d3d704c1f36fdd26d3487fbb247f2c1051",
+        "tile_count": 2370
+      }
+    },
+    "grid": {
+      "bytes": 880640,
+      "path": "releases/pacific-crest-trail-1-campo-cajon/2.0.0/maps/grid.mbtiles",
+      "sha256": "628c5e6918ce095d851119a6815b726b83b1ce4452a44421c29943d4bebe2bdc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "34ecd7e450cbdb78e027860f339a52a5b46753d6a985abe3a05bd76b055c4573",
+        "tile_count": 2408
+      }
+    },
+    "hillshade": {
+      "bytes": 7507968,
+      "path": "releases/pacific-crest-trail-1-campo-cajon/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "80c73c3c68e40e159dce7f9fcf556dae749cf5e05eba09eb15fe7ead470aee8e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4e23e717c0092ecb1d7712fd150a61dab8b1358cf723d6c9e900d141ab5d8933",
+        "tile_count": 227
+      }
+    },
+    "topography": {
+      "bytes": 44855296,
+      "path": "releases/pacific-crest-trail-1-campo-cajon/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e8be1cc4b5796954b302c6fafedd1bd7d021debb41099f61d3d91e01995240bb",
+      "validation": {
+        "empty_tile_count": 46679,
+        "logical_tiles_sha256": "35750ff575a7921911cac1e39ae5a40d363987af9fd9184df0149fcceee89bc3",
+        "tile_count": 52136
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 24672256,
+    "path": "regions/pacific-crest-trail-1-campo-cajon/garmin/dist/OpenBareMap-Pacific-Crest-Trail-1-of-10.img",
+    "sha256": "e62fce3e58e4f20b65f2c054748c51ae036ce9be99d1010f08a2dd624cef88bd"
+  },
+  "geometryReport": {
+    "path": "build/pacific-crest-trail-1-campo-cajon-geometry/geometry-report.json",
+    "sha256": "6acd31b07de3d4ff43fae9833797f8123999592e663afc2eb86a55e52ceb2374"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12781303,
+    "footprintSHA256": "0a3048ec7cb4e01e97f5deab2d40d7541bf3586b17edadb8572c4e87a026441a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-1-campo-cajon/california-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "e16bfacdb3f3a8dcaf8317fa749daba99f06aada78daf7f3b5f6db2196cf538b",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 76920949,
+        "path": "regions/pacific-crest-trail-1-campo-cajon/android/OpenBareMap-Android.zip",
+        "sha256": "85073d1d38189c0c3d631983023a404f5c7d52d5c4c96e9083fa2813b25c6f98"
+      },
+      "checksumsSHA256": "56bdda9a228f366eb955213886e7057da665be78df0421a3bc2d4a603aab9578",
+      "manifestSHA256": "075365f5af0f0a6dc983366921e2e39f68d2ab9edf6c1dea73ba637502fd5550",
+      "path": "regions/pacific-crest-trail-1-campo-cajon/android",
+      "validationSHA256": "abfe363eb33af6bf3e9a09b7d542482ce13aeeb05e29d99f7d2425f51952292c"
+    },
+    "ios": {
+      "checksumsSHA256": "daa2bf21b634dede32f4f17f405fe02c2a5e1a3e4a0d345a7d801e45a1106a74",
+      "manifestSHA256": "8536e551a03300789aadcb749b85e9bbf2a5c179ff24182ca8a3736a1663b0a7",
+      "path": "regions/pacific-crest-trail-1-campo-cajon/ios",
+      "validationSHA256": "75c573ac4abfdb3ff0c918f78b5c5251cb1b28aeb7d4a641897ec1d0700144e3"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-1-campo-cajon",
+  "styleSHA256": "79323430be84183d5dcf212fd8ffaf72dd4e98dd4026d128b2f47e2873652082",
+  "terrainLockSHA256": "ebeb6ecf0b35b4a9835bc0220768ae40be5343f0650375d6d7fea6fdde1ad719",
+  "validation": "validation.json"
+}

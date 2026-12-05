@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Burney Falls to Ashland, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 21659648,
+      "path": "releases/pacific-crest-trail-6-burney-ashland/2.0.0/maps/basemap.mbtiles",
+      "sha256": "21e32050af11c87cfd3ddf3029efa3809fef0551c51d7e6a39b3b65ecc83844e",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "8029161e49eb215665b6e14ecdf44249b02660bea5323ac906d928de1e60ad1b",
+        "tile_count": 2961
+      }
+    },
+    "grid": {
+      "bytes": 995328,
+      "path": "releases/pacific-crest-trail-6-burney-ashland/2.0.0/maps/grid.mbtiles",
+      "sha256": "deea93d2b86dead3795e829cae458c9241c0be03ee531c11b62587772f781d39",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7e51c9f2f5e32aee2feaf90264d5fbc8edbb3d217867af08ab6f4367836c4613",
+        "tile_count": 2903
+      }
+    },
+    "hillshade": {
+      "bytes": 9109504,
+      "path": "releases/pacific-crest-trail-6-burney-ashland/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5e6b0348c1aa3af667ee1cba56202c110101b35282628c3fd960a8683aa3ab40",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7f5e471846041a3ff46029c40ed51857e473b3e91b23cbc2dfcb0fb342f54451",
+        "tile_count": 266
+      }
+    },
+    "topography": {
+      "bytes": 61489152,
+      "path": "releases/pacific-crest-trail-6-burney-ashland/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3e522afea8bd90bd01034a99b715c6f6867c3798cd2b06bf3bc0f2fcb7df0714",
+      "validation": {
+        "empty_tile_count": 73479,
+        "logical_tiles_sha256": "9bcc1e32bc5ef319292e2c22b3e8bcc169700579f933a77b8503272329922154",
+        "tile_count": 81257
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28649472,
+    "path": "regions/pacific-crest-trail-6-burney-ashland/garmin/dist/OpenBareMap-Pacific-Crest-Trail-6-of-10.img",
+    "sha256": "32e31190cc4e13526213312e82a1eef66562edc1c004a925819dd84f1de2e7e5"
+  },
+  "geometryReport": {
+    "path": "build/pacific-crest-trail-6-burney-ashland-geometry/geometry-report.json",
+    "sha256": "b4ca0441f9927f98686b929139e71b7dbc15d0a26bfc6ca2cad8d67ec6943a1b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13949853,
+    "footprintSHA256": "6290105627943628d96d3c87fc8e8fbe26e71ad625dddf2228ca077b0e91291e",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/pacific-crest-trail-6-burney-ashland/pacific-crest-trail-6-burney-ashland-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "806cee5273fbd143df3dcab2505f29459f314461534f4d214c96cc7af5ed95b0",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 99396068,
+        "path": "regions/pacific-crest-trail-6-burney-ashland/android/OpenBareMap-Android.zip",
+        "sha256": "f933e5b70754920e5657d330eb4b3850f9f4a1ee5aacea7ab757bfdcaa034c97"
+      },
+      "checksumsSHA256": "82c5be567ce21b21c1c62fed3c61dfb2bd74f6c52328ee330ffbcc6ce5842d6f",
+      "manifestSHA256": "6fa52852d3373996a89b118a0b8267be8c996e7c5b78eef449c529fe327dd706",
+      "path": "regions/pacific-crest-trail-6-burney-ashland/android",
+      "validationSHA256": "7f1ca69dbbea5dc948ab51bb52a7260f40e707b242e0f579569887f6a88bdb1a"
+    },
+    "ios": {
+      "checksumsSHA256": "5606e46ffac50f6384d32f541d1b17d20d58f0854581e5242b67bbbe59637833",
+      "manifestSHA256": "395b836416488801240e20f6228315fb77b1d630bbd64ddc09fbee5a287e3562",
+      "path": "regions/pacific-crest-trail-6-burney-ashland/ios",
+      "validationSHA256": "a6168fc14fc2908640536f9b6c6719ff4f87ab1b7d60034481d77a76194f5f2d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-6-burney-ashland",
+  "styleSHA256": "c59634a82d61a92cf22fe0b372a7314c1fd62122af5030f112be6a261a035fee",
+  "terrainLockSHA256": "705a0367d78786910d27c94571f8b8ec1d26e9f283ebd3c54e15bba78d1bcb33",
+  "validation": "validation.json"
+}
