@@ -143,7 +143,16 @@ def verify_site(site, website, output, count, revision):
             if href.startswith('https://openbaremap.com/maps/') and href.encode() not in home:
                 raise ValueError(f'Missing map area link at {origin}/: {href}')
     if site == 'openbaremap':
-        sitemap = read('/sitemap.xml')
+        published = {}
+        for path in ('/sitemap.xml', '/explore/caminos/', '/explore/islands/',
+                     '/explore/long-distance-walks/'):
+            published[path] = read(path)
+            source = website / site / path.lstrip('/')
+            if source.is_dir():
+                source /= 'index.html'
+            if published[path] != source.read_bytes():
+                raise ValueError(f'Public page differs from the staged site: {origin}{path}')
+        sitemap = published['/sitemap.xml']
         plan = json.loads((output / 'release-plan.json').read_text())
         previews = {entry['id']: entry['url'] for entry in json.loads((output / 'preview-regions.json').read_text())}
         for region in plan['regions']:

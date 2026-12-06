@@ -120,6 +120,32 @@ class CollectionPublicationTests(unittest.TestCase):
             with patch.object(delivery, 'public_bytes', return_value=(website / 'site/index.html').read_bytes()):
                 delivery.verify_site('appsbyonzy', website, website, 137, 'release')
 
+    def test_openbaremap_site_verification_compares_generated_topic_pages(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            website = root / 'website'
+            output = root / 'output'
+            for route in ('caminos', 'islands', 'long-distance-walks'):
+                page = website / 'openbaremap/explore' / route / 'index.html'
+                page.parent.mkdir(parents=True, exist_ok=True)
+                page.write_text(route)
+            sitemap = website / 'openbaremap/sitemap.xml'
+            sitemap.write_text('<urlset/>')
+
+            def public(url):
+                if '/explore/islands/' in url:
+                    return b'outdated islands page'
+                if '/explore/' in url:
+                    route = url.split('/explore/', 1)[1].split('/', 1)[0]
+                    return (website / 'openbaremap/explore' / route / 'index.html').read_bytes()
+                if '/sitemap.xml' in url:
+                    return sitemap.read_bytes()
+                return b'Explore 137 maps with'
+
+            with patch.object(delivery, 'public_bytes', side_effect=public):
+                with self.assertRaisesRegex(ValueError, 'Public page differs'):
+                    delivery.verify_site('openbaremap', website, output, 137, 'release')
+
     def test_failed_website_validation_preserves_both_public_catalogues(self):
         originals = {
             publisher.APP_CATALOGUE: b'{"regions": {"ireland": {}}, "mapVersions": {"ireland": "1"}}\n',
