@@ -68,10 +68,18 @@ class ExplorePagesTest(unittest.TestCase):
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', islands))
         self.assertEqual(len(linked), 23)
 
-    def test_renderer_writes_three_pages_with_valid_map_links(self):
+    def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
+        parks = render_topic('national-parks', set(REGIONS))
+        for region in ('us-yosemite', 'gros-morne', 'sierra-nevada',
+                       'patagonia-torres-del-paine', 'mount-kenya', 'tongariro'):
+            self.assertIn(f'href="/maps/{region}/"', parks)
+        linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
+        self.assertEqual(len(linked), 61)
+
+    def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:
             paths = render_explore_pages(Path(temporary), REGIONS)
-            self.assertEqual(len(paths), 3)
+            self.assertEqual(len(paths), 4)
             for path in paths:
                 page = path.read_text()
                 self.assertIn('<main class="wrap explore-page"', page)

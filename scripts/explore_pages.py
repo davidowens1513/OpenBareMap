@@ -7,7 +7,7 @@ from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, VIA_FRANCIGENA,
                      profile)
 
 
-EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks')
+EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks', 'national-parks')
 
 
 def item(region, *, title=None, description=None):
@@ -119,6 +119,45 @@ LONG_DISTANCE_WALKS = (
 )
 
 
+NATIONAL_PARKS = (
+    ('United States', tuple(item(region) for region in (
+        'us-yosemite', 'us-great-smoky-mountains', 'us-zion',
+        'us-yellowstone-grand-teton', 'us-grand-canyon', 'us-rocky-mountain',
+        'us-acadia', 'us-olympic', 'us-glacier', 'mount-rainier',
+        'north-cascades', 'us-sequoia-kings-canyon', 'us-shenandoah',
+        'us-canyonlands-needles', 'us-capitol-reef', 'us-big-bend',
+        'us-guadalupe-mountains', 'us-isle-royale', 'us-denali-park-road',
+    ))),
+    ('Canada', tuple(item(region) for region in (
+        'canadian-rockies-banff', 'canadian-rockies-jasper',
+        'canadian-rockies-kananaskis-waterton',
+        'vancouver-island-west-coast-trail', 'gros-morne',
+    ))),
+    ('Europe', tuple(item(region) for region in (
+        'sierra-nevada', 'picos-de-europa', 'cinque-terre', 'gran-sasso',
+        'sarek-padjelanta', 'oulanka-karhunkierros', 'durmitor',
+        'zagori-vikos-gorge', 'mount-olympus', 'rila-bulgaria',
+        'velebit-paklenica', 'llogara-karaburun', 'pirin', 'high-tatras',
+        'saxon-bohemian-switzerland',
+    ))),
+    ('Latin America', tuple(item(region) for region in (
+        'patagonia-torres-del-paine', 'patagonia-el-chalten',
+        'cotopaxi-quilotoa', 'cordillera-blanca', 'cerro-castillo',
+        'chapada-diamantina',
+    ))),
+    ('Africa & Asia', tuple(item(region) for region in (
+        'high-atlas-toubkal', 'kilimanjaro', 'cape-peninsula', 'mount-kenya',
+        'nepal-everest', 'mount-fuji-five-lakes',
+    ))),
+    ('Oceania', tuple(item(region) for region in (
+        'fiordland', 'aoraki-mount-cook-westland',
+        'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
+        'tongariro', 'abel-tasman-coast-track', 'blue-mountains',
+        'larapinta-trail', 'grampians-gariwerd', 'heaphy-northwest-kahurangi',
+    ))),
+)
+
+
 TOPICS = {
     'caminos': {
         'title': 'Camino hiking maps',
@@ -140,6 +179,13 @@ TOPICS = {
         'description': 'Free offline hiking maps for long-distance trails, thru-hikes, circuits and Great Walks around the world.',
         'lede': 'Long trails, multi-day routes and complete walking circuits. Routes split across several maps are described once with every section linked below.',
         'groups': LONG_DISTANCE_WALKS,
+    },
+    'national-parks': {
+        'title': 'National park hiking maps',
+        'eyebrow': 'Explore · National parks',
+        'description': 'Find free offline hiking maps centred on national parks around the world.',
+        'lede': 'Maps where a named national park is a primary focus, grouped by continent.',
+        'groups': NATIONAL_PARKS,
     },
 }
 

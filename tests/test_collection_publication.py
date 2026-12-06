@@ -125,7 +125,7 @@ class CollectionPublicationTests(unittest.TestCase):
             root = Path(temp)
             website = root / 'website'
             output = root / 'output'
-            for route in ('caminos', 'islands', 'long-distance-walks'):
+            for route in ('caminos', 'islands', 'long-distance-walks', 'national-parks'):
                 page = website / 'openbaremap/explore' / route / 'index.html'
                 page.parent.mkdir(parents=True, exist_ok=True)
                 page.write_text(route)
