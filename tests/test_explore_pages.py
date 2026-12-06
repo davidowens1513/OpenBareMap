@@ -33,6 +33,18 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(walks.count('href="/maps/pacific-crest-trail-'), 10)
         self.assertEqual(walks.count('href="/maps/via-francigena-'), 9)
 
+    def test_islands_excludes_ireland_scotland_greenland_and_iceland(self):
+        islands = render_topic('islands', set(REGIONS))
+        excluded = {
+            'ireland', 'scotland', 'greenland-arctic-circle-trail',
+            'iceland-southern-highlands', 'hornstrandir',
+            'east-iceland-viknaslodir', 'trollaskagi',
+        }
+        for region in excluded:
+            self.assertNotIn(f'href="/maps/{region}/"', islands)
+        linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', islands))
+        self.assertEqual(len(linked), 28)
+
     def test_renderer_writes_three_pages_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:
             paths = render_explore_pages(Path(temporary), REGIONS)

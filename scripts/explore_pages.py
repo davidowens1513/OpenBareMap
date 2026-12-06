@@ -70,14 +70,9 @@ MEDITERRANEAN_ISLANDS = (
 )
 
 ISLANDS = (
-    ('Atlantic and Nordic islands', (
-        item('ireland', description='The whole island of Ireland, including Northern Ireland and offshore islands.'),
-        *tuple(item(region) for region in (
-        'scotland', 'faroe-islands', 'azores', 'madeira', 'canary-islands',
-        'greenland-arctic-circle-trail', 'iceland-southern-highlands', 'hornstrandir',
-        'east-iceland-viknaslodir', 'trollaskagi',
-        )),
-    )),
+    ('Atlantic islands', tuple(item(region) for region in (
+        'faroe-islands', 'azores', 'madeira', 'canary-islands',
+    ))),
     ('Mediterranean islands', tuple(item(region) for region in MEDITERRANEAN_ISLANDS)),
     ('Islands further afield', tuple(item(region) for region in (
         'reunion', 'vancouver-island-west-coast-trail', 'us-isle-royale',
