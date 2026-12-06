@@ -32,6 +32,10 @@ class PreviewPublicationTests(unittest.TestCase):
     'Pacific Crest Trail 10/10 Snoqualmie Pass–Canada Border',
     'John Muir Trail',
     'Via Francigena',
+    'Camino Finisterre and Muxía',
+    'Vía de la Plata',
+    'Camino Mozárabe',
+    'Camino Lebaniego and Vadiniense',
    })
    legacy=out/'OpenBareMap/preview-v2/england-wales/index.html';catalog=json.loads((ROOT/'config/preview-regions.json').read_text());latest=next(e['url'] for e in catalog if e['id']=='england-wales')
    self.assertEqual(len([p for p in files if p.name=='index.html']),len(catalog)+1)

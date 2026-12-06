@@ -20,6 +20,7 @@ def record_project(output):
         'scripts/detailed_coverage_maps.py', 'scripts/prepare_iberian_camino_expansion.py',
         'scripts/build_iberian_camino_expansion.py', 'scripts/stage_iberian_camino_expansion.py',
         'tests/test_iberian_camino_expansion.py',
+        'tests/test_preview_publication.py',
         *(f'regions/{region}' for region in REGIONS),
         *(f'releases/{region}' for region in REGIONS),
     ]
