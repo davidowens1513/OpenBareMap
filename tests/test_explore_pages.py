@@ -26,6 +26,7 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(caminos.count('href="/maps/via-de-la-plata-'), 4)
         self.assertEqual(caminos.count('href="/maps/camino-mozarabe-'), 3)
         self.assertEqual(caminos.count('href="/maps/via-francigena-'), 9)
+        self.assertIn('href="/maps/rota-vicentina/"', caminos)
 
         walks = render_topic('long-distance-walks', set(REGIONS))
         self.assertEqual(walks.count('<h3>Appalachian Trail</h3>'), 1)
@@ -34,6 +35,7 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(walks.count('href="/maps/appalachian-trail-'), 8)
         self.assertEqual(walks.count('href="/maps/pacific-crest-trail-'), 10)
         self.assertNotIn('href="/maps/via-francigena-', walks)
+        self.assertNotIn('href="/maps/rota-vicentina/"', walks)
 
     def test_islands_excludes_ireland_scotland_greenland_and_iceland(self):
         islands = render_topic('islands', set(REGIONS))

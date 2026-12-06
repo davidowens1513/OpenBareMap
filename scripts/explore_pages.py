@@ -59,13 +59,14 @@ CAMINOS = (
             'camino-mozarabe-3-cordoba-merida',
         ),
     )),
-    ('Other pilgrim routes', (
+    ('Other routes', (
         series(
             'Via Francigena',
             'The full pilgrimage route from Canterbury to Santa Maria di Leuca, '
             'via Reims, Lausanne, Rome, Benevento and Bari, divided into nine maps.',
             *VIA_FRANCIGENA,
         ),
+        item('rota-vicentina'),
     )),
 )
 
@@ -114,7 +115,6 @@ LONG_DISTANCE_WALKS = (
             'northern-kungsleden', 'central-kungsleden', 'southern-kungsleden',
         ),
         item('alps-west', title='Tour du Mont Blanc'),
-        item('rota-vicentina'),
         item('peaks-of-the-balkans'),
         item('menalon-trail'),
         item('lycian-way'),
