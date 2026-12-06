@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete South West Coast Path from Minehead to South Haven Point, including its mapped alternatives, in a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 121520128,
+      "path": "releases/south-west-coast-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "dc97e9c8e204d284098bba7655c07d693b3759a5aad8212302ba552f71ecf284",
+      "validation": {
+        "empty_tile_count": 3216,
+        "logical_tiles_sha256": "1db5a7536d20901037299b8699d4c8cf35be222bf152f1c608dbdb250dec185b",
+        "tile_count": 7993
+      }
+    },
+    "grid": {
+      "bytes": 2609152,
+      "path": "releases/south-west-coast-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "20371fa151b412902bdf3a606d2f314fa727b8e9692a6a5bdbd8581093d57c41",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f8107ea4499c55204ffb0949947a0cc0124e86fb7ace247611831a6ba2655a8f",
+        "tile_count": 8115
+      }
+    },
+    "hillshade": {
+      "bytes": 9269248,
+      "path": "releases/south-west-coast-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "06a31f866988442e8a903a9ce6e70265d69cd63a6b0d65c8bce44111780cb1ac",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ca0620e1fddfd9aa7a8740a499ce227482fac67fbadc7b441efa99bf15c7f884",
+        "tile_count": 670
+      }
+    },
+    "topography": {
+      "bytes": 26746880,
+      "path": "releases/south-west-coast-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a1617c5a6fdf651a76e4b87b64816c97583fffc0745efae1367dfaf0038334b1",
+      "validation": {
+        "empty_tile_count": 75368,
+        "logical_tiles_sha256": "3a39e0a0676f6cfdb44588e889a68f5398fadcc24e40b80ecd505fe7616d4deb",
+        "tile_count": 84304
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 47876096,
+    "path": "regions/south-west-coast-path/garmin/dist/OpenBareMap-South-West-Coast-Path.img",
+    "sha256": "ee3d98279cd5b661b908bd3eff60f7cbdf78e0723ef84081b9a6adf8feee0880"
+  },
+  "geometryReport": {
+    "path": "build/south-west-coast-path-geometry/geometry-report.json",
+    "sha256": "ccaa00693bf2bc6144ac6164e8fd0b6076c1e8f280fba11bec1888904958ce78"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 99139298,
+    "footprintSHA256": "c98e00d320d5b56c915e8347206e3a6f9d16d86575c050dd9cd8ade00e2f085b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/south-west-coast-path/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "9335e094de37273354f08887f7e5d9ddd9965e1d00ce9305282daeaf7a847fe3",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 171859006,
+        "path": "regions/south-west-coast-path/android/OpenBareMap-Android.zip",
+        "sha256": "8605296545db1c42185889d7b261868c2a98c808c6568193f67b73b0f682c55f"
+      },
+      "checksumsSHA256": "63d899e662b7280ee35535930a4859fa3cfd7d58bceb48e2e85853d58718c7a6",
+      "manifestSHA256": "3563af0dfc5255fcfdbf3fadbe67134ea21ec40f4af5afff6eb66b78a17737a8",
+      "path": "regions/south-west-coast-path/android",
+      "validationSHA256": "8aa7b7c1d3941dcaa7d3735a21febd9d5d6aa7901db7bc23bc6e6c48bdc70b06"
+    },
+    "ios": {
+      "checksumsSHA256": "ccb561b69777ffe994adf6530cef381821ed90271a07775439d11c16875979bf",
+      "manifestSHA256": "b72d3859e70e937f0d46909fc47715149a8613d83548e2e8eb340522a6540274",
+      "path": "regions/south-west-coast-path/ios",
+      "validationSHA256": "9b4c8021907e7bdca96888094d1ba9ee58788a8589236cfba27e43f36b616ce9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "south-west-coast-path",
+  "styleSHA256": "f2b7b858487c4cdf7ea538351c26a3dfd140c14b5edd18842d4c775cee479d28",
+  "terrainLockSHA256": "f13fa5de292c4c88f5c6e96d8b4b26e411c20db6cf1732def7b46b3f32c4655a",
+  "validation": "validation.json"
+}

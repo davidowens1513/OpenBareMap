@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Wicklow Way from Marlay Park to Clonegal through the Dublin and Wicklow Mountains, in a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39571456,
+      "path": "releases/wicklow-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ef52e86f977a6190854c413d26de403b083e134ecb747abc66c9e57724b9d295",
+      "validation": {
+        "empty_tile_count": 12,
+        "logical_tiles_sha256": "464f0f7972acc6400bb5bca237d9b62a7200f6e0fd2e4bba69b8bde9f0c12d1b",
+        "tile_count": 1397
+      }
+    },
+    "grid": {
+      "bytes": 421888,
+      "path": "releases/wicklow-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "69923f2428495db765543d602ed82f03db521d0334eaf2e17cb8b44a85bf33ec",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cdb6357df1f8959378994ecff7f9b128b865fe7a0ea29ef5cc371b9168ffafd0",
+        "tile_count": 1353
+      }
+    },
+    "hillshade": {
+      "bytes": 2732032,
+      "path": "releases/wicklow-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4de665e228402288f187e22504fbe67e4560fb1c8f6e0026da1067c8bfa9009d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bf4097d0ec568a7c94faeaeb2534d7213ca327d018e26b5b040088e16e935906",
+        "tile_count": 128
+      }
+    },
+    "topography": {
+      "bytes": 8495104,
+      "path": "releases/wicklow-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e61a7a3b9ba4272e0c7d507833f89b9c3d574d9548278980f3a8841cda367d15",
+      "validation": {
+        "empty_tile_count": 28532,
+        "logical_tiles_sha256": "de9f1f9a690b5bf6a28ae6b59b1d0f352307d7c52b5a43af5315b3751f77f217",
+        "tile_count": 31769
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12384256,
+    "path": "regions/wicklow-way/garmin/dist/OpenBareMap-Wicklow-Way.img",
+    "sha256": "a337f7fd6c030bd63bda397621b33a555d7090f46368695cdd5a055f8f9263cd"
+  },
+  "geometryReport": {
+    "path": "build/wicklow-way-geometry/geometry-report.json",
+    "sha256": "87522220a345148bb4b9155c8a873bbc3a6a9774ef8f89c0565f0cc01fed9b9f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39928141,
+    "footprintSHA256": "c8026daed7a9677ae18af44c61e7e31d22845f07b3206e5b822a16bb8e8fae39",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/wicklow-way/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "861e1399c768f75190100668c6463883c96744e4a4bc006ccc307ccdf119fe59",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 56369183,
+        "path": "regions/wicklow-way/android/OpenBareMap-Android.zip",
+        "sha256": "de37d7f16faa181f427b7fc53ae3f17bf16af0cf14e7acbd7c6fc359e6f89a10"
+      },
+      "checksumsSHA256": "aeb2b6eaad31761df437508e07bd2aa10802337882ad6449dda7ca90163e984a",
+      "manifestSHA256": "5c0c5ff57dcac7d36085a9c35f8c54af6264ed15791bd4d8f875d21191ed5a8f",
+      "path": "regions/wicklow-way/android",
+      "validationSHA256": "01c6c6f203f50e9645b627d77346956f32c2d7902ff40d0f49ea197fab5ff34c"
+    },
+    "ios": {
+      "checksumsSHA256": "f42e58c7f7a1e1ef553ad1ecfa95771d2d17a3597cd6161ded8e7505c6f4358c",
+      "manifestSHA256": "481141d90b453cd4461493e50f5942fb099df3d8f16b8245bb1cb8a1a24722dd",
+      "path": "regions/wicklow-way/ios",
+      "validationSHA256": "8c540327358c73fd50551a603a1e3cbcfbb38c57cb5f2c95d6cda868e49a84ca"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "wicklow-way",
+  "styleSHA256": "2ce59c4743a3f9410f17d15ad69be075f304498caa8c280ee135b72dda52ba33",
+  "terrainLockSHA256": "6e09071691f81cdc2499f89ebb9b828daca3bbeef35bbabf7154550341bad84b",
+  "validation": "validation.json"
+}

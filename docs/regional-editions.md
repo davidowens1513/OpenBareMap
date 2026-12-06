@@ -1644,6 +1644,37 @@ sitemap, deploy both Pages sites, and record the release in all three Git
 repositories. The resulting catalogue contains 206 maps, including 84 maps on
 the National Parks page.
 
+## UK and Ireland long-distance trails
+
+Five route-corridor editions cover the complete South West Coast Path, West
+Highland Way, Kerry Way, Dingle Way and Wicklow Way. Each map follows the
+complete pinned OpenStreetMap hiking relation, including mapped alternatives,
+and clips the map to a 10 km corridor around that linework. No straight
+connectors are inserted across gaps or between alternatives.
+
+The source snapshot is the 5 December 2026 Geofabrik release. The measured
+display linework is 1,064.9 km for the South West Coast Path, 153.6 km for the
+West Highland Way, 221.4 km for the Kerry Way, 163.2 km for the Dingle Way and
+128.5 km for the Wicklow Way. These figures measure every distinct way in the
+pinned relations, so they can be longer than a published end-to-end distance
+where an OpenStreetMap relation contains alternatives.
+
+UK maps use British National Grid; Irish maps use Irish Transverse Mercator.
+All five editions use Copernicus GLO-30 terrain, 20 m contours, mobile build
+`r3`, Garmin package `2.0.0-r1` and Garmin family IDs 5038–5042. They appear in
+the Long-distance walks collection under United Kingdom & Ireland, increasing
+the complete catalogue to 211 maps.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/prepare_uk_ireland_trails.py
+python3 scripts/build_uk_ireland_trails.py --sources-only
+python3 scripts/build_uk_ireland_trails.py
+python3 scripts/stage_uk_ireland_trails.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+```
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and

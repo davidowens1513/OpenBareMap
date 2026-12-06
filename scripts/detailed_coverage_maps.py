@@ -9,7 +9,8 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import NORDIC_ATLANTIC_WALKING, UK_IRELAND_NATIONAL_PARKS, US_PARK_WALKING, profile
+from regions import (NORDIC_ATLANTIC_WALKING, UK_IRELAND_NATIONAL_PARKS,
+                     UK_IRELAND_TRAILS, US_PARK_WALKING, profile)
 
 
 SPECS = {
@@ -832,6 +833,25 @@ for _region in UK_IRELAND_NATIONAL_PARKS:
     _labels = [(key, 10 if index % 2 == 0 else -110, -12 if index % 2 == 0 else 24)
                for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]
     SPECS[_region] = {'labels': _labels, 'road_refs': (), 'scale': 20}
+
+for _region in UK_IRELAND_TRAILS:
+    _edition = profile(_region)
+    _labels = [(key, 10 if index % 2 == 0 else -110, -12 if index % 2 == 0 else 24)
+               for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]
+    SPECS[_region] = {'labels': _labels, 'road_refs': (), 'scale': 20}
+
+SPECS['south-west-coast-path']['labels'] = [
+    ('minehead', 10, -12), ('st-ives', -110, 24), ('plymouth', 10, -12),
+    ('weymouth', 10, 30), ('south-haven', -220, -30),
+]
+SPECS['dingle-way']['labels'] = [
+    ('tralee', 10, -12), ('dingle', 10, 34),
+    ('dunquin', -130, -18), ('castlegregory', -110, 24),
+]
+SPECS['wicklow-way']['labels'] = [
+    ('marlay', -180, 24), ('glendalough', -210, -30),
+    ('glenmalure', 10, 40), ('clonegal', 10, -12),
+]
 
 
 def geometry_parts(geometry, kind):

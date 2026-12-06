@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete West Highland Way from Milngavie to Fort William via Loch Lomond, Rannoch Moor and Glen Coe, in a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 27533312,
+      "path": "releases/west-highland-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "33ea998a74793a9af90744276935ab8197ab723f48c16b591dc58b5261e6de8f",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "13799bf87ef645c6ae788a12d15847bb7502458a04a7c7882e4714e3cafb085f",
+        "tile_count": 2372
+      }
+    },
+    "grid": {
+      "bytes": 712704,
+      "path": "releases/west-highland-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "2617a23ee1773fdad04a6e419972653c4094481afbef42c30389b3bc5ef4e009",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9b58f624f8645e1c1a1ad982c3cf61a28cb48a0bfe19930046ea1ca027b2560e",
+        "tile_count": 2313
+      }
+    },
+    "hillshade": {
+      "bytes": 5185536,
+      "path": "releases/west-highland-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3c048bc5aa12f569b85fb08c6799845ef5eab91347ee7966290cd66a90cc9d38",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2244ac547a5d2fc35fd6d389d5d9acce8ca21fdcc924b105b93dfa2ff5f4bed5",
+        "tile_count": 206
+      }
+    },
+    "topography": {
+      "bytes": 22605824,
+      "path": "releases/west-highland-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "317d217d1b202b517ed6d6274f6356d8c9c892c0e828926a97ee0ecd4eb482df",
+      "validation": {
+        "empty_tile_count": 56995,
+        "logical_tiles_sha256": "0a267c47c371bdd1e57cefa5d1c6093e5d48cd84e8bd04477ad9c5a38287aecd",
+        "tile_count": 63052
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12750848,
+    "path": "regions/west-highland-way/garmin/dist/OpenBareMap-West-Highland-Way.img",
+    "sha256": "db4bc667539b3715e04f164d54c116ec999ed31fc0ad537da9f029d6f4cf5209"
+  },
+  "geometryReport": {
+    "path": "build/west-highland-way-geometry/geometry-report.json",
+    "sha256": "3ce9456d5e46b79b83794140dfe9f823657646010fc9932692a9895f20b727ca"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 31488103,
+    "footprintSHA256": "527463f4a1c249b44f0c372ec825d2647e85e1848fa33fd344c1bd3526744341",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/west-highland-way/scotland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "14836898c0b5b89e6e551925d7fa36ac34562b5c85a8d5b2b40e0dd1f5e21710",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64382436,
+        "path": "regions/west-highland-way/android/OpenBareMap-Android.zip",
+        "sha256": "a37d8475d3b46da62060aed10475568ef4c97c8c29d9a3fce43bbc909469865b"
+      },
+      "checksumsSHA256": "a4ff3cf681dd033f9fc76eaf73a58839247bacd30aa9942a1a03b3208c1e53ba",
+      "manifestSHA256": "279e39e69c2f643939967d892cd49e32c53b9880d7c137aa8cdfc3cc7eadad12",
+      "path": "regions/west-highland-way/android",
+      "validationSHA256": "0a9691b60c12a19c69e61791380ed5acccbbbe381cb3f8e0406992ec45c836d7"
+    },
+    "ios": {
+      "checksumsSHA256": "00465b3c22bab3f408a8dac0e1200d60d1246f6872f9b17935e128e30b258021",
+      "manifestSHA256": "84a04bafb671196f1d258de74678b6adf52d4e4d64bcd0d7feeeb9852a5e1bfb",
+      "path": "regions/west-highland-way/ios",
+      "validationSHA256": "ab79b17b6fb309e18e8e82c1a318d8e0d711754a67403d9b2ad2ec0718c259aa"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "west-highland-way",
+  "styleSHA256": "109c0cb18f72053691327566ec24573bd006f1a7987f9681ed73c4c95b7fbb0b",
+  "terrainLockSHA256": "f5a7bc769391b39db10d7ba6b2c054b730d41f3bda6c24f088984c6a3458ca56",
+  "validation": "validation.json"
+}

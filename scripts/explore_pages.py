@@ -4,7 +4,7 @@ from html import escape
 from pathlib import Path
 
 from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, VIA_FRANCIGENA,
-                     UK_IRELAND_NATIONAL_PARKS, profile)
+                     UK_IRELAND_NATIONAL_PARKS, UK_IRELAND_TRAILS, profile)
 
 
 EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks', 'national-parks')
@@ -94,6 +94,7 @@ ISLANDS = (
 
 
 LONG_DISTANCE_WALKS = (
+    ('United Kingdom & Ireland', tuple(item(region) for region in UK_IRELAND_TRAILS)),
     ('North American long trails', (
         series(
             'Appalachian Trail',

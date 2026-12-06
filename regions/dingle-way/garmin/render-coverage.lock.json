@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -10.610157369846014,
+    52.00939947146004,
+    -9.560150626735128,
+    52.402979354052555
+  ],
+  "contextEnvelope": [
+    -10.610157369846014,
+    52.00939947146004,
+    -9.560150626735128,
+    52.402979354052555
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 36659,
+    "path": "regions/dingle-way/garmin/render-coverage.geojson",
+    "sha256": "61dfed51aa35b429998de410522195e5a67ae1ced63970e9990333768726cb40"
+  },
+  "inputs": [
+    {
+      "path": "regions/dingle-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "43a252f4bfcd037ef6657ca6cf9b480b18f1efb6da5d3e9bdb6be475009e105a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "castlegregory": [
+      -10.02,
+      52.257
+    ],
+    "dingle": [
+      -10.27,
+      52.14
+    ],
+    "dunquin": [
+      -10.456,
+      52.132
+    ],
+    "tralee": [
+      -9.704,
+      52.267
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "dingle-way",
+  "transparentNativeMap": true
+}

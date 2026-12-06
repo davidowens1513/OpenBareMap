@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Dingle Way circuit from Tralee around Corca Dhuibhne via Dingle, Dunquin and Castlegregory, in a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7954432,
+      "path": "releases/dingle-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "fd9e5ebf9f09fcb3c42999bfc8033cfcc991f2644212e2af666e8ad8cae89e30",
+      "validation": {
+        "empty_tile_count": 440,
+        "logical_tiles_sha256": "6b36104f30cb41e6a47b739bfc18f102ace374ab576ff75a60c9235b196ecdc2",
+        "tile_count": 1312
+      }
+    },
+    "grid": {
+      "bytes": 450560,
+      "path": "releases/dingle-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "39ef78afca353a51ac85ab236c9d52759b387cb18fcb5c342f4134a0b47f30aa",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dcd72b6d4da18c9588323fc742af136c18cdd89008ef808e4ce71937cf441537",
+        "tile_count": 1382
+      }
+    },
+    "hillshade": {
+      "bytes": 1417216,
+      "path": "releases/dingle-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "955056c4397156a3ca68cbf827f6f5c5ed7875e7f9d63be6697a9e2595065e0d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cc0fa31fc56680c4bc66d97c724cc9a6636f02d57ec0428dde94e66247cd43b6",
+        "tile_count": 122
+      }
+    },
+    "topography": {
+      "bytes": 5828608,
+      "path": "releases/dingle-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "81183d55cc081085980352242687b33d05d041a7c00ec076929eccc684844ae6",
+      "validation": {
+        "empty_tile_count": 22315,
+        "logical_tiles_sha256": "41b7e1118d445b2f7b32eabd7c26131729850d0a0c81dd73866c6ad9fb2ff352",
+        "tile_count": 24496
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3436032,
+    "path": "regions/dingle-way/garmin/dist/OpenBareMap-Dingle-Way.img",
+    "sha256": "1316d9dab96b7e1a0d19a1de5e39efe27dfaf7fd0f028eee522522ff552d3bc3"
+  },
+  "geometryReport": {
+    "path": "build/dingle-way-geometry/geometry-report.json",
+    "sha256": "e3c7356ebaf57f8b64f38f6016c68acfff234cf6d9835276d7a3df23150e241f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10894884,
+    "footprintSHA256": "43a252f4bfcd037ef6657ca6cf9b480b18f1efb6da5d3e9bdb6be475009e105a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/dingle-way/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "00d27d76b666e759a90a85927127ecc3e8564123ec526343b3d569288e3ea2a1",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 21662677,
+        "path": "regions/dingle-way/android/OpenBareMap-Android.zip",
+        "sha256": "7736c1706718e62541499b339a7e856b9d6f56eeb0b71c7962644da2c60a5882"
+      },
+      "checksumsSHA256": "57d27e0b07c410bda530582371e8d7bc2b6600166afac591bc0103e4e067d09a",
+      "manifestSHA256": "b844348b4ce1e194b5bc440ab8be28a57765f6dd32b80db16d97f7b8158b56c9",
+      "path": "regions/dingle-way/android",
+      "validationSHA256": "64fc487e33cc7e849522d30f498d7e7ca039eeda3b57b919dee944bd20b0b94e"
+    },
+    "ios": {
+      "checksumsSHA256": "1981fe9a177a82334bd2cc707405a8bec60c0dce41fc4b2a2e8655e902585145",
+      "manifestSHA256": "7a43367ed0ba962f768f781dfa56c7673caea32d8fdb45ac49e47c1a6b1f8f5c",
+      "path": "regions/dingle-way/ios",
+      "validationSHA256": "291735e48309a8c1dee8c425d3d190fae5b4bc7cfc354700c80d11a7212d6944"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "dingle-way",
+  "styleSHA256": "ce54c306b959a72c76b564d95a71d080127e6da63fe69aefdf3632fe65339372",
+  "terrainLockSHA256": "fb1906f041396169ef0f060a9a9063b77470f7ba7e17a255105ebb1431c4d6d5",
+  "validation": "validation.json"
+}

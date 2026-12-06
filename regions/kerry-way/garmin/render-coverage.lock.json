@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -10.366411046051004,
+    51.66676949615381,
+    -9.346983081394022,
+    52.153903262881954
+  ],
+  "contextEnvelope": [
+    -10.366411046051004,
+    51.66676949615381,
+    -9.346983081394022,
+    52.153903262881954
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 39029,
+    "path": "regions/kerry-way/garmin/render-coverage.geojson",
+    "sha256": "8b17c6f3cf303ec68d057fac90067f1143d57197321a1390f5a898df7313ca89"
+  },
+  "inputs": [
+    {
+      "path": "regions/kerry-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "7d7b46c3408d121be3f2b7e8f4afacb6c383c505468635e973cb2a05df41a110"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "glenbeigh": [
+      -9.939,
+      52.057
+    ],
+    "kenmare": [
+      -9.584,
+      51.881
+    ],
+    "killarney": [
+      -9.507,
+      52.059
+    ],
+    "waterville": [
+      -10.173,
+      51.828
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "kerry-way",
+  "transparentNativeMap": true
+}

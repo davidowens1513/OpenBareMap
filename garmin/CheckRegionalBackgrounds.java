@@ -220,6 +220,11 @@ public class CheckRegionalBackgrounds {
    case "ie-wild-nephin" -> new double[][]{{-10.115,54.076},{-9.153,54.076},{-9.634,54.394}};
    case "ie-dowth-bru-na-boinne" -> new double[][]{{-6.678,53.703},{-6.220,53.703},{-6.449,53.859}};
    case "ie-mara-ciarrai" -> new double[][]{{-10.921,51.993},{-9.740,51.993},{-10.330,52.411}};
+   case "south-west-coast-path" -> new double[][]{{-5.935,50.600},{-1.703,50.600},{-3.819,49.790},{-3.819,51.411}};
+   case "west-highland-way" -> new double[][]{{-5.358,56.382},{-4.078,56.382},{-4.718,55.772},{-4.718,56.992}};
+   case "kerry-way" -> new double[][]{{-10.446,51.910},{-9.267,51.910},{-9.857,51.587},{-9.857,52.234}};
+   case "dingle-way" -> new double[][]{{-10.690,52.206},{-9.480,52.206},{-10.085,51.929},{-10.085,52.483}};
+   case "wicklow-way" -> new double[][]{{-6.876,52.986},{-5.975,52.986},{-6.426,52.526},{-6.426,53.447}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

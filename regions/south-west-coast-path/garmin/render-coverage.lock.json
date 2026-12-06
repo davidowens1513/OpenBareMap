@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    -5.854634999025434,
+    49.86969612018354,
+    -1.7832307061661776,
+    51.33084256148736
+  ],
+  "contextEnvelope": [
+    -5.854634999025434,
+    49.86969612018354,
+    -1.7832307061661776,
+    51.33084256148736
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 228525,
+    "path": "regions/south-west-coast-path/garmin/render-coverage.geojson",
+    "sha256": "ed7f538e328d164c9ec7c42ae8bc80cb06d4a14f1d214c0ab12ff13ae6e92eee"
+  },
+  "inputs": [
+    {
+      "path": "regions/south-west-coast-path/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c98e00d320d5b56c915e8347206e3a6f9d16d86575c050dd9cd8ade00e2f085b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "minehead": [
+      -3.475,
+      51.205
+    ],
+    "plymouth": [
+      -4.142,
+      50.371
+    ],
+    "south-haven": [
+      -1.948,
+      50.674
+    ],
+    "st-ives": [
+      -5.48,
+      50.211
+    ],
+    "weymouth": [
+      -2.454,
+      50.61
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "south-west-coast-path",
+  "transparentNativeMap": true
+}

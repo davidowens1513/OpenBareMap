@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -6.796355891873603,
+    52.60556499727344,
+    -6.054658400648581,
+    53.36718266070413
+  ],
+  "contextEnvelope": [
+    -6.796355891873603,
+    52.60556499727344,
+    -6.054658400648581,
+    53.36718266070413
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 36394,
+    "path": "regions/wicklow-way/garmin/render-coverage.geojson",
+    "sha256": "35ae94ae242ec1185fd4c4f9db3caabe6aac7f7cc0c34ee349944b7089e453b2"
+  },
+  "inputs": [
+    {
+      "path": "regions/wicklow-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c8026daed7a9677ae18af44c61e7e31d22845f07b3206e5b822a16bb8e8fae39"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "clonegal": [
+      -6.645,
+      52.691
+    ],
+    "glendalough": [
+      -6.327,
+      53.011
+    ],
+    "glenmalure": [
+      -6.4,
+      52.955
+    ],
+    "marlay": [
+      -6.268,
+      53.278
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "wicklow-way",
+  "transparentNativeMap": true
+}
