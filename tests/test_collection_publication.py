@@ -4,16 +4,35 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 import collection_delivery as delivery
-from stage_map_collection import APP_COUNT_PATTERNS, PageLinks, area_page, update_counts, validate_coverage_graphic
+from stage_map_collection import (APP_COUNT_PATTERNS, PageLinks, area_page, update_counts,
+                                  update_sitemap, validate_coverage_graphic)
 import stage_us_national_parks as publisher
 
 
 class CollectionPublicationTests(unittest.TestCase):
+    def test_sitemap_records_modified_date_for_new_and_existing_release_urls(self):
+        with TemporaryDirectory() as temp:
+            sitemap = Path(temp) / 'sitemap.xml'
+            sitemap.write_text(
+                '<?xml version="1.0" encoding="utf-8"?>'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                '<url><loc>https://openbaremap.com/explore/caminos/</loc>'
+                '<lastmod>2026-01-01</lastmod></url></urlset>')
+            update_sitemap(sitemap, ('new-map',), lastmod='2026-12-06')
+            tree = ET.parse(sitemap)
+            entries = {
+                item.findtext('{*}loc'): item.findtext('{*}lastmod')
+                for item in tree.findall('{*}url')
+            }
+            self.assertEqual(entries['https://openbaremap.com/explore/caminos/'], '2026-12-06')
+            self.assertEqual(entries['https://openbaremap.com/maps/new-map/'], '2026-12-06')
+
     def test_generated_area_page_has_user_facing_android_guidance(self):
         entries = {
             platform: {

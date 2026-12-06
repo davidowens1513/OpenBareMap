@@ -36,8 +36,9 @@ def record_project(output):
         'scripts/prepare_pilgrimage_and_area_maps.py',
         'scripts/build_pilgrimage_and_area_maps.py',
         'scripts/stage_pilgrimage_and_area_maps.py',
+        'scripts/stage_map_collection.py', 'scripts/collection_delivery.py',
         'tests/test_pilgrimage_and_area_maps.py', 'tests/test_explore_pages.py',
-        'tests/test_preview_publication.py',
+        'tests/test_preview_publication.py', 'tests/test_collection_publication.py',
         *(f'regions/{region}' for region in REGIONS),
         *(f'releases/{region}' for region in REGIONS),
     ]

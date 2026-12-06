@@ -3,6 +3,7 @@
 
 import argparse
 from collections import Counter
+from datetime import date
 from html import escape
 from html.parser import HTMLParser
 import json
@@ -19,7 +20,7 @@ from detailed_coverage_maps import SPECS, coverage_svg
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
-from regions import profile
+from regions import REGIONS, profile
 from stage_mountain_editions import PUBLIC, download_row, publish, stage, stage_website_archive
 from stage_worldwide_trekking import merge_worldwide_catalogue
 
@@ -192,19 +193,30 @@ def source_note(region):
     return ' · '.join(notes)
 
 
-def update_sitemap(path, regions):
+def update_sitemap(path, regions, lastmod=None):
     tree = ET.parse(path)
     root = tree.getroot()
     namespace = root.tag.removesuffix('urlset')
-    existing = {item.findtext(namespace + 'loc') for item in root}
+    existing = {item.findtext(namespace + 'loc'): item for item in root}
+    modified = lastmod or date.today().isoformat()
     for route in EXPLORE_ROUTES:
         url = f'{SITE_URL}/explore/{route}/'
         if url not in existing:
-            ET.SubElement(ET.SubElement(root, namespace + 'url'), namespace + 'loc').text = url
+            existing[url] = ET.SubElement(root, namespace + 'url')
+            ET.SubElement(existing[url], namespace + 'loc').text = url
+        item = existing[url].find(namespace + 'lastmod')
+        if item is None:
+            item = ET.SubElement(existing[url], namespace + 'lastmod')
+        item.text = modified
     for region in regions:
         url = f'{SITE_URL}/maps/{region}/'
         if url not in existing:
-            ET.SubElement(ET.SubElement(root, namespace + 'url'), namespace + 'loc').text = url
+            existing[url] = ET.SubElement(root, namespace + 'url')
+            ET.SubElement(existing[url], namespace + 'loc').text = url
+        item = existing[url].find(namespace + 'lastmod')
+        if item is None:
+            item = ET.SubElement(existing[url], namespace + 'lastmod')
+        item.text = modified
     if namespace:
         ET.register_namespace('', namespace[1:-1])
     ET.indent(tree, space='  ')
@@ -369,7 +381,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
                     raise ValueError(f'{region}: add a contextual coverage graphic or a renderer specification')
             changed += [page, coverage]
         update_directory(maps / 'index.html', countries, groups)
-        changed += render_explore_pages(standalone, entries)
+        changed += render_explore_pages(standalone, REGIONS)
         update_sitemap(standalone / 'sitemap.xml', entries)
         validate_release(output, prepared)
         archives = [('openbaremap', 'openbaremap-pages.zip'), ('site', 'appsbyonzy-pages.zip')]
@@ -387,6 +399,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
 def validate_pages_archives(output, website, regions):
     pages = [
         'index.html', 'maps/index.html', 'sitemap.xml',
+        *(f'explore/{route}/index.html' for route in EXPLORE_ROUTES),
         *(f'maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
     ]
     for name, root, paths in (('openbaremap', 'openbaremap', pages), ('appsbyonzy', 'site', ['index.html'])):
