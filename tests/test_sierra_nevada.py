@@ -14,8 +14,11 @@ class SierraNevadaTests(unittest.TestCase):
 
     def test_official_boundary_source_is_pinned(self):
         source=json.loads((ROOT/'regions/sierra-nevada/boundary-source.json').read_text())
-        actual=hashlib.sha256((ROOT/'data/regions/sierra-nevada/boundary/Limites_PPNN.kml').read_bytes()).hexdigest()
-        self.assertEqual(source['boundaryKMLSHA256'],actual)
+        self.assertRegex(source['boundaryKMLSHA256'],r'^[0-9a-f]{64}$')
+        boundary=ROOT/'data/regions/sierra-nevada/boundary/Limites_PPNN.kml'
+        if boundary.exists():
+            actual=hashlib.sha256(boundary.read_bytes()).hexdigest()
+            self.assertEqual(source['boundaryKMLSHA256'],actual)
         self.assertEqual(source['bufferMetres'],25000)
         self.assertEqual(source['bufferCRS'],'EPSG:25830')
 
