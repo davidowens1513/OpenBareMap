@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Camino Moz\u00e1rabe from Almer\u00eda through Guadix to Granada, including the Toc\u00f3n de Qu\u00e9ntar variant, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 35713024,
+      "path": "releases/camino-mozarabe-1-almeria-granada/2.0.0/maps/basemap.mbtiles",
+      "sha256": "61374467d920a6b4101544b7cd66aa35655bf4c758dcc1c6e750a6ff20a0f4aa",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "d96eaacba7cc88713ab5a8d1d693a9b61f0442a39ac2783b6d0152f63709830a",
+        "tile_count": 1365
+      }
+    },
+    "grid": {
+      "bytes": 487424,
+      "path": "releases/camino-mozarabe-1-almeria-granada/2.0.0/maps/grid.mbtiles",
+      "sha256": "ad785b59c02cecb37d864cb89b2357bcdb668cfc80863a440bcf2df6d58eb8b3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b86e7f13414d8ec2af77712ab268cf099ded648c52e860d0114cda62f352f610",
+        "tile_count": 1345
+      }
+    },
+    "hillshade": {
+      "bytes": 3862528,
+      "path": "releases/camino-mozarabe-1-almeria-granada/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4bf860a47f9b92351c6d5576c3a53c3c05ed6b9644fe67f6070e5a16f34d5742",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e7bf04940e85189a81c18701221fae7ced448e697c42c3f05515a699f26222b8",
+        "tile_count": 128
+      }
+    },
+    "topography": {
+      "bytes": 20160512,
+      "path": "releases/camino-mozarabe-1-almeria-granada/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d6dd50b72965e3a038b004b6ca4db8b9d248bd9802ca73f73addc758c7426820",
+      "validation": {
+        "empty_tile_count": 36101,
+        "logical_tiles_sha256": "6f1d92c7de3630ad826704a5e62e467091dffe9ac15e0f1ad85864dc0648673b",
+        "tile_count": 39669
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15362048,
+    "path": "regions/camino-mozarabe-1-almeria-granada/garmin/dist/OpenBareMap-Camino-Mozarabe-1-of-3-Almeria-Granada.img",
+    "sha256": "180e71129aaaa10332140a7bee863d550cef36ab5636aacb7c7af2e257fda3ee"
+  },
+  "geometryReport": {
+    "path": "build/camino-mozarabe-1-almeria-granada-geometry/geometry-report.json",
+    "sha256": "f92db850f4910ca0d37fed7e4eed49685b6b83a415028cc99e8a054d29aa8cad"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 44566009,
+    "footprintSHA256": "5d192ed7cd6a6b3fb2f34d3528f383144853f4bbc54fcf6a6febcc8f969d4c41",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-mozarabe-1-almeria-granada/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "eee7c64d89b86c91bc58a5ad0f6ca4498c579b693cecbf2e20855cef6b60c392",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 65617377,
+        "path": "regions/camino-mozarabe-1-almeria-granada/android/OpenBareMap-Android.zip",
+        "sha256": "d6a9a3d2d91af368f3c47ab67232c51279a882276b53c88656ce7260b315a6c8"
+      },
+      "checksumsSHA256": "177c1b448c8d1493ffcfe0d9ff5153112233a528e01c930bc0adb68855917693",
+      "manifestSHA256": "bf623200f3e0e882c9493de5dd92d7fc9c00672be62f3b283f998d368540c3df",
+      "path": "regions/camino-mozarabe-1-almeria-granada/android",
+      "validationSHA256": "5c3397db63528d750ef448b564b056f02856969dfbe73f1c760f1dd09f4debd5"
+    },
+    "ios": {
+      "checksumsSHA256": "5c1e3a46be9d0ad854c52e22c9ce1503230d0cd7f4838494c4444ab0dd39ef0d",
+      "manifestSHA256": "7647ea972ead69888bce0cdf701f8c51a0098ed1c9eed29429adba48fc583f4f",
+      "path": "regions/camino-mozarabe-1-almeria-granada/ios",
+      "validationSHA256": "398e1c8db7888bc5bb9f80223f09b3fdd5505112e9bb658593fb053b14a3037c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "camino-mozarabe-1-almeria-granada",
+  "styleSHA256": "7f890c605c21608120a602ce1372be260d5c46eee432addfa8161de232660e41",
+  "terrainLockSHA256": "6efaaabfb9f6af0935c4e358d8d598a454534cede388376d4b4a4eea91d43c56",
+  "validation": "validation.json"
+}

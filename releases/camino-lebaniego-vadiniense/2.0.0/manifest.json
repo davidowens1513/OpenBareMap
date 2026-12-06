@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Camino Lebaniego from San Vicente de la Barquera to Santo Toribio and the Camino Vadiniense onward to Mansilla de las Mulas, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18149376,
+      "path": "releases/camino-lebaniego-vadiniense/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2c90b129894f8fcdb279af6d83eaa48e8bf5f4e981586754c9d16f7e713ac824",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8075ca1fcee273b65fb0725ed95662a64cb06eee6b19c18377085d7882bc3160",
+        "tile_count": 1593
+      }
+    },
+    "grid": {
+      "bytes": 573440,
+      "path": "releases/camino-lebaniego-vadiniense/2.0.0/maps/grid.mbtiles",
+      "sha256": "08177d4f4553035e976418eff21b54324ce78708b8c3cef34c861675667ed0de",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7e7c7cd08a565df42d2bd4dd80f31b75e959452c558c291498a704b4cced1d2d",
+        "tile_count": 1632
+      }
+    },
+    "hillshade": {
+      "bytes": 4501504,
+      "path": "releases/camino-lebaniego-vadiniense/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "88808e39146ab069b5c89df6480dd4c76cc777060ac6a1ebe7b5cf6645a7a070",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8168fe0735829efae7aaaceca8edf624a70d93ff306a8053a673175495e96246",
+        "tile_count": 155
+      }
+    },
+    "topography": {
+      "bytes": 25317376,
+      "path": "releases/camino-lebaniego-vadiniense/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "59c5f8a8f5c92e5b6c9ebbc5fe2bdee7ea4cfd9375c8a2973bbbfad87f88acd3",
+      "validation": {
+        "empty_tile_count": 34882,
+        "logical_tiles_sha256": "9033c61c0041d8eb39490c87623914fb7a4bf827a1659a7507e0de18484696ae",
+        "tile_count": 38732
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12171264,
+    "path": "regions/camino-lebaniego-vadiniense/garmin/dist/OpenBareMap-Camino-Lebaniego-and-Vadiniense.img",
+    "sha256": "b5c3d04a7cfb472de179734cecde0831ff16a70023cd8837d60de9136e2d89f0"
+  },
+  "geometryReport": {
+    "path": "build/camino-lebaniego-vadiniense-geometry/geometry-report.json",
+    "sha256": "5ac10f3aded6e506613434f5066dc67088aa990296cced5fb214dfc209e9a158"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28312234,
+    "footprintSHA256": "e056a639aee3be057840d18e991b331580b125b4c0669f3612a08aa561270796",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-lebaniego-vadiniense/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "e725fe8f4e50d954aec11d489e174e74bed40e3ce2af8a36d576244a493f947a",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 53894464,
+        "path": "regions/camino-lebaniego-vadiniense/android/OpenBareMap-Android.zip",
+        "sha256": "7636a83fb3f61801c69e021d3a6f494de9b2bf3835245e5b80cbca0ab02d0477"
+      },
+      "checksumsSHA256": "5822f9a5a6d786343513836f182f993a6cb076622df8bddd0702c78d7ee338d5",
+      "manifestSHA256": "997761c42a78065200cbad59cc538d781c2eaac4a3ff00e63fcbad593a003a82",
+      "path": "regions/camino-lebaniego-vadiniense/android",
+      "validationSHA256": "5a1276e28947a4e73233f7cb69ad758fe806a8a17cf04bfd2c9c81b8482858a4"
+    },
+    "ios": {
+      "checksumsSHA256": "5ce04ae69cd8c704e3061d24b8b7ad5c25f5269d109a84cd3f8780cc6d07f3b4",
+      "manifestSHA256": "ad918fde6fbecf6f91b272ec20c002f73c96e01a2840036d0c7033944456887e",
+      "path": "regions/camino-lebaniego-vadiniense/ios",
+      "validationSHA256": "f0dc714628e3624a22ec99515901b4066af6c705b940a48e6e3761efdc950354"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "camino-lebaniego-vadiniense",
+  "styleSHA256": "e3b9b6e623c8edb5f9fed3d60b1c70bef80fa57726fb269c453d398df50a7bec",
+  "terrainLockSHA256": "2ef7751ccf983fb646e5d903e24597168bc888c4922102157d42908ff61e2abc",
+  "validation": "validation.json"
+}

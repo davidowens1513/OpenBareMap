@@ -155,6 +155,15 @@ public class CheckRegionalBackgrounds {
    case "via-francigena-7-rome-benevento" -> new double[][]{{12.33911,41.51757},{14.89798,41.51757},{13.61855,41.04226},{13.61855,41.99288}};
    case "via-francigena-8-benevento-bari" -> new double[][]{{14.65470,41.19830},{16.98827,41.19830},{15.82149,40.57177},{15.82149,41.82484}};
    case "via-francigena-9-bari-leuca" -> new double[][]{{16.75102,40.46341},{18.63235,40.46341},{17.69168,39.70592},{17.69168,41.22090}};
+   case "camino-finisterre-muxia" -> new double[][]{{-9.39442,42.99364},{-8.42340,42.99364},{-8.90891,42.78510},{-8.90891,43.20219}};
+   case "via-de-la-plata-1-seville-zafra" -> new double[][]{{-6.53401,37.91254},{-5.87211,37.91254},{-6.20306,37.29507},{-6.20306,38.53001}};
+   case "via-de-la-plata-2-zafra-caceres" -> new double[][]{{-6.53401,38.94997},{-6.12137,38.94997},{-6.32769,38.31994},{-6.32769,39.58001}};
+   case "via-de-la-plata-3-caceres-salamanca" -> new double[][]{{-6.59108,40.21248},{-5.54542,40.21248},{-6.06825,39.37002},{-6.06825,41.05494}};
+   case "via-de-la-plata-4-salamanca-granja-de-moreruela" -> new double[][]{{-5.92946,41.39749},{-5.54350,41.39749},{-5.73648,40.87500},{-5.73648,41.91997}};
+   case "camino-mozarabe-1-almeria-granada" -> new double[][]{{-3.70845,37.07778},{-2.32183,37.07778},{-3.01514,36.74858},{-3.01514,37.40698}};
+   case "camino-mozarabe-2-granada-malaga-jaen-cordoba" -> new double[][]{{-4.91383,37.37858},{-3.48079,37.37858},{-4.19731,36.63061},{-4.19731,38.12656}};
+   case "camino-mozarabe-3-cordoba-merida" -> new double[][]{{-6.43895,39.06198},{-4.64623,39.06198},{-5.54259,37.77228},{-5.54259,40.35168}};
+   case "camino-lebaniego-vadiniense" -> new double[][]{{-5.52973,42.94355},{-4.27712,42.94355},{-4.90343,42.41283},{-4.90343,43.47427}};
    case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
    case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
    case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};

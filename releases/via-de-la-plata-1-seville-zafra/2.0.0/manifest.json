@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The V\u00eda de la Plata from Seville to Zafra, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 17960960,
+      "path": "releases/via-de-la-plata-1-seville-zafra/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3a191b1091f4c6b911a9135d1e6d1c5ff4aa826ae8f881f22c5b12f127fcc333",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3d886c0b7db99e9ba43f98715bc81b95660fbbea440bc0722f574d1122667eb8",
+        "tile_count": 1327
+      }
+    },
+    "grid": {
+      "bytes": 487424,
+      "path": "releases/via-de-la-plata-1-seville-zafra/2.0.0/maps/grid.mbtiles",
+      "sha256": "0f0bd2276ae1da0e894f0aefb64963c51c2df89279bcbe8eab31b607b91dae83",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a4ee88c29fe0cece5b255e325c1e7920b583f55aee287514ebeff17abc4a764e",
+        "tile_count": 1303
+      }
+    },
+    "hillshade": {
+      "bytes": 3252224,
+      "path": "releases/via-de-la-plata-1-seville-zafra/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4ce0c3dfc9f981d440639b8c89a64d261fc296154d4fb2d89277519fbb05b466",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aab8e21d8cdb013c24ed4e675145dbde71c31b260531a2496741341d2038b546",
+        "tile_count": 132
+      }
+    },
+    "topography": {
+      "bytes": 11735040,
+      "path": "releases/via-de-la-plata-1-seville-zafra/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "27384313bb0cbcab5ab25497eca079d1195471d58fcd193c24b01ce78e4b2272",
+      "validation": {
+        "empty_tile_count": 45740,
+        "logical_tiles_sha256": "d5fd5284130f23dd03ea2e50b9dc3fd931e2e9784dc917afdf820f8bc7e09c77",
+        "tile_count": 50082
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8515584,
+    "path": "regions/via-de-la-plata-1-seville-zafra/garmin/dist/OpenBareMap-Via-de-la-Plata-1-of-4-Seville-Zafra.img",
+    "sha256": "416ece94d1393e53627b94258a9e944d2f424ba7dcb0047843024ec07c15bd59"
+  },
+  "geometryReport": {
+    "path": "build/via-de-la-plata-1-seville-zafra-geometry/geometry-report.json",
+    "sha256": "242f386dcfd78bc4309321573fdf1cd4385a156b3ba8f36f74cfc2b256b7207e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28821585,
+    "footprintSHA256": "8a0b192de322aabc18b4772ff232899f38b1e0f4a7da40eb9815544e7e31b9a7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-de-la-plata-1-seville-zafra/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "7e65e45998adf23444910329a635adc6220cb1f9b798b2f8550aa3ab658a382c",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 38519866,
+        "path": "regions/via-de-la-plata-1-seville-zafra/android/OpenBareMap-Android.zip",
+        "sha256": "44c4c93fb3d15f4b08bd204b104921e8675764f80bbdb6c26f15085116535f86"
+      },
+      "checksumsSHA256": "85935383e7d8857ae3c5371eca6583fd93d436e93110db3a9733b345d5d99927",
+      "manifestSHA256": "42b4834f2f39c630e2941c93b59debb61e98cef19bf12c004dd669cae9251008",
+      "path": "regions/via-de-la-plata-1-seville-zafra/android",
+      "validationSHA256": "645e4d23a8327cecf2aa484a9e0ff450b62b4a101f2f90769f5088d4b01df562"
+    },
+    "ios": {
+      "checksumsSHA256": "36a6f2aff11b55cf64c7461dc58ed738b3f40afd10cc6ffc1283aa00b8834e8f",
+      "manifestSHA256": "1721e3f7e0a5bb88ea8e23503c3c033b11144f052fb8548e4ddf09178d611731",
+      "path": "regions/via-de-la-plata-1-seville-zafra/ios",
+      "validationSHA256": "d234678057600c8c185e6b00c271c31a59f04bdcbe0e86dd72662d381fd42e42"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-de-la-plata-1-seville-zafra",
+  "styleSHA256": "e4bf8405bc89b51559e49ec9430b23a007e1df37ebe4c80b798da1f4ea246c0d",
+  "terrainLockSHA256": "040b5eafe8b702aca916cc402c30a83aec4ca9e416766ca8328466c714d27e13",
+  "validation": "validation.json"
+}

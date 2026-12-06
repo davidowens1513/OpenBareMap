@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    -9.394419470877413,
+    42.7850956789442,
+    -8.423401707916542,
+    43.2021927746614
+  ],
+  "contextEnvelope": [
+    -9.394419470877413,
+    42.7850956789442,
+    -8.423401707916542,
+    43.2021927746614
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 41629,
+    "path": "regions/camino-finisterre-muxia/garmin/render-coverage.geojson",
+    "sha256": "c1fcc38f142ea8836aab02bbff5a5d05fff1ed258ee03c7e61eb1c7572d3c66b"
+  },
+  "inputs": [
+    {
+      "path": "regions/camino-finisterre-muxia/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "faafe1e11cea50f9d3356a9f9653ed3692ebe7d354ef00e14a93086615af1f04"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "fisterra": [
+      -9.2636,
+      42.9078
+    ],
+    "muxia": [
+      -9.2177,
+      43.1048
+    ],
+    "negreira": [
+      -8.742,
+      42.91
+    ],
+    "olveiroa": [
+      -9.0578,
+      42.9708
+    ],
+    "santiago": [
+      -8.5457,
+      42.8805
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "camino-finisterre-muxia",
+  "transparentNativeMap": true
+}

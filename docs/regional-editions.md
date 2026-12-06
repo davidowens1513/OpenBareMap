@@ -1550,6 +1550,29 @@ Git keeps configuration, verification and provenance. Rebuildable inputs
 and working databases stay local. Cloudflare R2 serves the integration kits,
 Garmin images and browser previews.
 
+## Iberian Camino expansion
+
+Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and
+Muxía; four Vía de la Plata sections from Seville to Granja de Moreruela; three
+Camino Mozárabe maps covering the Almería, Granada, Málaga, Jaén, Córdoba,
+Mérida and Trujillo linework; and a combined Camino Lebaniego–Vadiniense map.
+Each edition uses a 10 km corridor around the complete pinned OpenStreetMap
+relation linework. Geographic clips divide the long Vía de la Plata and
+Granada–Mérida relations at named map boundaries without inventing connectors.
+
+The Finisterre map retains both destination branches and the coastal connection.
+The Mozárabe maps retain the Tocón de Quéntar, Málaga, Jaén and Trujillo
+branches. The distinct Camino Lebaniego Castellano is deliberately excluded
+from the requested Lebaniego–Vadiniense connection and recorded as such in
+provenance. Garmin family IDs 4997–5005 are reserved for these maps.
+
+Prepare the route files and registries with
+`PYTHONPATH=scripts:work/python python3 scripts/prepare_iberian_camino_expansion.py`.
+Lock inputs with `scripts/build_iberian_camino_expansion.py --sources-only`, then
+run the same command without that option to build all nine editions. Stage or
+publish with `scripts/stage_iberian_camino_expansion.py`, using current clean
+Website and Worldwide checkouts and the shared collection release procedure.
+
 ## Nordic and Atlantic walking editions
 
 Central Kungsleden extends the existing Northern Kungsleden at Saltoluokta. It runs via Kvikkjokk and Jäkkvik to Ammarnäs, where Southern Kungsleden continues to Hemavan. The two downloads use the same checked Swedish OpenStreetMap snapshot. The route audit checks the summer stage relations, including the mapped crossings within those relations.

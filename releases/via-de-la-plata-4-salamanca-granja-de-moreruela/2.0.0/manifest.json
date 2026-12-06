@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The V\u00eda de la Plata from Salamanca through Zamora to Granja de Moreruela, where the existing Camino Sanabr\u00e9s map continues west, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15917056,
+      "path": "releases/via-de-la-plata-4-salamanca-granja-de-moreruela/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5ef25353f1094869b79a2518603a3ca5714ccc1522c96bb019c9ebb07196dce3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "53fcc5decea557a0d8efef63972d68c390a838b6bcfa4125014a64ca55d78122",
+        "tile_count": 1130
+      }
+    },
+    "grid": {
+      "bytes": 405504,
+      "path": "releases/via-de-la-plata-4-salamanca-granja-de-moreruela/2.0.0/maps/grid.mbtiles",
+      "sha256": "0175da80ac2c0b1aff277308c0de52613ad6e5bf3bd9df16218cf5d93bcb7da5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "954af4779958211a8efc4ba829c4be346983c80659a95c31b77bee4bfe6d5480",
+        "tile_count": 1092
+      }
+    },
+    "hillshade": {
+      "bytes": 2273280,
+      "path": "releases/via-de-la-plata-4-salamanca-granja-de-moreruela/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "31493d3ee961dd4b192d41b740ce1a4c687ace707c9fece49f4d3d501f6d05a0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2fb8165883bac89ffd98953bd88c8178ce1d3bf2af9375097d8b4c282f9bbb73",
+        "tile_count": 112
+      }
+    },
+    "topography": {
+      "bytes": 5922816,
+      "path": "releases/via-de-la-plata-4-salamanca-granja-de-moreruela/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8669716b23bcbf9ae24579d4463715ad3e2d77886a77450b71495b1eb2e3eb13",
+      "validation": {
+        "empty_tile_count": 40528,
+        "logical_tiles_sha256": "099ef0cf4a48228b9c46cac17e41633a1f2086d56264197d9c1020456c9052d4",
+        "tile_count": 44404
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5368832,
+    "path": "regions/via-de-la-plata-4-salamanca-granja-de-moreruela/garmin/dist/OpenBareMap-Via-de-la-Plata-4-of-4-Salamanca-Granja.img",
+    "sha256": "127b3a4d222cf2bfbd54e482c660a72c7152f328f7e37755d66254da62adb101"
+  },
+  "geometryReport": {
+    "path": "build/via-de-la-plata-4-salamanca-granja-de-moreruela-geometry/geometry-report.json",
+    "sha256": "09be071adadfe18a4273cf37faa82eb07e7fde0f54f1d5ca087fe03118ad52df"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 29322557,
+    "footprintSHA256": "128f2df2f6893dd4ddc8e5d09b4d5b1c111f7ddc3b8f15cd18349c95a0cb60b7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-de-la-plata-4-salamanca-granja-de-moreruela/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "245546673efc3e7ddb16f37a37fab8d1950190217dd00fd988d1a2ddbc36441e",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 29199804,
+        "path": "regions/via-de-la-plata-4-salamanca-granja-de-moreruela/android/OpenBareMap-Android.zip",
+        "sha256": "22c59bd7e9015e8e3ff887b78e91648c8e8c6f63c9981fab2fc22f0739f20161"
+      },
+      "checksumsSHA256": "72b2922040844a71c96127750125d4169a9c5481fc6371714b489e69332556d0",
+      "manifestSHA256": "eeeb12794e380509416de193e9f46bdabd6cd3fe1645d4ab130fdafff5d3a926",
+      "path": "regions/via-de-la-plata-4-salamanca-granja-de-moreruela/android",
+      "validationSHA256": "a1fb4a3e240428666e745d62633ba4da2c344a7009b4111f3230f7d2f4e786f8"
+    },
+    "ios": {
+      "checksumsSHA256": "b3aec8518dbfa9fb9404541de99145cc0ade6223b9dd178a0a2550caba99950c",
+      "manifestSHA256": "ad85cea56224bd37b5969cd0a51afecfbdea04914731af1270b30dc5aa40f1a3",
+      "path": "regions/via-de-la-plata-4-salamanca-granja-de-moreruela/ios",
+      "validationSHA256": "3b4d322a4860b17d3d1645bba7bab50d1b76ca935290c3810bc64ad753a10187"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-de-la-plata-4-salamanca-granja-de-moreruela",
+  "styleSHA256": "bcb86e5e8e33235add3146739302c8f306aa26d0cad087d0f8a9784002198c0b",
+  "terrainLockSHA256": "69ee53c3704e95b437a412c1ab2fac449c876e63f1a720ec022618b0d63e2120",
+  "validation": "validation.json"
+}

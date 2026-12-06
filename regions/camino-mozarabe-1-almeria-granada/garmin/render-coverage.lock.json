@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -3.708448876973478,
+    36.74857977329797,
+    -2.3218344617449587,
+    37.40698313888218
+  ],
+  "contextEnvelope": [
+    -3.708448876973478,
+    36.74857977329797,
+    -2.3218344617449587,
+    37.40698313888218
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 66034,
+    "path": "regions/camino-mozarabe-1-almeria-granada/garmin/render-coverage.geojson",
+    "sha256": "397fe80f021847e73c676b465a543cf863d7e17b1cc1f9c13dce98351ef193c2"
+  },
+  "inputs": [
+    {
+      "path": "regions/camino-mozarabe-1-almeria-granada/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5d192ed7cd6a6b3fb2f34d3528f383144853f4bbc54fcf6a6febcc8f969d4c41"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "almeria": [
+      -2.4637,
+      36.8381
+    ],
+    "granada": [
+      -3.5986,
+      37.1773
+    ],
+    "guadix": [
+      -3.1343,
+      37.2994
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "camino-mozarabe-1-almeria-granada",
+  "transparentNativeMap": true
+}
