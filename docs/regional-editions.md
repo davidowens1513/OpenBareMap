@@ -1602,6 +1602,48 @@ python3 scripts/build_pilgrimage_and_area_maps.py
 The preview catalogue groups the five walks under Western Europe and places the
 four areas under South America, Africa and Asia respectively.
 
+## UK and Ireland National Parks
+
+This collection adds all 15 National Parks in the United Kingdom and the eight
+National Parks in the Republic of Ireland as individual offline editions. Each
+map includes the park and a buffered approach area, a visible park outline,
+Copernicus GLO-30 terrain, 20 m contours, hillshade and a national projected
+grid. UK editions use British National Grid; Irish editions use Irish
+Transverse Mercator.
+
+| Country | Editions | Garmin family IDs |
+| --- | --- | --- |
+| England | Lake District; Peak District; Yorkshire Dales; North York Moors; Northumberland; Dartmoor; Exmoor; New Forest; South Downs; The Broads | 5015–5024 |
+| Wales | Eryri; Bannau Brycheiniog; Pembrokeshire Coast | 5025–5027 |
+| Scotland | Cairngorms; Loch Lomond & The Trossachs | 5028–5029 |
+| Ireland | Burren; Connemara; Glenveagh; Killarney; Wicklow Mountains; Wild Nephin; Dowth & Brú na Bóinne; Páirc Náisiúnta na Mara, Ciarraí | 5030–5037 |
+
+The established parks use pinned OpenStreetMap protected-area or national-park
+relation geometry and the 5 December 2026 Geofabrik extracts. At publication,
+official digital statutory boundary data was not available for the two newest
+Irish parks. Dowth & Brú na Bóinne therefore uses an illustrative focus area
+around Dowth, while Páirc Náisiúnta na Mara, Ciarraí uses an illustrative union
+of the component locations published by the National Parks and Wildlife
+Service. Their `boundary-source.json` records explicitly state that these are
+not statutory boundaries.
+
+```sh
+export PYTHONPATH=work/python
+python3 scripts/prepare_uk_ireland_national_parks.py
+python3 scripts/build_uk_ireland_national_parks.py --sources-only
+python3 scripts/build_uk_ireland_national_parks.py
+python3 scripts/stage_uk_ireland_national_parks.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+```
+
+Publication uses the shared collection release workflow to upload and verify
+the previews, mobile bundles and Garmin images, update the Worldwide catalogue,
+regenerate the OpenBareMap home page, maps index, National Parks page and
+sitemap, deploy both Pages sites, and record the release in all three Git
+repositories. The resulting catalogue contains 206 maps, including 84 maps on
+the National Parks page.
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and
