@@ -44,6 +44,8 @@ The [permanent ice release guide](docs/regional-editions.md#permanent-ice-update
 
 In **BareGPS Worldwide**, hikers can install an edition from **Settings → OpenBareMap Downloads**. The iOS and Android bundle links below are developer integration packages, not the in-app installation route.
 
+**BareGPS Ireland** uses a separate five-file compatibility download rather than the iOS integration ZIP. Its current pack is `2.0.2-storage-r4` (map version `2.0.2`), selected through the [live BareGPS Ireland manifest](https://downloads.appsbyonzy.dev/baregps-ireland/manifest-v1.json). The compatibility pack and the OpenBareMap integration bundles are separate published artifacts.
+
 Each iOS download contains the complete regional resource bundle, Swift loader, example view controller, dependency information and instructions. Each Android download contains the complete importable map ZIP, loader AAR and Kotlin source, an example Activity, dependency information and instructions. Both include checksums, legends and attribution. Install the MapLibre renderer through the dependency instructions supplied with the bundle.
 
 | Region | iOS Bundle | Android Bundle | Garmin |

@@ -196,3 +196,21 @@ Cyprus packages include Greek glyphs for offline labels.
 Built one Canary Islands edition and a separate Madeira edition. Both passed
 automated mobile, Garmin and coastline checks. The browser previews use the
 shared region selector and map-key format.
+
+## 6 December 2026 · Ireland 2.0.2 and National Trails
+
+Rebuilt the full-island Ireland edition with the complete suite of 55 National
+Trails / Ways present in the basemap's `hiking_route` layer. The iOS and Android
+integration bundles were published as map version 2.0.2 and verified by full
+public SHA-256 readback. The Garmin image was rebuilt as package revision
+`2.0.2-national-trails-r1`, installed on the attached device and checked by
+readback. Release inputs, hashes, sizes and validation records are pinned in
+`releases/2.0.2/manifest.json`.
+
+BareGPS Ireland requires its historical five-MBTiles download schema rather
+than an OpenBareMap integration ZIP. A separate compatibility pack,
+`2.0.2-storage-r4`, was therefore generated from the same released data and
+published behind `baregps-ireland/manifest-v1.json`. All five public objects,
+totalling 1,000,681,472 bytes, passed complete checksum verification. The
+superseded `2.0.0-storage-r3` objects were removed after the new pack and fixed
+manifest passed full public readback.

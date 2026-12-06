@@ -103,3 +103,23 @@ Raw OSM, Copernicus inputs, derived regional databases and Garmin build inputs
 stay local. The finished iOS and Android integration kits, Garmin IMG files
 and browser previews are delivery assets for Cloudflare R2. The restore
 inventory records the kit and IMG paths and hashes.
+
+## Follow-up on 6 December 2026
+
+The production R2 bucket was compared with all current mobile-catalogue URLs,
+the 174 Garmin manifests and the BareGPS Ireland fixed manifest. No raw OSM,
+elevation or build inputs were present. Removed 198 superseded delivery objects
+totalling 57,001,339,592 bytes: 19 old mobile-bundle prefixes, the replaced
+BareGPS Ireland `2.0.0-storage-r3` pack, two old Garmin revision folders and 15
+obsolete top-level Garmin images. All 1,047 URLs referenced by the current
+delivery records remained present after deletion. The exact targets and totals
+are recorded in `maintenance/r2-cleanup-2026-12-06.json`.
+
+The current OpenBareMap revision still references 925 Git LFS files totalling
+48,286,198,972 bytes. Of that, `data/` and `build/` account for approximately
+20.24 GB; further selected databases and release outputs account for most of the
+remainder. Removing them from the current tree alone will not reclaim GitHub LFS
+storage because branches, tags and historical commits retain their object IDs.
+An actual remote purge requires a coordinated history rewrite of every retained
+ref followed by GitHub-side LFS garbage collection or support intervention. No
+history rewrite was performed as part of the R2 cleanup.
