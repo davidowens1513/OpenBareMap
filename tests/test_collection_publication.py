@@ -9,11 +9,34 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 import collection_delivery as delivery
-from stage_map_collection import APP_COUNT_PATTERNS, PageLinks, update_counts, validate_coverage_graphic
+from stage_map_collection import APP_COUNT_PATTERNS, PageLinks, area_page, update_counts, validate_coverage_graphic
 import stage_us_national_parks as publisher
 
 
 class CollectionPublicationTests(unittest.TestCase):
+    def test_generated_area_page_has_user_facing_android_guidance(self):
+        entries = {
+            platform: {
+                'url': f'https://downloads.example/{platform}',
+                'instructionsURL': f'https://downloads.example/{platform}/instructions',
+                'bytes': 10_000_000,
+            }
+            for platform in ('ios', 'android', 'garmin')
+        }
+        metadata = {
+            'label': 'Test Region', 'coverage': 'Complete test coverage.',
+            'mapVersion': '2.0.0', 'garminPackageRevision': '2.0.0-r1',
+        }
+        with (patch('stage_map_collection.profile', return_value=metadata),
+              patch('stage_map_collection.preview_url', return_value='https://preview.example'),
+              patch('stage_map_collection.ice_note', return_value='')):
+            page = area_page('test-region', entries, {'test-region': 'Test Country'},
+                             '© OpenStreetMap contributors')
+        self.assertIn('<h3>BareGPS Worldwide for iPhone and Android.</h3>', page)
+        self.assertIn('href="/install/#iphone">iPhone setup guide</a>', page)
+        self.assertIn('href="/install/#android">Android setup guide</a>', page)
+        self.assertIn('Download Android bundle', page)
+
     def test_apps_homepage_current_map_count_wording(self):
         page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'
         self.assertEqual(update_counts(page, 137, *APP_COUNT_PATTERNS),
