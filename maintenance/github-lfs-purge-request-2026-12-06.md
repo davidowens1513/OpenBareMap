@@ -2,6 +2,11 @@
 
 Repository: `davidowens1513/OpenBareMap`
 
+Status: submitted to GitHub Support on 6 December 2026
+
+Ticket: [#5107894](https://support.github.com/ticket/personal/0/5107894) — open,
+normal priority
+
 On 6 December 2026, every retained branch and tag was rewritten with
 `git-filter-repo` to remove all Git LFS pointer paths. The two existing remote
 branches and both tags were force-updated after verification. A fresh mirror of
