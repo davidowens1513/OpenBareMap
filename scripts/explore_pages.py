@@ -1,0 +1,290 @@
+"""Render the curated OpenBareMap topic pages from edition metadata."""
+
+from html import escape
+from pathlib import Path
+
+from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, VIA_FRANCIGENA,
+                     profile)
+
+
+EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks')
+
+
+def item(region, *, title=None, description=None):
+    return {
+        'regions': (region,),
+        'title': title,
+        'description': description,
+    }
+
+
+def series(title, description, *regions):
+    return {
+        'regions': regions,
+        'title': title,
+        'description': description,
+    }
+
+
+CAMINOS = (
+    ('Routes to Santiago', (
+        item('camino-frances'),
+        item('camino-portugues'),
+        item('camino-del-norte'),
+        item('camino-primitivo'),
+        item('camino-ingles'),
+        item('camino-de-invierno'),
+        item('camino-sanabres'),
+        item('camino-finisterre-muxia'),
+        item('camino-lebaniego-vadiniense'),
+    )),
+    ('Longer Camino routes', (
+        series(
+            'Vía de la Plata',
+            'The route from Seville to Granja de Moreruela via Mérida, Cáceres, '
+            'Salamanca and Zamora. From Granja de Moreruela, the Camino Sanabrés '
+            'continues west to Santiago de Compostela.',
+            'via-de-la-plata-1-seville-zafra',
+            'via-de-la-plata-2-zafra-caceres',
+            'via-de-la-plata-3-caceres-salamanca',
+            'via-de-la-plata-4-salamanca-granja-de-moreruela',
+        ),
+        series(
+            'Camino Mozárabe',
+            'Routes from Almería, Granada, Málaga and Jaén converge before '
+            'continuing through Córdoba to Mérida, where the Camino Mozárabe '
+            'meets the Vía de la Plata.',
+            'camino-mozarabe-1-almeria-granada',
+            'camino-mozarabe-2-granada-malaga-jaen-cordoba',
+            'camino-mozarabe-3-cordoba-merida',
+        ),
+    )),
+)
+
+
+MEDITERRANEAN_ISLANDS = (
+    'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta',
+    'tuscan-archipelago', 'pontine-islands', 'tremiti-islands', 'dalmatian-islands',
+    'kvarner-islands', 'ionian-islands', 'cyclades', 'dodecanese', 'evia-sporades',
+    'saronic-islands', 'north-east-aegean-islands', 'kythira-antikythira',
+)
+
+ISLANDS = (
+    ('Atlantic and Nordic islands', (
+        item('ireland', description='The whole island of Ireland, including Northern Ireland and offshore islands.'),
+        *tuple(item(region) for region in (
+        'scotland', 'faroe-islands', 'azores', 'madeira', 'canary-islands',
+        'greenland-arctic-circle-trail', 'iceland-southern-highlands', 'hornstrandir',
+        'east-iceland-viknaslodir', 'trollaskagi',
+        )),
+    )),
+    ('Mediterranean islands', tuple(item(region) for region in MEDITERRANEAN_ISLANDS)),
+    ('Islands further afield', tuple(item(region) for region in (
+        'reunion', 'vancouver-island-west-coast-trail', 'us-isle-royale',
+        'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
+    ))),
+)
+
+
+LONG_DISTANCE_WALKS = (
+    ('North American long trails', (
+        series(
+            'Appalachian Trail',
+            'The complete Appalachian Trail from Springer Mountain in Georgia '
+            'to Katahdin in Maine, divided into eight adjoining offline maps.',
+            *APPALACHIAN_TRAIL,
+        ),
+        series(
+            'Pacific Crest Trail',
+            'The complete Pacific Crest Trail from Campo at the Mexican border '
+            'to the Canadian border, divided into ten adjoining offline maps.',
+            *PACIFIC_CREST_TRAIL,
+        ),
+        item('john-muir-trail'),
+        item('vancouver-island-west-coast-trail'),
+    )),
+    ('European routes', (
+        series(
+            'Via Francigena',
+            'The full pilgrimage route from Canterbury to Santa Maria di Leuca, '
+            'via Reims, Lausanne, Rome, Benevento and Bari, divided into nine maps.',
+            *VIA_FRANCIGENA,
+        ),
+        series(
+            'Kungsleden',
+            'The Kungsleden from Abisko to Hemavan through the Swedish mountains, '
+            'divided into northern, central and southern maps.',
+            'northern-kungsleden', 'central-kungsleden', 'southern-kungsleden',
+        ),
+        item('alps-west', title='Tour du Mont Blanc'),
+        item('rota-vicentina'),
+        item('peaks-of-the-balkans'),
+        item('menalon-trail'),
+        item('lycian-way'),
+        item('chianti-via-romea-sanese', title='Via Romea Sanese'),
+        item('via-dinarica-bosnia'),
+        item('velebit-paklenica', title='Premužić Trail and Velebit'),
+        item('via-transilvanica-terra-saxonum'),
+        item('oulanka-karhunkierros'),
+        item('sarek-padjelanta', title='Padjelantaleden and Sarek'),
+        item('greenland-arctic-circle-trail'),
+    )),
+    ('Asia, Africa and South America', (
+        item('nepal-everest', title='Everest Base Camp, Gokyo and Three Passes'),
+        item('nepal-annapurna', title='Annapurna Circuit and Base Camp'),
+        item('manaslu-circuit'),
+        item('jordan-trail-dana-petra-wadi-rum'),
+        item('kumano-kodo'),
+        item('cusco-inca-trail', title='Inca Trail'),
+        item('patagonia-torres-del-paine', title='Torres del Paine W and O circuits'),
+        item('cordillera-huayhuash', title='Cordillera Huayhuash Circuit'),
+        item('reunion', title='Réunion GR R1, GR R2 and GR R3'),
+    )),
+    ('Great Walks and multi-day trails in Oceania', (
+        item('fiordland'),
+        item('cradle-mountain-overland-track', title='Overland Track'),
+        item('tasman-peninsula-three-capes', title='Three Capes Track'),
+        item('tongariro', title='Tongariro Northern Circuit and Round the Mountain'),
+        item('abel-tasman-coast-track'),
+        item('blue-mountains', title='Grand Cliff Top Walk'),
+        item('larapinta-trail'),
+        item('grampians-gariwerd', title='Grampians Peaks Trail'),
+        item('heaphy-northwest-kahurangi', title='Heaphy Track'),
+    )),
+)
+
+
+TOPICS = {
+    'caminos': {
+        'title': 'Camino hiking maps',
+        'eyebrow': 'Explore · Caminos',
+        'description': 'Follow Camino routes across Spain, Portugal and France with free offline maps for Garmin and BareGPS Worldwide.',
+        'lede': 'Camino routes to Santiago de Compostela and connected pilgrim ways, grouped by walk. Multi-map routes are described once, followed by every map section.',
+        'groups': CAMINOS,
+    },
+    'islands': {
+        'title': 'Island hiking maps',
+        'eyebrow': 'Explore · Islands',
+        'description': 'Find free offline hiking maps for islands and archipelagos across the Mediterranean, Atlantic and beyond.',
+        'lede': 'Island and archipelago maps from the Mediterranean and Atlantic to Réunion, Tasmania, Vancouver Island and Isle Royale.',
+        'groups': ISLANDS,
+    },
+    'long-distance-walks': {
+        'title': 'Long-distance walking maps',
+        'eyebrow': 'Explore · Long-distance walks',
+        'description': 'Free offline hiking maps for long-distance trails, thru-hikes, circuits and Great Walks around the world.',
+        'lede': 'Long trails, multi-day routes and complete walking circuits. Routes split across several maps are described once with every section linked below.',
+        'groups': LONG_DISTANCE_WALKS,
+    },
+}
+
+
+def topic_region_ids(topic):
+    return {
+        region
+        for _group, items in topic['groups']
+        for entry in items
+        for region in entry['regions']
+    }
+
+
+def render_entry(entry, available):
+    regions = tuple(region for region in entry['regions'] if region in available)
+    if not regions:
+        return ''
+    metadata = [profile(region) for region in regions]
+    title = entry['title'] or metadata[0]['label']
+    description = entry['description'] or metadata[0]['coverage']
+    if len(regions) == 1:
+        links = (
+            f'<a class="explore-map-link" href="/maps/{regions[0]}/">'
+            f'View {escape(metadata[0]["label"])} map details</a>'
+        )
+    else:
+        links = '<p class="map-section-label">Map sections</p><ul class="map-section-links">' + ''.join(
+            f'<li><a href="/maps/{region}/">{escape(details["label"])}</a></li>'
+            for region, details in zip(regions, metadata)
+        ) + '</ul>'
+    return (
+        '<article class="explore-card">'
+        f'<h3>{escape(title)}</h3><p>{escape(description)}</p>{links}</article>'
+    )
+
+
+def render_topic(route, available):
+    topic = TOPICS[route]
+    groups = ''
+    for index, (heading, items) in enumerate(topic['groups'], 1):
+        cards = ''.join(render_entry(entry, available) for entry in items)
+        if cards:
+            groups += (
+                f'<section class="explore-group" aria-labelledby="{route}-group-{index}">'
+                f'<h2 id="{route}-group-{index}">{escape(heading)}</h2>'
+                f'<div class="explore-grid">{cards}</div></section>'
+            )
+    camino_note = (
+        '<p class="topic-note">Looking for a Camino? '
+        '<a href="/explore/caminos/">Browse the dedicated Camino collection</a>.</p>'
+        if route == 'long-distance-walks' else ''
+    )
+    nav = ''.join(
+        f'<a href="/explore/{item}/"{(" aria-current=\"page\"" if item == route else "")}>{escape(TOPICS[item]["eyebrow"].split(" · ", 1)[1])}</a>'
+        for item in EXPLORE_ROUTES
+    )
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{escape(topic['description'], quote=True)}">
+  <meta name="theme-color" content="#f7f8f2">
+  <link rel="canonical" href="https://openbaremap.com/explore/{route}/">
+  <link rel="icon" href="/assets/openbaremap.png">
+  <link rel="stylesheet" href="/maps/area.css">
+  <link rel="stylesheet" href="/explore.css?v=20261206">
+  <title>{escape(topic['title'])} | OpenBareMap</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="/"><img src="/assets/openbaremap.png" width="32" height="32" alt="">OpenBareMap</a>
+      <nav aria-label="Main navigation"><a href="/maps/">All map areas</a> <a href="/install/">Installation help</a> <a href="https://baregps.com/">BareGPS apps</a></nav>
+    </div>
+  </header>
+  <main class="wrap explore-page" id="main">
+    <header class="explore-header">
+      <p class="eyebrow">{escape(topic['eyebrow'])}</p>
+      <h1>{escape(topic['title'])}</h1>
+      <p class="lede">{escape(topic['lede'])}</p>
+      {camino_note}
+      <nav class="topic-nav" aria-label="Explore topics">{nav}</nav>
+    </header>
+    {groups}
+  </main>
+  <footer><div class="wrap">
+    <a href="https://github.com/davidowens1513/OpenBareMap">OpenBareMap project and source</a>
+    <a href="https://www.openstreetmap.org/copyright">OpenStreetMap data and licence</a>
+  </div></footer>
+</body>
+</html>
+'''
+
+
+def render_explore_pages(site, available):
+    explore = Path(site) / 'explore'
+    for route in EXPLORE_ROUTES:
+        destination = explore / route / 'index.html'
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(render_topic(route, set(available)))
+    return [explore / route / 'index.html' for route in EXPLORE_ROUTES]
+
+
+if __name__ == '__main__':
+    import argparse
+    from regions import REGIONS
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('site', type=Path, help='Path to the OpenBareMap site root')
+    arguments = parser.parse_args()
+    render_explore_pages(arguments.site, REGIONS)

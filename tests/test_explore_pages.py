@@ -1,0 +1,49 @@
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+from explore_pages import TOPICS, render_explore_pages, render_topic, topic_region_ids
+from regions import REGIONS
+
+
+class ExplorePagesTest(unittest.TestCase):
+    def test_every_topic_link_targets_a_published_map(self):
+        published = set(REGIONS)
+        for topic in TOPICS.values():
+            self.assertLessEqual(topic_region_ids(topic), published)
+
+    def test_multi_map_walks_are_described_once(self):
+        caminos = render_topic('caminos', set(REGIONS))
+        self.assertEqual(caminos.count('<h3>Vía de la Plata</h3>'), 1)
+        self.assertEqual(caminos.count('<h3>Camino Mozárabe</h3>'), 1)
+        self.assertEqual(caminos.count('href="/maps/via-de-la-plata-'), 4)
+        self.assertEqual(caminos.count('href="/maps/camino-mozarabe-'), 3)
+
+        walks = render_topic('long-distance-walks', set(REGIONS))
+        self.assertEqual(walks.count('<h3>Appalachian Trail</h3>'), 1)
+        self.assertEqual(walks.count('<h3>Pacific Crest Trail</h3>'), 1)
+        self.assertEqual(walks.count('<h3>Via Francigena</h3>'), 1)
+        self.assertEqual(walks.count('href="/maps/appalachian-trail-'), 8)
+        self.assertEqual(walks.count('href="/maps/pacific-crest-trail-'), 10)
+        self.assertEqual(walks.count('href="/maps/via-francigena-'), 9)
+
+    def test_renderer_writes_three_pages_with_valid_map_links(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            paths = render_explore_pages(Path(temporary), REGIONS)
+            self.assertEqual(len(paths), 3)
+            for path in paths:
+                page = path.read_text()
+                self.assertIn('<main class="wrap explore-page"', page)
+                linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', page))
+                self.assertTrue(linked)
+                self.assertLessEqual(linked, set(REGIONS))
+
+
+if __name__ == '__main__':
+    unittest.main()
