@@ -59,6 +59,22 @@ class IrelandNationalTrailsTests(unittest.TestCase):
         self.assertTrue({'national-trails.geojson', 'national-trails-sources.json',
                          'national-trails-summary.json'} <= packaged)
 
+    def test_routes_are_locked_for_the_garmin_overlay(self):
+        garmin_inputs = json.loads((ROOT / 'garmin/inputs.lock.json').read_text())
+        locked = {item['path']: item for item in garmin_inputs['inputs']}
+        self.assertEqual(locked['national-trails.geojson']['sha256'],
+                         digest(ROOT / 'national-trails.geojson'))
+        prepare = (ROOT / 'garmin/prepare_inputs.py').read_text()
+        self.assertIn("'obm:national_trail':'yes'", prepare)
+        self.assertIn("'obm:walking':'yes'", prepare)
+
+    def test_release_versions_are_2_0_2(self):
+        active = json.loads((ROOT / 'active-map.json').read_text())
+        garmin = json.loads((ROOT / 'garmin/config.json').read_text())
+        self.assertEqual(profile('ireland')['mapVersion'], '2.0.2')
+        self.assertEqual(active['mapVersion'], '2.0.2')
+        self.assertEqual(garmin['garminPackageRevision'], '2.0.2')
+
 
 if __name__ == '__main__':
     unittest.main()

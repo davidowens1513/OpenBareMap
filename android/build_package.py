@@ -48,6 +48,9 @@ def assemble(output, region='ireland'):
     if edition.get('coverageBoundary'):
         notice=package/'ATTRIBUTION.txt'
         notice.write_text(notice.read_text()+'\n'+coverage_notice(edition)+'\n')
+    if edition.get('nationalTrails'):
+        notice=package/'ATTRIBUTION.txt'
+        notice.write_text(notice.read_text()+'\nNational Trails / Ways: Sport Ireland Long Distance Waymarked Ways, licensed CC BY 4.0; Northern Ireland Waymarked Ways from OpenStreetMap contributors, ODbL 1.0. See provenance/national-trails-sources.json.\n')
     apply_terrain_notice(package,region)
     resources=sorted(p for p in package.rglob('*') if p.is_file())
     (package/'SHA256SUMS.txt').write_text(''.join(sha(p)+'  '+p.relative_to(package).as_posix()+'\n' for p in resources))

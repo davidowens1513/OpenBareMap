@@ -35,7 +35,7 @@ def prepare(region='ireland'):
  result=WORK/'overlays.osm.gz'
  if result.exists():raise FileExistsError(result)
  nodefile=WORK/'overlay-nodes.xml';wayfile=WORK/'overlay-ways.xml';relfile=WORK/'overlay-relations.xml'
- counts={'contours':0,'land_polygons':0,'landcover_polygons':0,'townlands':0,'nodes':0,'ways':0,'relations':0,'contour_intervals':{},'coverage':[-11,51,-5,56] if region=='ireland' else p.get('garminContextBounds',p['bounds'])}
+ counts={'contours':0,'land_polygons':0,'landcover_polygons':0,'townlands':0,'national_trails':0,'nodes':0,'ways':0,'relations':0,'contour_intervals':{},'coverage':[-11,51,-5,56] if region=='ireland' else p.get('garminContextBounds',p['bounds'])}
  nodes=nodefile.open('w');ways=wayfile.open('w');rels=relfile.open('w')
  next_node=30000000000;next_way=30000000000;next_relation=30000000000
  def tags(values):return ''.join('<tag k='+quoteattr(k)+' v='+quoteattr(str(v))+'/>' for k,v in values.items())
@@ -99,6 +99,14 @@ def prepare(region='ireland'):
    geometry=feature['geometry']
    parts=[geometry['coordinates']] if geometry['type']=='LineString' else geometry['coordinates']
    for part in parts:line(part,{'obm:camino_route':'yes','name':label})
+ if p.get('nationalTrails'):
+  routes=json.loads((ROOT/'national-trails.geojson').read_text())
+  for feature in routes['features']:
+   label=feature['properties']['name']
+   geometry=feature['geometry']
+   parts=[geometry['coordinates']] if geometry['type']=='LineString' else geometry['coordinates']
+   for part in parts:line(part,{'obm:walking':'yes','obm:national_trail':'yes','name':label})
+   counts['national_trails']+=1
  west,south,east,north=counts['coverage']
  polygon([[[west,south],[east,south],[east,north],[west,north],[west,south]]],{'obm:sea':'yes'})
  if p['townlands']:
@@ -106,7 +114,8 @@ def prepare(region='ireland'):
   for f in towns['features']:
    node(f['geometry']['coordinates'],{'obm:townland':'yes','name':f['properties']['name'].upper()});counts['townlands']+=1
  for file in (nodes,ways,rels):file.close()
- if not all(counts[k]>0 for k in (['contours','land_polygons','townlands'] if p['townlands'] else ['contours','land_polygons'])):raise ValueError('Missing overlay data')
+ required=['contours','land_polygons']+(['townlands'] if p['townlands'] else [])+(['national_trails'] if p.get('nationalTrails') else [])
+ if not all(counts[k]>0 for k in required):raise ValueError('Missing overlay data')
  with result.open('wb') as raw,gzip.GzipFile(filename='',mode='wb',fileobj=raw,mtime=0,compresslevel=4) as out:
   out.write(b'<?xml version="1.0" encoding="UTF-8"?>\n<osm version="0.6" generator="OpenBareMap Garmin">\n')
   for path in [nodefile,wayfile,relfile]:

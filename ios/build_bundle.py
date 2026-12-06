@@ -57,6 +57,9 @@ def assemble(destination, region='ireland'):
     if edition.get('coverageBoundary'):
         notice=bundle/'ATTRIBUTION.txt'
         notice.write_text(notice.read_text()+'\n'+coverage_notice(edition)+'\n')
+    if edition.get('nationalTrails'):
+        notice=bundle/'ATTRIBUTION.txt'
+        notice.write_text(notice.read_text()+'\nNational Trails / Ways: Sport Ireland Long Distance Waymarked Ways, licensed CC BY 4.0; Northern Ireland Waymarked Ways from OpenStreetMap contributors, ODbL 1.0. See provenance/national-trails-sources.json.\n')
     shutil.copyfile(ROOT/'ios/OpenBareMapResources.swift',destination/'OpenBareMapResources.swift')
     shutil.copyfile(ROOT/'ios/INTEGRATION.txt',destination/'INTEGRATION.txt');shutil.copyfile(ROOT/'ios/INTEGRATION.txt',bundle/'INTEGRATION.txt')
     if region != 'ireland':
