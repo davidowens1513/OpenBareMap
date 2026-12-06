@@ -1,0 +1,62 @@
+{
+  "apiDefinition": {
+    "bytes": 188229,
+    "path": "data/regions/via-francigena-inputs/official-api-swagger.json",
+    "sha256": "302b21f7c5c162764e8fc76d214a5f7288dee2830d452046c1424b4330787435",
+    "url": "https://backend.viefrancigene.org/swagger/v1/swagger.json"
+  },
+  "attribution": "European Association of the Via Francigena Ways (EAVF)",
+  "authoritativeWalkingTracks": {
+    "attribution": "European Association of the Via Francigena Ways (EAVF)",
+    "bytes": 3851371,
+    "path": "data/regions/via-francigena-inputs/official-walking-tracks.geojson",
+    "principalStageCount": 149,
+    "principalTrackLengthKilometres": 3208.051,
+    "sectionTrackCounts": {
+      "England": 2,
+      "England - Francigena Britannica": 7,
+      "France": 48,
+      "Italy": 113,
+      "Italy - Variant Bradanica": 10,
+      "Italy - Variant Litoranea": 10,
+      "Italy - Variant Monte S.Angelo": 5,
+      "Italy - Variant of Val di Susa": 18,
+      "Switzerland": 11
+    },
+    "sha256": "ff3b234df98c3e7fdcabbba32e1aa3eb6608d7d0bcc02e435902ba8064db86aa",
+    "travelMode": "Foot",
+    "url": "https://backend.viefrancigene.org/api/website/map/tracks?trackType=1&language=en"
+  },
+  "bufferCRS": "EPSG:3035",
+  "bufferMetres": 10000,
+  "coverageSHA256": "1a37afe3a102d7e455740b76afee637fc99a0720acd3315f530034df8587d050",
+  "coverageSquareKilometres": 5759.2,
+  "displaySimplificationMetres": 10,
+  "displayedTrackLengthKilometres": 448.15,
+  "englishChannelConnectionExcluded": true,
+  "englishChannelNote": "The official walking line ends at Dover and resumes at Calais. No artificial line is drawn across the sea.",
+  "format": "openbaremap-route-corridor-v1",
+  "francigenaBritannicaExcluded": true,
+  "francigenaBritannicaReason": "The collection begins at Canterbury; the separate Francigena Britannica extension ends there.",
+  "includedSections": [
+    "Italy"
+  ],
+  "note": "Consult current EAVF alerts before travel. The overlay contains the permanent official walking tracks in the pinned feed, not temporary operational detours.",
+  "officialRouteReference": "https://www.viefrancigene.org/en/about",
+  "officialSourceGapAudit": {
+    "countOverOneHundredMetres": 11,
+    "countOverOneMetre": 97,
+    "largestMetres": 1431.8,
+    "note": "The displayed overlay preserves official stage geometries and does not invent straight connectors between their endpoints."
+  },
+  "principalRouteLengthKilometres": 374.79,
+  "principalStageRange": [
+    105,
+    123
+  ],
+  "routeLengthKilometres": 374.79,
+  "routeSHA256": "17c995e53ba2867c0f845fdd4a21e7e6cc877812821d9f5046943da14904933b",
+  "routeSnapshot": "Pinned official EAVF walking-track feed acquired 5 December 2026",
+  "splitEnd": "Benevento",
+  "splitStart": "Rome"
+}

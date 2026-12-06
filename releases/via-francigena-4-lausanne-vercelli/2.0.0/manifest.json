@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Lausanne to Vercelli, with a 10 km corridor. Includes the official Val di Susa variant.",
+  "datasets": {
+    "basemap": {
+      "bytes": 167505920,
+      "path": "releases/via-francigena-4-lausanne-vercelli/2.0.0/maps/basemap.mbtiles",
+      "sha256": "dd4086367ed316c0d3af28e81e8b91c43b5c1f1099e44f2be08c2d4e19641c6b",
+      "validation": {
+        "empty_tile_count": 13,
+        "logical_tiles_sha256": "1692dbc58afff30e47c37ece4e6f66a0f996e83b9bf24c9540aba87561fdc84e",
+        "tile_count": 4244
+      }
+    },
+    "grid": {
+      "bytes": 1449984,
+      "path": "releases/via-francigena-4-lausanne-vercelli/2.0.0/maps/grid.mbtiles",
+      "sha256": "4f9d327367e576fb1fb40a1d5a9bba799c13f127c2d8093ef122ab6ed2ab91f6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bc672fbec6f2749315d864280e6d737be20ff3d477182f52c885e80a3d26c273",
+        "tile_count": 4266
+      }
+    },
+    "hillshade": {
+      "bytes": 11481088,
+      "path": "releases/via-francigena-4-lausanne-vercelli/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "163266e6c128237fa8f767cf4679a72181c6c282725b07e6af03c61a6c70c11f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "307705b86eb8e5228006e00affbc79f524f3637cc15a301f885ef2f51a7b3ea6",
+        "tile_count": 372
+      }
+    },
+    "topography": {
+      "bytes": 66064384,
+      "path": "releases/via-francigena-4-lausanne-vercelli/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fb5e9e2127cd349ae1e39ed6bd46df1a6438f0ec7ec5898739052ec0182f402c",
+      "validation": {
+        "empty_tile_count": 80657,
+        "logical_tiles_sha256": "9b0e8d0bb8d38f07eed9ab8dd8243f30c131bc286fe4a2fb242d27287219cf68",
+        "tile_count": 90049
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 72325120,
+    "path": "regions/via-francigena-4-lausanne-vercelli/garmin/dist/OpenBareMap-Via-Francigena-4-of-9.img",
+    "sha256": "984fa99d41b19efb04b3952b54e9aee7d0f6133261ca5efd09ff84394fa1e5f5"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-4-lausanne-vercelli-geometry/geometry-report.json",
+    "sha256": "294c53116882dad98c180e2f7831c45a208522410e34675e00dc86b0810b9700"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 128451506,
+    "footprintSHA256": "33351aa789085d463a87cc431a22e8365fe950d81b5b751bb8d75efde5c95db7",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-francigena-4-lausanne-vercelli/via-francigena-4-lausanne-vercelli-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "455775893a4b63469b3c9b05249cad888b496c0596b76c9440bb75b3f1084190",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 253138590,
+        "path": "regions/via-francigena-4-lausanne-vercelli/android/OpenBareMap-Android.zip",
+        "sha256": "cced02025bfd4d8ef933a5f0a033cbda329fd2d9b1c7cf25167b4eac0c4c0c7c"
+      },
+      "checksumsSHA256": "771a14ecca57fb55bd2a03d6a7702d46dbc442ed387d99418971e2b2c4ffd871",
+      "manifestSHA256": "0cea034a938c855caa59ab03deed4ad23d3c65e48a4b05695adec3fb3c364b58",
+      "path": "regions/via-francigena-4-lausanne-vercelli/android",
+      "validationSHA256": "6a77bd7b817d161564053d29323f914c4642d66927361088ab05306fe15847a6"
+    },
+    "ios": {
+      "checksumsSHA256": "439607af0648b2e64ecafc51f5e454e33c0c06a88c8def4d34f1153b4af24822",
+      "manifestSHA256": "0febe6f99f3370049c10ad480fc856a79599f50fdca7119e21993466c7fcee72",
+      "path": "regions/via-francigena-4-lausanne-vercelli/ios",
+      "validationSHA256": "bd0ce88b02f91d1f4c268ae5a209e602e88c5018d029eed7b96e35b60a5bc12c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-4-lausanne-vercelli",
+  "styleSHA256": "a2129975cfa989dfdb93629907d4a5f36d53d82680cbd1e669f8401963e942e2",
+  "terrainLockSHA256": "c8bc504def39885a733fa88a5fcdb1f0676d2b2246f9eb244191bdd5803eee88",
+  "validation": "validation.json"
+}

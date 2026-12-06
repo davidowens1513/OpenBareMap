@@ -690,6 +690,57 @@ adjacent PCT editions, the original estimate was 73–78 MB for mobile and
 18–22 MB for Garmin. The completed build measures 83.3 MB for the Android ZIP,
 83.3 MB for the iOS resource bundle and 22.5 MB for Garmin.
 
+#### Via Francigena
+
+The complete Via Francigena collection runs from Canterbury to Santa Maria di
+Leuca in nine route-based editions. Each map uses a 10 km route corridor and
+includes a highlighted on-map walk line:
+
+| Edition | Principal route | Principal line | Displayed line | 10 km corridor | Garmin family |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Via Francigena 1/9 Canterbury–Reims | Canterbury to Reims | 468.0 km | 468.0 km | 7,466.8 km² | 4988 |
+| Via Francigena 2/9 Reims–Langres | Reims to Langres | 318.7 km | 318.7 km | 5,033.2 km² | 4989 |
+| Via Francigena 3/9 Langres–Lausanne | Langres to Lausanne | 323.9 km | 369.8 km | 4,901.8 km² | 4990 |
+| Via Francigena 4/9 Lausanne–Vercelli | Lausanne to Vercelli | 306.7 km | 669.0 km | 8,287.6 km² | 4991 |
+| Via Francigena 5/9 Vercelli–Lucca | Vercelli to Lucca | 425.6 km | 513.0 km | 7,054.8 km² | 4992 |
+| Via Francigena 6/9 Lucca–Rome | Lucca to Rome | 408.0 km | 535.8 km | 6,817.0 km² | 4993 |
+| Via Francigena 7/9 Rome–Benevento | Rome to Benevento | 374.8 km | 448.1 km | 5,759.2 km² | 4994 |
+| Via Francigena 8/9 Benevento–Bari | Benevento to Bari | 267.8 km | 795.2 km | 10,556.9 km² | 4995 |
+| Via Francigena 9/9 Bari–Santa Maria di Leuca | Bari to Santa Maria di Leuca | 314.7 km | 340.4 km | 5,161.7 km² | 4996 |
+
+The pinned European Association of the Via Francigena Ways API supplies 149
+principal stages totalling 3,208.1 km. The displayed-line figures are larger
+where the official source publishes alternatives and named variants. These
+include the Val di Susa route on map 4 and the Monte Sant’Angelo, coastal and
+Bradanica routes on map 8. `England - Francigena Britannica` is excluded because
+this collection begins at the official Canterbury endpoint. The Dover–Calais
+crossing remains a deliberate break between the two land routes rather than a
+fabricated walk or ferry line. A few official stage endpoints do not touch
+exactly; their published line parts are preserved without invented connectors.
+
+All editions use the 4 December 2026 Geofabrik snapshots and Copernicus GLO-30
+for 20 m contours and hillshade. Map 4 contains 98 mapped glacier polygons and
+no separately tagged permanent-snow polygons; both ice classes survived vector
+tiling and Garmin compilation. The completed mobile bundles range from about
+68 MB to 253 MB and Garmin images from about 18 MB to 72 MB.
+
+```sh
+export PYTHONPATH=work/python:scripts
+python3 scripts/acquire_via_francigena.py
+python3 scripts/prepare_via_francigena.py
+python3 scripts/build_via_francigena.py --sources-only
+python3 scripts/build_via_francigena.py
+python3 scripts/stage_via_francigena.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide-Release
+```
+
+Before publication, inspect every shared split point, the two sides of the
+Channel gap, the Alpine variants and ice, the southern Italian variants, all
+nine on-map lines and all nine contextual coverage graphics. Existing regional
+map overlap is intentional: these editions package the continuous pilgrimage
+route and its official alternatives for a different planning use.
+
 ### Balkans, Türkiye and Eastern Europe walking editions
 
 | Edition | Coverage checked | Garmin family |

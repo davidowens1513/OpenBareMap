@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    3.893922418985294,
+    47.76917942090464,
+    5.46674082666426,
+    49.34317899237929
+  ],
+  "contextEnvelope": [
+    3.893922418985294,
+    47.76917942090464,
+    5.46674082666426,
+    49.34317899237929
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 69123,
+    "path": "regions/via-francigena-2-reims-langres/garmin/render-coverage.geojson",
+    "sha256": "a5519f1e7b3a0d9b18fe915033b708624099dc503e3e7ef77e366b03ffedd396"
+  },
+  "inputs": [
+    {
+      "path": "regions/via-francigena-2-reims-langres/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "52df72fd4cbe70b283468dce5f0ff592e56dfaf5b17cb80a81015364dea4b8d5"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "chalons": [
+      4.3522,
+      48.95459
+    ],
+    "langres": [
+      5.33322,
+      47.85908
+    ],
+    "reims": [
+      4.0328,
+      49.25338
+    ],
+    "vitry": [
+      4.57727,
+      48.72824
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "via-francigena-2-reims-langres",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Vercelli to Lucca, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 124989440,
+      "path": "releases/via-francigena-5-vercelli-lucca/2.0.0/maps/basemap.mbtiles",
+      "sha256": "899e69459edc7fe8533fd0637ecce9b1abac8a0f0dd76e599115b95f9f6f62bc",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "4ab163162f655d48a810f1a10264d8c8fb5e856fdabbc2c9fe1d0938cfafa647",
+        "tile_count": 3528
+      }
+    },
+    "grid": {
+      "bytes": 1187840,
+      "path": "releases/via-francigena-5-vercelli-lucca/2.0.0/maps/grid.mbtiles",
+      "sha256": "1e352dbeef519647ae2c98cb2d998014ac73fa5b0affb8db0f1c14bd95ef36b8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d3b6aa337da29ea9fc8fd31acdaa729e6c023bf54725a7b1c4b9d2ffc688ad1a",
+        "tile_count": 3530
+      }
+    },
+    "hillshade": {
+      "bytes": 7741440,
+      "path": "releases/via-francigena-5-vercelli-lucca/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9861724cfcefc3e6747e0efd1f293a41371fd98cafb6ee9625803977740b2165",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9f9b2dd631cf3bc66c9b65ef78728d50d0e3b2c587e2b1ba252a45f54c2d19ab",
+        "tile_count": 319
+      }
+    },
+    "topography": {
+      "bytes": 30085120,
+      "path": "releases/via-francigena-5-vercelli-lucca/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8ee17d3178aa23a6354deca14cc5abf7ab0f17def2bf69a9c831f68358b6e08a",
+      "validation": {
+        "empty_tile_count": 70119,
+        "logical_tiles_sha256": "604abb525750b5b9dc54c0e89d9b47d7ed43f97d9fef088c3cdf7fe893d97ef9",
+        "tile_count": 77720
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 48717824,
+    "path": "regions/via-francigena-5-vercelli-lucca/garmin/dist/OpenBareMap-Via-Francigena-5-of-9.img",
+    "sha256": "b1d9800f2aea3b14eb042496350f0fdb0c2a7eca871d74245270307b4d1aa3a3"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-5-vercelli-lucca-geometry/geometry-report.json",
+    "sha256": "66fd025d0f5cab542fd32a3b1a34446884cdb8459c64c35550b763ee40357d59"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 105698604,
+    "footprintSHA256": "e2a95ca32025eaf0f9ae6f7abb2b067bf5a9bc50382db75d6b59bac701537b48",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-francigena-5-vercelli-lucca/via-francigena-5-vercelli-lucca-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "ae2475b9c9b6a858520059c2a645ca1d7b0c90f73d2f7656f8cec151acc07fdb",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 170319236,
+        "path": "regions/via-francigena-5-vercelli-lucca/android/OpenBareMap-Android.zip",
+        "sha256": "fce34fff96a0c1fd4cf1d40c4aba89b5b10adc7b88ad1d7387e92cb212c8753d"
+      },
+      "checksumsSHA256": "8c910aba94f2bdb95079ebd2ca102753169ef6e0a9162e47e5cbd849f26b0dc9",
+      "manifestSHA256": "3b794cb5071518c36f93a9c7f5fcc0d6c3276032bbd778937d89c5c024d444fe",
+      "path": "regions/via-francigena-5-vercelli-lucca/android",
+      "validationSHA256": "0eff10d152ed832ab51612e90b9042c5a884bdd3aca6c238a546edf8cb159866"
+    },
+    "ios": {
+      "checksumsSHA256": "0574972f489eb438a49c50242de32239b460f0d93c2b2f83b5a1de84a59cd25f",
+      "manifestSHA256": "45f7a2ce7f1b4517039f2f1f65a8c43b000bdb08cc7cfa22414f86369bb01b22",
+      "path": "regions/via-francigena-5-vercelli-lucca/ios",
+      "validationSHA256": "6d6f118a7d994c9df20f907d7e327df4f85fef4a4d59bfb551a60810374785fc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-5-vercelli-lucca",
+  "styleSHA256": "aea6810396a73d8389f0d75346dc248d411be2d96a6184a7f07eb2d1f28acec9",
+  "terrainLockSHA256": "c34ca9c5d3f2f6c138dc0cbe00355fcefab0ddc4ce19cd517e5aae945a4119d6",
+  "validation": "validation.json"
+}

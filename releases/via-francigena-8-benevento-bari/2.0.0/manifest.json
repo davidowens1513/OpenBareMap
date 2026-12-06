@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Benevento to Bari, with a 10 km corridor. Includes the official Monte Sant\u2019Angelo, coastal and Bradanica variants.",
+  "datasets": {
+    "basemap": {
+      "bytes": 59805696,
+      "path": "releases/via-francigena-8-benevento-bari/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9de7823a5cebef52ffc99c90c0b09ed6988559efdf74542f1c3c182a5103fe82",
+      "validation": {
+        "empty_tile_count": 16,
+        "logical_tiles_sha256": "c79f6535d8c6008c3660017c4e34f98caf6f61bd0698962da3cd5dc82d66b06d",
+        "tile_count": 4380
+      }
+    },
+    "grid": {
+      "bytes": 1638400,
+      "path": "releases/via-francigena-8-benevento-bari/2.0.0/maps/grid.mbtiles",
+      "sha256": "b6e32db258362762f509344981aeede27578d4d6ac8cb7b8ffd97b616d90b52d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9764edcb795d00402ac4420a77dec617d1f75989a987f9df6cbbe5c45622ec6c",
+        "tile_count": 4689
+      }
+    },
+    "hillshade": {
+      "bytes": 9428992,
+      "path": "releases/via-francigena-8-benevento-bari/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "456be31e329cadf38ec8e0a6a0b61a2b684d2aab808d8c9bc44823f4504adf2b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "79c120b705b1be89f7e946b1adfd73a8fcbdc300c1c526aa6ace99acb3eb8c42",
+        "tile_count": 395
+      }
+    },
+    "topography": {
+      "bytes": 26378240,
+      "path": "releases/via-francigena-8-benevento-bari/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ce243b1136db96447076570762051f3b3cc57454918adc86379c277e4e774e17",
+      "validation": {
+        "empty_tile_count": 33317,
+        "logical_tiles_sha256": "842ce2cb9d766196d45ea21bd5be95d3ceb6bbfbf968269508fae103d3c10a81",
+        "tile_count": 39277
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 30484480,
+    "path": "regions/via-francigena-8-benevento-bari/garmin/dist/OpenBareMap-Via-Francigena-8-of-9.img",
+    "sha256": "7cc5dcefde328c3e75efb327adbdef19be27596377d367ceb35dffb5023c3d2e"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-8-benevento-bari-geometry/geometry-report.json",
+    "sha256": "da63e817f54200c485276389d20568b779acfe4a405cd6355736b685fcf7ad78"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 48252360,
+    "footprintSHA256": "5c4c8e0181d19e40d554f0fa24532031f5589a14462105d2a2cf3a6f4facdd1d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-francigena-8-benevento-bari/sud-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "00364db169b484737b9bc9ce52dda90568e0276c4931aa04409324a68898e377",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/italy/sud/sud-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 103729830,
+        "path": "regions/via-francigena-8-benevento-bari/android/OpenBareMap-Android.zip",
+        "sha256": "7b670eb89d7b5e0d6131efce4932612711dce841b3c89131bf92a9ae4b929826"
+      },
+      "checksumsSHA256": "41cfe7398f44b74f0c703c7aee6447d315812d7fbe3afbbaa5f8f24858949dd7",
+      "manifestSHA256": "432230fff20ff4262d52dc6765ce4d0de8429fcfaf133474ae352c1377671c4c",
+      "path": "regions/via-francigena-8-benevento-bari/android",
+      "validationSHA256": "f15918f53db55a18d1432f5ae1b07c5a48bddbde3be30c9bf0cc12351a592b16"
+    },
+    "ios": {
+      "checksumsSHA256": "4f13cc19888ea386f5083e35da51336042c977c33ca7d850184442ca2f2a4352",
+      "manifestSHA256": "e8480826cd9ab27cc3f11c8625ad20f5ca1a53b9c0ee66e5621b3117a4a5f6fe",
+      "path": "regions/via-francigena-8-benevento-bari/ios",
+      "validationSHA256": "59453887ad8e3376838b360a53f9122f5315261f6413b791bb6dcdfc2def03b9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-8-benevento-bari",
+  "styleSHA256": "9be4a675ebb170c8301590820c83af899e912a3b8ccfcd95f549ada27a5fc374",
+  "terrainLockSHA256": "759f3f5125940485bcf7caa1cf86b434937ed7b7e6130867e30520ae5c407f7e",
+  "validation": "validation.json"
+}

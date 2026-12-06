@@ -454,7 +454,8 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
         publish_assets()
     else:
         output.mkdir(parents=True, exist_ok=True)
-        stage(output, None, regions=regions, render=None, version_garmin=True)
+        stage(output, None, regions=regions, render=None,
+              archive='appsbyonzy-pages.zip', version_garmin=True)
         merge_worldwide_catalogue(output / 'worldwide-catalog-v1.json', worldwide_catalogue, regions=regions)
         plan = json.loads((output / 'release-plan.json').read_text())
         count = len(json.loads((output / 'app-bundles-catalog.json').read_text())['regions'])

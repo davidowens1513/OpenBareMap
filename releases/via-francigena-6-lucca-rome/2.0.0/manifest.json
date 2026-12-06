@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Lucca to Rome, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 120233984,
+      "path": "releases/via-francigena-6-lucca-rome/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f4402c58982301240e9441af616096217d9e165ada73ce03283493505d97939e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "092d571e8316bdba1e460eff5b63f63f405dabcabdc51de647ab590a2e530e23",
+        "tile_count": 3317
+      }
+    },
+    "grid": {
+      "bytes": 1155072,
+      "path": "releases/via-francigena-6-lucca-rome/2.0.0/maps/grid.mbtiles",
+      "sha256": "1de62840708009edb8a4536680c29865dc9d5b313daf8fbca849201fe9c408a5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "61a33601a7b3e9dcfb9ca248c5534fe9bcddcae633db83a32a94df520dbbd84f",
+        "tile_count": 3244
+      }
+    },
+    "hillshade": {
+      "bytes": 9121792,
+      "path": "releases/via-francigena-6-lucca-rome/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "789398335c93f546b65b22134676eaeb76175e6eb0fa3eb86be271b39334eb82",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8274c24532731d59b00c4fb21f888410bc1ab889d7d5fbf7d5f835fd420a7772",
+        "tile_count": 303
+      }
+    },
+    "topography": {
+      "bytes": 31465472,
+      "path": "releases/via-francigena-6-lucca-rome/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fcf3677745cd21bff0d2be3d94f3bc7a9f685bf3ebd011fa76e0ace74b87d15b",
+      "validation": {
+        "empty_tile_count": 49027,
+        "logical_tiles_sha256": "75d76e16ccbbb7a562b32f6344fed2615c5dbf49f09f4dc4b6deb0a5084c24d7",
+        "tile_count": 55239
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 43317248,
+    "path": "regions/via-francigena-6-lucca-rome/garmin/dist/OpenBareMap-Via-Francigena-6-of-9.img",
+    "sha256": "be5380c8a05ac690e77b875eafef169420e613b595e782ab309de22a51fbf3b6"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-6-lucca-rome-geometry/geometry-report.json",
+    "sha256": "affd47f7a3ae65544edb0a5ba592d59dcfb4fccbc43afd405c2962ad3d544158"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 81260952,
+    "footprintSHA256": "4428e0348d7746d1fc245c73153a593e1bdf2302c7b3503079065f66d84adaa8",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-francigena-6-lucca-rome/centro-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "49906bbf11db79ae673aff9ebf28e1a35bb28caa8111ebbe6bd2bb4482c22cb3",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/italy/centro/centro-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 168534203,
+        "path": "regions/via-francigena-6-lucca-rome/android/OpenBareMap-Android.zip",
+        "sha256": "c3aa7999b2b947e17b40b8e19bd65998cb69f7091ea23c24fbba2887ad90666d"
+      },
+      "checksumsSHA256": "4624adb54919896d308f3763f8890f0c355463da801b1973a45ce4c659eaf108",
+      "manifestSHA256": "78eda973c7a89ddb0a9dd9fe094626632b46675d54d35fabc741127a927209d5",
+      "path": "regions/via-francigena-6-lucca-rome/android",
+      "validationSHA256": "14786c610d2a79c8e034e1b9720daf52d4539a124feef4fad5eb6b8652f9442e"
+    },
+    "ios": {
+      "checksumsSHA256": "c0f88b11b557c8b00b2b3ade3942114cbc4fe057e6aa85c021558a82614ab06f",
+      "manifestSHA256": "d3906a742a14626e00cfe1ab1efa8dde1c2d1a023de8552c8e90281dc545ff18",
+      "path": "regions/via-francigena-6-lucca-rome/ios",
+      "validationSHA256": "453e7952d0fccb17e104d4c25053cc18dbab1e1bfb183b2cd04f8950203e730f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-6-lucca-rome",
+  "styleSHA256": "65fdde7c4987e9e3b3b1bfe56a68d0c245f8181ebe8f53ee4a28f24f60614844",
+  "terrainLockSHA256": "4084e308f930c93802413544b20b4de8bcdaf46970a4fdf92bd9cedb00f679d8",
+  "validation": "validation.json"
+}

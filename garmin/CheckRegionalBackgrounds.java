@@ -146,6 +146,15 @@ public class CheckRegionalBackgrounds {
    case "pacific-crest-trail-9-cascade-locks-snoqualmie" -> new double[][]{{-121.16759,45.56329},{-122.17504,47.51778},{-121.67132,45.56329},{-121.67132,47.51778}};
    case "pacific-crest-trail-10-snoqualmie-canada-border" -> new double[][]{{-120.53004,47.33315},{-121.54693,49.09129},{-121.03849,47.33315},{-121.03849,49.09129}};
    case "john-muir-trail" -> new double[][]{{-118.17879,36.46961},{-119.67314,37.96133},{-118.92597,36.46961},{-118.92597,37.96133}};
+   case "via-francigena-1-canterbury-reims" -> new double[][]{{0.93764,50.26520},{4.17017,50.26520},{2.55391,49.16108},{2.55391,51.36931}};
+   case "via-francigena-2-reims-langres" -> new double[][]{{3.89392,48.55618},{5.46674,48.55618},{4.68033,47.76918},{4.68033,49.34318}};
+   case "via-francigena-3-langres-lausanne" -> new double[][]{{5.19980,47.19397},{6.75661,47.19397},{5.97820,46.41633},{5.97820,47.97161}};
+   case "via-francigena-4-lausanne-vercelli" -> new double[][]{{6.49634,45.72155},{8.55047,45.72155},{7.52340,44.84583},{7.52340,46.59727}};
+   case "via-francigena-5-vercelli-lucca" -> new double[][]{{8.29570,44.58491},{10.62629,44.58491},{9.46099,43.75260},{9.46099,45.41722}};
+   case "via-francigena-6-lucca-rome" -> new double[][]{{10.37819,42.87562},{12.57855,42.87562},{11.47837,41.80972},{11.47837,43.94152}};
+   case "via-francigena-7-rome-benevento" -> new double[][]{{12.33911,41.51757},{14.89798,41.51757},{13.61855,41.04226},{13.61855,41.99288}};
+   case "via-francigena-8-benevento-bari" -> new double[][]{{14.65470,41.19830},{16.98827,41.19830},{15.82149,40.57177},{15.82149,41.82484}};
+   case "via-francigena-9-bari-leuca" -> new double[][]{{16.75102,40.46341},{18.63235,40.46341},{17.69168,39.70592},{17.69168,41.22090}};
    case "serra-da-estrela" -> new double[][]{{-7.950,40.415},{-7.090,40.415},{-7.520,40.080},{-7.520,40.750}};
    case "montserrat-sant-llorenc-del-munt" -> new double[][]{{1.670,41.650},{2.160,41.650},{1.915,41.490},{1.915,41.810}};
    case "vosges-hautes-chaumes" -> new double[][]{{6.390,48.070},{7.510,48.070},{6.950,47.670},{6.950,48.470}};

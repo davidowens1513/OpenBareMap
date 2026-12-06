@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Bari to Santa Maria di Leuca, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 51773440,
+      "path": "releases/via-francigena-9-bari-leuca/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b671a54a4ed706456facf93646ad99b4023b882df5de8c6861b2bf250a10d44f",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "ba83be8f1ddaa5d27b8f4d6372a3be857fb5a8bb8a4001bfca404d01b24cb852",
+        "tile_count": 1739
+      }
+    },
+    "grid": {
+      "bytes": 847872,
+      "path": "releases/via-francigena-9-bari-leuca/2.0.0/maps/grid.mbtiles",
+      "sha256": "af740cf7d496a63f0bfb27ec7decf7d321914d3e9dd6e1e157c147cd483edac4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4aee29246cdcc738442c625be8a285071f23022c81201418b10fc54705c25271",
+        "tile_count": 2307
+      }
+    },
+    "hillshade": {
+      "bytes": 2908160,
+      "path": "releases/via-francigena-9-bari-leuca/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9784be90bca1b62bc41c96b78af2d7cac020fc998d30e3653170e56dfebb8a23",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "22c89d4f41a7242c02cd32dae4104fb2f5750320950b077b6d82769ffd36f160",
+        "tile_count": 215
+      }
+    },
+    "topography": {
+      "bytes": 6430720,
+      "path": "releases/via-francigena-9-bari-leuca/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f99cc524be4bebb9995437c395c56e1d56a340e11a068dd3445181746d1677ca",
+      "validation": {
+        "empty_tile_count": 40215,
+        "logical_tiles_sha256": "93e86c8b2a6570e8d1cf554a38be74801529ec828c52aca17bd43ab14d8c7c01",
+        "tile_count": 43839
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18364416,
+    "path": "regions/via-francigena-9-bari-leuca/garmin/dist/OpenBareMap-Via-Francigena-9-of-9.img",
+    "sha256": "dc2d19438ccadda54c6703383d93992c13dd75d9d343be82e4eeff3f02bd886e"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-9-bari-leuca-geometry/geometry-report.json",
+    "sha256": "1c2eb30539c100fa4029d4a46abb71e98e13f3dd9d4d4a14d8aadd53b9480adc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 47756113,
+    "footprintSHA256": "e568db0d938e406e4349d7f834ed19a802192ca9d3a5c677405bcdd6483d8eaf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-francigena-9-bari-leuca/sud-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "a5abc518c2f8c346821079fdd2acc26b440096e7635bb852c148e9f48144f45f",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/italy/sud/sud-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 68045363,
+        "path": "regions/via-francigena-9-bari-leuca/android/OpenBareMap-Android.zip",
+        "sha256": "472d8befb95d8a3f477e9f9aaff55820fda6203a2708ae3539b59e0d51ba7992"
+      },
+      "checksumsSHA256": "3c1f009679ce8840220851482526d86fcc81e7506792051c0905e033020b9c2f",
+      "manifestSHA256": "d4973d37b40e9d4cb55e3334ebfd7303676fcb4a9a02ea576e56008f7de97fcd",
+      "path": "regions/via-francigena-9-bari-leuca/android",
+      "validationSHA256": "5635e60b9f8f204ac274b0c5668d48262d632cb8ad07fff0032aba712601ba00"
+    },
+    "ios": {
+      "checksumsSHA256": "8f17cf58fbac521bc27fef4a0bda690e9b901f55c74b03eac1ad9c850245ad97",
+      "manifestSHA256": "c126e09a80fcc6b746035b7792fe8c89c3ee3e1d1f42d429b2194a58af95f010",
+      "path": "regions/via-francigena-9-bari-leuca/ios",
+      "validationSHA256": "dfbbf1716c40945e17cfea26362a397b91821eac8e0995b0810b4be3e4582e76"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-9-bari-leuca",
+  "styleSHA256": "2aef9e0b12767b70fc2abab974f05d61e0fdfa921c7904774ffb1cf4193ae7f7",
+  "terrainLockSHA256": "2cbf2c78e55db2a9193692b2333ac2a3625acad6ca7046d645140101849413f2",
+  "validation": "validation.json"
+}

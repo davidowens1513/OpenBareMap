@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Langres to Lausanne, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 73580544,
+      "path": "releases/via-francigena-3-langres-lausanne/2.0.0/maps/basemap.mbtiles",
+      "sha256": "12c5653e07e5c446ddf6aa761f2f1a877145178b513c3f7bc5fbdb2a42e5dcb9",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "c097d8fc2987382f18e9cb6fc276bb9068e065e92867f192470287ce9b6fda29",
+        "tile_count": 2737
+      }
+    },
+    "grid": {
+      "bytes": 925696,
+      "path": "releases/via-francigena-3-langres-lausanne/2.0.0/maps/grid.mbtiles",
+      "sha256": "49c8a9d74ce0b526452141b06b2f9089b6d89dcb6b6100319ce6d33618f148d4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "871540c7826ba83c7374f1389c539fedb2173e31c2379809f01c0ceb41ad93c2",
+        "tile_count": 2681
+      }
+    },
+    "hillshade": {
+      "bytes": 6836224,
+      "path": "releases/via-francigena-3-langres-lausanne/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "257d3e6c3605102f7b38a2f3c384e59f993e8776074f6252be6ff5d8033f3cb0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b374e88ac1d57df1882734cc8eb7af37314f6601d7e6b870e6bf32e9a7eff2b6",
+        "tile_count": 238
+      }
+    },
+    "topography": {
+      "bytes": 19976192,
+      "path": "releases/via-francigena-3-langres-lausanne/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "25a940e65cba6e9609d79f23371f3d2aa680a9aa912e27e5feeeb6009efc024f",
+      "validation": {
+        "empty_tile_count": 58993,
+        "logical_tiles_sha256": "2458654b27c0c4f211eddf3b16f7a752c52a4065061976304e3ef88f8bee285f",
+        "tile_count": 65711
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27222016,
+    "path": "regions/via-francigena-3-langres-lausanne/garmin/dist/OpenBareMap-Via-Francigena-3-of-9.img",
+    "sha256": "16c5cd08a156a9d5475fecd32f8c4f88e880ae966a8ca3217690247aad8efba2"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-3-langres-lausanne-geometry/geometry-report.json",
+    "sha256": "d33b2606f471469f40d9a3cd5f957a1d0acdf7e10de5dc47996f04e7b2d442c3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 73320069,
+    "footprintSHA256": "e1bb768c605b03d9cfc9723be983a71fbad6d6712c45ffb2d822b0dc90dbbe5c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-francigena-3-langres-lausanne/via-francigena-3-langres-lausanne-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "7dc68f377154b828c847d69114b407cb4b4f57bdb838ffdfc400113718738acb",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 106581396,
+        "path": "regions/via-francigena-3-langres-lausanne/android/OpenBareMap-Android.zip",
+        "sha256": "9d8dc8db28fb0f86e347b15b5005d0b699daa0b28bd737db7bf6f1fbcb5b110f"
+      },
+      "checksumsSHA256": "c5112fc5c9c162ad5e81ccb6228197d6306016ef96152a7c6eb3716dec5ac405",
+      "manifestSHA256": "cfd649eb210496f63f27aae92dfd901df53f197733880610b1e5376e7f4155da",
+      "path": "regions/via-francigena-3-langres-lausanne/android",
+      "validationSHA256": "0c982ed5145c7707868b95a701b2f06c19ab630e62b35fe69046ab296107805e"
+    },
+    "ios": {
+      "checksumsSHA256": "a19762a82508c541caf5fdf7057b404582c32d587b08743d4d8780ac7e6780d7",
+      "manifestSHA256": "caf3ee57d187e205546a2b4c713be78c6148c85f8c2eee19732b31919ca900c7",
+      "path": "regions/via-francigena-3-langres-lausanne/ios",
+      "validationSHA256": "88d6e644a7537c887dedebb85e1be9a2c5339fa4317fef7b7174ade096de8a3a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-3-langres-lausanne",
+  "styleSHA256": "941274cbf4ca9dc009710b1959967b5f6e7fb7d1a812683b30b1326d250b4eae",
+  "terrainLockSHA256": "f0ed074d807ffbf1e2bc913a11c3adfc20f8150e9b0cfa35292d12b77dd3dfda",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Via Francigena from Reims to Langres, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 44797952,
+      "path": "releases/via-francigena-2-reims-langres/2.0.0/maps/basemap.mbtiles",
+      "sha256": "07857a69def143401bb89c23158126230fbf7e08becb3f74edf11b47a61122c9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e76439551525f56458f86f9328e136278633e6e52a4552ad40f69665746e52fb",
+        "tile_count": 2969
+      }
+    },
+    "grid": {
+      "bytes": 954368,
+      "path": "releases/via-francigena-2-reims-langres/2.0.0/maps/grid.mbtiles",
+      "sha256": "b80a00034a368edaa991e715d4fd847e427eb3300fe1290120d1647e4a47f31d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1c4316a3501a0ea9be86c7d199e5ff8ed0d1fad9a48f37acf2a62b8b8704be52",
+        "tile_count": 2883
+      }
+    },
+    "hillshade": {
+      "bytes": 5959680,
+      "path": "releases/via-francigena-2-reims-langres/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a5da851645f22c9cc0936f414122c679e994864637766d1d5ef1214cd31e3dcc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d9e84444a5c10e968142d3b308dd2375fef6a90fa3fd7b7c6913c2a2943b1025",
+        "tile_count": 263
+      }
+    },
+    "topography": {
+      "bytes": 15593472,
+      "path": "releases/via-francigena-2-reims-langres/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "977f7b8aa8ecd8dd73d6ea20f3565282cc6b561d1dc128a6b9df9cdcbccfb2ab",
+      "validation": {
+        "empty_tile_count": 95937,
+        "logical_tiles_sha256": "db3a69621bf62c17d00bfd5dd30ad406768876489b1289260d0d0185ba725a98",
+        "tile_count": 105365
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18276352,
+    "path": "regions/via-francigena-2-reims-langres/garmin/dist/OpenBareMap-Via-Francigena-2-of-9.img",
+    "sha256": "0974e5cf9b607be4639cb2ec7e901b2aaa71d39b23f73d3d3091357a0c039079"
+  },
+  "geometryReport": {
+    "path": "build/via-francigena-2-reims-langres-geometry/geometry-report.json",
+    "sha256": "69faf8f7045c4a6ad7d5cc6929e2aa53c6a820b6338dd56bd0fa877bc4cbf291"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 34418354,
+    "footprintSHA256": "52df72fd4cbe70b283468dce5f0ff592e56dfaf5b17cb80a81015364dea4b8d5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-francigena-2-reims-langres/champagne-ardenne-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "a78068e87ce28cff2b66b05615be51bcc79f11bf3ef4f391cbf2d7f9714a0d2d",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/france/champagne-ardenne/champagne-ardenne-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 72612929,
+        "path": "regions/via-francigena-2-reims-langres/android/OpenBareMap-Android.zip",
+        "sha256": "cd9f561be6722fa1a8ff897c636964a1ab0e9b8824989c352be543390b7d3eb7"
+      },
+      "checksumsSHA256": "3e844cfd63e7e077b1902a98e47d6c0d1238f7fcb538710581a1a44c7cda19bd",
+      "manifestSHA256": "454efbc20aace801585f66522fe3d612bb05767fbebc51e970acb9a9dadd27de",
+      "path": "regions/via-francigena-2-reims-langres/android",
+      "validationSHA256": "47971c86b4808535eabc6aa60a6e79b074705de5fbaba3abd30626cf1efa4dd9"
+    },
+    "ios": {
+      "checksumsSHA256": "6cdd19d087cb469f47e7ef1172453d6e950b690902fef6df61e8585956b05897",
+      "manifestSHA256": "de04b659f60c42fcb516a7ae8fd5f60df5930bfd6e6d0548fecb258bb425802d",
+      "path": "regions/via-francigena-2-reims-langres/ios",
+      "validationSHA256": "45040b10f905ca01394c9bae6b5571c80cda31c4e634531de27c5c77260f9f76"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-francigena-2-reims-langres",
+  "styleSHA256": "939b17be8c60b4fbc8ffb511d926bbc95bb7349c0f787ae5faede3281fdb9d3e",
+  "terrainLockSHA256": "f5ca610958b8e9089670819b26dbe6ec5a238d4a3793381aa802afa8450e436e",
+  "validation": "validation.json"
+}
