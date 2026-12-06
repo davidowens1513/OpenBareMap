@@ -73,7 +73,9 @@ public class InspectMap {
         String combined=logicalHash(directory.resolve("gmapsupp.img"),sizes);
         if(tiles==0 || sizes.getOrDefault("DEM",0L)==0 || sizes.getOrDefault("TYP",0L)==0)throw new IllegalStateException("Missing tiles, DEM or TYP");
         if(sizes.containsKey("NET")||sizes.containsKey("NOD"))throw new IllegalStateException("Unexpected routing network");
-        for(String type:List.of("0x20","0x22"))if(!lines.containsKey(type))throw new IllegalStateException("Missing contour type "+type);
+        if(!lines.containsKey("0x20"))throw new IllegalStateException("Missing contour type 0x20");
+        if(Boolean.parseBoolean(System.getProperty("openbaremap.requireIndexContours","true"))&&!lines.containsKey("0x22"))
+            throw new IllegalStateException("Missing contour type 0x22");
         if(lines.containsKey("0x21")||lines.containsKey("0x1d"))throw new IllegalStateException("Unexpected 50 m contour or local boundary");
         if(!points.containsKey("0x6616"))throw new IllegalStateException("Missing summit features");
         if(Boolean.parseBoolean(System.getProperty("openbaremap.requireBog","true"))&&!polygons.containsKey("0x10107"))throw new IllegalStateException("Missing bog features");

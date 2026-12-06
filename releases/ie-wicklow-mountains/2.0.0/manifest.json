@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Wicklow Mountains National Park and its approaches, including Glendalough, Laragh, the uplands and mountain passes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 45359104,
+      "path": "releases/ie-wicklow-mountains/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ffa42894ea0345b127f550a0c25d734d7698a4721aef804876120c59e6902fbf",
+      "validation": {
+        "empty_tile_count": 53,
+        "logical_tiles_sha256": "4b28def3a1ad70776cb95b439f936bfe7577eac41668aa165642a62e63103947",
+        "tile_count": 1721
+      }
+    },
+    "grid": {
+      "bytes": 536576,
+      "path": "releases/ie-wicklow-mountains/2.0.0/maps/grid.mbtiles",
+      "sha256": "2598304138decfe50b5079478bad8664050e4978a26508d58673ca160012e3ac",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cc775f323452b21a0529b9e04291ce7cb1feabff4941cd0e0a46f550f863c84a",
+        "tile_count": 1707
+      }
+    },
+    "hillshade": {
+      "bytes": 3338240,
+      "path": "releases/ie-wicklow-mountains/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "387d96fb5bed37ca01563884b70c6c746e4fad60da10608d680c99c1cfbba9ba",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aa0ada08344234ae058d788453d3b29c0212cde9da57aadf35eaf6c133b1dec9",
+        "tile_count": 144
+      }
+    },
+    "topography": {
+      "bytes": 9613312,
+      "path": "releases/ie-wicklow-mountains/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9850d916a118970433c6ce861d2c34ce58d15e703413347c37acfe059021d6d7",
+      "validation": {
+        "empty_tile_count": 28293,
+        "logical_tiles_sha256": "000ca31c0aaca912b3bc127ff5a5f4a21d966ef167735fcff2231cb913d2a861",
+        "tile_count": 31769
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12797952,
+    "path": "regions/ie-wicklow-mountains/garmin/dist/OpenBareMap-Ireland-Wicklow-Mountains.img",
+    "sha256": "6e702e1925f4adfaced592047ba110776e1a82c297b7d857ee507a69763436bc"
+  },
+  "geometryReport": {
+    "path": "build/ie-wicklow-mountains-geometry/geometry-report.json",
+    "sha256": "cc1f87e5e52ee2e13385e3f2afc988bf8573dafaa88083ec7cfec45941b179c0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 43280668,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-wicklow-mountains/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "d3d700edb2adce202278e591500833d98e4b46fade80659cd2786a3ad12b3606",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 65166058,
+        "path": "regions/ie-wicklow-mountains/android/OpenBareMap-Android.zip",
+        "sha256": "20781acb5e3f639d1bd554970ddf9cc66e5bc093dd96c260d1b432597193e958"
+      },
+      "checksumsSHA256": "d09be5c5dd56343cdd83d93a011608c9f5d2f0b89b142693f71d84ffae98c5eb",
+      "manifestSHA256": "40d17e7277cdbe7ce6490c6b38ce2b9a92ee037ea388c934f9cce27a0c62e626",
+      "path": "regions/ie-wicklow-mountains/android",
+      "validationSHA256": "7cb18587883c8db32ee9922a3ae46868ff5ec81d0018b20190076e22c0b67809"
+    },
+    "ios": {
+      "checksumsSHA256": "89dd0ca3f4c9c4702af8ff5f71156d2818b77d77a825449806f7176937f09b49",
+      "manifestSHA256": "ab8750eacb62a8be79f4c9a857b2f9e739ee6fdd764f241f223df7e9f68cadd3",
+      "path": "regions/ie-wicklow-mountains/ios",
+      "validationSHA256": "ff875f6b82b9ce25dedd87ca8d9e4f3c82a3dea218a03b44095bc4aa816edd7f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-wicklow-mountains",
+  "styleSHA256": "c778042d2ad96063c09ad451913f073e1488a93d78ec89b0afaae5cc948b7cb6",
+  "terrainLockSHA256": "5e92dd1a9ad3829713d2c5efd55ad1dec43484a0e27082598c6ff4b7e641e9f5",
+  "validation": "validation.json"
+}

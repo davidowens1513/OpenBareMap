@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ireland\u2019s marine National Park across Corca Dhuibhne and south Kerry, including Mount Brandon, Conor Pass, the Blaskets, Skelligs, Valentia and Derrynane.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11939840,
+      "path": "releases/ie-mara-ciarrai/2.0.0/maps/basemap.mbtiles",
+      "sha256": "43261515b312b316c7b9bddfa3fec21fff909210e7f011d504851dfbfb6374fb",
+      "validation": {
+        "empty_tile_count": 829,
+        "logical_tiles_sha256": "75a29b8af2301a03af044147a4369acb852924d68ef6dcc6c741b85d2bb8a4cd",
+        "tile_count": 2568
+      }
+    },
+    "grid": {
+      "bytes": 1200128,
+      "path": "releases/ie-mara-ciarrai/2.0.0/maps/grid.mbtiles",
+      "sha256": "90dff0eda84525f96296a8abf49d6f4fdff0db733b62108700c25c3d7e18d2c2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7046b10239fb12a47aebf18553379012bfe798b84c3d44ea24d54f626ce3511d",
+        "tile_count": 3725
+      }
+    },
+    "hillshade": {
+      "bytes": 2949120,
+      "path": "releases/ie-mara-ciarrai/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "409245237ebb1dc2c3067fdec6024fc1883a3f6c06328fd65f7ad203c8aa0fe4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0684952bc214cd2adc48a2d414e506517bc2a82fb0e5cf7063702a34cddbff95",
+        "tile_count": 158
+      }
+    },
+    "topography": {
+      "bytes": 10452992,
+      "path": "releases/ie-mara-ciarrai/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bd2e4831ba1dc1c7ddcd03bb00fd6e777aa2c21bdd153352616b50693a863da2",
+      "validation": {
+        "empty_tile_count": 21604,
+        "logical_tiles_sha256": "65f9e4d737cd86ade2d2395e17ff04d0be0dfba9f2df2b2385a803840a466ef0",
+        "tile_count": 24496
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5459968,
+    "path": "regions/ie-mara-ciarrai/garmin/dist/OpenBareMap-Ireland-Mara-Ciarrai.img",
+    "sha256": "4270a8884b385d761a577f278eb6d0cdbf025e7cbbd797363b008282f5a0a263"
+  },
+  "geometryReport": {
+    "path": "build/ie-mara-ciarrai-geometry/geometry-report.json",
+    "sha256": "a31e30ede3bd53d07eeea7501fbdee3c05afde84517be8abf0a84ad2b6703a7a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11767452,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-mara-ciarrai/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "83a7f9453736ca948377869480e90ee4814a05fc117052a4deb237dc0c85650a",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32366509,
+        "path": "regions/ie-mara-ciarrai/android/OpenBareMap-Android.zip",
+        "sha256": "3fe7cfb3bbb535073e47c026e1015672c5124c1b394a49554d40eb420d3424e7"
+      },
+      "checksumsSHA256": "1c3074949932e59065c82eec958309d386036163ece69097190abf1a9f9aba5c",
+      "manifestSHA256": "fcfbc97773dee442ad6aeb607e53d0042525458c76aab61e004ac248c41f66db",
+      "path": "regions/ie-mara-ciarrai/android",
+      "validationSHA256": "0dba781875ed8ed7018771b0ec40fad8fa36cc1fd684308663465a9db03c6ed1"
+    },
+    "ios": {
+      "checksumsSHA256": "cd8529f9337a4da70dea081c8c0d3f9b53c92c2448970b3c0be5cf3cd83943aa",
+      "manifestSHA256": "b13a3bacc66eeaac91b77463caffa52bb716fad889af32f2d2aab53c1716f4f2",
+      "path": "regions/ie-mara-ciarrai/ios",
+      "validationSHA256": "c0d3549e682c363d5269d31292502c3d9d49a26fa3b033a2ff50a193ae1d0de6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-mara-ciarrai",
+  "styleSHA256": "4edb94e80a7cc0c9fbecd905e96e02fd81a5a9f23870748c28753f103dabad5d",
+  "terrainLockSHA256": "4a94bbe525c11dd0624368afc9ca2573b3dfeef837b2357c1848167a2d5e6e3d",
+  "validation": "validation.json"
+}

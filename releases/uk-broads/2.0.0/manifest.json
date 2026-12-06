@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Broads protected landscape and navigation network, including Wroxham, Acle, Broadland and the lower rivers.",
+  "datasets": {
+    "basemap": {
+      "bytes": 38268928,
+      "path": "releases/uk-broads/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9494270115887c8641350424c22457d88424906f348d9b35fe3b0587ced7a80e",
+      "validation": {
+        "empty_tile_count": 208,
+        "logical_tiles_sha256": "342677f584840837c4fca54a35ecb36e02776a8d7271d9b56bde304efb585183",
+        "tile_count": 1522
+      }
+    },
+    "grid": {
+      "bytes": 557056,
+      "path": "releases/uk-broads/2.0.0/maps/grid.mbtiles",
+      "sha256": "fd5ddcd0fa5f6a3b1b9d746da4ae8901f22a52e20b6bf73e27d95f95a6b154dc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e1b958e891f556f72a1025022ca34551de1e9be5e644b9971e6d45d530e5cf51",
+        "tile_count": 1710
+      }
+    },
+    "hillshade": {
+      "bytes": 2326528,
+      "path": "releases/uk-broads/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8a803513b7c38bf0268ccdf81bde731f97c76de6fd3e2c62f4d4c57665d42436",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "77939e1b5a64012119f93563dede8a96606c1519e2a8fc318dbaac0efa8f119c",
+        "tile_count": 105
+      }
+    },
+    "topography": {
+      "bytes": 3764224,
+      "path": "releases/uk-broads/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e2aba5243247ae4628337581eebf4cab4b35d31c05e3e2df3c414e681b5ec54d",
+      "validation": {
+        "empty_tile_count": 14083,
+        "logical_tiles_sha256": "b6f1733f783d60b128b56b85ea46d9529e67e2965dbd94a859f9fdf5f78c80bf",
+        "tile_count": 16024
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9653248,
+    "path": "regions/uk-broads/garmin/dist/OpenBareMap-UK-The-Broads.img",
+    "sha256": "d052a8a994b8a21d5febbb8e079b40c07c2790f94b0fa7851607cd736fc515cb"
+  },
+  "geometryReport": {
+    "path": "build/uk-broads-geometry/geometry-report.json",
+    "sha256": "877e856402337d60b26d5b6dba2b511d231dcd01ce15a5c260ac336a8ac6e310"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 47414915,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-broads/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "67eb9fa4d46c4477164d8c632fef69f47935c0c082ad248ba6c3e5e94d9f6a88",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 58594032,
+        "path": "regions/uk-broads/android/OpenBareMap-Android.zip",
+        "sha256": "5a4bd314f868ae53c5188753f5f517a2ad628b84369df2c6934dec470e7f96da"
+      },
+      "checksumsSHA256": "969060f80f1c59d29836ca6f93dda5ce946a589a63b02c983d95992abf18dffd",
+      "manifestSHA256": "dabeb4be99ea25a6b825d8cf2eb53bb31d5dec09cc5cc97b084cd40537ceb2fa",
+      "path": "regions/uk-broads/android",
+      "validationSHA256": "c40e87753a7082974c0d622455038650c25d157859207717590e7b8dd4ac96a8"
+    },
+    "ios": {
+      "checksumsSHA256": "e6ba49bca982ac84938d869f110977ab058ae825fc719a433434402b7110aed6",
+      "manifestSHA256": "1975fc94e109d20f9375ebe35341a0b98b00f1975dfa7dbc85008e9c9d798555",
+      "path": "regions/uk-broads/ios",
+      "validationSHA256": "06a2743205da78a70c55a833a5de3ae6c2cbb67f3c722c70c1a63489c4ee80e9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-broads",
+  "styleSHA256": "8735077d0ceeda508fcbff4e28e62b50da891ba0ed72b80bb0bf8346f09e98d8",
+  "terrainLockSHA256": "d45d60af3b2f74093f6d6d8d70cf0ba00560db036159bfea34d45df1bc55d233",
+  "validation": "validation.json"
+}

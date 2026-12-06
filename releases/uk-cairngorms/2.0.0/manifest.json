@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Cairngorms National Park and its approaches, including Aviemore, Braemar, the central plateau and surrounding glens.",
+  "datasets": {
+    "basemap": {
+      "bytes": 77733888,
+      "path": "releases/uk-cairngorms/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d011790d6057f578ea784b833bbb4940cbae02798cac18131155eebb59b010bf",
+      "validation": {
+        "empty_tile_count": 26,
+        "logical_tiles_sha256": "fc9116d8b0c7cdb6201ba1b2abcd2c2e87c4da5d4c3a3e23b54c31f462e05356",
+        "tile_count": 10705
+      }
+    },
+    "grid": {
+      "bytes": 3158016,
+      "path": "releases/uk-cairngorms/2.0.0/maps/grid.mbtiles",
+      "sha256": "10f4e5905e77af4f428f40534360adefc4e6416bab34aa11a3a6f84616e7cd1b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8c85e96a9ee99210edb457da97b7e9e4c2e0ca687f721580696efc087f525859",
+        "tile_count": 10680
+      }
+    },
+    "hillshade": {
+      "bytes": 21823488,
+      "path": "releases/uk-cairngorms/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3fbfe6cad5969772fb1343ff025a1ad2de8d5451258d064d50ac56b90a0f0b1b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b9c7efa8776dd10bed7026cfe412ddde41578e670690b568dbe5a82f31c8f753",
+        "tile_count": 733
+      }
+    },
+    "topography": {
+      "bytes": 63426560,
+      "path": "releases/uk-cairngorms/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ca4204a0870db75526235c5e1c8220834ebfbc8e247493a18cb2a4590c991da9",
+      "validation": {
+        "empty_tile_count": 51493,
+        "logical_tiles_sha256": "0546066e33d4fee10ef032f15aefe774c10706ad99a0967fa9616ed185523c4b",
+        "tile_count": 65477
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 33900544,
+    "path": "regions/uk-cairngorms/garmin/dist/OpenBareMap-UK-Cairngorms.img",
+    "sha256": "18163b72101d30a6837fcf3d098e99c10e4e3f07b02466d4806014d9fe04627c"
+  },
+  "geometryReport": {
+    "path": "build/uk-cairngorms-geometry/geometry-report.json",
+    "sha256": "c6efb0e6c91cd8bf380a42d7749fe8ec2170155e49db9377a5100565cbd2c5dc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 44843919,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-cairngorms/scotland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "8c55bccbd5487c9a43728da3f65a06992cde9bee5c320a53c997e52e4e794da1",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 174859233,
+        "path": "regions/uk-cairngorms/android/OpenBareMap-Android.zip",
+        "sha256": "8db340c0df49b0ad8db362b08d908a8c20fa1466bd4659af9dd7b849b6c5a3b5"
+      },
+      "checksumsSHA256": "7511c3b30efd9b55ba2e3e2fc095a344fbb8fe1bf170099ef4f68817c25c4331",
+      "manifestSHA256": "7ae9a3676598c07f3580375c4625bac1c9c4bc812ccfd3af4e68ae9865b85742",
+      "path": "regions/uk-cairngorms/android",
+      "validationSHA256": "7a89f7d181256cca7d5441714e471329155f912f263898cf7ffbcfc92d05cee6"
+    },
+    "ios": {
+      "checksumsSHA256": "0e406df69dc31783925ca3013dac463f5f9a4cc52bbc765982d95cbfaf4db84f",
+      "manifestSHA256": "39697151413ffd7c1fe5a2d18fa5feb825c0d7d6cd3071c145515d90bdf5c02f",
+      "path": "regions/uk-cairngorms/ios",
+      "validationSHA256": "c6129a8401f80113af3d71fd6c73bcf126a7862077282f17132735253d04e40a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-cairngorms",
+  "styleSHA256": "c305c46610fbc3d9d47e719000ada1a9e2a462282407e5f6f5c3a441d72b48d8",
+  "terrainLockSHA256": "c537439676512978260404df5aae116658dbbd6c0be4d1001996a8239a342b4f",
+  "validation": "validation.json"
+}

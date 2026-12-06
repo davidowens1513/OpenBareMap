@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Bannau Brycheiniog National Park and its approaches, including Pen y Fan, Brecon, Crickhowell and the Black Mountains.",
+  "datasets": {
+    "basemap": {
+      "bytes": 67575808,
+      "path": "releases/uk-bannau-brycheiniog/2.0.0/maps/basemap.mbtiles",
+      "sha256": "864b19aeb44b29964604480409146f762c32d8cd3faac9e648e7f4aeed4f26df",
+      "validation": {
+        "empty_tile_count": 259,
+        "logical_tiles_sha256": "827963d13dc7203dfd05512c15f82525b0643046c99e2899946f449cea333467",
+        "tile_count": 3825
+      }
+    },
+    "grid": {
+      "bytes": 1191936,
+      "path": "releases/uk-bannau-brycheiniog/2.0.0/maps/grid.mbtiles",
+      "sha256": "0c49ca5eb2adb25314516a801f336c2cf6b8693e5183d39da3e44df2a7b23dc1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5d57f53af58547623e875c8fe1751a85eaf5d2f8449b4ab0b065c56db1309a4c",
+        "tile_count": 3805
+      }
+    },
+    "hillshade": {
+      "bytes": 9150464,
+      "path": "releases/uk-bannau-brycheiniog/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5740d6005742f011f2af8d7ac38d0f0ffd524f8f63145f760d6806f7791e7944",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7fea08acea7bc1b91ba4d605f92d6e5be7606355962f99b2769b5d3a886c3e7e",
+        "tile_count": 303
+      }
+    },
+    "topography": {
+      "bytes": 29364224,
+      "path": "releases/uk-bannau-brycheiniog/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1238a6dc25504be58e66ca8d3220a2968daa6c3dde73d430b483aced03f358f2",
+      "validation": {
+        "empty_tile_count": 52415,
+        "logical_tiles_sha256": "f24cf33afeeeb04e1aa7a4d8c908de436321270c9aa8d6355de6ce3dbf5e7496",
+        "tile_count": 59431
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20322304,
+    "path": "regions/uk-bannau-brycheiniog/garmin/dist/OpenBareMap-UK-Bannau-Brycheiniog.img",
+    "sha256": "ce27a85b417b8d704e070c5bbd9daa493e8083248a786d20436d0f60ba2e0f6e"
+  },
+  "geometryReport": {
+    "path": "build/uk-bannau-brycheiniog-geometry/geometry-report.json",
+    "sha256": "e31561d15462c16c303b4ec0a7fca8c650324881dea7ef2faeb75996a23b2110"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 44657528,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-bannau-brycheiniog/wales-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "adfbebd3835f85b4332c362dea4b116877a197024ce18de3ceb3fdb9d7db433c",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 118443760,
+        "path": "regions/uk-bannau-brycheiniog/android/OpenBareMap-Android.zip",
+        "sha256": "0a25cf0d3595a06249c0d46283065d45f64e142224bd1c84aa346fb89d40a6db"
+      },
+      "checksumsSHA256": "b8236dd0d8dc56f4817adbc36c99370d2d86b94126e7ff4116a611668da0c4f1",
+      "manifestSHA256": "9a881b6d9ad2da342588b1877ee5b90aab5ff311165ce4210d41d1ed870c3f85",
+      "path": "regions/uk-bannau-brycheiniog/android",
+      "validationSHA256": "54c2305dc984c3ef684dd5dd0eea847698808da750aef757cd04b24cf328f5bd"
+    },
+    "ios": {
+      "checksumsSHA256": "a566d7d76d452012ef31cf9d24ea0a8a7d0ec6c00697e3458328289646e5d9d5",
+      "manifestSHA256": "622272df813b8e9221feba9c165fe678342c1e02d58ca548069584bede90e6d3",
+      "path": "regions/uk-bannau-brycheiniog/ios",
+      "validationSHA256": "ca0526145cb58de6bb73cacab595f5ec7583f76beeb4a7f61b834e0db9c8e00f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-bannau-brycheiniog",
+  "styleSHA256": "5d93a6719f904290cb1925e581a0aa657a7b5ab092177a1791c88a4944831fb3",
+  "terrainLockSHA256": "bc100a09d8b3c19693de9b8fcea216464601701c84b66a80dbdb6cff97f1eb4b",
+  "validation": "validation.json"
+}

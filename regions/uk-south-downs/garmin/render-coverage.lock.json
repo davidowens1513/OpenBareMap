@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -1.4791909099448919,
+    50.64339046169,
+    0.4138893167952278,
+    51.2832519364934
+  ],
+  "contextEnvelope": [
+    -1.4791909099448919,
+    50.64339046169,
+    0.4138893167952278,
+    51.2832519364934
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 34616,
+    "path": "regions/uk-south-downs/garmin/render-coverage.geojson",
+    "sha256": "aa0fabb1ad560ec6cb5d2a4953d22fbaaec00453c5bdfc7741126ee7309f898b"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-south-downs/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "cc53828ddca338dd1808bedbb85759539b0169e43c62607d3edd2fdfb4e8bd44"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "lewes": [
+      0.008,
+      50.874
+    ],
+    "petersfield": [
+      -0.936,
+      51.004
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-south-downs",
+  "transparentNativeMap": true
+}

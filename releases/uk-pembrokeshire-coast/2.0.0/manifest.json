@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pembrokeshire Coast National Park and its approaches, including St Davids, Tenby, the Preseli Hills and the coastal path.",
+  "datasets": {
+    "basemap": {
+      "bytes": 23109632,
+      "path": "releases/uk-pembrokeshire-coast/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c6ddd3394eae8cbd98027ee9d292751dbf97f7e06b82c04a092fa40c08ba2570",
+      "validation": {
+        "empty_tile_count": 1298,
+        "logical_tiles_sha256": "87a46b7a0accbfedc8eed4fc971895b7e1bcc9710ee5045935609ed353b005e0",
+        "tile_count": 2929
+      }
+    },
+    "grid": {
+      "bytes": 1085440,
+      "path": "releases/uk-pembrokeshire-coast/2.0.0/maps/grid.mbtiles",
+      "sha256": "e129ef9a892dcb6e49b229ea03b271bfed1a0fa3c49b8dc3f8c65a952443c847",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a0365e098e4da741c6fceb7ae4d8bba960e7b2dd2c9e8a3648abf4a29d5f4974",
+        "tile_count": 3376
+      }
+    },
+    "hillshade": {
+      "bytes": 2777088,
+      "path": "releases/uk-pembrokeshire-coast/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1d0da32fdee9d9f59035255ccc509f872287370da011538b513159ae2a4cf409",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "42fdc605937898553a6ac00155b831936c358dba2927d45615938d1d87388b4d",
+        "tile_count": 130
+      }
+    },
+    "topography": {
+      "bytes": 8613888,
+      "path": "releases/uk-pembrokeshire-coast/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "60919439a17e4a58f3fab223a890807e4c3b72b3ae8e6531f300a3fe8794fcc9",
+      "validation": {
+        "empty_tile_count": 33495,
+        "logical_tiles_sha256": "e7bc59e479ff425e4a2c0e05a84cab06dfb2b5c30fe70a6bfed16f623cb30caf",
+        "tile_count": 36849
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7946240,
+    "path": "regions/uk-pembrokeshire-coast/garmin/dist/OpenBareMap-UK-Pembrokeshire-Coast.img",
+    "sha256": "58d88bbf689719178adbffd700b18eda800a1f2db5d03695e69fa968c433bacd"
+  },
+  "geometryReport": {
+    "path": "build/uk-pembrokeshire-coast-geometry/geometry-report.json",
+    "sha256": "f4edd93ba8c8e2cbd2f18ce715c2857b57f21beeacfd728bc55d16996838b18a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 18931535,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-pembrokeshire-coast/wales-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "36d59f2de5861d9b855e5aa8c37443d6842885814d5564dc77fab7357694276b",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 50548197,
+        "path": "regions/uk-pembrokeshire-coast/android/OpenBareMap-Android.zip",
+        "sha256": "26cfb571303a7d3e85d92e67ba67032c91c64708f80123660e9c0aef5a2e2a79"
+      },
+      "checksumsSHA256": "83ea8fd8fedc0e149959b6801999311ef4a0c01e1ef2f7a3942ddd657a5afd81",
+      "manifestSHA256": "3fc5d40be6c740c41a150bc27fa8e309b273b68e87c9aa4539e1c3fe8432a2db",
+      "path": "regions/uk-pembrokeshire-coast/android",
+      "validationSHA256": "6e042d0eb4155f98c2114899509473b4f592aff3384048a810eef790a47d844c"
+    },
+    "ios": {
+      "checksumsSHA256": "935c381e5833f67893b0b5237d895c7bdd7931957b7172934b201424b3ac9764",
+      "manifestSHA256": "8d52ae8fd6fcb6deb34b4d23aabbcf96eefb3ce9313fdb85c488a1ad841786c8",
+      "path": "regions/uk-pembrokeshire-coast/ios",
+      "validationSHA256": "38561552ae7204b10b4ae6838f6f28397147f02bb2efbe65142fdbc559b64c1c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-pembrokeshire-coast",
+  "styleSHA256": "af9a4f556a811d343d7b98570b1fd8f28912de7deb31e5a871eabd51bf01ad37",
+  "terrainLockSHA256": "621e465215b0553e49fcd976ed496018f426e7fad8f8d39e3518d5ef01c3aef6",
+  "validation": "validation.json"
+}

@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -4.723925630791419,
+    56.60626594166496,
+    -2.5531934818745308,
+    57.54525728805293
+  ],
+  "contextEnvelope": [
+    -4.723925630791419,
+    56.60626594166496,
+    -2.5531934818745308,
+    57.54525728805293
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 27159,
+    "path": "regions/uk-cairngorms/garmin/render-coverage.geojson",
+    "sha256": "48f6029f28987de6a5123b699df3b9b18d0adf75d94da8bd3e676794ff1ecb53"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-cairngorms/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6784cf1d768a7217085b0532f5ff4691e6906eab3633098448e19ea5bf34231c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "aviemore": [
+      -3.829,
+      57.195
+    ],
+    "braemar": [
+      -3.396,
+      57.006
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-cairngorms",
+  "transparentNativeMap": true
+}

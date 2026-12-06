@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Yorkshire Dales National Park and its approaches, including Hawes, Settle, Malham, Wensleydale and the Three Peaks.",
+  "datasets": {
+    "basemap": {
+      "bytes": 86212608,
+      "path": "releases/uk-yorkshire-dales/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d559a1b5a6e432668e84bf6c2ef8975cabb7fb5fa0284ef037dafdf08569ac8b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a45b69fc9133aa261e51ffff22f25cfddf37530e2d0541a7b89168aacf8bc84d",
+        "tile_count": 5271
+      }
+    },
+    "grid": {
+      "bytes": 1552384,
+      "path": "releases/uk-yorkshire-dales/2.0.0/maps/grid.mbtiles",
+      "sha256": "3db55be23540aa729aac9bf9899f8fb5e1c1c7f8edd1031498cea87f546f113c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ee50e7b770e45b8d72353c31ea45e829c9736b849418e1a523a2f91f6975d3b2",
+        "tile_count": 5244
+      }
+    },
+    "hillshade": {
+      "bytes": 10244096,
+      "path": "releases/uk-yorkshire-dales/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "37f5dfd0ded72747934a7342cce2ec0d66fe134f1b4513aefd7104a6faf6f41d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dccbc019fcb5c97a1ad78b677df48601e708777817fbad321fee1207bef570d5",
+        "tile_count": 421
+      }
+    },
+    "topography": {
+      "bytes": 26730496,
+      "path": "releases/uk-yorkshire-dales/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "14f55976f60db0df8123d36c579697ed1f634f844475a48580f37b56499ab04a",
+      "validation": {
+        "empty_tile_count": 53993,
+        "logical_tiles_sha256": "4ebcf5c5d8a7aa82d17cd59c4d7ebc54f7b3db5a80531e63325d713c5dc28bba",
+        "tile_count": 62659
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 24270848,
+    "path": "regions/uk-yorkshire-dales/garmin/dist/OpenBareMap-UK-Yorkshire-Dales.img",
+    "sha256": "58f3fff01406fa3bee58caa4a3b3922a2899df9144160d8de1e0155bf4624e53"
+  },
+  "geometryReport": {
+    "path": "build/uk-yorkshire-dales-geometry/geometry-report.json",
+    "sha256": "9352b5166a7f0c7c78082de78b027e43ae9ec725a845dc37c204cb005cd0a44c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 79764827,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-yorkshire-dales/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "f2dd659e0ba4e6174112371c48b4c4bb40abf8b8831fc60e937da2a789315134",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 130892284,
+        "path": "regions/uk-yorkshire-dales/android/OpenBareMap-Android.zip",
+        "sha256": "bfb6d3fc0f5ab0b930430e8cf6510ebe4d02367eb38e32422a83ea2922b1f11d"
+      },
+      "checksumsSHA256": "bbbc2b2af5a7f1d33f76d8af1e03bd975fcccbb475c260c0a459df6f023ebb29",
+      "manifestSHA256": "bc91cb301d490c8fe49b740598d752e70d3af0cacea8d983d57cc782e8f5fc12",
+      "path": "regions/uk-yorkshire-dales/android",
+      "validationSHA256": "ebbe9809e74b432b965bcead77c9e45192142c41e07f3157c6943893bbcc3670"
+    },
+    "ios": {
+      "checksumsSHA256": "08436ac9d4e29f561ca04f83264ab0a23f3c5db8950f3846836da55ba2dfd745",
+      "manifestSHA256": "c58f9d8b23a0f7475f5ab3c3bbd920766ab1453c64322ef979951d246b6ae722",
+      "path": "regions/uk-yorkshire-dales/ios",
+      "validationSHA256": "df5e7fcf24529559c53cf1a241e0bc97843b51a082961c718c83985767e07736"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-yorkshire-dales",
+  "styleSHA256": "e349bbba120c023939bfdff3c6122f6021ec8b2d4de8227914a3d5922318f528",
+  "terrainLockSHA256": "2935455f692e20b7f9919fedc62a54332bc9b7c92f11f1ab9904d2eda3d84075",
+  "validation": "validation.json"
+}

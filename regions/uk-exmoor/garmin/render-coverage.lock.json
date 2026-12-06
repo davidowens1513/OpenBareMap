@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -4.214108876379995,
+    50.912980498496054,
+    -3.1276249598632693,
+    51.35471683232092
+  ],
+  "contextEnvelope": [
+    -4.214108876379995,
+    50.912980498496054,
+    -3.1276249598632693,
+    51.35471683232092
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17490,
+    "path": "regions/uk-exmoor/garmin/render-coverage.geojson",
+    "sha256": "f80854f42f6ae634f2befa95cbd945cb5cecdb577b00a59b635dac214a79ee32"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-exmoor/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "70fc722c04d52c7f67ca7c73ebd2ad41d92ccf03ed2e5dddae42a53e8b27243b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "dulverton": [
+      -3.55,
+      51.04
+    ],
+    "lynton": [
+      -3.84,
+      51.23
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-exmoor",
+  "transparentNativeMap": true
+}

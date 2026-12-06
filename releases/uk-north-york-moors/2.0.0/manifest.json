@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North York Moors National Park, including Helmsley, Pickering, the moorland interior and the coastal section.",
+  "datasets": {
+    "basemap": {
+      "bytes": 50225152,
+      "path": "releases/uk-north-york-moors/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c11acaec7ff22b5d8a04d1b1d3a475b58abd31f1b2aaf98476484a2e6645f083",
+      "validation": {
+        "empty_tile_count": 691,
+        "logical_tiles_sha256": "bfbb8ba6a57a100ac80b6bd308994cc456b1752e2e8b10bb7dab4867fd7fc9f0",
+        "tile_count": 3884
+      }
+    },
+    "grid": {
+      "bytes": 1163264,
+      "path": "releases/uk-north-york-moors/2.0.0/maps/grid.mbtiles",
+      "sha256": "3c00375fa2d6185694af8d1af7665f5b0266b58167ccd01bd7f88bef4ab4a679",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2ec2f4706342686c1089c3b8469238ec5870f7ea59ead9ef1f6767914775002c",
+        "tile_count": 3864
+      }
+    },
+    "hillshade": {
+      "bytes": 5431296,
+      "path": "releases/uk-north-york-moors/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "93657da4383b5302fa1c5a49da7da8162a64adf6e8e657a5dc67ecc3bd14aeca",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c576645e6b151078b8e315fb12a71c80188601f8ec85f6ac91a60ba316215e10",
+        "tile_count": 233
+      }
+    },
+    "topography": {
+      "bytes": 11042816,
+      "path": "releases/uk-north-york-moors/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "321d29bddc46968a8c9e94d706fc8272c11792091f99be2b0ed6ea1e89c1c557",
+      "validation": {
+        "empty_tile_count": 30383,
+        "logical_tiles_sha256": "8982f37f2ad839842465f99f745f398b7f8a608364b87f1527ca363d62ffcb24",
+        "tile_count": 35187
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14452736,
+    "path": "regions/uk-north-york-moors/garmin/dist/OpenBareMap-UK-North-York-Moors.img",
+    "sha256": "c0f70dd336211f18eb21e24e8db8fdc269c93c97b25510003aecfa98d35e64ee"
+  },
+  "geometryReport": {
+    "path": "build/uk-north-york-moors-geometry/geometry-report.json",
+    "sha256": "997347a3aa186b99256e0713c5a5cf99a83351e669d5d0bc7efd6ba04c9e4b92"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 53660839,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-north-york-moors/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "24806fdf078ed63a893ecc33dbc614ebfaaab138a8b415509309bd2f8f9cb7bd",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 73428355,
+        "path": "regions/uk-north-york-moors/android/OpenBareMap-Android.zip",
+        "sha256": "b95107c5ab8ee5694ddf1ea682d3c2d86e6872c8a943dff08ebff22cb66cc1ef"
+      },
+      "checksumsSHA256": "a2190631ef2f2d795561e3238997026beafe3c3abdb7de7b4189964cdeca177a",
+      "manifestSHA256": "3cbc13d56cdef07c79058247aff8c9fa7167137d4cc3d05f9e9c99652ed8a644",
+      "path": "regions/uk-north-york-moors/android",
+      "validationSHA256": "5a6926f0e8a3bd48c0644607a39ae2f4144128c087eababdf92365f808616db3"
+    },
+    "ios": {
+      "checksumsSHA256": "798c3012dd4cc9a17588b0b8135425fb3ea26de94a636c49b10392d822e48d8f",
+      "manifestSHA256": "87b358d0ce693d53f6bda2204c48d76785fe27414c274ecfa3518e1be70137c4",
+      "path": "regions/uk-north-york-moors/ios",
+      "validationSHA256": "7224dd6b28527cfdba970580f1bc8893e3512e731a7e8c582980c8976fec7edd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-north-york-moors",
+  "styleSHA256": "154ad8c7f54512fc65d3cc0aa5b870744657e5d337cf25f70d21caee3a37d97d",
+  "terrainLockSHA256": "140f9cc11f50bb9e53b72c7480dd59848a88d7637a53e3ba3bc306d739efcf4b",
+  "validation": "validation.json"
+}

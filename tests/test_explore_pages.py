@@ -74,7 +74,7 @@ class ExplorePagesTest(unittest.TestCase):
                        'patagonia-torres-del-paine', 'mount-kenya', 'tongariro'):
             self.assertIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 61)
+        self.assertEqual(len(linked), 84)
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:

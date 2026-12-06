@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -6.627614789079536,
+    53.5970106299932,
+    -6.270372739206115,
+    53.808987572074365
+  ],
+  "contextEnvelope": [
+    -6.627614789079536,
+    53.5970106299932,
+    -6.270372739206115,
+    53.808987572074365
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 6597,
+    "path": "regions/ie-dowth-bru-na-boinne/garmin/render-coverage.geojson",
+    "sha256": "2e6627fb22a8dc63c65e219ec7392222b8fd3a36c6a938e4639620e37360731f"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-dowth-bru-na-boinne/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "307377ec0ce14effabaf3f2a10b3486b40422d9abf429a5970262c4d69887779"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "dowth": [
+      -6.449,
+      53.703
+    ],
+    "drogheda": [
+      -6.356,
+      53.718
+    ],
+    "newgrange": [
+      -6.475,
+      53.694
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-dowth-bru-na-boinne",
+  "transparentNativeMap": true
+}

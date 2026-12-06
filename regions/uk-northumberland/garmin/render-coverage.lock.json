@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -2.8088808757117167,
+    54.84522347760511,
+    -1.6591751831559018,
+    55.72611197870638
+  ],
+  "contextEnvelope": [
+    -2.8088808757117167,
+    54.84522347760511,
+    -1.6591751831559018,
+    55.72611197870638
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 20143,
+    "path": "regions/uk-northumberland/garmin/render-coverage.geojson",
+    "sha256": "4ddd263fc3ec5e932bf496647331fed450acfddbfe566443ebf80eaca593adb1"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-northumberland/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5b5154e42c1f2519275a15ee5c8a6525f2faae315b9504cb780f6c98bcbb5a6a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bellingham": [
+      -2.253,
+      55.145
+    ],
+    "rothbury": [
+      -1.909,
+      55.31
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-northumberland",
+  "transparentNativeMap": true
+}

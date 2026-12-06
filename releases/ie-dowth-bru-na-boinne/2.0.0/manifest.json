@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Dowth National Park and the wider Br\u00fa na B\u00f3inne landscape, including Dowth, Newgrange, Knowth and Drogheda.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6647808,
+      "path": "releases/ie-dowth-bru-na-boinne/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0d47d5372bbca8635f66e622ce6089e5298f7dd85db76e57e8a0f19e7dc4e66b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9fd3c7647eba34842709c8d646ef7a4bee73ed26f1d81270997619f52139dd18",
+        "tile_count": 417
+      }
+    },
+    "grid": {
+      "bytes": 139264,
+      "path": "releases/ie-dowth-bru-na-boinne/2.0.0/maps/grid.mbtiles",
+      "sha256": "7fbe1e35e65d9b1bb310fd7cd2c933cb5dc46383a51679f7543eb0bbf89eb18f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "771c2dd5682e69a323da5c43c8d2fbd1e50d4e98f547ff7750174a0d92808b5d",
+        "tile_count": 406
+      }
+    },
+    "hillshade": {
+      "bytes": 737280,
+      "path": "releases/ie-dowth-bru-na-boinne/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "254753d4c5fbbe0f6dcaaf078865b3c5377bfe066531ea69136f6c1e72a3fd82",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "52b927277da424ba49beb52479fdc3fa6fd7d1f0ceaa3cb524df0f69f79ad41b",
+        "tile_count": 44
+      }
+    },
+    "topography": {
+      "bytes": 2994176,
+      "path": "releases/ie-dowth-bru-na-boinne/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2389e1402db6cb30776f4fb9d3afee6b90d96d3d2eebf745cd5dc437803b437d",
+      "validation": {
+        "empty_tile_count": 28498,
+        "logical_tiles_sha256": "aa32b493ccef26e25cb7e430f0de68cede9aa256e806f1c5e8cfb1c93bb2a4c5",
+        "tile_count": 30810
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2018304,
+    "path": "regions/ie-dowth-bru-na-boinne/garmin/dist/OpenBareMap-Ireland-Dowth-Bru-na-Boinne.img",
+    "sha256": "e96b04ad1cd1d812085a0f195c0cb79bc8f57996962d765b479ec1fa188add55"
+  },
+  "geometryReport": {
+    "path": "build/ie-dowth-bru-na-boinne-geometry/geometry-report.json",
+    "sha256": "f2119677c3c3e0e2992f398382bed6e9270c5042ae22b497570de6ea8df44c48"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10043817,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-dowth-bru-na-boinne/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "e63a0ec1df65d8f7019ac5d4a6d6aae46413b5d115a4f1bed6792e6251d0d054",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15151315,
+        "path": "regions/ie-dowth-bru-na-boinne/android/OpenBareMap-Android.zip",
+        "sha256": "a0cd16d1fc5c58be624794077e2257a2938f9fd346cab396c366c6319307d2c0"
+      },
+      "checksumsSHA256": "0bd2cb9a8a11a37e2458849451ae48f30dd1fcb6dd5809a695c88acd719927a6",
+      "manifestSHA256": "a6a70dade31454be024c14e5be0479959669de305fe422ec1780a01686ebec30",
+      "path": "regions/ie-dowth-bru-na-boinne/android",
+      "validationSHA256": "e1de45a1f8c681742fc90088a030a3e4ed5570227ea02d43f6e1dc2ea0521546"
+    },
+    "ios": {
+      "checksumsSHA256": "8528376e3c8ca1e192b4144be6d47ba2a1224b830758aa3d3ea2b87964436159",
+      "manifestSHA256": "f4fe06b976bd032a4201b63d59a9b399e484f55bb356fc4a2b9bc4b8ad956a0d",
+      "path": "regions/ie-dowth-bru-na-boinne/ios",
+      "validationSHA256": "86e57521c5a066ef61fd97041d80046e6b2cbdae0eecd34cecfe77bbe2afb5ef"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-dowth-bru-na-boinne",
+  "styleSHA256": "b30d4ec3b16dc66012d52cb5f120d3b01c109c459404bdb141344bc90d558593",
+  "terrainLockSHA256": "e85dacc69f4ef8d8b72b9a1b2fd2a66bd529745e2af5642f976a4c7f126edfe0",
+  "validation": "validation.json"
+}

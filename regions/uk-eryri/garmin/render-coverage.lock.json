@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -4.457297265486902,
+    52.430178581955374,
+    -3.2980913207990437,
+    53.396973076315035
+  ],
+  "contextEnvelope": [
+    -4.457297265486902,
+    52.430178581955374,
+    -3.2980913207990437,
+    53.396973076315035
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 25327,
+    "path": "regions/uk-eryri/garmin/render-coverage.geojson",
+    "sha256": "65911763138e13fbad89bc42d54452841f8f55ccd4a0b174b3bbbecb3233bb0b"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-eryri/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "249435bfcb3fda64f621335d8302d312597ea751cd0d05316226910ce929b399"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "betws-y-coed": [
+      -3.807,
+      53.092
+    ],
+    "dolgellau": [
+      -3.886,
+      52.743
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-eryri",
+  "transparentNativeMap": true
+}

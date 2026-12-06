@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -6.7154621528475795,
+    52.830926699957445,
+    -6.027434860373346,
+    53.341239956772775
+  ],
+  "contextEnvelope": [
+    -6.7154621528475795,
+    52.830926699957445,
+    -6.027434860373346,
+    53.341239956772775
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 14314,
+    "path": "regions/ie-wicklow-mountains/garmin/render-coverage.geojson",
+    "sha256": "a85f14c5d18c5db1945b9ae941d3b3d77a5ea2d9a83b103b8b6e738a969a6da7"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-wicklow-mountains/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "78b3a502150489c1213d0c5b905c5455969e163649f4dcf6478fc21187b419ec"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "glendalough": [
+      -6.327,
+      53.011
+    ],
+    "laragh": [
+      -6.299,
+      53.01
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-wicklow-mountains",
+  "transparentNativeMap": true
+}

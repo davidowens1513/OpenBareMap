@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -1.5148691925558837,
+    54.07526657011874,
+    -0.2340633451796588,
+    54.67866961993925
+  ],
+  "contextEnvelope": [
+    -1.5148691925558837,
+    54.07526657011874,
+    -0.2340633451796588,
+    54.67866961993925
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 21276,
+    "path": "regions/uk-north-york-moors/garmin/render-coverage.geojson",
+    "sha256": "dc5f58a9c389b67de3e2f4f28073c6c3d0cc8f00cfb3304f8b9a3d58a798acae"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-north-york-moors/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "665bd98666589c5b2aa2ab6a085c1052949205bc87cd58bf24793b837ebc59df"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "helmsley": [
+      -1.057,
+      54.246
+    ],
+    "pickering": [
+      -0.777,
+      54.246
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-north-york-moors",
+  "transparentNativeMap": true
+}

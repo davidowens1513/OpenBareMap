@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -10.870830569080217,
+    51.625388304638186,
+    -9.789876272501985,
+    52.36077531793854
+  ],
+  "contextEnvelope": [
+    -10.870830569080217,
+    51.625388304638186,
+    -9.789876272501985,
+    52.36077531793854
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 27637,
+    "path": "regions/ie-mara-ciarrai/garmin/render-coverage.geojson",
+    "sha256": "082407cc2eb13cdd0bcf3430b85926bfc945c753f6807fa6dc02fb867a638eab"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-mara-ciarrai/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c4dc61f391f2aed5dd74f0db1eb73e26664443e89565e422bfc83816c3517ea7"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "derrynane": [
+      -10.13,
+      51.76
+    ],
+    "dingle": [
+      -10.27,
+      52.14
+    ],
+    "mount-brandon": [
+      -10.052,
+      52.235
+    ],
+    "skellig": [
+      -10.539,
+      51.772
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-mara-ciarrai",
+  "transparentNativeMap": true
+}

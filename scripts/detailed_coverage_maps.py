@@ -9,7 +9,7 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import NORDIC_ATLANTIC_WALKING, US_PARK_WALKING, profile
+from regions import NORDIC_ATLANTIC_WALKING, UK_IRELAND_NATIONAL_PARKS, US_PARK_WALKING, profile
 
 
 SPECS = {
@@ -826,6 +826,12 @@ SPECS.update({
         'road_refs': (), 'scale': 20,
     },
 })
+
+for _region in UK_IRELAND_NATIONAL_PARKS:
+    _edition = profile(_region)
+    _labels = [(key, 10 if index % 2 == 0 else -110, -12 if index % 2 == 0 else 24)
+               for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]
+    SPECS[_region] = {'labels': _labels, 'road_refs': (), 'scale': 20}
 
 
 def geometry_parts(geometry, kind):

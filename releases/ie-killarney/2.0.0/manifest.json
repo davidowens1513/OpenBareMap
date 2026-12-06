@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Killarney National Park and its approaches, including Killarney, Muckross, the lakes and the MacGillycuddy\u2019s Reeks.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7311360,
+      "path": "releases/ie-killarney/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e58edb1611007c877c2fed24d19d6b2860a6811ccf7df1f67f5496e985f7162b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e03ff051e491cce1e29621d70a094a66c71e204bfd4d72ed7813126dc5647a5e",
+        "tile_count": 919
+      }
+    },
+    "grid": {
+      "bytes": 290816,
+      "path": "releases/ie-killarney/2.0.0/maps/grid.mbtiles",
+      "sha256": "ae4300dc1683ab676e27ec2afb03357362dd8d789c48dbeb39e3b1191a995885",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "200170880b720644114256aabe27fd778176fd8e9f297f7dbbf9d9bb97d2d0f6",
+        "tile_count": 912
+      }
+    },
+    "hillshade": {
+      "bytes": 1908736,
+      "path": "releases/ie-killarney/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9d42e6cc1dd155350f8bbe0d9329572ea23cd08c5ddc62c05762b77d85137b44",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bcc9075b25edf3c72642f141619651ffdec61d69b5fe96229d48677c0b2853ed",
+        "tile_count": 87
+      }
+    },
+    "topography": {
+      "bytes": 7516160,
+      "path": "releases/ie-killarney/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "122c1942d84b410787aebfcf6446f881c3029d24c266d925948a6f9d29069521",
+      "validation": {
+        "empty_tile_count": 22129,
+        "logical_tiles_sha256": "11df13c83f6d083b4557dea1a5ee23da09d359a7daf54d574c83d547f0409f4c",
+        "tile_count": 24496
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3275776,
+    "path": "regions/ie-killarney/garmin/dist/OpenBareMap-Ireland-Killarney.img",
+    "sha256": "4f7b3936fb42cb4ce1bc1a4b926d94c72d87e164f26fd613b89a8dbb7fe9e5c4"
+  },
+  "geometryReport": {
+    "path": "build/ie-killarney-geometry/geometry-report.json",
+    "sha256": "6e7206789814da0bacae1777d104190ce7e4199a49143a20cd655fbdb96ee50c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10608060,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-killarney/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "e6f68039449cfb9c6752c3e206aedbe5ce2cbb60db528bd1fc98e7558ee2d59b",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 23255772,
+        "path": "regions/ie-killarney/android/OpenBareMap-Android.zip",
+        "sha256": "53edb79c29c16912cf9ebcdb224f7df28f8b5334fbef0dd0b2c02598c91beba5"
+      },
+      "checksumsSHA256": "d4742e790c53df66ed78acaf9044701f7b1ad90b25b3494a625e0bf8ba904b67",
+      "manifestSHA256": "78b995c95cae7c64c031cb6387325646c3c8a2e1d1821b4fce56d081d0fdf001",
+      "path": "regions/ie-killarney/android",
+      "validationSHA256": "de1caf259044c0dcf7d45a1b3741f3d21e2004d1684a2938aef8788c41d5eb3f"
+    },
+    "ios": {
+      "checksumsSHA256": "ada337e7fe61d40c556e1b51bf3f9dad5174dcb1e32d1f6134fc48152534989a",
+      "manifestSHA256": "9a87f5be63183d6d49f175ee665decf11d71716ea75bcfab420a737f9817f0f4",
+      "path": "regions/ie-killarney/ios",
+      "validationSHA256": "41e4600777d97d939c51d9f3cd6cd4bf87fef33d59c0f8968cc7bb5680060923"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-killarney",
+  "styleSHA256": "c0d1f3324df7cf7165d595897c1dc7f831c5e2963653d06bda1bf34fb572bf62",
+  "terrainLockSHA256": "7ce9794d9aea047d801e36b560ea8edacde368bfe770c904d7f01c5d7e957422",
+  "validation": "validation.json"
+}

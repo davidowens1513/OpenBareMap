@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Glenveagh National Park and its approaches, including Lough Veagh, the Derryveagh Mountains, Dunlewey and Churchill.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10907648,
+      "path": "releases/ie-glenveagh/2.0.0/maps/basemap.mbtiles",
+      "sha256": "52241f2cbea31cec2bd047c415c10be8c99f82eea08f470da9610f36a4fb82dc",
+      "validation": {
+        "empty_tile_count": 79,
+        "logical_tiles_sha256": "f4d6ef2fddc166be1a878b418bcdfb272d62424e0c777ffcf6855d9bf009591d",
+        "tile_count": 1536
+      }
+    },
+    "grid": {
+      "bytes": 446464,
+      "path": "releases/ie-glenveagh/2.0.0/maps/grid.mbtiles",
+      "sha256": "53a613210258858698adf1cf18eeea6ed623bd8a668023d1298aa40670aa223f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2ca83c1a6d8d46ef9645755046e23481cd14137b2b320949f75e8b5fbb15ff23",
+        "tile_count": 1524
+      }
+    },
+    "hillshade": {
+      "bytes": 2666496,
+      "path": "releases/ie-glenveagh/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9da4079d18499fca57a2d7f13a1da5924ae71fe4ce0ff09fd8babf37fdd567eb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1d254301e9ca8063bb02555ff1553aa7c07f536dac85615202fd2e6fefb119ee",
+        "tile_count": 118
+      }
+    },
+    "topography": {
+      "bytes": 10084352,
+      "path": "releases/ie-glenveagh/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a44123482d29712a48a1cb15b431552f47c0789c8749945596d1cfb2c40f2dc7",
+      "validation": {
+        "empty_tile_count": 36984,
+        "logical_tiles_sha256": "c495ea025c8fd729d78739fe1caa111ac675554ef458770530feef4d9aa52c0a",
+        "tile_count": 40916
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4577280,
+    "path": "regions/ie-glenveagh/garmin/dist/OpenBareMap-Ireland-Glenveagh.img",
+    "sha256": "d5100ab33b2542d8fcd648099c6034635240df5dcb951f2e13d0e661f433bbf9"
+  },
+  "geometryReport": {
+    "path": "build/ie-glenveagh-geometry/geometry-report.json",
+    "sha256": "4469cdca9b729bb31c784376102eadd281b3ade68f52927f8780c1eb79444286"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12494515,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-glenveagh/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "bc2020e920615c8b69dd77ff464c60667db5fac77fef768411dc0195607f18ef",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 31364690,
+        "path": "regions/ie-glenveagh/android/OpenBareMap-Android.zip",
+        "sha256": "5b4fcf905a2bced6a37689afadfc019975856681958bdca3f8a15f182115356b"
+      },
+      "checksumsSHA256": "2656aad97fcc081e08c745a39cd92214327cdc6010877f8a12ca635d50362527",
+      "manifestSHA256": "bd1166d64ec54f65226079b104b30a0be828b8cb440a114a6ca990b395892697",
+      "path": "regions/ie-glenveagh/android",
+      "validationSHA256": "f8e9b8c46addae5f59455f80dba76e949d4fc9554ba8084ada78b9e9bf11e313"
+    },
+    "ios": {
+      "checksumsSHA256": "2d3bd17f6d50eaa0ee0bd62ba1657f2c93c087265d6672f8d56bb5850f6eeb7e",
+      "manifestSHA256": "c52e0ca308231b3dfab30e4212cc50725d5cf290613d56f0f4bd55cdbfee3952",
+      "path": "regions/ie-glenveagh/ios",
+      "validationSHA256": "8f72489b741bfd207bb5100ffd2dae598b78b8a249511c0f5adad4d6caa0de1c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-glenveagh",
+  "styleSHA256": "d960dbf4a807d750f366a348ea37b4833f897b06d47dc3ff82f9d97e846bcd30",
+  "terrainLockSHA256": "fb7d2b0362cc277fd25f93196972d7d7dd596952f7e1168540edcd7f775591d1",
+  "validation": "validation.json"
+}

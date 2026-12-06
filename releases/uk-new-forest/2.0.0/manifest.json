@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "New Forest National Park and its approaches, including Lyndhurst, Brockenhurst, woodland, heath and coast.",
+  "datasets": {
+    "basemap": {
+      "bytes": 76492800,
+      "path": "releases/uk-new-forest/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2d930bfbc89a986a44a5cdde805413a643b8d63a0ab40b6a3c024f14fdb8c792",
+      "validation": {
+        "empty_tile_count": 178,
+        "logical_tiles_sha256": "ff4a8170ee8f46abf8e8422e602255bc3dee44f99ed608f9538943b51752f508",
+        "tile_count": 1795
+      }
+    },
+    "grid": {
+      "bytes": 561152,
+      "path": "releases/uk-new-forest/2.0.0/maps/grid.mbtiles",
+      "sha256": "8dd4d6511f8776dad18c7a03d6ac37ca3eed63eff430ba536a1f9ca06d71cb9a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ea49f10066bad98b62df2c7c8512082661d73fafe28d89fe0900e9ec551b12cb",
+        "tile_count": 1781
+      }
+    },
+    "hillshade": {
+      "bytes": 3223552,
+      "path": "releases/uk-new-forest/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "121bbaf8369e953953fe6076c05b49ff23026616136b4f081d13ac933f32d6e7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3c6de3a1ffb13d69282ea92be9a3769dc0f8202ac7bba1435426ed068b5a7b78",
+        "tile_count": 143
+      }
+    },
+    "topography": {
+      "bytes": 7811072,
+      "path": "releases/uk-new-forest/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "efa4a4cfea0a146affaa8183c558e180178e0f7518fb1538b195603b189c0ab3",
+      "validation": {
+        "empty_tile_count": 33938,
+        "logical_tiles_sha256": "cec808c9b03748114c018add84224b5d6d8fc1917563cdc6efc0517f237dc5bd",
+        "tile_count": 37729
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19096576,
+    "path": "regions/uk-new-forest/garmin/dist/OpenBareMap-UK-New-Forest.img",
+    "sha256": "9388f425d8756692a067b6e3c6f339b9412a63d442f0b27feaba2411af2c729a"
+  },
+  "geometryReport": {
+    "path": "build/uk-new-forest-geometry/geometry-report.json",
+    "sha256": "46c740dbc521e3ae51967f14f39984a033ec9a7d7e83cf0c840fda8889f7a94e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 79132616,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-new-forest/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "d5ce8b8d6bc3b83d9988e5a4b4511508cd12978f327bac87c2db6c03adff4778",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 94498051,
+        "path": "regions/uk-new-forest/android/OpenBareMap-Android.zip",
+        "sha256": "a3718eaf877856e6e6bb6981447e57314b082f15abbd08de5628f001049ab4b5"
+      },
+      "checksumsSHA256": "5c6fae9a3fe8f6bc68be2de9a4597def18cc7ce2997fa42c027c8fbc81c059e4",
+      "manifestSHA256": "b5c0581d0be7ea1abdddedc483da973ee4578c0d90e648fcff8b7c07fdd158e1",
+      "path": "regions/uk-new-forest/android",
+      "validationSHA256": "8dd9b854b8718ee3b64f84b8732ea56a2a3a5457107f0dfb7e8d77f73d7fd917"
+    },
+    "ios": {
+      "checksumsSHA256": "4b4ad6b77cc9e53c9636c660d9052cbeafd2c930845546b1c8595c62958a7605",
+      "manifestSHA256": "6eb9afa69f3c7ad2ebdeeac9bdabbbd5b6b901cfeb117c7e0714ce5c75fbac92",
+      "path": "regions/uk-new-forest/ios",
+      "validationSHA256": "be3f1590276d57ccd23096895dc273c0097f90f0875d5c0077255647435fbca5"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-new-forest",
+  "styleSHA256": "c9bef8ca78530a5c9f66db930732b3fa1b9bd49a5347734a87288bca6b99b556",
+  "terrainLockSHA256": "3ce5f9541fc47cfeea623ae7690e175c9516329c2ef090769d8d631762a004ff",
+  "validation": "validation.json"
+}

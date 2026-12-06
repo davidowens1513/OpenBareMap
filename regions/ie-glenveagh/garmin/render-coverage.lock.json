@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -8.430088373292433,
+    54.78578816534527,
+    -7.6983286400215265,
+    55.181050103968424
+  ],
+  "contextEnvelope": [
+    -8.430088373292433,
+    54.78578816534527,
+    -7.6983286400215265,
+    55.181050103968424
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 12283,
+    "path": "regions/ie-glenveagh/garmin/render-coverage.geojson",
+    "sha256": "6829f24424b3eaa768c68c044e36b0f0a5a799d7c2445ffa798abb09bfe45d28"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-glenveagh/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "391d9f90f67baf59270378ffd853f0a017c4400a41123a93fd7362b3416d3e34"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "churchill": [
+      -7.898,
+      55.016
+    ],
+    "dunlewey": [
+      -8.111,
+      55.019
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-glenveagh",
+  "transparentNativeMap": true
+}

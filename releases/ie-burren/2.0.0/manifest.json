@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Burren National Park and its approaches, including Mullaghmore, Corofin and the limestone uplands.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8826880,
+      "path": "releases/ie-burren/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1738835ddca76bfa90122b27904231742807773833ee603c088aee55d76fda8f",
+      "validation": {
+        "empty_tile_count": 59,
+        "logical_tiles_sha256": "c0927ae84cea9fdcd22dcf7f3e6a594139e0ea212d4c753e5e93064656ef17f3",
+        "tile_count": 985
+      }
+    },
+    "grid": {
+      "bytes": 299008,
+      "path": "releases/ie-burren/2.0.0/maps/grid.mbtiles",
+      "sha256": "58120082feb34c279b027a6ca73fc5ca2e8fdc21aca6802d0c4eda5fde27f337",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8cd460033e4059cc4c7f6a1b7777f4e26bc537722727a52a637a6dc982496b9d",
+        "tile_count": 976
+      }
+    },
+    "hillshade": {
+      "bytes": 1695744,
+      "path": "releases/ie-burren/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "84d1b05b82dc00317717a78eb94e242798885b3d158e1be483e71c1a7431616b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7e954473e18383b3d1a0e44d94e4e29254f68ed94320fd50da8634622665867e",
+        "tile_count": 86
+      }
+    },
+    "topography": {
+      "bytes": 6889472,
+      "path": "releases/ie-burren/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fd45fcfcd36de8b72c1d68ec49bb01d233b11d29bbfba31a9998d7641ffbda74",
+      "validation": {
+        "empty_tile_count": 41979,
+        "logical_tiles_sha256": "f1bcf1eb0658f3adb336f64aed17285410e062cfd56039b3afaf297badd6bc9d",
+        "tile_count": 45650
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3162624,
+    "path": "regions/ie-burren/garmin/dist/OpenBareMap-Ireland-Burren.img",
+    "sha256": "7e665c7af815e31cb82c4c73507b05b19fc4355721d751ed3249d12ab5db8615"
+  },
+  "geometryReport": {
+    "path": "build/ie-burren-geometry/geometry-report.json",
+    "sha256": "0e9c02e4b1a29f514422b350514a71b7f052abaafe689a23dbcf76ac55d53a95"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11479956,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-burren/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "20b258deb9dec0ef53c550d241588ebb505352491e7704c6e44c1f978effe9d0",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 24416841,
+        "path": "regions/ie-burren/android/OpenBareMap-Android.zip",
+        "sha256": "ffae22db4e616b24aa3329fc06564d22f70dce06e90e888c8f2d36f2ba6dcb75"
+      },
+      "checksumsSHA256": "39b103b4f745a2b28cf76953fda147461c8b7b15730c27a74f9dd916ea132b46",
+      "manifestSHA256": "4baab0a5e0cf883aeb89817ddbf520d3931949259ce6a7f2c5aeaf5c55841600",
+      "path": "regions/ie-burren/android",
+      "validationSHA256": "69a0d3f8a654fc5835cdd6ac8fcfe64fa05dd229a047f147280f4b169555d5f0"
+    },
+    "ios": {
+      "checksumsSHA256": "7cdde6a64fe9926664995f63b272daceec1f7f019b969e7436719b03a91edb8b",
+      "manifestSHA256": "3552d1716a65c1c570aa70672390c3bd1b3b524a2a0df3051bf98d0ccfed4841",
+      "path": "regions/ie-burren/ios",
+      "validationSHA256": "2b5ad7686faad53106c71d63e097bc8c45896c21fc385cfb553c17aff52b8c99"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-burren",
+  "styleSHA256": "e2057e424ed58586f1a0ece13098be08b7a628af92b89e521f7cf2a4762988fb",
+  "terrainLockSHA256": "38ca26a8de98f4c3b427f153a7bd82025445e77b56e8f31ceac4c522325011be",
+  "validation": "validation.json"
+}

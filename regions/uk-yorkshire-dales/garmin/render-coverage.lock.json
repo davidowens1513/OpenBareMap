@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -2.832873871640364,
+    53.846406691915355,
+    -1.5747980688601961,
+    54.67676411630047
+  ],
+  "contextEnvelope": [
+    -2.832873871640364,
+    53.846406691915355,
+    -1.5747980688601961,
+    54.67676411630047
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 26549,
+    "path": "regions/uk-yorkshire-dales/garmin/render-coverage.geojson",
+    "sha256": "853e01be4d7c62ec6089d67644e0d95cba5723170dbb754b65981797805a1751"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-yorkshire-dales/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c278484b2b4be81cc40ec980c992491c478650732642a96e975a7feceb7f5683"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "hawes": [
+      -2.196,
+      54.304
+    ],
+    "settle": [
+      -2.278,
+      54.069
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-yorkshire-dales",
+  "transparentNativeMap": true
+}

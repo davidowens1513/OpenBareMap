@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "South Downs National Park from Winchester to Eastbourne, including Petersfield, Lewes and the chalk escarpment.",
+  "datasets": {
+    "basemap": {
+      "bytes": 197877760,
+      "path": "releases/uk-south-downs/2.0.0/maps/basemap.mbtiles",
+      "sha256": "71ea38f0e2c274a77bb2cfc40859728008bb81b2991873d752e891bf4c5412ad",
+      "validation": {
+        "empty_tile_count": 782,
+        "logical_tiles_sha256": "79500815d6393f636d0971ff84aac16f2a8cb4771f961fd7fe3e44e5852d3b90",
+        "tile_count": 5537
+      }
+    },
+    "grid": {
+      "bytes": 1757184,
+      "path": "releases/uk-south-downs/2.0.0/maps/grid.mbtiles",
+      "sha256": "26b779f612f99e669df74d9a9866aaf550536130effcf8e93a2525f74ca64359",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ab232cc13a93ca126260e7f3c8c39a9718c92eea2d2c05470afe5aad3dc02182",
+        "tile_count": 5508
+      }
+    },
+    "hillshade": {
+      "bytes": 10293248,
+      "path": "releases/uk-south-downs/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9d71e36b8b1213e169ad82a5a441b4e607dd7ce92b983ba6da6692f193130796",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2381c8e3355c2aceb4618da55aa423f38248c5a2335177cc814f58c14e55180b",
+        "tile_count": 340
+      }
+    },
+    "topography": {
+      "bytes": 23842816,
+      "path": "releases/uk-south-downs/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "93f60506399edf8d83d42d55478eb983decb9936a1a1bc52f2103af9bf7748a1",
+      "validation": {
+        "empty_tile_count": 56510,
+        "logical_tiles_sha256": "89e4333871e0dc7e6e52c27d3d5342082c912457cbd0e6e570f0dc52abab01f9",
+        "tile_count": 64475
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 41808896,
+    "path": "regions/uk-south-downs/garmin/dist/OpenBareMap-UK-South-Downs.img",
+    "sha256": "78c7262aff323403e1cff186cc2d47f2fc015b5813221a9f7be25b410e5c25be"
+  },
+  "geometryReport": {
+    "path": "build/uk-south-downs-geometry/geometry-report.json",
+    "sha256": "863e5124ac0170ade3718277d93a5f6e04ce6aa8b1f6440b8f83be4ad8aa17b6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 175208131,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-south-downs/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "34954a76e4271d688488db5533fc830cb715aef74290e3319f56dd28595f5f87",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 242129026,
+        "path": "regions/uk-south-downs/android/OpenBareMap-Android.zip",
+        "sha256": "abb847c9b21f2b01a9dd84ce49b76dd479282a7fc83c0a93ab344f5bf1b06445"
+      },
+      "checksumsSHA256": "fe19713fb58bbd18105718e21cc1e68769db334ba63b28c0cbc00190493e1442",
+      "manifestSHA256": "5a594e63e2b4aba56876d6efdc2de5b252db73127c750aab6c422b4e0a81e044",
+      "path": "regions/uk-south-downs/android",
+      "validationSHA256": "10f789c3fb8422660635e6360158cf29a08749fbbe474506805417cac1831820"
+    },
+    "ios": {
+      "checksumsSHA256": "8d60cddbe2e975d6c70d62327010b4d5f0c95b6253e32ede24bdd3e629396f7d",
+      "manifestSHA256": "f9922260b9fa6207581c0acb157f195ab1f2b432a3bd7ac5d5a57877314ac7ef",
+      "path": "regions/uk-south-downs/ios",
+      "validationSHA256": "997c69855f96b603cbb4dee630783adbdbb7c6ab2cb9a3f785bbe2c92024e959"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-south-downs",
+  "styleSHA256": "9943d089733a8a6eca2220c28939c18f5c4a43f8e7445628c8d51f312862787f",
+  "terrainLockSHA256": "8db31c0c71f3031ea89bde9f131666dc4c9299ec51bde3d70c34a21305d74a06",
+  "validation": "validation.json"
+}

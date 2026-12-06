@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -5.342045512787671,
+    55.84807925007269,
+    -3.838812582573922,
+    56.612676001506344
+  ],
+  "contextEnvelope": [
+    -5.342045512787671,
+    55.84807925007269,
+    -3.838812582573922,
+    56.612676001506344
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 20423,
+    "path": "regions/uk-loch-lomond-trossachs/garmin/render-coverage.geojson",
+    "sha256": "ff3507f5b38217dc41ded52a70ae8b9d7e83e8906a85d02e677ec7b99b738b83"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-loch-lomond-trossachs/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "2bd6b5f4030468b558f9278534547ea611a5ee2204664d983e79e140fabc9bf0"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "balloch": [
+      -4.583,
+      56.002
+    ],
+    "callander": [
+      -4.216,
+      56.244
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-loch-lomond-trossachs",
+  "transparentNativeMap": true
+}

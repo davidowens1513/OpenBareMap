@@ -160,7 +160,10 @@ def main(region, geometry=None):
     java=Path(java_path());javac=java.with_name('javac');jar=ROOT/'garmin/tools/mkgmap-r4924/mkgmap.jar'
     subprocess.run([str(javac),'-cp',str(jar),'-d',str(work),str(ROOT/'garmin/InspectMap.java'),str(ROOT/'garmin/CheckRegionalBackgrounds.java')],check=True)
     with (dest/'background-validation.txt').open('w') as out:subprocess.run([str(java),'-Xmx2g','-cp',str(work)+':'+str(jar),'CheckRegionalBackgrounds',region,str(image)],stdout=out,check=True)
-    command=[str(java),*(['-Dopenbaremap.requireBog=false'] if not p.get('requireBogFeatures',True) else []),'-Xmx2g','-cp',str(work)+':'+str(jar),'InspectMap',str(compile_dir),*p.get('inspectionNames',['London','Cardiff','Newcastle upon Tyne','Plymouth','Carlisle'])]
+    properties=[]
+    if not p.get('requireBogFeatures',True):properties.append('-Dopenbaremap.requireBog=false')
+    if not p.get('requireIndexContours',True):properties.append('-Dopenbaremap.requireIndexContours=false')
+    command=[str(java),*properties,'-Xmx2g','-cp',str(work)+':'+str(jar),'InspectMap',str(compile_dir),*p.get('inspectionNames',['London','Cardiff','Newcastle upon Tyne','Plymouth','Carlisle'])]
     with (dest/'inspection.json').open('w') as out:subprocess.run(command,stdout=out,check=True)
     inspection = json.loads((dest/'inspection.json').read_text())
     if p.get('permanentIce'):

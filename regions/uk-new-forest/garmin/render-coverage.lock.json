@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -1.9452896692138373,
+    50.61621386882671,
+    -1.1594102656924146,
+    51.095317528914585
+  ],
+  "contextEnvelope": [
+    -1.9452896692138373,
+    50.61621386882671,
+    -1.1594102656924146,
+    51.095317528914585
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17467,
+    "path": "regions/uk-new-forest/garmin/render-coverage.geojson",
+    "sha256": "1f4568eadff4d424fc556cf7bcec3d47df83b8fee8b67cb9a3d99b3dd0bc802f"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-new-forest/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "097ce6c9087021a785f65112bd681101ad57bce52b010e6f403b98f708e7313e"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "brockenhurst": [
+      -1.575,
+      50.818
+    ],
+    "lyndhurst": [
+      -1.576,
+      50.872
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-new-forest",
+  "transparentNativeMap": true
+}

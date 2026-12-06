@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -9.810773370100032,
+    51.831068895293484,
+    -9.299992971411893,
+    52.17662477703957
+  ],
+  "contextEnvelope": [
+    -9.810773370100032,
+    51.831068895293484,
+    -9.299992971411893,
+    52.17662477703957
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 10364,
+    "path": "regions/ie-killarney/garmin/render-coverage.geojson",
+    "sha256": "68553b2361be4f27b8131cb17e68bd71801dd7a672bbb59fd7ca382fe9604334"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-killarney/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "70d681734220c71ade5f6dda2d906c6cbb8906590128981079171f6ccc5eaf0e"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "killarney": [
+      -9.507,
+      52.059
+    ],
+    "muckross": [
+      -9.502,
+      52.018
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-killarney",
+  "transparentNativeMap": true
+}

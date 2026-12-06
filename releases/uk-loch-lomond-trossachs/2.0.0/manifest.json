@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Loch Lomond & The Trossachs National Park and its approaches, including Balloch, Callander, the lochs and surrounding hills.",
+  "datasets": {
+    "basemap": {
+      "bytes": 65085440,
+      "path": "releases/uk-loch-lomond-trossachs/2.0.0/maps/basemap.mbtiles",
+      "sha256": "50eab7c767116866a4f727afbd057934136da067f1435ac5624745196a46d809",
+      "validation": {
+        "empty_tile_count": 23,
+        "logical_tiles_sha256": "febdc5694362a476b35687154356e686385311c5b04d9987e18b81e05edf25f7",
+        "tile_count": 6077
+      }
+    },
+    "grid": {
+      "bytes": 1826816,
+      "path": "releases/uk-loch-lomond-trossachs/2.0.0/maps/grid.mbtiles",
+      "sha256": "0b9eba7125b7907b3ba5001b439711daaa422759bd9fe8af55db4ba5f6af1f79",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8a8cce66c53d5514d51a7719d09b5bc6d0f676089fbda49fe95da2493797fa37",
+        "tile_count": 6021
+      }
+    },
+    "hillshade": {
+      "bytes": 13258752,
+      "path": "releases/uk-loch-lomond-trossachs/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "53c0cca54ac14f96d82ca0940b7b5ad7e483481afb5c9e20111e5a89a3580a44",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "61b08c39ef1921a7cfb3606dd39963870b98f072624aacf04d0eff2f100a527d",
+        "tile_count": 441
+      }
+    },
+    "topography": {
+      "bytes": 45883392,
+      "path": "releases/uk-loch-lomond-trossachs/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9a0edbfa0d254448a56edf0b375fc9a70420da3fb886b49550dc909cba8508a5",
+      "validation": {
+        "empty_tile_count": 69014,
+        "logical_tiles_sha256": "ec40c879781671ab2f8242c46db500fc12611881fd5b8eee31f483f10b7c53fc",
+        "tile_count": 79502
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22374400,
+    "path": "regions/uk-loch-lomond-trossachs/garmin/dist/OpenBareMap-UK-Loch-Lomond-Trossachs.img",
+    "sha256": "923d53186de61388f9efed777c0c901a344ffc6418e1195be116e5a1e7a51dd6"
+  },
+  "geometryReport": {
+    "path": "build/uk-loch-lomond-trossachs-geometry/geometry-report.json",
+    "sha256": "15ec1f8476f9b36951c75357319fb558cb0a6d0d9cf416bf7e0dd0e936c6bad9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 51308960,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-loch-lomond-trossachs/scotland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "14227521ace8b5fd31ecac02c5bc0d66c3d6096a8aee82a3b2272ade44d375ff",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 135086419,
+        "path": "regions/uk-loch-lomond-trossachs/android/OpenBareMap-Android.zip",
+        "sha256": "f6974d466c3bb4cd218ab3e2546c0535ccfcd73a7720c0b846727409536194f1"
+      },
+      "checksumsSHA256": "2c8885af72a571645e4f51ce2ceb1f333e7d73dcc9c08f8f3d5e83bbd31728ea",
+      "manifestSHA256": "1ea0180c4547e2372c044a0bc3d467c2add78534d1c809cf7441887d423d9662",
+      "path": "regions/uk-loch-lomond-trossachs/android",
+      "validationSHA256": "9d39536c2b1d9ef1c163fd25c1f45f3bd8930c256d53fd6ec6b2a76476e3de70"
+    },
+    "ios": {
+      "checksumsSHA256": "82bdb7ae5c87b3c130e91aee9eb7e10708919333cb9aec881cc7bd26af1a067b",
+      "manifestSHA256": "fd7670dcc4a39d30c6c918f5f7784ed9b6232ef077ab69f675f978c96b558881",
+      "path": "regions/uk-loch-lomond-trossachs/ios",
+      "validationSHA256": "40b94be6ee9eb88f2f40508d1caabec4d0bb9ac8dd55722f20352a5bb681969e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-loch-lomond-trossachs",
+  "styleSHA256": "49afbbdf1a81c04d99ad9b51967993e8334228e75bce071023a1fac955d881ca",
+  "terrainLockSHA256": "31090c6d3fc122a5125f776bf7a6e0ed56a5672be681e16e24e0b350d17d8ef0",
+  "validation": "validation.json"
+}

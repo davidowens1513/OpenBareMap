@@ -1,0 +1,241 @@
+{
+  "accessed_utc": "2026-12-06T19:42:10.731937+00:00",
+  "assets": [
+    {
+      "bytes": 7231596,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/uk-peak-district/elevation/N52W003.hgt.gz",
+      "sha256": "7e4ea59a469890355e789aaba5ffde627de71aa897bcede226a215a4f8b4e5e4",
+      "url": null
+    },
+    {
+      "bytes": 6254345,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/uk-peak-district/elevation/N52W002.hgt.gz",
+      "sha256": "3e2e49411c0078515d7dc5c8afab53d684c877ee5d111eb643400f689235d844",
+      "url": null
+    },
+    {
+      "bytes": 7155165,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/uk-peak-district/elevation/N53W003.hgt.gz",
+      "sha256": "0a98d0c2594eeed05da8bf5b5f11dc9d76ec6f5f26ca5305616229c89b583b7b",
+      "url": null
+    },
+    {
+      "bytes": 7747081,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/uk-peak-district/elevation/N53W002.hgt.gz",
+      "sha256": "6af1052990749011d12ab79a77a498f24cee8188fb689c4a0385604c5176d145",
+      "url": null
+    }
+  ],
+  "commands": [
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/source.vrt",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N52_00_W003_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N52_00_W002_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N53_00_W003_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N53_00_W002_00_DEM.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-3.000138888888889",
+      "51.99986111111111",
+      "-1.999861111111111",
+      "53.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N52W003.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N52W003.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N52W003.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-2.000138888888889",
+      "51.99986111111111",
+      "-0.9998611111111111",
+      "53.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N52W002.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N52W002.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N52W002.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-3.000138888888889",
+      "52.99986111111111",
+      "-1.999861111111111",
+      "54.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N53W003.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N53W003.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N53W003.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-2.000138888888889",
+      "52.99986111111111",
+      "-0.9998611111111111",
+      "54.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N53W002.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N53W002.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-gy95wlwb/N53W002.hgt"
+    ]
+  ],
+  "coverage": [
+    -3,
+    52,
+    -1,
+    54
+  ],
+  "dataset": "Copernicus DEM GLO-30 Public, AWS 2021 release",
+  "fallbackDocumentation": null,
+  "grid": "3601 by 3601 signed 16-bit point-aligned HGT cells; ocean cells zero",
+  "oceanCellReview": [],
+  "sourceAssets": [
+    {
+      "bytes": 1110900,
+      "path": "data/regions/uk-ireland-national-parks-inputs/copernicus/tileList.txt",
+      "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt"
+    },
+    {
+      "bytes": 31863660,
+      "path": "data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N52_00_W003_00_DEM.tif",
+      "sha256": "eac8b5787a552fcfa1cb49c06a7e7b7a080401b83372055aff88bbf5bf1cd374",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N52_00_W003_00_DEM/Copernicus_DSM_COG_10_N52_00_W003_00_DEM.tif"
+    },
+    {
+      "bytes": 31589367,
+      "path": "data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N52_00_W002_00_DEM.tif",
+      "sha256": "421f11080a0398d1cbe93b6eb8b9bd476409040e12c8e24a24fcffd6f874de55",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N52_00_W002_00_DEM/Copernicus_DSM_COG_10_N52_00_W002_00_DEM.tif"
+    },
+    {
+      "bytes": 32000593,
+      "path": "data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N53_00_W003_00_DEM.tif",
+      "sha256": "a8960f98cdec5719a6d27e0d718d370ced6d151866695293f02e5757fa637004",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N53_00_W003_00_DEM/Copernicus_DSM_COG_10_N53_00_W003_00_DEM.tif"
+    },
+    {
+      "bytes": 31935108,
+      "path": "data/regions/uk-ireland-national-parks-inputs/copernicus/Copernicus_DSM_COG_10_N53_00_W002_00_DEM.tif",
+      "sha256": "8792688d9f3b4c8e2971ca8f45eadceef089550a9bd35389468c68c64c24d5d7",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N53_00_W002_00_DEM/Copernicus_DSM_COG_10_N53_00_W002_00_DEM.tif"
+    }
+  ],
+  "sourceDocumentation": "https://registry.opendata.aws/copernicus-dem/",
+  "toolchain": {
+    "gdal_translate": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "sha256": "20bee1aad39868f3aa506312cad8415bbe12fa004cbf75b27114f527178b632a"
+    },
+    "gdalbuildvrt": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "sha256": "5694fb873506db8342bedbf18635fe6d3dbf97971dc25f2ea7f94ff4f6f77b30"
+    },
+    "gdalwarp": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "sha256": "da68256b5787bd76d876a409fd452cc8290be13c6f28aece569242682a003057"
+    }
+  },
+  "verticalDatum": "EGM2008 orthometric metres"
+}

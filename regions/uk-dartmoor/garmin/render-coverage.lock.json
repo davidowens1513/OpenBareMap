@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -4.335261421087564,
+    50.28411998335374,
+    -3.4619870778378625,
+    50.84892720301079
+  ],
+  "contextEnvelope": [
+    -4.335261421087564,
+    50.28411998335374,
+    -3.4619870778378625,
+    50.84892720301079
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17402,
+    "path": "regions/uk-dartmoor/garmin/render-coverage.geojson",
+    "sha256": "8c19acd6ad5c2d34a3723a4ca793280a7edfa7fe707488cd9c756e656af14bd2"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-dartmoor/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d32b47fd168c3f62ea32a7d12fecaefe727be8bfedaa5c2463285aae892889b6"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "okehampton": [
+      -4.002,
+      50.739
+    ],
+    "princetown": [
+      -3.992,
+      50.544
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-dartmoor",
+  "transparentNativeMap": true
+}

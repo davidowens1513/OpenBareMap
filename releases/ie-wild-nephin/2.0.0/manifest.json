@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Wild Nephin National Park and its approaches, including Ballycroy, the Nephin Beg range, Owenduff bog and Newport.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18657280,
+      "path": "releases/ie-wild-nephin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e2c064ddc946a5e93c3a28250290171a079997a61cb877ea6b4c496f90911f4d",
+      "validation": {
+        "empty_tile_count": 334,
+        "logical_tiles_sha256": "6fcf22a0b044ca90bc9e179f287cf08b085bb34d682eb83b16ca6f6867f4f3d2",
+        "tile_count": 2404
+      }
+    },
+    "grid": {
+      "bytes": 724992,
+      "path": "releases/ie-wild-nephin/2.0.0/maps/grid.mbtiles",
+      "sha256": "ffbb0bf7cbe4b10fc0dd5d6b22d07b0885aa84aa00368e05b07a4e9c12cfd504",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b3bcd76aee3f1613c41b048ce6c39ec121f8fadccf01808bcad18a09c09f75a4",
+        "tile_count": 2388
+      }
+    },
+    "hillshade": {
+      "bytes": 3465216,
+      "path": "releases/ie-wild-nephin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "73b7c11015a96ca97d25d375c733c0d1be5c120bf2472b7e8917b2aaa4e327bc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21f895d22772b0bcdfbd34b565cfc67c5365e01c6e000e14a80535c7fbe66de7",
+        "tile_count": 171
+      }
+    },
+    "topography": {
+      "bytes": 8687616,
+      "path": "releases/ie-wild-nephin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "455a5426cc11f7ed2ad3c04ff037057f7a42569ba55f8c5042de0eec04ace5ca",
+      "validation": {
+        "empty_tile_count": 22983,
+        "logical_tiles_sha256": "86e584386560cb60226939f86faa3427a298b879d7e592da3317c2399178f87e",
+        "tile_count": 26377
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6972928,
+    "path": "regions/ie-wild-nephin/garmin/dist/OpenBareMap-Ireland-Wild-Nephin.img",
+    "sha256": "14ed1fd757da74cd023315060c53fc845c180307e6ecda2272d783090eb64ff6"
+  },
+  "geometryReport": {
+    "path": "build/ie-wild-nephin-geometry/geometry-report.json",
+    "sha256": "a24e971936b403bf0a32a5a5dd45a5fc07e8cfa4982e75e100f1c720ac38f20c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14354578,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/ie-wild-nephin/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "24ae2b1cd740e4fe77db26b625a843b17f9d0e38753af2aa0d3ac94ffdce3df0",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 38196198,
+        "path": "regions/ie-wild-nephin/android/OpenBareMap-Android.zip",
+        "sha256": "45561048603282aa68d476c035df29246734fe5546c934d3c395db0a6d5dcacd"
+      },
+      "checksumsSHA256": "c6e2bcbeb89f48cbae35e07e37c018911a97aabb5f0696254a66a8f575adfbb7",
+      "manifestSHA256": "dedf74079e99c094e290c2f2df2f9dd647ad1805ebad7ca96857ea87804eeca1",
+      "path": "regions/ie-wild-nephin/android",
+      "validationSHA256": "c3352e6245a47978e62a8004334bf6823b825de19f96fa4437cdd82f84c5d3a0"
+    },
+    "ios": {
+      "checksumsSHA256": "3fc7d8768722fea7c3ea2b7fabbcf4467500ebd2d1da929ba821b7f71fae7ce1",
+      "manifestSHA256": "4df17c21351b5fa8a760c85b92fb1d0dd042f556a7c0df8bf62453c9f82bdee3",
+      "path": "regions/ie-wild-nephin/ios",
+      "validationSHA256": "ba7ff486aa708b72d01f92e9684586659d93075ecfde91f0ba4f6f69eb6e0fd1"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "ie-wild-nephin",
+  "styleSHA256": "a2f607ea735e645f34d2f78aaebc10eae0e1a5e82eb17f53f3a7e06f70a45219",
+  "terrainLockSHA256": "37a8b86898bbb590bf9fba7e3acd128479a11c795e578aa37e3c10258a8afc75",
+  "validation": "validation.json"
+}

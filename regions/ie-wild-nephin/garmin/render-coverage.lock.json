@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -10.065453695307431,
+    53.807985248267514,
+    -9.20322195099826,
+    54.343565070117016
+  ],
+  "contextEnvelope": [
+    -10.065453695307431,
+    53.807985248267514,
+    -9.20322195099826,
+    54.343565070117016
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 12966,
+    "path": "regions/ie-wild-nephin/garmin/render-coverage.geojson",
+    "sha256": "58e4970748f12909b7dedc17f314b32f2882ff8a2f4f471d6779e73c4d352348"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-wild-nephin/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6bec141eb409f6fa344fe584dc9f819785d19cfbc7884181cdf6e6fd4b6b9627"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "ballycroy": [
+      -9.829,
+      53.932
+    ],
+    "newport": [
+      -9.547,
+      53.885
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-wild-nephin",
+  "transparentNativeMap": true
+}

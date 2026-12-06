@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    1.1698975676090442,
+    52.37886386623778,
+    1.8461333398030266,
+    52.88268069832702
+  ],
+  "contextEnvelope": [
+    1.1698975676090442,
+    52.37886386623778,
+    1.8461333398030266,
+    52.88268069832702
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 20054,
+    "path": "regions/uk-broads/garmin/render-coverage.geojson",
+    "sha256": "d217f9d32c939b5f1f1478ab4218a445f04e0b8f6869ebc7dab51c9e285e6ec3"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-broads/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "2a4a6b27047118b56527066f8e931cad2f79dc43e64377fc5d32fae30fd4af4c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "acle": [
+      1.547,
+      52.636
+    ],
+    "wroxham": [
+      1.409,
+      52.708
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-broads",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -3.6808953419430113,
+    54.08553335024238,
+    -2.3980234068245,
+    54.871470626792636
+  ],
+  "contextEnvelope": [
+    -3.6808953419430113,
+    54.08553335024238,
+    -2.3980234068245,
+    54.871470626792636
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 24418,
+    "path": "regions/uk-lake-district/garmin/render-coverage.geojson",
+    "sha256": "9b77aecf376082e7aff945742c2468cb444c37be2cae70190ffae00373fe4009"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-lake-district/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "92d9a43040dcfc5e5cf5115a357f7a0f4b2f2a967ed546f809238da4cc8e4402"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "ambleside": [
+      -2.962,
+      54.431
+    ],
+    "keswick": [
+      -3.135,
+      54.601
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-lake-district",
+  "transparentNativeMap": true
+}

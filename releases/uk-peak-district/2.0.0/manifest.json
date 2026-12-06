@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Peak District National Park and its approaches, including Edale, Bakewell, Buxton, the Dark Peak and White Peak.",
+  "datasets": {
+    "basemap": {
+      "bytes": 162447360,
+      "path": "releases/uk-peak-district/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1df2a20c30110cec141d584781b2ebd29a908985f40428eeda2dee7e234c1701",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fa7460d9455308ece0de983cb4b20a5a643f28ede0882b922aafaee36fb43e5d",
+        "tile_count": 3691
+      }
+    },
+    "grid": {
+      "bytes": 1093632,
+      "path": "releases/uk-peak-district/2.0.0/maps/grid.mbtiles",
+      "sha256": "6e461840da4daf512877451b0f15e24aadf352587630cdcce2ea3d1651ded5ff",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "663dea54871dbd83512331b2ca34271cb8d1b1bc5696ce99dec52bfa4e7a6f03",
+        "tile_count": 3677
+      }
+    },
+    "hillshade": {
+      "bytes": 7442432,
+      "path": "releases/uk-peak-district/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2a0e7709d82fc28ad17f6e15d811bcbc956b905ddd603426c962af61724b44a8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "baec31cb0152009bfe55a4cc5102c527dac6ab30d2efd6a88ed227b9674836d8",
+        "tile_count": 276
+      }
+    },
+    "topography": {
+      "bytes": 21340160,
+      "path": "releases/uk-peak-district/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e36671dbd76e1817d912f400c667bb46f95af456897f14f21e2982d2211a8dc2",
+      "validation": {
+        "empty_tile_count": 60101,
+        "logical_tiles_sha256": "d31ef99014b9fcb808f4b97363d561bda2f1d6b50d290abc9d064ac1d15f7605",
+        "tile_count": 67729
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 38862848,
+    "path": "regions/uk-peak-district/garmin/dist/OpenBareMap-UK-Peak-District.img",
+    "sha256": "1df7fd94bd55cc21cf661e7f6443ac961c7f487f80a2612dddaa78028f35f2e0"
+  },
+  "geometryReport": {
+    "path": "build/uk-peak-district-geometry/geometry-report.json",
+    "sha256": "39a8c9a9a1a0e93fb445e173a15bde0177094edb9c8079e8183522172f686f88"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 145850806,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/uk-peak-district/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "30fe7bcc3db440f2fe1d9710d6d3c23425ab18561dbfb7f64c0698b55b4d0e26",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 198390284,
+        "path": "regions/uk-peak-district/android/OpenBareMap-Android.zip",
+        "sha256": "ba5b2a1dd2794f40d958df65093ee1b17e256120171ba0363942c8eb78c19cba"
+      },
+      "checksumsSHA256": "8eac12d56dd1300fe501c6fa255300aeb15b1934b252fd2cd4d2a67275ba3c7d",
+      "manifestSHA256": "93d7454a9e5aa726ecc8c0597a292299fac719063d677c7310cb45971e24ee13",
+      "path": "regions/uk-peak-district/android",
+      "validationSHA256": "c0786d738d3c9d60001b8b878737b2a3a1d4e982b8a75a7e1c3b1f1fa0ea802a"
+    },
+    "ios": {
+      "checksumsSHA256": "4208687949d317a2309745fac126dbe5a56de29aa86f05e548cfe1ccb2baca05",
+      "manifestSHA256": "2241f241ea2f127abab0916e28adcfebfeb8586f0f0f266f6db4ecdd1d402a67",
+      "path": "regions/uk-peak-district/ios",
+      "validationSHA256": "55aeba8c90b90da9e205a5237f91db979d5e2fae831080cd5df9b1e2a2582f1f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "uk-peak-district",
+  "styleSHA256": "0cdddeeef033b936215fd60c743579766a958f29fd0fba747f0d93bdffc4a122",
+  "terrainLockSHA256": "c8d890dcb8eec377c8887cc52bd881e6af3b1fcc71f82e6941032b6bce1fe0f4",
+  "validation": "validation.json"
+}

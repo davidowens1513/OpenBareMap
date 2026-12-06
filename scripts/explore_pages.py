@@ -4,7 +4,7 @@ from html import escape
 from pathlib import Path
 
 from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, VIA_FRANCIGENA,
-                     profile)
+                     UK_IRELAND_NATIONAL_PARKS, profile)
 
 
 EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks', 'national-parks')
@@ -120,6 +120,7 @@ LONG_DISTANCE_WALKS = (
 
 
 NATIONAL_PARKS = (
+    ('United Kingdom & Ireland', tuple(item(region) for region in UK_IRELAND_NATIONAL_PARKS)),
     ('United States', tuple(item(region) for region in (
         'us-yosemite', 'us-great-smoky-mountains', 'us-zion',
         'us-yellowstone-grand-teton', 'us-grand-canyon', 'us-rocky-mountain',

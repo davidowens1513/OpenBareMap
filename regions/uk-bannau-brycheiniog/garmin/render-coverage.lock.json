@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -4.1638103241749524,
+    51.59421256257356,
+    -2.7778247284232176,
+    52.18605888996779
+  ],
+  "contextEnvelope": [
+    -4.1638103241749524,
+    51.59421256257356,
+    -2.7778247284232176,
+    52.18605888996779
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 24802,
+    "path": "regions/uk-bannau-brycheiniog/garmin/render-coverage.geojson",
+    "sha256": "e76b29111c8200a80a3da7f5b86819a818d044360e615e5b1923933140b32610"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-bannau-brycheiniog/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c1d9dcfebd5012e0c91b660429e234da2283bfc85aa065ef9e8542b8cf301bfb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "brecon": [
+      -3.388,
+      51.947
+    ],
+    "crickhowell": [
+      -3.137,
+      51.858
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-bannau-brycheiniog",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -2.287394528139097,
+    52.92595832883754,
+    -1.3359605940098913,
+    53.70566834724809
+  ],
+  "contextEnvelope": [
+    -2.287394528139097,
+    52.92595832883754,
+    -1.3359605940098913,
+    53.70566834724809
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 22291,
+    "path": "regions/uk-peak-district/garmin/render-coverage.geojson",
+    "sha256": "b4c2afa7893eb4c5b805f36be326ac92044851ef5ab57fea443c3638d40a8edf"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-peak-district/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "151c60b8671e2982bfa3769f96680a4c5ff403f04ca90128c2a8615a121aafdc"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bakewell": [
+      -1.675,
+      53.213
+    ],
+    "edale": [
+      -1.817,
+      53.369
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-peak-district",
+  "transparentNativeMap": true
+}

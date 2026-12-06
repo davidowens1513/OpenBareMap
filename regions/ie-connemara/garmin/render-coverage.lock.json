@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -10.139134806395576,
+    53.3948305253079,
+    -9.64650613252541,
+    53.66704081012684
+  ],
+  "contextEnvelope": [
+    -10.139134806395576,
+    53.3948305253079,
+    -9.64650613252541,
+    53.66704081012684
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 8596,
+    "path": "regions/ie-connemara/garmin/render-coverage.geojson",
+    "sha256": "cb13a91d18309cfaa53112de15bf4f440b65d0b86bc24100ab310e5d365bef5e"
+  },
+  "inputs": [
+    {
+      "path": "regions/ie-connemara/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "b86f3d59b58ba42a25a5e40f9e9b6eb72d771bf00171db100a659db895c7334d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "clifden": [
+      -10.02,
+      53.489
+    ],
+    "letterfrack": [
+      -9.946,
+      53.552
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ie-connemara",
+  "transparentNativeMap": true
+}

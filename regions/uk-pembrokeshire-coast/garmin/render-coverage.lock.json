@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -5.498397976969261,
+    51.506253972906315,
+    -4.487445935774178,
+    52.20761618138729
+  ],
+  "contextEnvelope": [
+    -5.498397976969261,
+    51.506253972906315,
+    -4.487445935774178,
+    52.20761618138729
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 24617,
+    "path": "regions/uk-pembrokeshire-coast/garmin/render-coverage.geojson",
+    "sha256": "ba836fc0efa20bb482cf3ca6775b0fbc6f54b5ab5ef13029bbcaa54dce17fcef"
+  },
+  "inputs": [
+    {
+      "path": "regions/uk-pembrokeshire-coast/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d4299b302007e0c17f576fd822635736a45197caa74b28d9502d44b2141c72f5"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "st-davids": [
+      -5.267,
+      51.882
+    ],
+    "tenby": [
+      -4.703,
+      51.672
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "uk-pembrokeshire-coast",
+  "transparentNativeMap": true
+}

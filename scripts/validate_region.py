@@ -122,8 +122,10 @@ def package(root,platform,region="england-wales"):
     for name,item in selected['datasets'].items():
         if databases[name]['sha256']!=item['sha256']:raise ValueError('Stale packaged dataset: '+name)
     if manifest['regionStyleSHA256']!=digest(region_path(manifest['region'],'style.json')):raise ValueError('Stale regional package style')
-    if 'townlands' in style['sources'] or 'irish-grid' in style['sources']:raise ValueError('Ireland-specific source leaked')
-    if profile(region)['gridSource'] not in style['sources']:raise ValueError('Missing regional projected grid')
+    grid_source = profile(region)['gridSource']
+    if grid_source != 'irish-grid' and ('townlands' in style['sources'] or 'irish-grid' in style['sources']):
+        raise ValueError('Ireland-specific source leaked')
+    if grid_source not in style['sources']:raise ValueError('Missing regional projected grid')
     if note := profile(region).get('permanentIceSourceNote'):
         if note not in style['sources']['basemap']['attribution']:
             raise ValueError('Missing permanent ice source note')
