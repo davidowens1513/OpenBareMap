@@ -115,11 +115,16 @@ obsolete top-level Garmin images. All 1,047 URLs referenced by the current
 delivery records remained present after deletion. The exact targets and totals
 are recorded in `maintenance/r2-cleanup-2026-12-06.json`.
 
-The current OpenBareMap revision still references 925 Git LFS files totalling
-48,286,198,972 bytes. Of that, `data/` and `build/` account for approximately
-20.24 GB; further selected databases and release outputs account for most of the
-remainder. Removing them from the current tree alone will not reclaim GitHub LFS
-storage because branches, tags and historical commits retain their object IDs.
-An actual remote purge requires a coordinated history rewrite of every retained
-ref followed by GitHub-side LFS garbage collection or support intervention. No
-history rewrite was performed as part of the R2 cleanup.
+Before cleanup, the current OpenBareMap revision referenced 925 Git LFS files
+totalling 48,286,198,972 bytes; all retained history referenced 1,002 unique LFS
+objects totalling 65,332,811,421 bytes. On 6 December, all five local branches
+and both tags were rewritten from an isolated mirror, removing 1,026 paths whose
+blobs used the LFS pointer format. The two existing GitHub branches and both tags
+were then force-updated. Current attributes no longer enable LFS and ignore rules
+prevent source, intermediate and delivery binaries from being recommitted.
+
+GitHub retains orphaned LFS objects after a history rewrite, so the rewritten
+repository alone does not release remote storage. The maintenance record and
+prepared support request identify the repository and measured objects for the
+required GitHub-side purge. A pre-rewrite Git bundle is retained locally until
+that purge and the rewritten clones have been accepted.

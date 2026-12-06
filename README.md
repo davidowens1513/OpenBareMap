@@ -642,12 +642,9 @@ The bundles contain map data and integration support. The consuming app supplies
 
 ## Source, export and local viewing
 
-Git LFS stores many earlier source archives and selected map databases; finished release downloads are hosted on Cloudflare R2. Alps, Norway and Mediterranean/Atlantic island bulk inputs and databases are excluded from both Git and LFS. Check the [storage guide](#file-storage-and-restoration) before exporting or starting a local viewer: a fresh clone is not a complete map installation. Existing commands without a region argument select Ireland.
+Git and Git LFS do not store source archives, working map databases, build intermediates or finished binary releases. Recreate development inputs with the recorded regional workflows; restore current finished downloads from Cloudflare R2. A fresh clone contains code, configuration, provenance and release records, but is not a complete map installation. Existing commands without a region argument select Ireland.
 
 ```sh
-git lfs install --local
-git lfs pull
-
 # Separate resource exports; destinations must be new.
 python3 ios/build_bundle.py --region scotland --output /absolute/new/scotland-ios
 python3 android/build_package.py --region scotland --output /absolute/new/scotland-android
@@ -658,7 +655,7 @@ python3 scripts/serve.py --region england-wales --port 8766
 python3 scripts/serve.py --region scotland --port 8767
 ```
 
-Run a resource exporter with `--help` for its supported region IDs. The three Norway editions are published; phone and Garmin downloads have passed full public checksum verification. Their [coverage plan](config/norway-editions.json) includes full-detail overlaps around Trondheim and Bodø. The versioned integration kits are assembled by `scripts/build_app_distribution.py`; [distribution packaging](distribution/README.md) describes their contents and storage. [Regional build reference](docs/regional-editions.md) covers sources and full map builds. The England/Wales basemap is stored as verified LFS parts and restored automatically when selected; allow space for the parts and reconstructed database.
+Run a resource exporter with `--help` for its supported region IDs. The three Norway editions are published; phone and Garmin downloads have passed full public checksum verification. Their [coverage plan](config/norway-editions.json) includes full-detail overlaps around Trondheim and Bodø. The versioned integration kits are assembled by `scripts/build_app_distribution.py`; [distribution packaging](distribution/README.md) describes their contents and storage. [Regional build reference](docs/regional-editions.md) covers sources and full map builds. Rebuild England/Wales development databases from the recorded inputs when required; the former LFS database parts are no longer retained.
 
 ## Data and attribution
 
@@ -728,10 +725,8 @@ A Git clone contains the code, styles, configuration and release records. Large 
 | Resource | Where it lives | How to obtain it |
 | --- | --- | --- |
 | Finished iOS / Android kits and Garmin images | **Cloudflare R2; outside Git** | Use the download table above, or the verified restore commands below. |
-| Most earlier source datasets and selected working databases | **Git LFS** | Run `git lfs pull` for the files required by your edition. England/Wales basemaps use tracked LFS parts, reassembled when selected. |
-| Alps, Norway and Mediterranean/Atlantic island source extracts, elevation pixels, working databases and database parts | **Rebuildable local files; deliberately outside Git, LFS and Cloudflare backups** | Recreate when needed using the [regional build workflows](docs/regional-editions.md). Git retains configuration and provenance; Cloudflare retains finished downloads and previews. The restore command does not install working databases. |
+| Source extracts, elevation pixels, working databases and database parts | **Rebuildable local files; deliberately outside Git, Git LFS and Cloudflare R2** | Recreate when needed using the [regional build workflows](docs/regional-editions.md). Git retains configuration and provenance; Cloudflare retains finished downloads and previews. The restore command does not install working databases. |
 | US National Parks OSM extracts, elevation tiles, working databases and generated Garmin geometry | **Rebuildable local files** | Use the [US National Parks workflow](docs/regional-editions.md#us-national-parks). Git records park coverage, source references and checksums. |
-| Dolomites and Faroe Islands selected contour databases | **Git LFS**, alongside their other selected databases | Fetch `releases/<region>/2.0.0/maps/topography-context.mbtiles` with `git lfs pull`. Unselected contour intermediates remain excluded. |
 | Source locks, checksums, release manifests and Norway `.parts.json` records | **Ordinary Git** | Included in a clone. A checksum or parts manifest records a file; it does not contain its bytes. |
 
 ### Restore finished downloads from Cloudflare
@@ -753,6 +748,6 @@ The restorer checks both size and SHA-256 and verifies existing files rather tha
 
 ### Storage audit and maintenance
 
-The [15 November 2026 audit](docs/storage-audit-2026-11-15.md) explains the Git / R2 split, missing restoration entries corrected in this update, and the deliberate Norway rebuild policy. Recommended maintenance: keep the delivery inventory synchronized with the app catalog and Garmin manifests, and label externally stored files explicitly. Alps, Norway and Mediterranean/Atlantic island working databases and source data are recreated when needed rather than archived in Git or Cloudflare; exact historical bulk bytes are not promised.
+The [storage audit and 6 December cleanup](docs/storage-audit-2026-11-15.md) explains the Git / R2 split, R2 pruning and the repository-wide LFS history rewrite. Recommended maintenance: keep the delivery inventory synchronized with the app catalog and Garmin manifests, and label externally stored files explicitly. Working databases and source data are recreated when needed rather than archived in Git or Cloudflare; exact historical bulk bytes are not promised.
 
-Removing a file from the current Git tree does not purge its historical LFS objects or reduce historical GitHub storage automatically.
+The Git history contains no LFS pointers and current attributes do not enable LFS. GitHub must separately purge the orphaned remote LFS objects before billed storage falls.

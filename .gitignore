@@ -1,3 +1,20 @@
+# Large source, intermediate and delivery binaries are rebuilt locally or restored
+# from the published Cloudflare R2 inventory. Never add them to Git or Git LFS.
+*.aar
+*.apk
+*.geojson.gz
+*.hgt.gz
+*.img
+*.mbtiles
+*.mbtiles.part[0-9][0-9]
+*.osm.pbf
+*.tif
+*.zip
+/viewer/townlands.geojson
+/ios/package/OpenBareMap.bundle/townlands.geojson
+/android/package/OpenBareMap/townlands.geojson
+/data/regions/sierra-nevada/boundary/*.kml
+
 data/*
 !data/.gitkeep
 !data/ireland-and-northern-ireland-261024.osm.pbf
