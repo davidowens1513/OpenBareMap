@@ -26,6 +26,9 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(caminos.count('href="/maps/via-de-la-plata-'), 4)
         self.assertEqual(caminos.count('href="/maps/camino-mozarabe-'), 3)
         self.assertEqual(caminos.count('href="/maps/via-francigena-'), 9)
+        for region in ('via-podiensis', 'via-tolosana-camino-aragones',
+                       'via-di-francesco', 'camino-ignaciano', 'fatima-ways'):
+            self.assertIn(f'href="/maps/{region}/"', caminos)
         self.assertIn('href="/maps/rota-vicentina/"', caminos)
 
         walks = render_topic('long-distance-walks', set(REGIONS))

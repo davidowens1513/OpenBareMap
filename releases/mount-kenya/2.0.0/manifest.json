@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Mount Kenya National Park and the main Sirimon, Naro Moru, Burguret and Chogoria approaches, including the summit massif and surrounding towns.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19464192,
+      "path": "releases/mount-kenya/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9b13bdec38903561466479b994b86d975ecf1aa7689678c6c9da4865068d7e30",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "b81ab9943859e37cc7011b468f93d6875d27906521be541a18f1808a1b472c00",
+        "tile_count": 1937
+      }
+    },
+    "grid": {
+      "bytes": 704512,
+      "path": "releases/mount-kenya/2.0.0/maps/grid.mbtiles",
+      "sha256": "9558732a54eb5c56f99c5837a383f562ea781b848e2dda535889b17102f3fc17",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6811bdd1e3f54fec9fd0f4e412c5f3192cbf471b08f0a0101132b0d7a1fd6f8d",
+        "tile_count": 1925
+      }
+    },
+    "hillshade": {
+      "bytes": 5570560,
+      "path": "releases/mount-kenya/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "43d95c7a012dfa9b8b9ebd2d5136e8a9b0893b3fb84f6b08bc9969b90ece742a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0a77f8e952442f4678bbc1aa7e1df7618ad1c84fb8e196822029a99d3677cf79",
+        "tile_count": 147
+      }
+    },
+    "topography": {
+      "bytes": 28082176,
+      "path": "releases/mount-kenya/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "91011442e7fbb161a6eafc73a4d3eb6754bbc0970e4aeab4ce65f64a52583219",
+      "validation": {
+        "empty_tile_count": 40350,
+        "logical_tiles_sha256": "f207065bb5ddbaa7d7bac261b8f2ac6725754da882422f0d9942cf42a225743d",
+        "tile_count": 45016
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18147328,
+    "path": "regions/mount-kenya/garmin/dist/OpenBareMap-Mount-Kenya.img",
+    "sha256": "f2edb1f2ca9a69028df8aaea759c362ed4cf782fd1ad91a22ab6f6c9f735f104"
+  },
+  "geometryReport": {
+    "path": "build/mount-kenya-geometry/geometry-report.json",
+    "sha256": "7c9fdbdb82d6814a88bb418ce52f5fdd8c40d73ce2444ccff2e605699b06700f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14074359,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/mount-kenya/kenya-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "9e99565ac55178f23d27b3cc287cc4c3ede1d5cb18844c06e52453e5fc20764a",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/africa/kenya/kenya-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 58130791,
+        "path": "regions/mount-kenya/android/OpenBareMap-Android.zip",
+        "sha256": "0733f2052ef864ec06a86191c7545346f97dc641fe4bb77312bef2c88d83b842"
+      },
+      "checksumsSHA256": "6dfdccdc4ec1c887eca4ef5074772c5f7e52e2ff3e8a57d04b56989dedb154d1",
+      "manifestSHA256": "6a9baac9f138f01fe0d75eb08a997a309459a71f9a61e45c64756d8abd1c5da6",
+      "path": "regions/mount-kenya/android",
+      "validationSHA256": "3be8a411906c89432b04a837ab03878594f1e0a8c97e00f9fe4e6a922a8e9ce9"
+    },
+    "ios": {
+      "checksumsSHA256": "ece900e98e7e7c0642ca88d5ace917f90cd2990113f3bfffc9833f6ac0354544",
+      "manifestSHA256": "73cdfca050307cf4202e59b84138790d0723cd616c1aaeffa6e9d8ba38be8c94",
+      "path": "regions/mount-kenya/ios",
+      "validationSHA256": "a7265398016685c6fd163b5fec85360b2d831616f9c919988ae27c1bb68dfd3a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "mount-kenya",
+  "styleSHA256": "c64febe27ba581ff3d881a5b19d755e0f78ad5e363c8f0b3be5e165c47423527",
+  "terrainLockSHA256": "6a2592941e6365549dbc829648be0a889db9292ba4dc1e7a0d9068ac7e1bed68",
+  "validation": "validation.json"
+}

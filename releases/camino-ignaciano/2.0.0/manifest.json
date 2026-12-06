@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "All 27 official Camino Ignaciano stages from Loyola to Manresa plus the official stage 25B variant, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 121270272,
+      "path": "releases/camino-ignaciano/2.0.0/maps/basemap.mbtiles",
+      "sha256": "12a7e4bdca1114488f63811948b4e71a41657a644b9201f01b46eca3e25cf909",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "52a871ecc8ffa817d2fcefa76ac7379b30aa365f9efba4371a9a154e0794aeb9",
+        "tile_count": 5329
+      }
+    },
+    "grid": {
+      "bytes": 1847296,
+      "path": "releases/camino-ignaciano/2.0.0/maps/grid.mbtiles",
+      "sha256": "bbd5d6162ff5e62879d392ab6dfbb495d7cb723e04f8266941dfba058531c3cf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "428748380ea17a994d574488710d11f5cd9d65639325895e8381ee943fa2c1b4",
+        "tile_count": 5222
+      }
+    },
+    "hillshade": {
+      "bytes": 12939264,
+      "path": "releases/camino-ignaciano/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e1db025c350a2d65314e4365f328041f55e0ad76deb4f3418d55ef9330128029",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8ebef32b38a4505c873983577c4353d3e31976c088c6bbd2c3b7d77847c53c4b",
+        "tile_count": 467
+      }
+    },
+    "topography": {
+      "bytes": 42905600,
+      "path": "releases/camino-ignaciano/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f3b5c995ab944e219e9a4b30b8ffcb15e48a7877d6dd23e3d0c35fb8d7c629b5",
+      "validation": {
+        "empty_tile_count": 98371,
+        "logical_tiles_sha256": "06f1053eddc16e17436eee4bdf781cf34d81efb6eb2ec59899c6d3e22580b39f",
+        "tile_count": 109945
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 69337088,
+    "path": "regions/camino-ignaciano/garmin/dist/OpenBareMap-Camino-Ignaciano.img",
+    "sha256": "036dcf071707d3c44dd647dfcdff86c94ccd78ec9964a82b1b1115a71569ff32"
+  },
+  "geometryReport": {
+    "path": "build/camino-ignaciano-geometry/geometry-report.json",
+    "sha256": "b1e4d52f316833bef0182f13a879124e00737c101b253085c1eb19fcf62f2a2f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 100956967,
+    "footprintSHA256": "fd1811fad2ec59a1775ff741fd2ab1d023f6f78da4fd1aa581a7b717001b0af2",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-ignaciano/spain-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "5477035758d33c06f2b7946d3eadd5bf389e74ac32419c9a7b1dfaa812ddb27a",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 186504695,
+        "path": "regions/camino-ignaciano/android/OpenBareMap-Android.zip",
+        "sha256": "9c7c956410604edc91a34452e8e3670ba99120506c20cd6ea85816cc8bac3280"
+      },
+      "checksumsSHA256": "d0b47f135b06b33cb5ef36f7bcf19760adc0d877861d88ec8c9abb2f9606d2f9",
+      "manifestSHA256": "7349a8c66dcf53b7f6c37b04a90bfca095480fd8c2a055704fc2b2bac53ac9c0",
+      "path": "regions/camino-ignaciano/android",
+      "validationSHA256": "2802c0cf271dcfaf69db0c1c66ac9025aed218f28e7552e15f3e037317428534"
+    },
+    "ios": {
+      "checksumsSHA256": "30a27b151882c5f11832961be2d4ce57496b5fabcfa21f7cf351d5c26381d7f6",
+      "manifestSHA256": "5ee481186be194230ea7ae649f0258b62d5c536be0fb0e52ffa13eb4ecd3c0cb",
+      "path": "regions/camino-ignaciano/ios",
+      "validationSHA256": "912583b8b2871006d222e3f88e54f1cc2d3325baa88f66b0eef28240fa1d16e7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "camino-ignaciano",
+  "styleSHA256": "76caa76348ca02d029d1b11af4d367867a97c82fbd90c21baf94587f5b7f4913",
+  "terrainLockSHA256": "8f90564f1f25a9e1f76aa47870035a23b9c63e886791b6037f8c0515a1224bc0",
+  "validation": "validation.json"
+}

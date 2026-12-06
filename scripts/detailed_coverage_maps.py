@@ -773,6 +773,60 @@ ISLAND_LABELS = {
 SPECS.update({region: {'scale': scale, 'labels': labels, 'coast_only': True, 'road_refs': ()}
               for region, (scale, labels) in ISLAND_LABELS.items()})
 
+SPECS.update({
+    'via-podiensis': {
+        'labels': [('le-puy', 12, -12), ('conques', -85, 24), ('cahors', 12, -12),
+                   ('moissac', -75, 24), ('saint-jean', -150, 25)],
+        'route': 'regions/via-podiensis/camino-route.geojson',
+        'route_label': 'Via Podiensis', 'road_refs': (), 'scale': 50,
+    },
+    'via-tolosana-camino-aragones': {
+        'labels': [('arles', 12, -12), ('montpellier', -120, 25), ('toulouse', 12, -12),
+                   ('oloron', -130, 24), ('somport', 12, -12), ('jaca', -45, 24),
+                   ('puente', -120, -12)],
+        'route': 'regions/via-tolosana-camino-aragones/camino-route.geojson',
+        'route_label': 'Via Tolosana / Camino Aragonés', 'road_refs': (), 'scale': 50,
+    },
+    'via-di-francesco': {
+        'labels': [('la-verna', 12, -12), ('gubbio', -75, 24), ('assisi', 12, -12),
+                   ('rieti', -55, 24), ('rome', 12, 24)],
+        'route': 'regions/via-di-francesco/camino-route.geojson',
+        'route_label': 'Via di Francesco', 'road_refs': (), 'scale': 30,
+    },
+    'camino-ignaciano': {
+        'labels': [('loyola', 12, -12), ('laguardia', -105, 24), ('zaragoza', 12, -12),
+                   ('lleida', -55, 24), ('montserrat', -120, -12), ('manresa', 12, 24)],
+        'route': 'regions/camino-ignaciano/camino-route.geojson',
+        'route_label': 'Camino Ignaciano', 'road_refs': (), 'scale': 50,
+    },
+    'fatima-ways': {
+        'labels': [('lisbon', 12, 24), ('nazare', -75, -12),
+                   ('coimbra', 12, -12), ('fatima', -65, 24)],
+        'route': 'regions/fatima-ways/camino-route.geojson',
+        'route_label': 'Fátima Ways', 'road_refs': (), 'scale': 50,
+    },
+    'quebrada-de-humahuaca': {
+        'labels': [('purmamarca', 12, 24), ('tilcara', -75, -12),
+                   ('humahuaca', 12, -12), ('hornocal', -95, 24), ('iruya', 12, -12)],
+        'road_refs': (), 'scale': 20,
+    },
+    'mount-kenya': {
+        'labels': [('nanyuki', 12, -12), ('sirimon', -80, 24), ('batian', 12, -12),
+                   ('naromoru', -95, 24), ('chogoria', 12, -12)],
+        'road_refs': (), 'scale': 10,
+    },
+    'mount-fuji-five-lakes': {
+        'labels': [('fuji', 12, 24), ('kawaguchi', -105, -12), ('yamanaka', 12, -12),
+                   ('sai', -45, 24), ('shoji', -55, -12), ('motosu', 12, 24)],
+        'road_refs': (), 'scale': 10,
+    },
+    'tiger-leaping-gorge': {
+        'labels': [('qiaotou', 12, -12), ('upper-gorge', -155, 24), ('walnut', 12, -12),
+                   ('haba', -95, 24), ('lijiang', 12, 24)],
+        'road_refs': (), 'scale': 20,
+    },
+})
+
 
 def geometry_parts(geometry, kind):
     if geometry.is_empty:

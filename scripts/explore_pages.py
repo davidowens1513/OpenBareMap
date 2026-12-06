@@ -37,6 +37,8 @@ CAMINOS = (
         item('camino-sanabres'),
         item('camino-finisterre-muxia'),
         item('camino-lebaniego-vadiniense'),
+        item('via-podiensis'),
+        item('via-tolosana-camino-aragones'),
     )),
     ('Longer Camino routes', (
         series(
@@ -59,13 +61,18 @@ CAMINOS = (
             'camino-mozarabe-3-cordoba-merida',
         ),
     )),
-    ('Other routes', (
+    ('Other pilgrimage routes', (
         series(
             'Via Francigena',
             'The full pilgrimage route from Canterbury to Santa Maria di Leuca, '
             'via Reims, Lausanne, Rome, Benevento and Bari, divided into nine maps.',
             *VIA_FRANCIGENA,
         ),
+        item('via-di-francesco'),
+        item('camino-ignaciano'),
+        item('fatima-ways'),
+    )),
+    ('Other routes', (
         item('rota-vicentina'),
     )),
 )

@@ -36,6 +36,11 @@ class PreviewPublicationTests(unittest.TestCase):
     'Vía de la Plata',
     'Camino Mozárabe',
     'Camino Lebaniego and Vadiniense',
+    'Via Podiensis / GR 65',
+    'Via Tolosana / Camino Aragonés',
+    'Via di Francesco',
+    'Camino Ignaciano',
+    'Fátima Ways',
    })
    legacy=out/'OpenBareMap/preview-v2/england-wales/index.html';catalog=json.loads((ROOT/'config/preview-regions.json').read_text());latest=next(e['url'] for e in catalog if e['id']=='england-wales')
    self.assertEqual(len([p for p in files if p.name=='index.html']),len(catalog)+1)

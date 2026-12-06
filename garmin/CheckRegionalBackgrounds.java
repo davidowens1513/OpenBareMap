@@ -188,6 +188,15 @@ public class CheckRegionalBackgrounds {
    case "east-iceland-viknaslodir" -> new double[][]{{-14.38,65.385},{-13.41,65.385},{-13.895,65.07},{-13.895,65.70}};
    case "trollaskagi" -> new double[][]{{-19.60,65.86},{-18.27,65.86},{-18.935,65.42},{-18.935,66.30}};
    case "greenland-arctic-circle-trail" -> new double[][]{{-54.03,66.985},{-50.35,66.985},{-52.19,66.67},{-52.19,67.30}};
+   case "via-podiensis" -> new double[][]{{-1.52226,44.02646},{4.09089,44.02646},{1.28432,42.83682},{1.28432,45.21611}};
+   case "via-tolosana-camino-aragones" -> new double[][]{{-2.01737,43.12326},{4.84121,43.12326},{1.41192,42.33353},{1.41192,43.91299}};
+   case "via-di-francesco" -> new double[][]{{11.72938,42.81284},{13.10679,42.81284},{12.41809,41.73224},{12.41809,43.89344}};
+   case "camino-ignaciano" -> new double[][]{{-2.78753,42.32979},{2.04014,42.32979},{-0.37369,41.31048},{-0.37369,43.34911}};
+   case "fatima-ways" -> new double[][]{{-9.32830,40.37234},{-8.22249,40.37234},{-8.77540,38.53971},{-8.77540,42.20496}};
+   case "quebrada-de-humahuaca" -> new double[][]{{-65.90000,-23.25000},{-64.90000,-23.25000},{-65.40000,-24.13000},{-65.40000,-22.37000}};
+   case "mount-kenya" -> new double[][]{{36.84000,-0.17000},{37.80000,-0.17000},{37.32000,-0.66000},{37.32000,0.32000}};
+   case "mount-fuji-five-lakes" -> new double[][]{{138.34000,35.46000},{139.26000,35.46000},{138.80000,35.02000},{138.80000,35.90000}};
+   case "tiger-leaping-gorge" -> new double[][]{{99.22000,27.22000},{100.38000,27.22000},{99.80000,26.64000},{99.80000,27.80000}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

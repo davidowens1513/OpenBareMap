@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Mount Fuji, its principal ascent routes and the Fuji Five Lakes: Kawaguchi, Yamanaka, Sai, Sh\u014dji and Motosu.",
+  "datasets": {
+    "basemap": {
+      "bytes": 66293760,
+      "path": "releases/mount-fuji-five-lakes/2.0.0/maps/basemap.mbtiles",
+      "sha256": "8ae59aff9398903bfc4bece54b1d8c361d74cf879ecc70f056c997dffc227261",
+      "validation": {
+        "empty_tile_count": 36,
+        "logical_tiles_sha256": "c69cb64187e95b2e25b929b1e19084f9524268a0ecb2d2d3a76e70eed8425f0c",
+        "tile_count": 2102
+      }
+    },
+    "grid": {
+      "bytes": 774144,
+      "path": "releases/mount-fuji-five-lakes/2.0.0/maps/grid.mbtiles",
+      "sha256": "c0a75ebde0f1e38d7d1efbbc291e155f25747f4c91aaac9d4bc0ee2d579790d6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "08fd135fdb8263dfb5b49df678570157e14a11cf38cc5fa9174fefe477446700",
+        "tile_count": 2090
+      }
+    },
+    "hillshade": {
+      "bytes": 6987776,
+      "path": "releases/mount-fuji-five-lakes/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2902644f5b41a389bdd8fbee1f9f755804d8aa3f723ad1b6e35176459a9d31b4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5cc25716bae8364d3a496b0e604295dc9ff0371526165c3b5a38bb945e2200c6",
+        "tile_count": 166
+      }
+    },
+    "topography": {
+      "bytes": 52068352,
+      "path": "releases/mount-fuji-five-lakes/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6de933ad88d287791199d5828940117e05e3a9ebfa969e9376fd7838fe1f1767",
+      "validation": {
+        "empty_tile_count": 26587,
+        "logical_tiles_sha256": "d5814ae900dfb66435062614cb3517776915dbc496d2fae9ee9f878faa42a984",
+        "tile_count": 30293
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 35854336,
+    "path": "regions/mount-fuji-five-lakes/garmin/dist/OpenBareMap-Mount-Fuji-Five-Lakes.img",
+    "sha256": "cae54429bd6e2de3fbf5f957ea7050b65bc66f064ff03e21413d1d4c0a94250c"
+  },
+  "geometryReport": {
+    "path": "build/mount-fuji-five-lakes-geometry/geometry-report.json",
+    "sha256": "33a1fa4a205113928e82d633243aa95244570a478e9142cf81201b349064dc80"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 64828131,
+    "operation": "Complete-feature bbox extraction with nested relation references, then libosmium sorted merge; duplicate OSM objects resolved by version",
+    "path": "data/regions/mount-fuji-five-lakes/mount-fuji-five-lakes-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "df6834ff86cda02cb2e13cb489a42e97fd9a2bf03c03bc35ad1e7cde1fcf2806",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 131076322,
+        "path": "regions/mount-fuji-five-lakes/android/OpenBareMap-Android.zip",
+        "sha256": "ab9d4f4616de3cee9b438da0766a47071eeb52529c4a09413068e67d899fc589"
+      },
+      "checksumsSHA256": "7a751b7ed45c27766107921d8d7a5bb762c3b19fd53e14c167e2a1a6fa26e2f8",
+      "manifestSHA256": "07f67d988256cabf0abe3cbb124c07af945771cb5a6b012ef29b69487d4a1ba7",
+      "path": "regions/mount-fuji-five-lakes/android",
+      "validationSHA256": "360c2f79e08503f7134dae070987b5f47c2ace4bb60118151f13d888c4f9751d"
+    },
+    "ios": {
+      "checksumsSHA256": "d180619b8a1f255aa8d24e6ade5699d211d3149586eb6ba82d8c76ddc48dc2df",
+      "manifestSHA256": "a149f820daad3ad29d21b4cb5c13cb3b4c5928ad8c24ded1d07d4c64677fa237",
+      "path": "regions/mount-fuji-five-lakes/ios",
+      "validationSHA256": "62533005f27bae8aa27e6326f5b7e0fdeca222442e389415d8de0271156684ad"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "mount-fuji-five-lakes",
+  "styleSHA256": "5e05d8e9c22a12ec6e6e4bf1cf39508a71c8e38ebf5fe4c5586b912b6060aae6",
+  "terrainLockSHA256": "e30536654e7fc3bede9227484c4eb409091b8cb542240df4360dafd825f0d375",
+  "validation": "validation.json"
+}

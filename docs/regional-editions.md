@@ -1564,6 +1564,44 @@ Git keeps configuration, verification and provenance. Rebuildable inputs
 and working databases stay local. Cloudflare R2 serves the integration kits,
 Garmin images and browser previews.
 
+## Pilgrimage routes and December area maps
+
+This batch adds five route-corridor walking maps and four geographic area maps.
+The route maps include only published linework and use a 10 km buffer; no straight
+connectors are invented between disconnected tracks. The area maps deliberately
+do not present a single highlighted walk.
+
+| Edition | Type | Displayed route | Coverage | Garmin family |
+| --- | --- | ---: | ---: | ---: |
+| Via Podiensis | Walk | 785.28 km | 11,934.7 km² | 5006 |
+| Via Tolosana & Camino Aragonés | Walk | 1,032.74 km | 14,691.8 km² | 5007 |
+| Via di Francesco | Walk | 585.61 km | 6,913.6 km² | 5008 |
+| Camino Ignaciano | Walk | 680.55 km | 11,296.1 km² | 5009 |
+| Fátima Ways | Walk | 661.54 km | 9,919.7 km² | 5010 |
+| Quebrada de Humahuaca | Area | — | rectangular area profile | 5011 |
+| Mount Kenya | Area | — | rectangular area profile | 5012 |
+| Mount Fuji & Five Lakes | Area | — | rectangular area profile | 5013 |
+| Tiger Leaping Gorge | Area | — | rectangular area profile | 5014 |
+
+The OSM and terrain builds use the common 4 December 2026 Geofabrik snapshot.
+Via Podiensis, Via Tolosana/Camino Aragonés and Via di Francesco are derived from
+pinned OpenStreetMap route relations. Camino Ignaciano uses all 27 official stage
+tracks plus the official stage 25B variant. Fátima Ways includes the four routes
+for which the route authority publishes complete downloadable GPX tracks: Tagus,
+Nazaré, North and Candeeiros. Raw downloads remain ignored under `data/regions`;
+the committed route overlays, checksums and source URLs are recorded in each
+edition's `boundary-source.json`.
+
+```sh
+export PYTHONPATH=work/python
+python3 scripts/prepare_pilgrimage_and_area_maps.py
+python3 scripts/build_pilgrimage_and_area_maps.py --sources-only
+python3 scripts/build_pilgrimage_and_area_maps.py
+```
+
+The preview catalogue groups the five walks under Western Europe and places the
+four areas under South America, Africa and Asia respectively.
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and

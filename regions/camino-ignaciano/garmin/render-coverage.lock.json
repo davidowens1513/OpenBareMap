@@ -1,0 +1,57 @@
+{
+  "bounds": [
+    -2.7075315860048614,
+    41.390476360014695,
+    1.9601442698105525,
+    43.26911035171107
+  ],
+  "contextEnvelope": [
+    -2.7075315860048614,
+    41.390476360014695,
+    1.9601442698105525,
+    43.26911035171107
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 264775,
+    "path": "regions/camino-ignaciano/garmin/render-coverage.geojson",
+    "sha256": "ee94fc61aa7d66e2e7753e791902bbdfba9ed713871778244e44d022bef89949"
+  },
+  "inputs": [
+    {
+      "path": "regions/camino-ignaciano/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "fd1811fad2ec59a1775ff741fd2ab1d023f6f78da4fd1aa581a7b717001b0af2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "laguardia": [
+      -2.585,
+      42.554
+    ],
+    "lleida": [
+      0.62,
+      41.6176
+    ],
+    "loyola": [
+      -2.2827,
+      43.1742
+    ],
+    "manresa": [
+      1.823,
+      41.728
+    ],
+    "montserrat": [
+      1.837,
+      41.593
+    ],
+    "zaragoza": [
+      -0.889,
+      41.6488
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "camino-ignaciano",
+  "transparentNativeMap": true
+}

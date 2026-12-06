@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    -1.4422573512839783,
+    42.91681506234406,
+    4.010887999563803,
+    45.136109680705204
+  ],
+  "contextEnvelope": [
+    -1.4422573512839783,
+    42.91681506234406,
+    4.010887999563803,
+    45.136109680705204
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 219727,
+    "path": "regions/via-podiensis/garmin/render-coverage.geojson",
+    "sha256": "d4c13095749a8391bbe22e9075d0b5631d80fcf3255b273579d99d65c8d692b2"
+  },
+  "inputs": [
+    {
+      "path": "regions/via-podiensis/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "590211a89752e51299115a6434e0d85a94b28a4c49b7616162189c079a408089"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "cahors": [
+      1.4419,
+      44.4475
+    ],
+    "conques": [
+      2.3965,
+      44.5997
+    ],
+    "le-puy": [
+      3.8858,
+      45.0437
+    ],
+    "moissac": [
+      1.0853,
+      44.1047
+    ],
+    "saint-jean": [
+      -1.2379,
+      43.1631
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "via-podiensis",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -9.24830466840113,
+    38.61970992586412,
+    -8.30248714200098,
+    42.12496411680619
+  ],
+  "contextEnvelope": [
+    -9.24830466840113,
+    38.61970992586412,
+    -8.30248714200098,
+    42.12496411680619
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 221730,
+    "path": "regions/fatima-ways/garmin/render-coverage.geojson",
+    "sha256": "78f5d155cc4075a2e1611899c388d95c857dc9775cdaa9eb457bf63145202f73"
+  },
+  "inputs": [
+    {
+      "path": "regions/fatima-ways/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "06814877327391f0730cb8d88131b9039ba0216838e7b79deb90403ec15b2d1b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "coimbra": [
+      -8.4292,
+      40.2033
+    ],
+    "fatima": [
+      -8.6719,
+      39.6258
+    ],
+    "lisbon": [
+      -9.1393,
+      38.7223
+    ],
+    "nazare": [
+      -9.0684,
+      39.6012
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "fatima-ways",
+  "transparentNativeMap": true
+}

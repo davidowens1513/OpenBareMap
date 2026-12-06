@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Via di Francesco from La Verna through Assisi and Rieti to Rome, including mapped variants, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 103813120,
+      "path": "releases/via-di-francesco/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f24ea9e8b8cfb073c654d46f47b3b140a2acbbe36e7521f95e7c486612c75e01",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "39f2ebcb37725307542675cc915b2ff25f5f763d26e313bbc1f39a5a0aca8d39",
+        "tile_count": 3304
+      }
+    },
+    "grid": {
+      "bytes": 1155072,
+      "path": "releases/via-di-francesco/2.0.0/maps/grid.mbtiles",
+      "sha256": "00d70e4939ab41bdad6427b5bf7f77b8eab538bbeb328bc0dde1f151f4968848",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f7fb01722c181531acaf40fffd153688bef7ea6a0b0029aa8e1774fc39178f82",
+        "tile_count": 3255
+      }
+    },
+    "hillshade": {
+      "bytes": 9678848,
+      "path": "releases/via-di-francesco/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "06b50fb323f4202bbde9e0de5f3a1a7e5df94d0807a04f0129c1e176b5a83b17",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "029abd079d646c5a3a32e956f3e276be138b270de03f476682f79ca395851956",
+        "tile_count": 286
+      }
+    },
+    "topography": {
+      "bytes": 46039040,
+      "path": "releases/via-di-francesco/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "188a1ad3a33f27eb0b8f18aca77bfa40df833d37f59d81a93e4e1c88113bdae8",
+      "validation": {
+        "empty_tile_count": 48250,
+        "logical_tiles_sha256": "844afe482204f90168930a6b0751f2a88a0de5b58557d8f20a3cdbe4aa9b7b33",
+        "tile_count": 54406
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 45834240,
+    "path": "regions/via-di-francesco/garmin/dist/OpenBareMap-Via-di-Francesco.img",
+    "sha256": "c2678475fe3c021210ad053c00964ce79da9ad9644c2adb01e76166fb49aa5d2"
+  },
+  "geometryReport": {
+    "path": "build/via-di-francesco-geometry/geometry-report.json",
+    "sha256": "f928e2e1691eda78f9a7dc2c4b1382e43bd0a4740eae08e012f3f6091bc601c2"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 67908439,
+    "footprintSHA256": "9be75c50242ccebd86ed6917fc6b15c17a2a654b8f86a38a32488e1ce3536142",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-di-francesco/centro-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "82101041cdbb3d36dddbc8be4f1212384010c97eec680b085d08a84c388ccf7c",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/italy/centro/centro-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 168020293,
+        "path": "regions/via-di-francesco/android/OpenBareMap-Android.zip",
+        "sha256": "9ce32f2b15810436024b194cf95dad5f6165953f25d5fef6aefa4a77a608cdc4"
+      },
+      "checksumsSHA256": "e6efcc75214a732a64a40cdad46023196ea1e60ad71fac0d0a8444f2be76f631",
+      "manifestSHA256": "ede63e2de5d2c0e9125f7fdf0a1e7d1f76fdde16b65aebd75ef8ac330d3ff189",
+      "path": "regions/via-di-francesco/android",
+      "validationSHA256": "a79c92c470debca7844077921f2bf83982fa737599eb29fd10014a7aacfdc67f"
+    },
+    "ios": {
+      "checksumsSHA256": "d990d6e3eae8c9981284cbf7982d94b1076a0ea4ac9067008da1063203f0b289",
+      "manifestSHA256": "57994543236fddf20789a5a5586801ff2cf44b797a997d74bd9ddec78848b802",
+      "path": "regions/via-di-francesco/ios",
+      "validationSHA256": "5cea09bcf28caeac2df3474e0be41308bf767448cd487a7e20e37d68c3536780"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "via-di-francesco",
+  "styleSHA256": "05b84fea2d6916d3ea38ada480b91ee89b5b1c5455cab0dbd9f356845d82a7ac",
+  "terrainLockSHA256": "669ae2b4d98d96328f4ac1b470eb9e4cd1b49f7d4e3429963c3279e2e5ab2751",
+  "validation": "validation.json"
+}
