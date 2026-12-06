@@ -116,6 +116,50 @@ def route_overlay_id(edition):
     return edition.get('routeOverlayId', 'camino-route')
 
 
+def add_ireland_national_trails(style):
+    overlay = json.loads((ROOT / 'national-trails.geojson').read_text())
+    style['sources']['national-trails'] = {
+        'type': 'geojson',
+        'data': overlay,
+        'attribution': 'Sport Ireland, CC BY 4.0 · © OpenStreetMap contributors, ODbL',
+    }
+    line_width = ['interpolate', ['linear'], ['zoom'], 5, 0.7, 8, 1.5, 14, 4.2]
+    casing_width = ['interpolate', ['linear'], ['zoom'], 5, 1.5, 8, 2.8, 14, 7.0]
+    layers = [
+        {
+            'id': 'national-trails-casing', 'type': 'line', 'source': 'national-trails',
+            'minzoom': 5,
+            'layout': {'line-cap': 'round', 'line-join': 'round'},
+            'paint': {'line-color': '#f7f3ea', 'line-width': casing_width,
+                      'line-opacity': 0.94},
+        },
+        {
+            'id': 'national-trails', 'type': 'line', 'source': 'national-trails',
+            'minzoom': 5,
+            'layout': {'line-cap': 'round', 'line-join': 'round'},
+            'paint': {'line-color': '#743b83', 'line-width': line_width,
+                      'line-opacity': 0.94},
+        },
+        {
+            'id': 'national-trail-labels', 'type': 'symbol', 'source': 'national-trails',
+            'minzoom': 8,
+            'layout': {
+                'symbol-placement': 'line', 'symbol-spacing': 650,
+                'text-field': ['get', 'name'], 'text-font': ['Open Sans Semibold'],
+                'text-size': ['interpolate', ['linear'], ['zoom'], 8, 9.5, 14, 12],
+                'text-max-angle': 35, 'text-padding': 3,
+            },
+            'paint': {
+                'text-color': '#59275f', 'text-halo-color': '#f7f3ea',
+                'text-halo-width': 1.5, 'text-halo-blur': 0.5,
+            },
+        },
+    ]
+    index = next(i for i, layer in enumerate(style['layers']) if layer['id'] == 'road-labels')
+    style['layers'][index:index] = layers
+    return style
+
+
 def coverage_notice(edition):
     if edition.get('routeCorridor'):
         credit = edition['boundaryAttribution']
@@ -141,7 +185,7 @@ def active_map(region='ireland'):
 def region_style(region='ireland'):
     style = json.loads((ROOT/'style/openbaremap.json').read_text())
     if region == 'ireland':
-        return style
+        return add_ireland_national_trails(style)
     p = profile(region)
     if p.get('terrainAttribution'):style['sources']['hillshade']['attribution']=p['terrainAttribution']
     style['name'] = p['name'] + ' ' + p['mapVersion']
@@ -202,7 +246,11 @@ def region_style(region='ireland'):
 def provenance_files(region='ireland'):
     edition = profile(region)
     route = [region_path(region,route_overlay_id(edition)+'.geojson')] if edition.get('routeCorridor') else []
-    return ([region_path(region,'copernicus-license.pdf')] if region_path(region,'copernicus-license.pdf').exists() else []) + [region_path(region, name) for name in ('active-map.json','sources.lock.json','terrain-sources.lock.json')] + [ROOT/name for name in ('coast-sources.lock.json','legacy-assets.lock.json','viewer-assets.lock.json','assets/sprites.lock.json','config/transport-style.json')] + ([region_path(region,name) for name in ('boundary-source.json','park-boundary.geojson','coverage.geojson','coverage-mask.geojson')] if profile(region).get('coverageBoundary') else []) + route + ([region_path(region,'grid-provenance.json'),region_path(region,'python-runtime.json')] if region!='ireland' else [])
+    ireland_trails = ([ROOT / name for name in (
+        'national-trails.geojson', 'national-trails-sources.json',
+        'national-trails-summary.json',
+    )] if region == 'ireland' else [])
+    return ([region_path(region,'copernicus-license.pdf')] if region_path(region,'copernicus-license.pdf').exists() else []) + [region_path(region, name) for name in ('active-map.json','sources.lock.json','terrain-sources.lock.json')] + [ROOT/name for name in ('coast-sources.lock.json','legacy-assets.lock.json','viewer-assets.lock.json','assets/sprites.lock.json','config/transport-style.json')] + ([region_path(region,name) for name in ('boundary-source.json','park-boundary.geojson','coverage.geojson','coverage-mask.geojson')] if profile(region).get('coverageBoundary') else []) + route + ireland_trails + ([region_path(region,'grid-provenance.json'),region_path(region,'python-runtime.json')] if region!='ireland' else [])
 
 
 def process_script(region='ireland'):

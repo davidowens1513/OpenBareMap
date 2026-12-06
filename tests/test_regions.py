@@ -31,7 +31,11 @@ class RegionalEditionTests(unittest.TestCase):
 
     def test_ireland_defaults_and_mobile_baseline_are_preserved(self):
         self.assertEqual(region_path('ireland','active-map.json'),ROOT/'active-map.json')
-        self.assertEqual(region_style(),json.loads((ROOT/'style/openbaremap.json').read_text()))
+        shared=json.loads((ROOT/'style/openbaremap.json').read_text())
+        ireland=region_style()
+        self.assertNotIn('national-trails',shared['sources'])
+        self.assertIn('national-trails',ireland['sources'])
+        self.assertEqual(len(ireland['sources']['national-trails']['data']['features']),55)
         self.assertEqual(active_map(),json.loads((ROOT/'active-map.json').read_text()))
         from regions import accepted_ireland_baseline
         baseline=accepted_ireland_baseline()

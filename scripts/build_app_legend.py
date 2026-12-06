@@ -81,6 +81,8 @@ rows=[('Woodland / forest','landcover','wood',None),('Scrub','landcover','scrub'
 for i,(label,layer,cl,pattern) in enumerate(rows):fillrow(48,204+i*36,label,layer,cl,pattern)
 heading(528,153,'Roads & routes')
 rows=[('Major road','roads-major','primary','roads-casing-major'),('Minor road','roads-minor','residential','roads-casing-minor'),('Service road','roads-minor','service','roads-casing-minor'),('Road bridge','roads-major--bridge-1','primary','roads-casing-major--bridge-1'),('Tunnel','roads-major--tunnel--1','primary',None),('Track','tracks',None,None),('Path / footway','paths',None,None),('Bridleway','bridleways',None,None),('Cycleway','cycleways',None,None),('Steps','steps',None,None),('Walking route','hiking-routes',None,None),('Cycling route','cycling-routes',None,None),('Railway','railways',None,None),('Ferry','ferry-routes',None,None),('Watercourse','waterway',None,None)]
+if edition.get('nationalTrails'):
+ rows.insert(11,('National Trail / Way','national-trails',None,'national-trails-casing'))
 for i,(label,layer,cl,casing) in enumerate(rows):linerow(528,204+i*36,label,layer,cl,casing)
 heading(48,786,'Terrain')
 linerow(48,830,'100 m index contour','contours');linerow(48,869,'20 m intermediate contour','contour-intermediate-lines')

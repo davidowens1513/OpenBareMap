@@ -122,6 +122,10 @@ class Handler(BaseHTTPRequestHandler):
         if name == 'index.html':
             from regions import profile
             p = profile(self.server.region)
+            if p.get('nationalTrails'):
+                anchor = b'<span><svg class="legend-line" width="32" height="12" data-map-line="cycling-routes"'
+                item = b'<span><svg class="legend-line" width="32" height="12" data-map-line="national-trails" aria-hidden="true"></svg>National Trail / Way</span>'
+                body = body.replace(anchor, item + anchor, 1)
             if p.get('coverageBoundary') or p.get('boundaryPreview'):
                 body=body.replace(b'County border',b'Province border')
                 body=body.replace(b'<div class="legend">',b'<details class="preview-key"><summary>Map key</summary><div class="legend">').replace(b'</div>\n<p class="note">',b'</div></details>\n<p class="note">')
