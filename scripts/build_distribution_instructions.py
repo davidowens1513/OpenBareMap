@@ -17,11 +17,17 @@ def garmin_instructions(region,filename=None):
             text = text.replace(f'https://downloads.appsbyonzy.dev/Garmin/{region}/{credit}', prefix + '/' + credit)
         if note := p.get('permanentIceSourceNote'):
             text = text.replace('2. Requirements', note + '\n\n2. Requirements')
+    if p.get('nationalTrails'):
+        text = text.replace(
+            'It provides no turn-by-turn routing.',
+            'The complete suite of 55 National Trails / Ways is outlined in red.\nIt provides no turn-by-turn routing.')
     if '{{' in text:raise ValueError('Unresolved Garmin instruction')
     return text
 
-def build():
-    for region,title in TITLES.items():
+def build(regions=None):
+    selected = TITLES if regions is None else {region: TITLES[region] for region in regions}
+    for region,title in selected.items():
+        p=profile(region)
         source=ROOT/'garmin/dist' if region=='ireland' else ROOT/'regions'/region/'garmin/dist'
         filename='OpenBareMap-'+title+'.img';image=source/filename
         sha=digest(image);text=garmin_instructions(region,filename)
@@ -37,6 +43,13 @@ def build():
         shutil.copyfile(source/'ATTRIBUTION.txt',dest/'ATTRIBUTION.txt')
         for name in ['terrain-attribution.md','terrain-data-sources.md']:shutil.copyfile(ROOT/'data'/name,dest/name)
         record={'region':region,'downloadURL':'https://downloads.appsbyonzy.dev/Garmin/'+filename,'instructionsURL':'https://downloads.appsbyonzy.dev/Garmin/'+('instructions.txt' if region=='ireland' else region+'-instructions.txt'),'imageSHA256':sha,'instructionsSHA256':digest(dest/'instructions.txt')}
+        if p.get('nationalTrails'):
+            for name in ['national-trails-sources.json','national-trails-summary.json']:
+                shutil.copyfile(ROOT/name,dest/name)
+            record.update(
+                nationalTrails=55,
+                nationalTrailsSourcesURL='https://downloads.appsbyonzy.dev/Garmin/'+region+'/national-trails-sources.json',
+                nationalTrailsSourcesSHA256=digest(dest/'national-trails-sources.json'))
         boundary=source/'boundary-source.json'
         if boundary.exists():
             shutil.copyfile(boundary,dest/boundary.name)
