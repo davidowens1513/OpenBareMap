@@ -73,7 +73,8 @@ class IrelandNationalTrailsTests(unittest.TestCase):
         garmin = json.loads((ROOT / 'garmin/config.json').read_text())
         self.assertEqual(profile('ireland')['mapVersion'], '2.0.2')
         self.assertEqual(active['mapVersion'], '2.0.2')
-        self.assertEqual(garmin['garminPackageRevision'], '2.0.2')
+        self.assertEqual(garmin['garminPackageRevision'], '2.0.2-national-trails-r1')
+        self.assertEqual(garmin['nationalTrailResolution'], 20)
 
 
 if __name__ == '__main__':

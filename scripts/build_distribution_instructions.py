@@ -20,7 +20,7 @@ def garmin_instructions(region,filename=None):
     if p.get('nationalTrails'):
         text = text.replace(
             'It provides no turn-by-turn routing.',
-            'The complete suite of 55 National Trails / Ways is outlined in red.\nIt provides no turn-by-turn routing.')
+            'The complete suite of 55 National Trails / Ways is shown as a dedicated solid crimson line, visible from useful overview scales through full detail.\nIt provides no turn-by-turn routing.')
     if '{{' in text:raise ValueError('Unresolved Garmin instruction')
     return text
 
@@ -36,7 +36,9 @@ def build(regions=None):
         if sums.exists():
             lines=[]
             for line in sums.read_text().splitlines():
-                old,name=line.split('  ',1);lines.append((digest(source/name) if name=='INSTALL.txt' else old)+'  '+name+'\n')
+                old,name=line.split('  ',1)
+                current = digest(source/name) if (source/name).is_file() else old
+                lines.append(current+'  '+name+'\n')
             sums.write_text(''.join(lines))
         dest=ROOT/'distribution/app-bundles-v1/garmin'/region;dest.mkdir(parents=True,exist_ok=True)
         (dest/'instructions.txt').write_text(text);(dest/'SHA256SUMS.txt').write_text(sha+'  '+filename+'\n')

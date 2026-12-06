@@ -6,17 +6,22 @@ from pathlib import Path
 
 
 VERSION = '2.0.2'
-WEBSITE_BUILD = '20261206-ireland-202'
+GARMIN_REVISION = '2.0.2-national-trails-r1'
+WEBSITE_BUILD = '20261206-ireland-garmin-r1'
 PREVIEW_BUILD = '20261206-ireland-v3'
 
 
 def replacements(text):
     return (text
             .replace('Version 2.0.0 · mobile build r3 / Garmin build 2.0.1-trail-detail-r1',
-                     'Version 2.0.2 · mobile build r4 / Garmin build 2.0.2')
+                     'Version 2.0.2 · mobile build r4 / Garmin build ' + GARMIN_REVISION)
+            .replace('Version 2.0.2 · mobile build r4 / Garmin build 2.0.2',
+                     'Version 2.0.2 · mobile build r4 / Garmin build ' + GARMIN_REVISION)
             .replace('OpenBareMap/ireland/2.0.0/', 'OpenBareMap/ireland/2.0.2/')
             .replace('OpenBareMap-Ireland.img?v=2.0.1-trail-detail-r1',
-                     'OpenBareMap-Ireland.img?v=2.0.2')
+                     'OpenBareMap-Ireland.img?v=' + GARMIN_REVISION)
+            .replace('OpenBareMap-Ireland.img?v=2.0.2',
+                     'OpenBareMap-Ireland.img?v=' + GARMIN_REVISION)
             .replace('ui=20261106-regions-v2', 'ui=' + PREVIEW_BUILD))
 
 
@@ -32,6 +37,9 @@ def update_card(path):
     card = card.replace(
         'The whole island, including Northern Ireland and offshore islands.',
         'The whole island, including Northern Ireland and offshore islands, with 55 National Trails and Ways outlined.')
+    card = card.replace(
+        'with 55 National Trails and Ways outlined. Available',
+        'with 55 National Trails and Ways outlined; the Garmin edition uses solid crimson lines visible at useful overview scales. Available')
     path.write_text(text[:start] + card + text[end:])
 
 
@@ -44,15 +52,22 @@ def main(website):
     text = text.replace(
         'Free offline topographic mapping for compatible Garmin devices and BareGPS Worldwide.',
         'Free offline topographic mapping with 55 National Trails and Ways for compatible Garmin devices and BareGPS Worldwide.')
+    text = text.replace(
+        '<h3>Garmin</h3>\n          <p><a',
+        '<h3>Garmin</h3>\n          <p>The 55 National Trails and Ways use dedicated solid crimson lines, visible from useful overview scales through full detail.</p>\n          <p><a')
+    text = text.replace('· 314 MB (.img)', '· 315 MB (.img)')
     details.write_text(text)
 
     openbaremap = website / 'openbaremap/index.html'
     text = openbaremap.read_text().replace(
-        '/home.css?v=20261206-explore-four', '/home.css?v=' + WEBSITE_BUILD)
+        '/home.css?v=20261206-explore-four', '/home.css?v=' + WEBSITE_BUILD).replace(
+        '/home.css?v=20261206-ireland-202', '/home.css?v=' + WEBSITE_BUILD)
     openbaremap.write_text(text)
     apps = website / 'site/index.html'
     text = apps.read_text().replace(
         '/assets/projects.css?v=20261203-green-actions',
+        '/assets/projects.css?v=' + WEBSITE_BUILD).replace(
+        '/assets/projects.css?v=20261206-ireland-202',
         '/assets/projects.css?v=' + WEBSITE_BUILD)
     apps.write_text(text)
 

@@ -29,8 +29,8 @@ def main(work):
     prepared = json.loads((work / 'prepared.json').read_text())
     config = json.loads((ROOT / 'garmin/config.json').read_text())
 
-    if edition['mapVersion'] != '2.0.2' or revision != '2.0.2':
-        raise ValueError('This promotion requires map and Garmin version 2.0.2')
+    if edition['mapVersion'] != '2.0.2' or revision != '2.0.2-national-trails-r1':
+        raise ValueError('This promotion requires Ireland 2.0.2 and its visible National Trails Garmin revision')
     if report['garminPackageRevision'] != revision or report['region'] != 'ireland':
         raise ValueError('Wrong Garmin build record')
     if prepared.get('national_trails') != 55:
@@ -80,6 +80,19 @@ def main(work):
         'imageSHA256': digest(image),
     })
     write(garmin_manifest_path, garmin_manifest)
+
+    r2_assets_path = ROOT / 'distribution/r2-assets.json'
+    r2_assets = json.loads(r2_assets_path.read_text())
+    image_assets = [item for item in r2_assets['assets']
+                    if item['path'] == 'garmin/dist/OpenBareMap-Ireland.img']
+    if len(image_assets) != 1:
+        raise ValueError('Expected one Ireland Garmin R2 asset')
+    image_assets[0].update({
+        'bytes': image.stat().st_size,
+        'sha256': digest(image),
+        'url': garmin_manifest['downloadURL'],
+    })
+    write(r2_assets_path, r2_assets)
 
     manifest = {
         'format': 'openbaremap-ireland-release-v1',

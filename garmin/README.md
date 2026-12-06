@@ -1,19 +1,19 @@
 # OpenBareMap for Garmin
 
-OpenBareMap supplies display-only Garmin maps for Ireland, England & Wales, Scotland, Sierra Nevada (Spain), the Pyrenees, the Dolomites, the Faroe Islands, Southern Norway, Central Norway and Northern Norway. The Garmin package is **2.0.1-trail-detail-r1**. Mobile map versions remain 2.0.1 for England & Wales and 2.0.0 for the other editions. The [root download table](../README.md#downloads-and-incorporation-instructions) links every current image and its regional installation instructions. The [earlier release manifest](releases/2.0.1-trail-detail-r1/manifest.json) and [regional Garmin publication records](../distribution/app-bundles-v1/garmin/) record downloads and checksums. Finished Garmin images are hosted on Cloudflare R2, outside Git; see [storage and restoration](../README.md#file-storage-and-restoration).
+OpenBareMap supplies display-only Garmin maps for Ireland, England & Wales, Scotland, Sierra Nevada (Spain), the Pyrenees, the Dolomites, the Faroe Islands, Southern Norway, Central Norway and Northern Norway. Ireland's current Garmin package is **2.0.2-national-trails-r1**. The [root download table](../README.md#downloads-and-incorporation-instructions) links every current image and its regional installation instructions. Regional Garmin publication records in [distribution](../distribution/app-bundles-v1/garmin/) record downloads and checksums. Finished Garmin images are hosted on Cloudflare R2, outside Git; see [storage and restoration](../README.md#file-storage-and-restoration).
 
 ## Native cartography
 
 Green paths, brown tracks (including farm and forest access tracks) and red walking routes use equal **4-pixel dashed strokes**, transparent gaps and no white backing. Walking-route sections on roads use one red stroke. Ordinary roads remain visible before route markings appear. Tracks and paths describe mapped features; they do not establish public access rights.
 
-Bridleways, cycleways, steps and cycling-route markings also use resolution 24. All these path and track categories share the same resolution-24 threshold, two stored detail steps beyond resolution 22. Buildings are also limited to resolution 24. Garmin firmware, map themes, detail settings and screen characteristics determine the actual display scale; stored resolutions are not fixed metre-scale cutoffs.
+Bridleways, cycleways, steps and cycling-route markings also use resolution 24. All these ordinary path and track categories share the same resolution-24 threshold, two stored detail steps beyond resolution 22. Ireland's 55 National Trails / Ways use a dedicated solid crimson 6-pixel line from resolution 20 through 24, so they remain identifiable at useful overview scales. Buildings are limited to resolution 24. Garmin firmware, map themes, detail settings and screen characteristics determine the actual display scale; stored resolutions are not fixed metre-scale cutoffs.
 
 | Native level | Resolution | Contours | Hiking lines | Buildings |
 | --- | --- | --- | --- | --- |
-| 0 | 24 | 20 m and 100 m | Yes | Yes |
-| 1 | 23 | 20 m and 100 m | No | No |
-| 2 | 22 | 100 m | No | No |
-| 3 | 20 | 100 m overview | No | No |
+| 0 | 24 | 20 m and 100 m | Ordinary hiking lines + National Trails / Ways | Yes |
+| 1 | 23 | 20 m and 100 m | National Trails / Ways | No |
+| 2 | 22 | 100 m | National Trails / Ways | No |
+| 3 | 20 | 100 m overview | National Trails / Ways | No |
 | 4 | 18 | None | No | No |
 | 5 | 16 | None | No | No |
 

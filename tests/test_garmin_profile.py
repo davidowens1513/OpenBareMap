@@ -44,3 +44,14 @@ class GarminProfileTests(unittest.TestCase):
                 self.assertIn('c none',block)
                 self.assertNotIn('#fffdf5',block)
             self.assertIn('a c #269e3f',text)
+
+        ireland=json.loads((ROOT/'garmin/config.json').read_text())
+        self.assertEqual(ireland['nationalTrailResolution'],20)
+        self.assertEqual(ireland['nationalTrailLineWidthPixels'],6)
+        self.assertIn('obm:national_trail=yes [0x1000c resolution 20]',
+                      (ROOT/'garmin/style/lines').read_text())
+        national=re.search(r'\[_line\]\nType=0x1000c\n(.*?)\[end\]',
+                           (ROOT/'garmin/style/OBM4831.txt').read_text(),re.S)[1]
+        self.assertIn('String=National Trail / Way',national)
+        self.assertIn('LineWidth=6',national)
+        self.assertIn('a c #e6003d',national)
