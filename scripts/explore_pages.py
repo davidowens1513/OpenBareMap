@@ -59,6 +59,14 @@ CAMINOS = (
             'camino-mozarabe-3-cordoba-merida',
         ),
     )),
+    ('Other pilgrim routes', (
+        series(
+            'Via Francigena',
+            'The full pilgrimage route from Canterbury to Santa Maria di Leuca, '
+            'via Reims, Lausanne, Rome, Benevento and Bari, divided into nine maps.',
+            *VIA_FRANCIGENA,
+        ),
+    )),
 )
 
 
@@ -99,12 +107,6 @@ LONG_DISTANCE_WALKS = (
         item('vancouver-island-west-coast-trail'),
     )),
     ('European routes', (
-        series(
-            'Via Francigena',
-            'The full pilgrimage route from Canterbury to Santa Maria di Leuca, '
-            'via Reims, Lausanne, Rome, Benevento and Bari, divided into nine maps.',
-            *VIA_FRANCIGENA,
-        ),
         series(
             'Kungsleden',
             'The Kungsleden from Abisko to Hemavan through the Swedish mountains, '
