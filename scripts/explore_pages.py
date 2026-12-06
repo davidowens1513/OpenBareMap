@@ -83,10 +83,6 @@ ISLANDS = (
         'faroe-islands', 'azores', 'madeira', 'canary-islands',
     ))),
     ('Mediterranean islands', tuple(item(region) for region in MEDITERRANEAN_ISLANDS)),
-    ('Islands further afield', tuple(item(region) for region in (
-        'reunion', 'vancouver-island-west-coast-trail', 'us-isle-royale',
-        'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
-    ))),
 )
 
 
@@ -105,48 +101,13 @@ LONG_DISTANCE_WALKS = (
             *PACIFIC_CREST_TRAIL,
         ),
         item('john-muir-trail'),
-        item('vancouver-island-west-coast-trail'),
     )),
     ('European routes', (
-        series(
-            'Kungsleden',
-            'The Kungsleden from Abisko to Hemavan through the Swedish mountains, '
-            'divided into northern, central and southern maps.',
-            'northern-kungsleden', 'central-kungsleden', 'southern-kungsleden',
-        ),
-        item('alps-west', title='Tour du Mont Blanc'),
-        item('peaks-of-the-balkans'),
-        item('menalon-trail'),
         item('lycian-way'),
-        item('chianti-via-romea-sanese', title='Via Romea Sanese'),
-        item('via-dinarica-bosnia'),
-        item('velebit-paklenica', title='Premužić Trail and Velebit'),
         item('via-transilvanica-terra-saxonum'),
-        item('oulanka-karhunkierros'),
-        item('sarek-padjelanta', title='Padjelantaleden and Sarek'),
-        item('greenland-arctic-circle-trail'),
     )),
-    ('Asia, Africa and South America', (
-        item('nepal-everest', title='Everest Base Camp, Gokyo and Three Passes'),
-        item('nepal-annapurna', title='Annapurna Circuit and Base Camp'),
-        item('manaslu-circuit'),
+    ('Asia', (
         item('jordan-trail-dana-petra-wadi-rum'),
-        item('kumano-kodo'),
-        item('cusco-inca-trail', title='Inca Trail'),
-        item('patagonia-torres-del-paine', title='Torres del Paine W and O circuits'),
-        item('cordillera-huayhuash', title='Cordillera Huayhuash Circuit'),
-        item('reunion', title='Réunion GR R1, GR R2 and GR R3'),
-    )),
-    ('Great Walks and multi-day trails in Oceania', (
-        item('fiordland'),
-        item('cradle-mountain-overland-track', title='Overland Track'),
-        item('tasman-peninsula-three-capes', title='Three Capes Track'),
-        item('tongariro', title='Tongariro Northern Circuit and Round the Mountain'),
-        item('abel-tasman-coast-track'),
-        item('blue-mountains', title='Grand Cliff Top Walk'),
-        item('larapinta-trail'),
-        item('grampians-gariwerd', title='Grampians Peaks Trail'),
-        item('heaphy-northwest-kahurangi', title='Heaphy Track'),
     )),
 )
 
@@ -162,8 +123,8 @@ TOPICS = {
     'islands': {
         'title': 'Island hiking maps',
         'eyebrow': 'Explore · Islands',
-        'description': 'Find free offline hiking maps for islands and archipelagos across the Mediterranean, Atlantic and beyond.',
-        'lede': 'Island and archipelago maps from the Mediterranean and Atlantic to Réunion, Tasmania, Vancouver Island and Isle Royale.',
+        'description': 'Find free offline hiking maps for islands and archipelagos across the Mediterranean and Atlantic.',
+        'lede': 'Island and archipelago maps across the Mediterranean and Atlantic.',
         'groups': ISLANDS,
     },
     'long-distance-walks': {

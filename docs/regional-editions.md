@@ -824,6 +824,20 @@ changes. Define the next collection using the same
 new region IDs, countries, groups and work folder. Register each edition
 in the appropriate group in `config/preview-region-groups.json`.
 
+For every new edition, check whether it belongs in one or more of the three
+curated front-page topics: **Caminos**, **Islands** and **Long Distance Walks**.
+Add qualifying editions to the appropriate group in `scripts/explore_pages.py`
+and extend `tests/test_explore_pages.py` to cover the classification. An edition
+may appear in more than one topic; if it fits none, leave the topic lists
+unchanged. Complete this review before staging so the generated topic pages and
+their map links are included in the release-site checks.
+
+Only add an edition to **Long Distance Walks** when the named walk is a dedicated
+route overlay in the map: the profile must declare `routeCorridor` and
+`routeOverlayLabel`, and the corresponding route GeoJSON must be present. A map
+that covers a walking destination but shows only the standard walking-route
+layer remains an area map and does not qualify for this topic.
+
 Before acquiring sources, run the collection script with `--preflight` in
 the shell that will publish. It checks Geofabrik, all three GitHub `main`
 branches, read access through the configured R2 remote, and the two authenticated

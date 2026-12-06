@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from explore_pages import TOPICS, render_explore_pages, render_topic, topic_region_ids
-from regions import REGIONS
+from regions import REGIONS, profile, region_path, route_overlay_id
 
 
 class ExplorePagesTest(unittest.TestCase):
@@ -37,17 +37,33 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertNotIn('href="/maps/via-francigena-', walks)
         self.assertNotIn('href="/maps/rota-vicentina/"', walks)
 
-    def test_islands_excludes_ireland_scotland_greenland_and_iceland(self):
+    def test_long_distance_walks_have_dedicated_route_outlines(self):
+        topic = TOPICS['long-distance-walks']
+        entries = [entry for _heading, group in topic['groups'] for entry in group]
+        self.assertEqual(len(entries), 6)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 22)
+        for entry in entries:
+            for region in entry['regions']:
+                metadata = profile(region)
+                self.assertTrue(metadata.get('routeCorridor'), region)
+                self.assertTrue(metadata.get('routeOverlayLabel'), region)
+                overlay = region_path(region, route_overlay_id(metadata) + '.geojson')
+                self.assertTrue(overlay.is_file(), region)
+
+    def test_islands_contains_only_curated_atlantic_and_mediterranean_maps(self):
         islands = render_topic('islands', set(REGIONS))
         excluded = {
             'ireland', 'scotland', 'greenland-arctic-circle-trail',
             'iceland-southern-highlands', 'hornstrandir',
             'east-iceland-viknaslodir', 'trollaskagi',
+            'reunion', 'vancouver-island-west-coast-trail', 'us-isle-royale',
+            'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
         }
         for region in excluded:
             self.assertNotIn(f'href="/maps/{region}/"', islands)
+        self.assertNotIn('Islands further afield', islands)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', islands))
-        self.assertEqual(len(linked), 28)
+        self.assertEqual(len(linked), 23)
 
     def test_renderer_writes_three_pages_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:
