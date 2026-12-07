@@ -373,6 +373,7 @@ def validate_release(output, website):
 
 def stage_websites(output, website, entries, countries, groups, count, *, refresh_coverage=()):
     countries = {**website_countries(website / 'openbaremap/maps'), **countries}
+    groups = collection_groups(REGIONS)
     with TemporaryDirectory(prefix='website-', dir=output) as directory:
         prepared = Path(directory)
         # Use tracked files so Finder duplicates and unrelated local files cannot enter either ZIP.

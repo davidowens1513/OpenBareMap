@@ -74,7 +74,9 @@ def fetch(region,padding=False):
     land=unary_union([shape(f['geometry']) for f in json.loads(land_path.read_text())['features']])
     land_area=land.intersection(cell).area
     if land_area>1e-12:
-     if not padding or p.get('copernicusPaddingFallback')!='mapzen':
+     mapzen_fallback = (p.get('copernicusFallback') == 'mapzen' or
+                        (padding and p.get('copernicusPaddingFallback') == 'mapzen'))
+     if not mapzen_fallback:
       raise ValueError('Missing public Copernicus tile contains land: '+name)
      ns='N' if la>=0 else 'S';mapzen_name=name+'.gz'
      fallback=download(f'https://elevation-tiles-prod.s3.amazonaws.com/skadi/{ns}{abs(la):02d}/{mapzen_name}',folder/'mapzen-padding'/mapzen_name)
@@ -87,7 +89,7 @@ def fetch(region,padding=False):
      raw.write_bytes(bytes(3601*3601*2))
    with raw.open('rb') as src,target.open('wb') as stream,gzip.GzipFile(filename='',mode='wb',fileobj=stream,mtime=0) as dst:shutil.copyfileobj(src,dst)
    fallback_used=(la,lo) not in cogs and land_area>1e-12
-   operation=('Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights' if (la,lo) in cogs else 'Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land padding' if fallback_used else 'Zero ocean cell: no tile in the pinned official GLO-30 public inventory')
+   operation=('Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights' if (la,lo) in cogs else 'Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile' if fallback_used else 'Zero ocean cell: no tile in the pinned official GLO-30 public inventory')
    assets.append({'path':str(target.relative_to(ROOT)),'sha256':digest(target),'bytes':target.stat().st_size,'url':None,'operation':operation})
    print(name,'Copernicus terrain' if (la,lo) in cogs else 'Mapzen padding fallback' if fallback_used else 'ocean zero cell',flush=True)
  record={'dataset':'Copernicus DEM GLO-30 Public, AWS 2021 release' + (' with pinned Mapzen padding fallback' if any('fallback' in item for item in ocean_review) else ''),'verticalDatum':'EGM2008 orthometric metres','sourceDocumentation':'https://registry.opendata.aws/copernicus-dem/','fallbackDocumentation':'https://github.com/tilezen/joerd/tree/master/docs' if any('fallback' in item for item in ocean_review) else None,'grid':'3601 by 3601 signed 16-bit point-aligned HGT cells; ocean cells zero','coverage':[west-1,south-1,east+1,north+1] if padding else p['terrainBounds'],'assets':assets,'sourceAssets':[index,*sources],'commands':commands,'oceanCellReview':ocean_review,'toolchain':{n:toolchain[n] for n in tools},'accessed_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
