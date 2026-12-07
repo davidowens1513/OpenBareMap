@@ -31,6 +31,16 @@ US_NATIONAL_PARK_PACKAGES = {
     'Garmin': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-Garmin.zip',
 }
 
+MAP_SET_PACKAGE_VERSION = '1.0.0'
+
+
+def package_urls(slug, package_name):
+    base = f'https://downloads.appsbyonzy.dev/OpenBareMap/map-sets/{slug}/{MAP_SET_PACKAGE_VERSION}'
+    return {
+        platform: f'{base}/OpenBareMap-{package_name}-{platform}.zip'
+        for platform in ('iOS', 'Android', 'Garmin')
+    }
+
 
 MAP_SETS = (
     {
@@ -41,6 +51,8 @@ MAP_SETS = (
         'country': 'United Kingdom / France / Switzerland / Italy',
         'description': 'The complete pilgrimage route from Canterbury to Santa Maria di Leuca, via Reims, Lausanne, Rome, Benevento and Bari.',
         'members': VIA_FRANCIGENA,
+        'packageName': 'Via-Francigena',
+        'packages': package_urls('via-francigena', 'Via-Francigena'),
     },
     {
         'slug': 'via-de-la-plata',
@@ -50,6 +62,8 @@ MAP_SETS = (
         'country': 'Spain',
         'description': 'The route from Seville to Granja de Moreruela via Mérida, Cáceres, Salamanca and Zamora. The Camino Sanabrés continues west from Granja de Moreruela to Santiago de Compostela.',
         'members': VIA_DE_LA_PLATA,
+        'packageName': 'Via-de-la-Plata',
+        'packages': package_urls('via-de-la-plata', 'Via-de-la-Plata'),
     },
     {
         'slug': 'camino-mozarabe',
@@ -59,6 +73,8 @@ MAP_SETS = (
         'country': 'Spain',
         'description': 'Routes from Almería, Granada, Málaga and Jaén converge before continuing through Córdoba to Mérida, where the Camino Mozárabe meets the Vía de la Plata.',
         'members': CAMINO_MOZARABE,
+        'packageName': 'Camino-Mozarabe',
+        'packages': package_urls('camino-mozarabe', 'Camino-Mozarabe'),
     },
     {
         'slug': 'kungsleden',
@@ -68,6 +84,8 @@ MAP_SETS = (
         'country': 'Sweden',
         'description': 'Northern, central and southern Kungsleden coverage presented as three adjoining offline map areas.',
         'members': KUNGSLEDEN,
+        'packageName': 'Kungsleden',
+        'packages': package_urls('kungsleden', 'Kungsleden'),
     },
     {
         'slug': 'appalachian-trail',
@@ -77,6 +95,8 @@ MAP_SETS = (
         'country': 'United States',
         'description': 'The complete Appalachian Trail from Springer Mountain in Georgia to Katahdin in Maine.',
         'members': APPALACHIAN_TRAIL,
+        'packageName': 'Appalachian-Trail',
+        'packages': package_urls('appalachian-trail', 'Appalachian-Trail'),
     },
     {
         'slug': 'pacific-crest-trail',
@@ -86,6 +106,8 @@ MAP_SETS = (
         'country': 'United States',
         'description': 'The complete Pacific Crest Trail from Campo at the Mexican border to the Canadian border.',
         'members': PACIFIC_CREST_TRAIL,
+        'packageName': 'Pacific-Crest-Trail',
+        'packages': package_urls('pacific-crest-trail', 'Pacific-Crest-Trail'),
     },
     {
         'slug': 'uk-national-parks',
@@ -95,6 +117,8 @@ MAP_SETS = (
         'country': 'United Kingdom',
         'description': 'All fifteen UK national parks, from the South Downs and Pembrokeshire Coast to the Lake District, Cairngorms and Loch Lomond & The Trossachs.',
         'members': UK_NATIONAL_PARKS,
+        'packageName': 'UK-National-Parks',
+        'packages': package_urls('uk-national-parks', 'UK-National-Parks'),
     },
     {
         'slug': 'ireland-national-parks',
@@ -104,6 +128,8 @@ MAP_SETS = (
         'country': 'Ireland',
         'description': 'All eight Irish national parks, including Killarney, Connemara, the Burren, Wicklow Mountains and the newly designated parks.',
         'members': IRELAND_NATIONAL_PARKS,
+        'packageName': 'Ireland-National-Parks',
+        'packages': package_urls('ireland-national-parks', 'Ireland-National-Parks'),
     },
     {
         'slug': 'us-national-parks',
@@ -113,6 +139,7 @@ MAP_SETS = (
         'country': 'United States',
         'description': 'The original nine-map collection covering Yosemite, Great Smoky Mountains, Zion, Yellowstone and Grand Teton, Grand Canyon, Rocky Mountain, Acadia, Olympic and Glacier national parks.',
         'members': US_PARK_REGIONS,
+        'packageName': 'US-National-Parks',
         'packages': US_NATIONAL_PARK_PACKAGES,
     },
 )
@@ -258,8 +285,7 @@ def homepage_set_links(available, countries):
         )
     return (
         '<!-- map-sets:start -->\n'
-        '<nav id="map-set-links" class="map-set-links" aria-label="Browse complete map sets">'
-        '<span class="map-set-links-label">Map sets</span>' + ''.join(links) + '</nav>\n'
+        '<div id="map-set-search-data" hidden>' + ''.join(links) + '</div>\n'
         '<!-- map-sets:end -->'
     )
 

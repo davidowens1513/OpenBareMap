@@ -833,6 +833,18 @@ may appear in more than one topic; if it fits none, leave the topic lists
 unchanged. Complete this review before staging so the generated topic pages and
 their map links are included in the release-site checks.
 
+Every new or updated edition must also be assessed for membership of a route or
+collection in `scripts/map_sets.py`. Create a new set when several adjoining or
+closely related editions should be downloadable together; otherwise add the
+edition to the appropriate existing set or record that it stands alone. Every
+published set must offer one complete iOS ZIP, one complete Android ZIP and one
+complete Garmin ZIP containing all current members. When set membership or any
+member package changes, run `scripts/build_map_set_packages.py`, publish and
+read back all three aggregate packages, regenerate the set pages and hidden
+homepage search records, and rebuild the sitemap and download-statistics
+catalogue. A set is not complete if users must download its member maps one by
+one.
+
 Only add an edition to **Long Distance Walks** when the named walk is a dedicated
 route overlay in the map: the profile must declare `routeCorridor` and
 `routeOverlayLabel`, and the corresponding route GeoJSON must be present. A map
@@ -918,7 +930,8 @@ Before recording the release as complete, verify all of the following:
   published region, with no missing or obsolete map URLs;
 - the live `https://openbaremap.com/sitemap.xml` matches the committed file;
 - `cloudflare/download-stats/catalog.json` contains every published region,
-  uses the current canonical area headings and points at the current packages;
+  includes every complete map-set product, uses the current canonical area
+  headings and points at the current individual and aggregate packages;
 - the `baregps-download-stats` Worker has a new successful deployment, and the
   owner dashboard shows each new map in the expected area; and
 - the sitemap and statistics catalogue are included in the website commit and

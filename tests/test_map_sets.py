@@ -38,10 +38,12 @@ class MapSetsTest(unittest.TestCase):
             linked = re.findall(r'href="/maps/([a-z0-9-]+)/"', page)
             self.assertEqual(linked, list(item['members']), item['slug'])
 
-    def test_us_collection_keeps_all_three_complete_downloads(self):
-        page = render_set_page(MAP_SETS_BY_SLUG['us-national-parks'], self.countries)
-        self.assertEqual(page.count('Download complete '), 3)
-        self.assertIn('OpenBareMap-US-National-Parks-Garmin.zip', page)
+    def test_every_set_has_all_three_complete_downloads(self):
+        for item in MAP_SETS:
+            page = render_set_page(item, self.countries)
+            self.assertEqual(page.count('Download complete '), 3, item['slug'])
+            self.assertEqual(set(item['packages']), {'iOS', 'Android', 'Garmin'})
+            self.assertIn(f'OpenBareMap-{item["packageName"]}-Garmin.zip', page)
 
     def test_renderer_writes_index_details_and_homepage_links(self):
         source = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/index.html'
@@ -51,6 +53,8 @@ class MapSetsTest(unittest.TestCase):
             paths = render_map_set_pages(site, REGIONS, self.countries)
             self.assertEqual(len(paths), len(MAP_SETS) + 1)
             home = (site / 'index.html').read_text()
+            self.assertIn('id="map-set-search-data" hidden', home)
+            self.assertNotIn('id="map-set-links"', home)
             for item in MAP_SETS:
                 self.assertIn(f'href="/sets/{item["slug"]}/"', home)
 

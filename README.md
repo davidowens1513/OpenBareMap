@@ -2,7 +2,7 @@
 
 **[Browse all OpenBareMap maps](https://openbaremap.com/maps/)**
 
-Related editions are also published as [map sets](https://openbaremap.com/sets/). Route sets preserve the walking order across adjoining maps; national-park collections group the UK, Ireland and the original nine-map US collection. Individual map editions remain the canonical downloads. Add or change set membership in `scripts/map_sets.py`; the website staging workflow regenerates the set pages, search data and sitemap entries.
+Related editions are also published as [map sets](https://openbaremap.com/sets/). Route sets preserve the walking order across adjoining maps; national-park collections group the UK, Ireland and the original nine-map US collection. Every set has complete iOS, Android and Garmin downloads as well as its individual map pages. Add or change set membership in `scripts/map_sets.py`, rebuild the combined packages with `scripts/build_map_set_packages.py`, and regenerate the set pages, hidden search data, statistics catalogue and sitemap before publication.
 
 OpenBareMap is an offline topographic map for hiking, available in **211 regional editions** across Europe, North and South America, Asia, Africa and Oceania. Each edition has **20 m contours**, its own source coverage, map databases and platform packages. Mobile bundles are integration components for apps using MapLibre Native. Garmin downloads are display-only maps.
 
