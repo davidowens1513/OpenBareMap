@@ -162,10 +162,24 @@ def area_page(region, entries, countries, attribution):
 
 def update_directory(path, countries, groups):
     page = path.read_text()
+    page = re.sub(r'\s*<nav class="directory-jumps".*?</nav>', '', page, flags=re.S)
+    directory_start = page.index('<div class="directory">')
+    jump_links = ''.join(
+        f'<a href="#{group}">{escape(label)}</a>'
+        for group, (label, _regions) in groups.items()
+    )
+    jumps = (
+        '<nav class="directory-jumps" aria-label="Jump to a map region">'
+        f'<span>Jump to a region</span>{jump_links}</nav>\n    '
+    )
+    page = page[:directory_start] + jumps + page[directory_start:]
     for group, (label, regions) in groups.items():
         for region in regions:
             page = re.sub(rf'\s*<li><a href="{re.escape(region)}/">.*?</a></li>', '', page)
-        pattern = re.compile(rf'(<section class="card"><h2>{re.escape(escape(label))}</h2><ul>)(.*?)(\s*</ul></section>)', re.S)
+        pattern = re.compile(
+            rf'(<section class="card")(?: id="[^"]+")?(><h2>{re.escape(escape(label))}</h2><ul>)'
+            rf'(.*?)(\s*</ul></section>)', re.S
+        )
         match = pattern.search(page)
         if not match:
             raise ValueError(f'Missing map directory group: {group}')
@@ -173,7 +187,10 @@ def update_directory(path, countries, groups):
             f'\n          <li><a href="{region}/">{escape(profile(region)["label"])} · {escape(countries[region])}</a></li>'
             for region in regions
         )
-        page = page[:match.start()] + match.group(1) + match.group(2) + links + match.group(3) + page[match.end():]
+        page = (
+            page[:match.start()] + match.group(1) + f' id="{group}"' + match.group(2)
+            + match.group(3) + links + match.group(4) + page[match.end():]
+        )
     path.write_text(page)
 
 

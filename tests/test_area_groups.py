@@ -53,6 +53,13 @@ class AreaGroupsTest(unittest.TestCase):
                         {heading},
                     )
 
+    def test_map_directory_has_shortcuts_to_every_canonical_area(self):
+        page = (ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/maps/index.html').read_text()
+        self.assertIn('class="directory-jumps"', page)
+        for group in area_groups(include_empty=False):
+            self.assertEqual(page.count(f'href="#{group["id"]}"'), 1)
+            self.assertEqual(page.count(f'<section class="card" id="{group["id"]}">'), 1)
+
 
 if __name__ == '__main__':
     unittest.main()

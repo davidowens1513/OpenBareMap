@@ -84,6 +84,7 @@ def regroup_homepage(path):
 
 def regroup_directory(path):
     page = path.read_text()
+    page = re.sub(r'\s*<nav class="directory-jumps".*?</nav>', '', page, flags=re.S)
     start = page.index('<div class="directory">')
     end = matching_div_end(page, start)
     directory = page[start:end]
@@ -95,14 +96,23 @@ def regroup_directory(path):
         items[region] = item
     if set(items) != set(REGIONS):
         raise ValueError(f'Map directory differs from published maps: {set(REGIONS) ^ set(items)}')
+    groups = area_groups(include_empty=False)
     sections = []
-    for group in area_groups(include_empty=False):
+    for group in groups:
         links = ''.join(f'\n          {items[region]}' for region in group['regions'])
         sections.append(
-            f'      <section class="card"><h2>{escape(group["title"])}</h2><ul>'
+            f'      <section class="card" id="{group["id"]}"><h2>{escape(group["title"])}</h2><ul>'
             f'{links}\n      </ul></section>'
         )
-    replacement = '<div class="directory">\n' + '\n'.join(sections) + '\n    </div>'
+    jump_links = ''.join(
+        f'<a href="#{group["id"]}">{escape(group["title"])}</a>'
+        for group in groups
+    )
+    jumps = (
+        '<nav class="directory-jumps" aria-label="Jump to a map region">'
+        f'<span>Jump to a region</span>{jump_links}</nav>\n    '
+    )
+    replacement = jumps + '<div class="directory">\n' + '\n'.join(sections) + '\n    </div>'
     path.write_text(page[:start] + replacement + page[end:])
 
 
