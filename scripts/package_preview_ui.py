@@ -18,6 +18,8 @@ def grouped_options(catalog,selected,groups=None):
   raise ValueError('Preview groups must contain every catalogued region exactly once')
  result=[]
  for group in groups:
+  if not group['regions']:
+   continue
   result.append('<optgroup label="'+html.escape(group['label'],quote=True)+'">')
   for region in group['regions']:
    entry=entries[region]

@@ -3,19 +3,16 @@
 import argparse
 import json
 from pathlib import Path
-import re
 import subprocess
 
+from area_groups import area_groups
 from openbaremap import ROOT, digest
 
 
 def grouped_catalogue(catalogue):
-    groups = json.loads((ROOT / 'config/preview-region-groups.json').read_text())
     by_region = {}
-    for order, group in enumerate(groups):
-        title = group['label']
-        group_id = re.sub(r'[^a-z0-9]+', '-', title.lower().replace('ü', 'u')).strip('-')
-        metadata = {'id': group_id, 'title': title, 'order': order}
+    for group in area_groups(include_empty=False):
+        metadata = {key: group[key] for key in ('id', 'title', 'order')}
         for region_id in group['regions']:
             if region_id in by_region:
                 raise ValueError(f'Duplicate selector group for {region_id}')
@@ -36,12 +33,21 @@ def grouped_catalogue(catalogue):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('release', nargs='?', type=Path,
+                        help='Staged release directory for the repair and verification receipt')
+    parser.add_argument('--catalogue', type=Path,
+                        help='Regroup a local catalogue in place without publishing it')
+    args = parser.parse_args()
+    if args.catalogue:
+        path = args.catalogue.resolve()
+        path.write_text(grouped_catalogue(json.loads(path.read_text())))
+        print(f'Applied canonical groups to {path}')
+        return
+    if args.release is None:
+        parser.error('Provide a staged release directory or --catalogue')
     from stage_us_national_parks import (REMOTE, WORLDWIDE_CATALOGUE, public_catalogue,
                                          record_receipt, transfer_asset)
-
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('release', type=Path, help='Staged release directory for the repair and verification receipt')
-    args = parser.parse_args()
     output = args.release.resolve()
     path = output / 'worldwide-catalog-v1.json'
     receipt_path = output / 'public-verification.json'

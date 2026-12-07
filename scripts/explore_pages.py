@@ -3,6 +3,7 @@
 from html import escape
 from pathlib import Path
 
+from area_groups import area_groups, groups_by_region
 from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, VIA_FRANCIGENA,
                      UK_IRELAND_NATIONAL_PARKS, UK_IRELAND_TRAILS, profile)
 
@@ -24,6 +25,23 @@ def series(title, description, *regions):
         'title': title,
         'description': description,
     }
+
+
+def canonical_topic_groups(groups):
+    """Regroup curated topic entries using the canonical large-area taxonomy."""
+    canonical = area_groups(include_empty=False)
+    by_region = groups_by_region()
+    entries = [entry for _heading, items in groups for entry in items]
+    grouped = {group['id']: [] for group in canonical}
+    for entry in entries:
+        area_ids = {by_region[region]['id'] for region in entry['regions']}
+        if len(area_ids) != 1:
+            raise ValueError(f'Explore entry crosses canonical areas: {entry["regions"]}')
+        grouped[area_ids.pop()].append(entry)
+    return tuple(
+        (group['title'], tuple(grouped[group['id']]))
+        for group in canonical if grouped[group['id']]
+    )
 
 
 CAMINOS = (
@@ -76,6 +94,7 @@ CAMINOS = (
         item('rota-vicentina'),
     )),
 )
+CAMINOS = canonical_topic_groups(CAMINOS)
 
 
 MEDITERRANEAN_ISLANDS = (
@@ -91,6 +110,7 @@ ISLANDS = (
     ))),
     ('Mediterranean islands', tuple(item(region) for region in MEDITERRANEAN_ISLANDS)),
 )
+ISLANDS = canonical_topic_groups(ISLANDS)
 
 
 LONG_DISTANCE_WALKS = (
@@ -118,6 +138,7 @@ LONG_DISTANCE_WALKS = (
         item('jordan-trail-dana-petra-wadi-rum'),
     )),
 )
+LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
 
 
 NATIONAL_PARKS = (
@@ -158,6 +179,7 @@ NATIONAL_PARKS = (
         'larapinta-trail', 'grampians-gariwerd', 'heaphy-northwest-kahurangi',
     ))),
 )
+NATIONAL_PARKS = canonical_topic_groups(NATIONAL_PARKS)
 
 
 TOPICS = {

@@ -848,6 +848,17 @@ smaller non-mountainous destination such as Amalfi or Chianti is a Walking
 area. The collection staging workflow adds the country flag, country name and
 classification to each new catalogue title without requiring an app release.
 
+Every edition must also belong to exactly one canonical large-area group in
+`config/preview-region-groups.json`: **Ireland & British Isles**, **Western
+Europe**, **European Alps**, **Eastern Europe**, **Caucasus**, **Mediterranean
+Islands**, **Atlantic Islands**, **Asia & Africa**, **North America**, **South
+America** or **Oceania**. These assignments drive the website selector, map
+directory, all Explore-page headings, preview menus and BareGPS Worldwide
+catalogue groups. Upper Svaneti is the first Caucasus edition. Collection
+staging ignores historical per-release grouping dictionaries and derives the
+group from this canonical file, so a new map cannot be published without one
+of these assignments.
+
 Before acquiring sources, run the collection script with `--preflight` in
 the shell that will publish. It checks Geofabrik, all three GitHub `main`
 branches, read access through the configured R2 remote, and the two authenticated

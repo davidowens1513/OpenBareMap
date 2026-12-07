@@ -16,6 +16,7 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
+from area_groups import collection_groups
 from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
@@ -414,6 +415,9 @@ def validate_pages_archives(output, website, regions):
 
 def collection_cli(description, output, regions, countries, groups, *, refresh_coverage=(),
                    record_project=None, record_staged_project=False):
+    # Historical release scripts supplied partial grouping dictionaries. The
+    # canonical configuration is now authoritative for every publication.
+    groups = collection_groups(regions)
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument('--website-repo', type=Path, required=True,
                         help='AppsByOnzy-Website checkout containing openbaremap/ and site/')
