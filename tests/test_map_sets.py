@@ -44,6 +44,11 @@ class MapSetsTest(unittest.TestCase):
             self.assertEqual(page.count('Download complete '), 3, item['slug'])
             self.assertEqual(set(item['packages']), {'iOS', 'Android', 'Garmin'})
             self.assertIn(f'OpenBareMap-{item["packageName"]}-Garmin.zip', page)
+            self.assertIn('<summary>iOS and Android bundles for app developers</summary>', page)
+            self.assertLess(page.index('Download complete Garmin set'), page.index('<details class="card developers">'))
+            bundles = page[page.index('<details class="card developers">'):]
+            self.assertIn('Download complete iOS set', bundles)
+            self.assertIn('Download complete Android set', bundles)
 
     def test_renderer_writes_index_details_and_homepage_links(self):
         source = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/index.html'
