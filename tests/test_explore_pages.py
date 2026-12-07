@@ -9,17 +9,24 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from explore_pages import TOPICS, render_explore_pages, render_topic, topic_region_ids
+from catalogue_presentation import website_countries
 from regions import REGIONS, profile, region_path, route_overlay_id
 
 
 class ExplorePagesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.countries = website_countries(
+            ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/maps'
+        )
+
     def test_every_topic_link_targets_a_published_map(self):
         published = set(REGIONS)
         for topic in TOPICS.values():
             self.assertLessEqual(topic_region_ids(topic), published)
 
     def test_multi_map_walks_are_described_once(self):
-        caminos = render_topic('caminos', set(REGIONS))
+        caminos = render_topic('caminos', set(REGIONS), self.countries)
         self.assertEqual(caminos.count('<h3>Vía de la Plata</h3>'), 1)
         self.assertEqual(caminos.count('<h3>Camino Mozárabe</h3>'), 1)
         self.assertEqual(caminos.count('<h3>Via Francigena</h3>'), 1)
@@ -31,7 +38,7 @@ class ExplorePagesTest(unittest.TestCase):
             self.assertIn(f'href="/maps/{region}/"', caminos)
         self.assertIn('href="/maps/rota-vicentina/"', caminos)
 
-        walks = render_topic('long-distance-walks', set(REGIONS))
+        walks = render_topic('long-distance-walks', set(REGIONS), self.countries)
         self.assertEqual(walks.count('<h3>Appalachian Trail</h3>'), 1)
         self.assertEqual(walks.count('<h3>Pacific Crest Trail</h3>'), 1)
         self.assertNotIn('<h3>Via Francigena</h3>', walks)
@@ -54,7 +61,7 @@ class ExplorePagesTest(unittest.TestCase):
                 self.assertTrue(overlay.is_file(), region)
 
     def test_islands_contains_only_curated_atlantic_and_mediterranean_maps(self):
-        islands = render_topic('islands', set(REGIONS))
+        islands = render_topic('islands', set(REGIONS), self.countries)
         excluded = {
             'ireland', 'scotland', 'greenland-arctic-circle-trail',
             'iceland-southern-highlands', 'hornstrandir',
@@ -69,7 +76,7 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(len(linked), 23)
 
     def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
-        parks = render_topic('national-parks', set(REGIONS))
+        parks = render_topic('national-parks', set(REGIONS), self.countries)
         for region in ('us-yosemite', 'gros-morne', 'sierra-nevada',
                        'patagonia-torres-del-paine', 'mount-kenya', 'tongariro'):
             self.assertIn(f'href="/maps/{region}/"', parks)
@@ -78,7 +85,7 @@ class ExplorePagesTest(unittest.TestCase):
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:
-            paths = render_explore_pages(Path(temporary), REGIONS)
+            paths = render_explore_pages(Path(temporary), REGIONS, self.countries)
             self.assertEqual(len(paths), 4)
             for path in paths:
                 page = path.read_text()
@@ -86,6 +93,15 @@ class ExplorePagesTest(unittest.TestCase):
                 linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', page))
                 self.assertTrue(linked)
                 self.assertLessEqual(linked, set(REGIONS))
+
+    def test_every_explore_card_shows_flags_and_country(self):
+        for route in TOPICS:
+            page = render_topic(route, set(REGIONS), self.countries)
+            cards = re.findall(r'<article class="explore-card">(.*?)</article>', page, re.S)
+            self.assertTrue(cards, route)
+            for card in cards:
+                self.assertEqual(card.count('class="explore-country"'), 1, route)
+                self.assertEqual(card.count('class="country-flags"'), 1, route)
 
 
 if __name__ == '__main__':

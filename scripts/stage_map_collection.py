@@ -383,7 +383,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
                     raise ValueError(f'{region}: add a contextual coverage graphic or a renderer specification')
             changed += [page, coverage]
         update_directory(maps / 'index.html', countries, groups)
-        changed += render_explore_pages(standalone, REGIONS)
+        changed += render_explore_pages(standalone, REGIONS, countries)
         update_sitemap(standalone / 'sitemap.xml', entries)
         validate_release(output, prepared)
         archives = [('openbaremap', 'openbaremap-pages.zip'), ('site', 'appsbyonzy-pages.zip')]

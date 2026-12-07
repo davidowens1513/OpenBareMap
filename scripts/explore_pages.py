@@ -223,12 +223,44 @@ def topic_region_ids(topic):
     }
 
 
-def render_entry(entry, available):
+def country_line(regions, countries):
+    # Import lazily because catalogue_presentation also uses the curated topic
+    # definitions in this module when assigning primary classifications.
+    from catalogue_presentation import COUNTRY_PRESENTATION
+
+    flags = []
+    names = []
+    for region in regions:
+        country = countries.get(region)
+        if not country:
+            raise ValueError(f'Explore country metadata is missing for {region}')
+        try:
+            country_flags, display_country = COUNTRY_PRESENTATION[country]
+        except KeyError as error:
+            raise ValueError(f'Add an Explore flag presentation for {country!r} ({region})') from error
+        for flag in country_flags.split():
+            if flag not in flags:
+                flags.append(flag)
+        for name in display_country.split(' / '):
+            if name not in names:
+                names.append(name)
+    return (
+        '<p class="explore-country">'
+        f'<span class="country-flags" aria-hidden="true">{" ".join(flags)}</span> '
+        f'{escape(" / ".join(names))}</p>'
+    )
+
+
+def render_entry(entry, available, countries):
     regions = tuple(region for region in entry['regions'] if region in available)
     if not regions:
         return ''
     metadata = [profile(region) for region in regions]
     title = entry['title'] or metadata[0]['label']
+    if len(regions) == 1:
+        country_suffix = ' · ' + countries[regions[0]]
+        if title.endswith(country_suffix):
+            title = title[:-len(country_suffix)]
     description = entry['description'] or metadata[0]['coverage']
     if len(regions) == 1:
         links = (
@@ -242,15 +274,16 @@ def render_entry(entry, available):
         ) + '</ul>'
     return (
         '<article class="explore-card">'
-        f'<h3>{escape(title)}</h3><p>{escape(description)}</p>{links}</article>'
+        f'<h3>{escape(title)}</h3>{country_line(regions, countries)}'
+        f'<p>{escape(description)}</p>{links}</article>'
     )
 
 
-def render_topic(route, available):
+def render_topic(route, available, countries):
     topic = TOPICS[route]
     groups = ''
     for index, (heading, items) in enumerate(topic['groups'], 1):
-        cards = ''.join(render_entry(entry, available) for entry in items)
+        cards = ''.join(render_entry(entry, available, countries) for entry in items)
         if cards:
             groups += (
                 f'<section class="explore-group" aria-labelledby="{route}-group-{index}">'
@@ -276,7 +309,7 @@ def render_topic(route, available):
   <link rel="canonical" href="https://openbaremap.com/explore/{route}/">
   <link rel="icon" href="/assets/openbaremap.png">
   <link rel="stylesheet" href="/maps/area.css">
-  <link rel="stylesheet" href="/explore.css?v=20261206">
+  <link rel="stylesheet" href="/explore.css?v=20261207-countries">
   <title>{escape(topic['title'])} | OpenBareMap</title>
 </head>
 <body>
@@ -306,12 +339,15 @@ def render_topic(route, available):
 '''
 
 
-def render_explore_pages(site, available):
+def render_explore_pages(site, available, countries=None):
+    if countries is None:
+        from catalogue_presentation import website_countries
+        countries = website_countries(Path(site) / 'maps')
     explore = Path(site) / 'explore'
     for route in EXPLORE_ROUTES:
         destination = explore / route / 'index.html'
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(render_topic(route, set(available)))
+        destination.write_text(render_topic(route, set(available), countries))
     return [explore / route / 'index.html' for route in EXPLORE_ROUTES]
 
 
