@@ -1,0 +1,6 @@
+"""Shared BareGPS Worldwide catalogue publication limits."""
+
+
+MAXIMUM_CATALOGUE_REGIONS = 1_024
+MAXIMUM_CATALOGUE_BYTES = 20_000_000
+CATALOGUE_SIZE_LABEL = '20 MB'

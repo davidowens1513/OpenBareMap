@@ -6,6 +6,11 @@ from pathlib import Path
 import subprocess
 
 from area_groups import area_groups
+from catalogue_limits import (
+    CATALOGUE_SIZE_LABEL,
+    MAXIMUM_CATALOGUE_BYTES,
+    MAXIMUM_CATALOGUE_REGIONS,
+)
 from openbaremap import ROOT, digest
 
 
@@ -20,15 +25,15 @@ def grouped_catalogue(catalogue):
 
     regions = catalogue['regions']
     ids = {region['id'] for region in regions}
-    if len(ids) != len(regions) or not 0 < len(ids) <= 256:
-        raise ValueError('Worldwide catalogue requires 1–256 unique map IDs')
+    if len(ids) != len(regions) or not 0 < len(ids) <= MAXIMUM_CATALOGUE_REGIONS:
+        raise ValueError(f'Worldwide catalogue requires 1–{MAXIMUM_CATALOGUE_REGIONS:,} unique map IDs')
     missing = ids - by_region.keys()
     if missing:
         raise ValueError(f'Missing selector groups for: {", ".join(sorted(missing))}')
     document = {**catalogue, 'regions': [{**region, 'group': by_region[region['id']]} for region in regions]}
     data = json.dumps(document, separators=(',', ':'), ensure_ascii=False) + '\n'
-    if len(data.encode('utf-8')) > 5_000_000:
-        raise ValueError('The grouped Worldwide catalogue exceeds the app’s 5 MB limit')
+    if len(data.encode('utf-8')) > MAXIMUM_CATALOGUE_BYTES:
+        raise ValueError(f'The grouped Worldwide catalogue exceeds the {CATALOGUE_SIZE_LABEL} limit')
     return data
 
 

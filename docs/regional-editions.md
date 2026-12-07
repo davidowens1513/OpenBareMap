@@ -858,8 +858,17 @@ BareGPS Worldwide catalogue title: **Long-distance trail**, **National park**,
 uses Long-distance trail only when `routeCorridor` proves the named route is
 outlined. Geographical region is reserved for genuinely broad coverage; a
 smaller non-mountainous destination such as Amalfi or Chianti is a Walking
-area. The collection staging workflow puts the country flag, country name and
-classification on a forced second title line without requiring an app release.
+area. The collection staging workflow writes structured `country`, ISO-alpha-2
+`countryCodes` and `classification` fields for the iOS and Android BareGPS
+Worldwide 2.0.2 build 136 clients and later. The Android catalogue generator
+must carry those fields into its bundled fallback. Publication also preserves
+the country flag, country name and classification on a forced second legacy
+title line for older app releases.
+
+The shared catalogue publication limit is **1,024 editions and 20,000,000
+bytes**, matching BareGPS Worldwide 2.0.2 build 136 on iOS and Android. Raising
+the validation ceiling does not add or alter catalogue entries; the live
+catalogue changes only when a reviewed map release is published.
 
 Every edition must also belong to exactly one canonical large-area group in
 `config/preview-region-groups.json`: **Ireland & British Isles**, **Western

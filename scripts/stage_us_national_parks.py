@@ -21,6 +21,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from shapely.geometry import mapping, shape
 
 from build_app_distribution import archive_tree, build_one
+from catalogue_limits import CATALOGUE_SIZE_LABEL, MAXIMUM_CATALOGUE_BYTES
 from openbaremap import ROOT, digest, write
 from publish_preview_ui import publish as publish_preview_ui, stage as stage_preview_ui
 from regions import US_PARK_REGIONS, profile
@@ -229,8 +230,8 @@ def stage(output, website, worldwide):
     worldwide_catalog = {**old_worldwide, 'regions': list(world_entries.values())}
     path = output / 'worldwide-catalog-v1.json'
     path.write_text(json.dumps(worldwide_catalog, separators=(',', ':'), ensure_ascii=False) + '\n')
-    if path.stat().st_size > 5_000_000:
-        raise ValueError('The Worldwide app catalogue exceeds its 5 MB limit')
+    if path.stat().st_size > MAXIMUM_CATALOGUE_BYTES:
+        raise ValueError(f'The Worldwide app catalogue exceeds the {CATALOGUE_SIZE_LABEL} limit')
     homepage = output / 'index.html'
     homepage.write_text(stage_homepage(website, entries, collections, len(base_catalog['regions'])))
     stage_website_archive(website, homepage, output / 'appsbyonzy-us-national-parks.zip')

@@ -13,6 +13,7 @@ from catalogue_presentation import (
     classification_for, presented_location, validate_classifications,
     website_countries,
 )
+from catalogue_limits import MAXIMUM_CATALOGUE_BYTES
 from regions import REGIONS
 
 
@@ -70,7 +71,10 @@ class CataloguePresentationTest(unittest.TestCase):
             document = apply_catalogue_presentation(target, countries, require_all=True)
             self.assertEqual(len(document['regions']), len(REGIONS))
             self.assertTrue(all(entry['title'].count('\n') == 1 for entry in document['regions']))
-            self.assertLess(target.stat().st_size, 5_000_000)
+            self.assertTrue(all(entry['country'] for entry in document['regions']))
+            self.assertTrue(all(entry['countryCodes'] for entry in document['regions']))
+            self.assertTrue(all(entry['classification'] in CLASSIFICATIONS for entry in document['regions']))
+            self.assertLess(target.stat().st_size, MAXIMUM_CATALOGUE_BYTES)
 
 
 if __name__ == '__main__':

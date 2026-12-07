@@ -17,6 +17,11 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 from area_groups import collection_groups
+from catalogue_limits import (
+    CATALOGUE_SIZE_LABEL,
+    MAXIMUM_CATALOGUE_BYTES,
+    MAXIMUM_CATALOGUE_REGIONS,
+)
 from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation, website_countries
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
@@ -304,10 +309,13 @@ def validate_release(output, website):
     expected = set(app)
     if not expected or not staged.keys() <= expected:
         raise ValueError('The app-bundle catalogue omits planned map editions')
-    if worldwide_path.stat().st_size > 5_000_000:
-        raise ValueError('Worldwide catalogue exceeds 5 MB')
-    if worldwide.get('schemaVersion') != 1 or len(expected) > 256:
-        raise ValueError('Worldwide catalogue requires schema version 1 and at most 256 editions')
+    if worldwide_path.stat().st_size > MAXIMUM_CATALOGUE_BYTES:
+        raise ValueError(f'Worldwide catalogue exceeds the {CATALOGUE_SIZE_LABEL} limit')
+    if worldwide.get('schemaVersion') != 1 or len(expected) > MAXIMUM_CATALOGUE_REGIONS:
+        raise ValueError(
+            f'Worldwide catalogue requires schema version 1 and at most '
+            f'{MAXIMUM_CATALOGUE_REGIONS:,} editions'
+        )
     require_ids('Worldwide catalogue', (entry['id'] for entry in worldwide['regions']), expected)
     require_ids('Preview selector', (entry['id'] for entry in previews), expected)
     grouped_options(previews, None)

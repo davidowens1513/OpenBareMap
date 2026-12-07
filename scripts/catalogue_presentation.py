@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 
+from catalogue_limits import CATALOGUE_SIZE_LABEL, MAXIMUM_CATALOGUE_BYTES
 from explore_pages import TOPICS, topic_region_ids
 from regions import REGIONS, profile
 
@@ -190,11 +191,22 @@ def title_with_location(region, location):
 
 
 def catalogue_title(region, country):
+    flags, display_country, _ = catalogue_country_metadata(region, country)
+    return title_with_location(region, f'{flags} {display_country}')
+
+
+def catalogue_country_metadata(region, country):
     try:
         flags, display_country = COUNTRY_PRESENTATION[country]
     except KeyError as error:
         raise ValueError(f'Add a flag presentation for {country!r} ({region})') from error
-    return title_with_location(region, f'{flags} {display_country}')
+    country_codes = []
+    for flag in flags.split():
+        scalars = [ord(character) for character in flag]
+        if len(scalars) != 2 or not all(0x1F1E6 <= value <= 0x1F1FF for value in scalars):
+            raise ValueError(f'Use ISO regional-indicator flags for {country!r} ({region})')
+        country_codes.append(''.join(chr(value - 0x1F1E6 + ord('A')) for value in scalars))
+    return flags, display_country, country_codes
 
 
 def presented_location(title):
@@ -217,7 +229,11 @@ def apply_catalogue_presentation(path, countries, *, require_all=False):
     for entry in entries:
         region = entry['id']
         if region in countries:
+            _, display_country, country_codes = catalogue_country_metadata(region, countries[region])
             entry['title'] = catalogue_title(region, countries[region])
+            entry['country'] = display_country
+            entry['countryCodes'] = country_codes
+            entry['classification'] = classification_for(region)
         else:
             location = presented_location(entry['title'])
             if location:
@@ -227,8 +243,8 @@ def apply_catalogue_presentation(path, countries, *, require_all=False):
     if require_all and missing:
         raise ValueError(f'Country metadata is missing for: {", ".join(sorted(missing))}')
     encoded = json.dumps(document, ensure_ascii=False, separators=(',', ':')) + '\n'
-    if len(encoded.encode()) > 5_000_000:
-        raise ValueError('Presented Worldwide catalogue exceeds the app’s 5 MB limit')
+    if len(encoded.encode()) > MAXIMUM_CATALOGUE_BYTES:
+        raise ValueError(f'Presented Worldwide catalogue exceeds the {CATALOGUE_SIZE_LABEL} limit')
     path.write_text(encoded)
     return document
 
