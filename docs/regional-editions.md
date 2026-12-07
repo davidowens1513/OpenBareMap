@@ -838,6 +838,16 @@ route overlay in the map: the profile must declare `routeCorridor` and
 that covers a walking destination but shows only the standard walking-route
 layer remains an area map and does not qualify for this topic.
 
+Every edition must also receive one controlled primary classification for its
+BareGPS Worldwide catalogue title: **Long-distance trail**, **National park**,
+**Mountain area**, **Islands**, **Walking area** or **Geographical region**.
+`scripts/catalogue_presentation.py` owns and validates these assignments. It
+uses Long-distance trail only when `routeCorridor` proves the named route is
+outlined. Geographical region is reserved for genuinely broad coverage; a
+smaller non-mountainous destination such as Amalfi or Chianti is a Walking
+area. The collection staging workflow adds the country flag, country name and
+classification to each new catalogue title without requiring an app release.
+
 Before acquiring sources, run the collection script with `--preflight` in
 the shell that will publish. It checks Geofabrik, all three GitHub `main`
 branches, read access through the configured R2 remote, and the two authenticated

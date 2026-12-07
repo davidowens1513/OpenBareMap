@@ -17,6 +17,7 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 from detailed_coverage_maps import SPECS, coverage_svg
+from catalogue_presentation import apply_catalogue_presentation
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
@@ -440,6 +441,7 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
         parser.error('--website-repo must contain openbaremap/index.html and site/index.html')
 
     def prepare(plan, count):
+        apply_catalogue_presentation(output / 'worldwide-catalog-v1.json', countries)
         stage_websites(output, website, plan['regions'], countries, groups, count,
                        refresh_coverage=refresh_coverage)
 
