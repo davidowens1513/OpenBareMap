@@ -52,6 +52,7 @@
     "chapada-diamantina": "2.0.0",
     "chianti-via-romea-sanese": "2.0.0",
     "cinque-terre": "2.0.0",
+    "coast-to-coast-path": "2.0.0",
     "cordillera-blanca": "2.0.0",
     "cordillera-huayhuash": "2.0.0",
     "corsica": "2.0.0",
@@ -76,9 +77,11 @@
     "garibaldi-whistler": "2.0.0",
     "grampians-gariwerd": "2.0.0",
     "gran-sasso": "2.0.0",
+    "great-glen-way": "2.0.0",
     "great-ocean-walk": "2.0.0",
     "greenland-arctic-circle-trail": "2.0.0",
     "gros-morne": "2.0.0",
+    "hadrians-wall-path": "2.0.0",
     "heaphy-northwest-kahurangi": "2.0.0",
     "high-atlas-toubkal": "2.0.0",
     "high-tatras": "2.0.1",
@@ -125,6 +128,8 @@
     "norway-central": "2.0.1",
     "norway-north": "2.0.1",
     "norway-south": "2.0.1",
+    "offas-dyke-path-1-chepstow-knighton": "2.0.0",
+    "offas-dyke-path-2-knighton-prestatyn": "2.0.0",
     "oulanka-karhunkierros": "2.0.0",
     "pacific-crest-trail-1-campo-cajon": "2.0.0",
     "pacific-crest-trail-10-snoqualmie-canada-border": "2.0.0",
@@ -140,6 +145,8 @@
     "patagonia-el-chalten": "2.0.0",
     "patagonia-torres-del-paine": "2.0.0",
     "peaks-of-the-balkans": "2.0.0",
+    "pennine-way-1-edale-middleton": "2.0.0",
+    "pennine-way-2-middleton-kirk-yetholm": "2.0.0",
     "picos-de-europa": "2.0.0",
     "pirin": "2.0.0",
     "pontine-islands": "2.0.0",
@@ -161,6 +168,8 @@
     "sierra-nevada": "2.0.0",
     "south-west-coast-path": "2.0.0",
     "southern-kungsleden": "2.0.0",
+    "southern-upland-way-1-portpatrick-melrose": "2.0.0",
+    "southern-upland-way-2-melrose-cockburnspath": "2.0.0",
     "tasman-peninsula-three-capes": "2.0.0",
     "te-araroa-1-northland": "2.0.0",
     "te-araroa-10-otago": "2.0.0",
@@ -3820,6 +3829,76 @@
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/cinque-terre/2.0.0/app-bundles-v1/ios/OpenBareMap-Cinque-Terre-Portofino-iOS-Bundle.zip"
       }
     },
+    "coast-to-coast-path": {
+      "android": {
+        "bytes": 93493732,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "33bc1cb15463bdb9e47a1acc0983ae2e51d778081548aed2e818432c06fd39c3"
+          },
+          "coast": {
+            "derivedFrom": "9351ae7ecf471643e7d88a456dbccf2469717d6245d6222f939cc39e56c79b9c",
+            "path": "maps/coast.mbtiles",
+            "sha256": "df1ed0a8f095a5e752b7c3473e3e076db98e70ba884243a704c9dc7b13eb4bfe"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "1dc91f613a1816b8097479d6118c98a6f53cc39b5a06ca3c88084d7c7f8c046b"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "e119e042a11d4626f8a2801b7b01654738afbee7ce4d9411db871e64e623dbcc"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "9351ae7ecf471643e7d88a456dbccf2469717d6245d6222f939cc39e56c79b9c"
+          }
+        },
+        "instructionsSHA256": "9f4cc77f8f4f9f87d6c5091c0902f3433426181a22ed7f4782b5927230f3e5ed",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/coast-to-coast-path/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/coast-to-coast-path/2.0.0/app-bundles-v1/android/OpenBareMap-Coast-to-Coast-Path-Android-Bundle.zip",
+        "mapManifestSHA256": "fa7cfe126c3041c6e30b7fdd6a04817d14c6bf9d9b55e094c26f6bdb5e142b53",
+        "r2Key": "OpenBareMap/coast-to-coast-path/2.0.0/app-bundles-v1/android/OpenBareMap-Coast-to-Coast-Path-Android-Bundle.zip",
+        "sha256": "2f9736ff6fd7f14624b83b20054a4d3a029d986213e18b4743e39892fc6f086b",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/coast-to-coast-path/2.0.0/app-bundles-v1/android/OpenBareMap-Coast-to-Coast-Path-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 93497098,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "33bc1cb15463bdb9e47a1acc0983ae2e51d778081548aed2e818432c06fd39c3"
+          },
+          "coast": {
+            "derived_from": "9351ae7ecf471643e7d88a456dbccf2469717d6245d6222f939cc39e56c79b9c",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "df1ed0a8f095a5e752b7c3473e3e076db98e70ba884243a704c9dc7b13eb4bfe"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "1dc91f613a1816b8097479d6118c98a6f53cc39b5a06ca3c88084d7c7f8c046b"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "e119e042a11d4626f8a2801b7b01654738afbee7ce4d9411db871e64e623dbcc"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "9351ae7ecf471643e7d88a456dbccf2469717d6245d6222f939cc39e56c79b9c"
+          }
+        },
+        "instructionsSHA256": "0fa6d56ad117e46cda53ba784134d1551f850ffbfe56802ca292fa441f52af50",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/coast-to-coast-path/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/coast-to-coast-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Coast-to-Coast-Path-iOS-Bundle.zip",
+        "mapManifestSHA256": "d1659276a5df917d3c1a0830bdc294a17c43aa48462d141dfc303b7d30d7b407",
+        "r2Key": "OpenBareMap/coast-to-coast-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Coast-to-Coast-Path-iOS-Bundle.zip",
+        "sha256": "8a1997eea490edba34aba54cb87ce4394eea2c4d5a70b6ba04fa29cf5ddb24f9",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/coast-to-coast-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Coast-to-Coast-Path-iOS-Bundle.zip"
+      }
+    },
     "cordillera-blanca": {
       "android": {
         "bytes": 221794115,
@@ -5500,6 +5579,76 @@
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/gran-sasso/2.0.0/app-bundles-v1/ios/OpenBareMap-Gran-Sasso-iOS-Bundle.zip"
       }
     },
+    "great-glen-way": {
+      "android": {
+        "bytes": 47039841,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "b208ac311173f946cade94b0314d7ea804c578eedca655841243c3c3812da3df"
+          },
+          "coast": {
+            "derivedFrom": "442f390e1e934e144d1810ada54b46bf707a26191efc0d41fd8f9b24b998bd4b",
+            "path": "maps/coast.mbtiles",
+            "sha256": "241ee9d4ae7bbf95bf8493549bd88a7b6cdc457acf87fe6370c3245533529488"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "86ed00b77aa8d20e342892f52bf0f541f9a5b595d80cfb0cef3e53de072b2857"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "94390cf98b802fc051b726e50df6408fcb3eb16fb6c95900f3ad38fd1e2c7189"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "442f390e1e934e144d1810ada54b46bf707a26191efc0d41fd8f9b24b998bd4b"
+          }
+        },
+        "instructionsSHA256": "146dfb3b53f6f1afc1da06afc30b0138dd887e7bcf8992382ee8f1c216815a02",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/great-glen-way/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/great-glen-way/2.0.0/app-bundles-v1/android/OpenBareMap-Great-Glen-Way-Android-Bundle.zip",
+        "mapManifestSHA256": "acbbccb69f60182ab7471c80fdbc4e93be73ad2630d1319e373b23448c37c72a",
+        "r2Key": "OpenBareMap/great-glen-way/2.0.0/app-bundles-v1/android/OpenBareMap-Great-Glen-Way-Android-Bundle.zip",
+        "sha256": "5ebbd25f6b5164ffa2f20af5394fb791e2e8d1e482813f84275a70d0ce9ca5bf",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/great-glen-way/2.0.0/app-bundles-v1/android/OpenBareMap-Great-Glen-Way-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 47043195,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "b208ac311173f946cade94b0314d7ea804c578eedca655841243c3c3812da3df"
+          },
+          "coast": {
+            "derived_from": "442f390e1e934e144d1810ada54b46bf707a26191efc0d41fd8f9b24b998bd4b",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "241ee9d4ae7bbf95bf8493549bd88a7b6cdc457acf87fe6370c3245533529488"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "86ed00b77aa8d20e342892f52bf0f541f9a5b595d80cfb0cef3e53de072b2857"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "94390cf98b802fc051b726e50df6408fcb3eb16fb6c95900f3ad38fd1e2c7189"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "442f390e1e934e144d1810ada54b46bf707a26191efc0d41fd8f9b24b998bd4b"
+          }
+        },
+        "instructionsSHA256": "475542d8466a2e173c2f9d9602b15c8ad403fd4f01b5a3aa501c0852f1db4fe9",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/great-glen-way/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/great-glen-way/2.0.0/app-bundles-v1/ios/OpenBareMap-Great-Glen-Way-iOS-Bundle.zip",
+        "mapManifestSHA256": "e88013ddb47a516915e118552f6d26bf4878a16d22af3ca7dba9c19ad9d9757e",
+        "r2Key": "OpenBareMap/great-glen-way/2.0.0/app-bundles-v1/ios/OpenBareMap-Great-Glen-Way-iOS-Bundle.zip",
+        "sha256": "5921be3ef4ec1e4585645a68dff1b29eee01a9915020c6fdac54a05639850965",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/great-glen-way/2.0.0/app-bundles-v1/ios/OpenBareMap-Great-Glen-Way-iOS-Bundle.zip"
+      }
+    },
     "great-ocean-walk": {
       "android": {
         "bytes": 13390641,
@@ -5708,6 +5857,76 @@
         "r2Key": "OpenBareMap/gros-morne/2.0.0/app-bundles-v1/ios/OpenBareMap-Gros-Morne-iOS-Bundle.zip",
         "sha256": "1f1f49497c4b03777025c172b405486f94ae58fbc8abe0462cdc284ed1de18b3",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/gros-morne/2.0.0/app-bundles-v1/ios/OpenBareMap-Gros-Morne-iOS-Bundle.zip"
+      }
+    },
+    "hadrians-wall-path": {
+      "android": {
+        "bytes": 66515492,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "b531e5b30f247bd66e518c9f0d5195086fe1427857b174e16fd043812be4d04f"
+          },
+          "coast": {
+            "derivedFrom": "803aafea1fd08bd11344ddb4fac7f53994f82664928327e4f7722656b9675927",
+            "path": "maps/coast.mbtiles",
+            "sha256": "541634b46fc3740c58a6449d9c1040b6bfa7f4b9dedde289657a0b7285872a12"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "7e17f89cbf9636e0fd4d8070e78114dbe3c89d478004ff46e4fbf8e95883d688"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "dd471804da68a8bbfd29982210bc287b4248ca0a3db3fed65c990f9050d47e3d"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "803aafea1fd08bd11344ddb4fac7f53994f82664928327e4f7722656b9675927"
+          }
+        },
+        "instructionsSHA256": "1adb1f359f1e6d3de20cef88dad6398c1cf5b3a27e2f5015deb5fbc6d2a89a05",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/hadrians-wall-path/2.0.0/app-bundles-v1/android/OpenBareMap-Hadrians-Wall-Path-Android-Bundle.zip",
+        "mapManifestSHA256": "8b176a3eb6676854c7b85dccd619182da4fb67c418d8448e3cbce7abbfc9d49d",
+        "r2Key": "OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/android/OpenBareMap-Hadrians-Wall-Path-Android-Bundle.zip",
+        "sha256": "c0968080174bc1ec8f5556d28702d3be975dab4334cb488f07abc7023529f427",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/android/OpenBareMap-Hadrians-Wall-Path-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 66518857,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "b531e5b30f247bd66e518c9f0d5195086fe1427857b174e16fd043812be4d04f"
+          },
+          "coast": {
+            "derived_from": "803aafea1fd08bd11344ddb4fac7f53994f82664928327e4f7722656b9675927",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "541634b46fc3740c58a6449d9c1040b6bfa7f4b9dedde289657a0b7285872a12"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "7e17f89cbf9636e0fd4d8070e78114dbe3c89d478004ff46e4fbf8e95883d688"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "dd471804da68a8bbfd29982210bc287b4248ca0a3db3fed65c990f9050d47e3d"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "803aafea1fd08bd11344ddb4fac7f53994f82664928327e4f7722656b9675927"
+          }
+        },
+        "instructionsSHA256": "d9f7fa9c0733314cbae033a974942f85a83b2fb45790908a0a84e3c2f816839a",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/hadrians-wall-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Hadrians-Wall-Path-iOS-Bundle.zip",
+        "mapManifestSHA256": "e667d16c444bdbc23d23b660ddae5b2704b2b3750a248310ae2f85f2a594ffaa",
+        "r2Key": "OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Hadrians-Wall-Path-iOS-Bundle.zip",
+        "sha256": "060d05fb3f6d713a2938988ce1b955f5ab582da4ed2e253da8904a15da671ac1",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Hadrians-Wall-Path-iOS-Bundle.zip"
       }
     },
     "heaphy-northwest-kahurangi": {
@@ -8930,6 +9149,146 @@
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/norway-south/2.0.1/app-bundles-v1/ios/OpenBareMap-Norway-South-iOS-Bundle.zip"
       }
     },
+    "offas-dyke-path-1-chepstow-knighton": {
+      "android": {
+        "bytes": 49978160,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "949889a9c816926d20788025ffbcbd6227fe5f2f037ccec599cc119d19f3d3bf"
+          },
+          "coast": {
+            "derivedFrom": "f39c8e0b8fac5060fefdab0ac8fd8cc1016d4fe1646a3fcfa4ea7241110c6aa1",
+            "path": "maps/coast.mbtiles",
+            "sha256": "9404f42eecce1249ceef172eccd8e05677d8fc22433a288c70f606699218e1ed"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "0db5216d9bcaad064ee04c9571cb683b143c31892ec105e60608203ce9f52f4a"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "2e67f1d25b5f32242dd9fd742194c66aabbd51dc09d42aa5286a4e33f3407394"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "f39c8e0b8fac5060fefdab0ac8fd8cc1016d4fe1646a3fcfa4ea7241110c6aa1"
+          }
+        },
+        "instructionsSHA256": "4a5cadf6692a469a58d1e1ac6f848067d6988e50b1690571d87192370f83fc27",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/android/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton-Android-Bundle.zip",
+        "mapManifestSHA256": "d46a11b1b1ed9432cec56ee27ab5232a61d0d04bb62ec7fb1de78cfc86b0f6d2",
+        "r2Key": "OpenBareMap/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/android/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton-Android-Bundle.zip",
+        "sha256": "278816bcb0487b5ae5da45679fffe9aadd08957eb024882097977aff036b4c77",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/android/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 49981562,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "949889a9c816926d20788025ffbcbd6227fe5f2f037ccec599cc119d19f3d3bf"
+          },
+          "coast": {
+            "derived_from": "f39c8e0b8fac5060fefdab0ac8fd8cc1016d4fe1646a3fcfa4ea7241110c6aa1",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "9404f42eecce1249ceef172eccd8e05677d8fc22433a288c70f606699218e1ed"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "0db5216d9bcaad064ee04c9571cb683b143c31892ec105e60608203ce9f52f4a"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "2e67f1d25b5f32242dd9fd742194c66aabbd51dc09d42aa5286a4e33f3407394"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "f39c8e0b8fac5060fefdab0ac8fd8cc1016d4fe1646a3fcfa4ea7241110c6aa1"
+          }
+        },
+        "instructionsSHA256": "7ea03a4ba17f265e02cb60aff1a69bc5189c8f1d097cb63310380e131c12c43b",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/ios/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton-iOS-Bundle.zip",
+        "mapManifestSHA256": "67e78f985043316200aa6d10f981337b7b05e12eb42a11ea4743ac2b95def60e",
+        "r2Key": "OpenBareMap/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/ios/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton-iOS-Bundle.zip",
+        "sha256": "7de5e931de79865bbe2bcc269759f9e0259561d5d687cc243ff86acef5610229",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-1-chepstow-knighton/2.0.0/app-bundles-v1/ios/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton-iOS-Bundle.zip"
+      }
+    },
+    "offas-dyke-path-2-knighton-prestatyn": {
+      "android": {
+        "bytes": 64792287,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "0dfe3b57be858c14858a6399e594fc97685e0675a2a0c1575c27c4a302bdef59"
+          },
+          "coast": {
+            "derivedFrom": "e91450cbc44c842e1d9be58846a50182bce92060d31a2fadb70b061786d893ee",
+            "path": "maps/coast.mbtiles",
+            "sha256": "a966e009c125a327f53fbc0c331740d5a3fac47af6108f27ecf6b9f17c3962f6"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "44c039d2ff037a01a55cd95c2889f394d647e47295b5666c1a72e6035eb488f6"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "b7870953c9a5f035b650c454d3062c8ec65beff60bb5ca15fb1304ca8d126b9c"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "e91450cbc44c842e1d9be58846a50182bce92060d31a2fadb70b061786d893ee"
+          }
+        },
+        "instructionsSHA256": "c1c51d1a669325d427209e3cc99d7204ba7e44ada45474cbdfdaea738cecdb44",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/android/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn-Android-Bundle.zip",
+        "mapManifestSHA256": "1eb39bb24a9232d497e3dabe9d41f47e5e227ab60333c6d99554fed0b566c53d",
+        "r2Key": "OpenBareMap/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/android/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn-Android-Bundle.zip",
+        "sha256": "371c4d0586dd97276a3329ffd3a5dc0fa11b36f7f30ec9392a82e438af7925ce",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/android/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 64795692,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "0dfe3b57be858c14858a6399e594fc97685e0675a2a0c1575c27c4a302bdef59"
+          },
+          "coast": {
+            "derived_from": "e91450cbc44c842e1d9be58846a50182bce92060d31a2fadb70b061786d893ee",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "a966e009c125a327f53fbc0c331740d5a3fac47af6108f27ecf6b9f17c3962f6"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "44c039d2ff037a01a55cd95c2889f394d647e47295b5666c1a72e6035eb488f6"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "b7870953c9a5f035b650c454d3062c8ec65beff60bb5ca15fb1304ca8d126b9c"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "e91450cbc44c842e1d9be58846a50182bce92060d31a2fadb70b061786d893ee"
+          }
+        },
+        "instructionsSHA256": "4710d74c0e1473f049785df111008e6a80621271e4edb6410a9eea7349d47dc9",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/ios/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn-iOS-Bundle.zip",
+        "mapManifestSHA256": "16412a7d8b753de59044ad3fb0bc2f9eafb81ab0e1751a6de84c064b2dd3d942",
+        "r2Key": "OpenBareMap/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/ios/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn-iOS-Bundle.zip",
+        "sha256": "2dddbff1b69259ccab2949afcc89f0e653a0af44d08fcbd2235e959267a511aa",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/offas-dyke-path-2-knighton-prestatyn/2.0.0/app-bundles-v1/ios/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn-iOS-Bundle.zip"
+      }
+    },
     "oulanka-karhunkierros": {
       "android": {
         "bytes": 28558019,
@@ -9978,6 +10337,146 @@
         "r2Key": "OpenBareMap/peaks-of-the-balkans/2.0.0/app-bundles-v1/ios/OpenBareMap-Peaks-of-the-Balkans-iOS-Bundle.zip",
         "sha256": "5dcdeffc2a23fa8b710014b5c45f9d6a4c39b69018ea517ffe007dea7be78764",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/peaks-of-the-balkans/2.0.0/app-bundles-v1/ios/OpenBareMap-Peaks-of-the-Balkans-iOS-Bundle.zip"
+      }
+    },
+    "pennine-way-1-edale-middleton": {
+      "android": {
+        "bytes": 89592687,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "fa9d9d3e39f1e5f975c859f0fcad1da928ffe3c462fac3268ac5c61c0055c41e"
+          },
+          "coast": {
+            "derivedFrom": "137ddb9faec7a0add68be25633202237617feb96a35938e3a4a8d9e8f684e0a3",
+            "path": "maps/coast.mbtiles",
+            "sha256": "17af7a80828f3b6502a2159851e5e3fd3cbe495614943091cbf7496487d8d51c"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "e01b503adaad8f054da66451ffb9fa392fd8c5ba8ca5a84b738e783cf0e9a266"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "d0c47e4b6bae474109d361655198fc4699124de4da768b287f6e8ed73b1bc173"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "137ddb9faec7a0add68be25633202237617feb96a35938e3a4a8d9e8f684e0a3"
+          }
+        },
+        "instructionsSHA256": "ea9312ac8eca04f4abcfe652b3469949b59596b2475aa08c5bf0b17241ee7c84",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/android/OpenBareMap-Pennine-Way-1-of-2-Edale-Middleton-in-Teesdale-Android-Bundle.zip",
+        "mapManifestSHA256": "9e98c1cdcc0bb2cc2ad10d28a24b31f25f4370179fe118f7b1aee13b99516ca0",
+        "r2Key": "OpenBareMap/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/android/OpenBareMap-Pennine-Way-1-of-2-Edale-Middleton-in-Teesdale-Android-Bundle.zip",
+        "sha256": "a1cee19d4762c57c49aaaf75cadb5b2289850fbc9f4dbaa00f1e43c968a0d013",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/android/OpenBareMap-Pennine-Way-1-of-2-Edale-Middleton-in-Teesdale-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 89596086,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "fa9d9d3e39f1e5f975c859f0fcad1da928ffe3c462fac3268ac5c61c0055c41e"
+          },
+          "coast": {
+            "derived_from": "137ddb9faec7a0add68be25633202237617feb96a35938e3a4a8d9e8f684e0a3",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "17af7a80828f3b6502a2159851e5e3fd3cbe495614943091cbf7496487d8d51c"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "e01b503adaad8f054da66451ffb9fa392fd8c5ba8ca5a84b738e783cf0e9a266"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "d0c47e4b6bae474109d361655198fc4699124de4da768b287f6e8ed73b1bc173"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "137ddb9faec7a0add68be25633202237617feb96a35938e3a4a8d9e8f684e0a3"
+          }
+        },
+        "instructionsSHA256": "60672fd4a6d7969626ea74dfb221e9776ceff8dd53875a7325c4e5858bb66c06",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/ios/OpenBareMap-Pennine-Way-1-of-2-Edale-Middleton-in-Teesdale-iOS-Bundle.zip",
+        "mapManifestSHA256": "6fd0ec7fa5377f9d8ea934a4890bb7793c492d8f427ef3d5c86ef652fd35e841",
+        "r2Key": "OpenBareMap/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/ios/OpenBareMap-Pennine-Way-1-of-2-Edale-Middleton-in-Teesdale-iOS-Bundle.zip",
+        "sha256": "1732af1903767ebec77ad18852a54c159b3621d0559d0b5d1f85f084eaf65bd5",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-1-edale-middleton/2.0.0/app-bundles-v1/ios/OpenBareMap-Pennine-Way-1-of-2-Edale-Middleton-in-Teesdale-iOS-Bundle.zip"
+      }
+    },
+    "pennine-way-2-middleton-kirk-yetholm": {
+      "android": {
+        "bytes": 51840900,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "0f69daf37fa84b4f1c129b4b15c6762fb63be0c4f28fba36f2e3649184df0441"
+          },
+          "coast": {
+            "derivedFrom": "9c5d1fc2b94952f344a8c88606eaba5cc2da824d6e46b205593665d9d71db35d",
+            "path": "maps/coast.mbtiles",
+            "sha256": "9ab4529eca9d5c00ca122891a50e30d37caa207f50d25f8bad133af395351a03"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "e6dc491c23c14f8c9c650fc772fc1ccdfd3b011580570bf29cfc1517837da38e"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "28196879d1f1984c540ca43c21555eee854eea35fafb0ecd59fde4e5b15c5fda"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "9c5d1fc2b94952f344a8c88606eaba5cc2da824d6e46b205593665d9d71db35d"
+          }
+        },
+        "instructionsSHA256": "fa6ec5e3c5633dcdc915654ff564b6317df90407847c46460e8fac2b65c62c64",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/android/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm-Android-Bundle.zip",
+        "mapManifestSHA256": "bafdce978237c525e6dae6d2f3f041c9da727640c01cf057b326171ff35d9694",
+        "r2Key": "OpenBareMap/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/android/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm-Android-Bundle.zip",
+        "sha256": "0e2817f93a9afb4395fe6bfb1b11973d8b3b6c672bdc21db1bc7642bfe0c5574",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/android/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 51844314,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "0f69daf37fa84b4f1c129b4b15c6762fb63be0c4f28fba36f2e3649184df0441"
+          },
+          "coast": {
+            "derived_from": "9c5d1fc2b94952f344a8c88606eaba5cc2da824d6e46b205593665d9d71db35d",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "9ab4529eca9d5c00ca122891a50e30d37caa207f50d25f8bad133af395351a03"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "e6dc491c23c14f8c9c650fc772fc1ccdfd3b011580570bf29cfc1517837da38e"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "28196879d1f1984c540ca43c21555eee854eea35fafb0ecd59fde4e5b15c5fda"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "9c5d1fc2b94952f344a8c88606eaba5cc2da824d6e46b205593665d9d71db35d"
+          }
+        },
+        "instructionsSHA256": "796f11c63d5ace7e1bf933e8780ae1ced1055ef8f4b62cf1697fee8f4f5f7667",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/ios/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm-iOS-Bundle.zip",
+        "mapManifestSHA256": "341c2a2ad581a96cdb215cc9c6a16cab6c065f0d7ff40b0de8222740610cb635",
+        "r2Key": "OpenBareMap/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/ios/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm-iOS-Bundle.zip",
+        "sha256": "4183fe69fe62744ed56fa962f2afcd42696845f4324eeba5eadf540d045d902e",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/pennine-way-2-middleton-kirk-yetholm/2.0.0/app-bundles-v1/ios/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm-iOS-Bundle.zip"
       }
     },
     "picos-de-europa": {
@@ -11448,6 +11947,146 @@
         "r2Key": "OpenBareMap/southern-kungsleden/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Kungsleden-iOS-Bundle.zip",
         "sha256": "cd56007fc6bbbf3239292ac69c9a8ca02aaad61798af54ebac054fb2225c57d7",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-kungsleden/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Kungsleden-iOS-Bundle.zip"
+      }
+    },
+    "southern-upland-way-1-portpatrick-melrose": {
+      "android": {
+        "bytes": 69635209,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "491faa252241d93b4c5f14000e9116a5104d65c2f8ba26fe8502ffeb61f5b2aa"
+          },
+          "coast": {
+            "derivedFrom": "45b01c93dee5e047befb269cc7476bd712635ec10293f319514a8480fc369824",
+            "path": "maps/coast.mbtiles",
+            "sha256": "e9543317306ecd72f91a3ce4082b7e2b6cc49bd1d53ffa8d7107b4cd6b64b40e"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "383ce83b6edb76591cfdf4fa5ff8d47a8a15a8c85ccccadfb37d6615a1368c90"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "5aef1d16bf8a20c750774c4ea8b1c31e05c9df4df1e7da8a4893b14821e64cfb"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "45b01c93dee5e047befb269cc7476bd712635ec10293f319514a8480fc369824"
+          }
+        },
+        "instructionsSHA256": "fb802aaf36b08561a84786e1fed662342a02d75a839891f449612559b4542e40",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/android/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose-Android-Bundle.zip",
+        "mapManifestSHA256": "c5835bb20bed57f2bc3f956770c73dfc2c4d2091fb307710cee92b90b8a81f0b",
+        "r2Key": "OpenBareMap/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/android/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose-Android-Bundle.zip",
+        "sha256": "74cef367e0075705c28f3207468dc121f543d0fcab989d23420e113740d9aed3",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/android/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 69638622,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "491faa252241d93b4c5f14000e9116a5104d65c2f8ba26fe8502ffeb61f5b2aa"
+          },
+          "coast": {
+            "derived_from": "45b01c93dee5e047befb269cc7476bd712635ec10293f319514a8480fc369824",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "e9543317306ecd72f91a3ce4082b7e2b6cc49bd1d53ffa8d7107b4cd6b64b40e"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "383ce83b6edb76591cfdf4fa5ff8d47a8a15a8c85ccccadfb37d6615a1368c90"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "5aef1d16bf8a20c750774c4ea8b1c31e05c9df4df1e7da8a4893b14821e64cfb"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "45b01c93dee5e047befb269cc7476bd712635ec10293f319514a8480fc369824"
+          }
+        },
+        "instructionsSHA256": "d107732b4f2d5eb1ed8f63058726336fe23f4c98a178a23c9a10a8bc867df46c",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose-iOS-Bundle.zip",
+        "mapManifestSHA256": "05cc5dee7f569475fbef6f1ad2940a66a7d4468e82982fc6668ffe0193de1956",
+        "r2Key": "OpenBareMap/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose-iOS-Bundle.zip",
+        "sha256": "e7cd04b3b878a60b487d2099b5ab67e339f6c7c24c5d21d07cfcb316ea98ca21",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-1-portpatrick-melrose/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose-iOS-Bundle.zip"
+      }
+    },
+    "southern-upland-way-2-melrose-cockburnspath": {
+      "android": {
+        "bytes": 30360601,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "621af1d54403d451e202c8a66d65ac8c2c510b4d10359bc376f2e916390dd222"
+          },
+          "coast": {
+            "derivedFrom": "e47c7496d03e783305654ca4432069d5501b7383d16a2db147d01554a1ec3baf",
+            "path": "maps/coast.mbtiles",
+            "sha256": "3822e9374370d41a9c873117394baba516508e0ac8a5b90575c41eddd8cd8922"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "fb0d30479ffed2fedd512fef4b77832b212aa480bb7435cd2183321c308fe2e7"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "9f9a1501c1e420d9574987919f79cf3826253ea7a02205a6f77674d375342f22"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "e47c7496d03e783305654ca4432069d5501b7383d16a2db147d01554a1ec3baf"
+          }
+        },
+        "instructionsSHA256": "840a1b21347d933c3ca6c4f3a60f3c052552058db6f04f9799ea3ebea1a99cd0",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/android/OpenBareMap-Southern-Upland-Way-2-of-2-Melrose-Cockburnspath-Android-Bundle.zip",
+        "mapManifestSHA256": "644fcf036a0bd857fc8c3ce87bf38c7be75fecc400061421c6bea7596e3af852",
+        "r2Key": "OpenBareMap/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/android/OpenBareMap-Southern-Upland-Way-2-of-2-Melrose-Cockburnspath-Android-Bundle.zip",
+        "sha256": "a8b1b54a6f985750be82c486289b93c168c6daa32eae0ab57373b3cd2ca5349e",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/android/OpenBareMap-Southern-Upland-Way-2-of-2-Melrose-Cockburnspath-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 30364013,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "621af1d54403d451e202c8a66d65ac8c2c510b4d10359bc376f2e916390dd222"
+          },
+          "coast": {
+            "derived_from": "e47c7496d03e783305654ca4432069d5501b7383d16a2db147d01554a1ec3baf",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "3822e9374370d41a9c873117394baba516508e0ac8a5b90575c41eddd8cd8922"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "fb0d30479ffed2fedd512fef4b77832b212aa480bb7435cd2183321c308fe2e7"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "9f9a1501c1e420d9574987919f79cf3826253ea7a02205a6f77674d375342f22"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "e47c7496d03e783305654ca4432069d5501b7383d16a2db147d01554a1ec3baf"
+          }
+        },
+        "instructionsSHA256": "4c98df35e4612fe474f8d88c220b50aaecb8d6f3ae456c57b0b4f129e05288cd",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Upland-Way-2-of-2-Melrose-Cockburnspath-iOS-Bundle.zip",
+        "mapManifestSHA256": "22e40a95a87c269cc2bdb85a1c83284025b51bb346549d16f1108f7ec77597f3",
+        "r2Key": "OpenBareMap/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Upland-Way-2-of-2-Melrose-Cockburnspath-iOS-Bundle.zip",
+        "sha256": "eab41919abc79f971c93740962adc16bd358c80208f964900dc7a064735c7b8b",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/southern-upland-way-2-melrose-cockburnspath/2.0.0/app-bundles-v1/ios/OpenBareMap-Southern-Upland-Way-2-of-2-Melrose-Cockburnspath-iOS-Bundle.zip"
       }
     },
     "tasman-peninsula-three-capes": {

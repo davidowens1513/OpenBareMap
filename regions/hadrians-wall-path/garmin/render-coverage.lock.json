@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -3.3689424992695653,
+    54.80839280470027,
+    -1.3740263761869198,
+    55.12874624284685
+  ],
+  "contextEnvelope": [
+    -3.3689424992695653,
+    54.80839280470027,
+    -1.3740263761869198,
+    55.12874624284685
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 66581,
+    "path": "regions/hadrians-wall-path/garmin/render-coverage.geojson",
+    "sha256": "a913e75bd34085fb6e3c431b5b522430837ee161dddf9fb7304804f53f44c20b"
+  },
+  "inputs": [
+    {
+      "path": "regions/hadrians-wall-path/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "92f81d0f73211addac9189d2657545249e99da12a41b81a587d3e844635d7782"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bowness-on-solway": [
+      -3.23,
+      54.953
+    ],
+    "carlisle": [
+      -2.934,
+      54.895
+    ],
+    "once-brewed": [
+      -2.39,
+      55.003
+    ],
+    "wallsend": [
+      -1.532,
+      54.988
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "hadrians-wall-path",
+  "transparentNativeMap": true
+}

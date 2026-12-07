@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Offa\u2019s Dyke Path from Chepstow to Knighton, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26771456,
+      "path": "releases/offas-dyke-path-1-chepstow-knighton/2.0.0/maps/basemap.mbtiles",
+      "sha256": "949889a9c816926d20788025ffbcbd6227fe5f2f037ccec599cc119d19f3d3bf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "eab1f53175a6557b25f48a3b4f75e155b03bd5e1c300fe2951d15861c40eca50",
+        "tile_count": 1613
+      }
+    },
+    "grid": {
+      "bytes": 491520,
+      "path": "releases/offas-dyke-path-1-chepstow-knighton/2.0.0/maps/grid.mbtiles",
+      "sha256": "0db5216d9bcaad064ee04c9571cb683b143c31892ec105e60608203ce9f52f4a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "25c7a4cdc181baca78b4d8ce0bed79691177aca57308912d864519ae333e6874",
+        "tile_count": 1581
+      }
+    },
+    "hillshade": {
+      "bytes": 3420160,
+      "path": "releases/offas-dyke-path-1-chepstow-knighton/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2e67f1d25b5f32242dd9fd742194c66aabbd51dc09d42aa5286a4e33f3407394",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5f2d904be7adadf1e893fa2d070522bb6dd1a26ff3aeefdee091f112905f723a",
+        "tile_count": 143
+      }
+    },
+    "topography": {
+      "bytes": 12988416,
+      "path": "releases/offas-dyke-path-1-chepstow-knighton/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f39c8e0b8fac5060fefdab0ac8fd8cc1016d4fe1646a3fcfa4ea7241110c6aa1",
+      "validation": {
+        "empty_tile_count": 52172,
+        "logical_tiles_sha256": "d3c37785a8fd20f068651978dd0797ff9e27e2e39bfa6582fb70300b8ebebf1d",
+        "tile_count": 56973
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10463232,
+    "path": "regions/offas-dyke-path-1-chepstow-knighton/garmin/dist/OpenBareMap-Offas-Dyke-Path-1-of-2-Chepstow-Knighton.img",
+    "sha256": "f3513ae4fc59330f84a9dc9103a9cf9e40fe98f4884a52050b75d571b97fb186"
+  },
+  "geometryReport": {
+    "path": "build/offas-dyke-path-1-chepstow-knighton-geometry/geometry-report.json",
+    "sha256": "a1604d6e397033dab3c489cad52ed4257595d8080fcf87cb5b0d615c47021169"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 43300275,
+    "footprintSHA256": "ad2e9497c43a185010ebd9ce7d342db8291795a6de4e943e6bb55483d2b32a92",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/offas-dyke-path-1-chepstow-knighton/offas-dyke-path-1-chepstow-knighton-261205.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "d1000dd3eae10afd607e50ce3b184b4e0dd7ba7ecabcf5b521f1b629cc9c8ee6",
+    "snapshot_date": "2026-12-05",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49949591,
+        "path": "regions/offas-dyke-path-1-chepstow-knighton/android/OpenBareMap-Android.zip",
+        "sha256": "0152c32154d34a2a193a335bf0c6e91bd48a32eade968ba6fe4dcbeefa0796a1"
+      },
+      "checksumsSHA256": "814439ed8467c8dd5194b997ac54f145db0f038a97e89a9ccbee4d81486d2dd6",
+      "manifestSHA256": "d46a11b1b1ed9432cec56ee27ab5232a61d0d04bb62ec7fb1de78cfc86b0f6d2",
+      "path": "regions/offas-dyke-path-1-chepstow-knighton/android",
+      "validationSHA256": "1589513fd7648b904aeb226df4e3f19292377661d0e6301778f63bd6dce9a024"
+    },
+    "ios": {
+      "checksumsSHA256": "2461a59a8c30589b944f04725e5c4b2a21b872983074c5220b2522760feb6d64",
+      "manifestSHA256": "67e78f985043316200aa6d10f981337b7b05e12eb42a11ea4743ac2b95def60e",
+      "path": "regions/offas-dyke-path-1-chepstow-knighton/ios",
+      "validationSHA256": "4fbff70459728dd2834cc6d71f3240d293689cd0be8bf89ac29a51f34f6fa8f1"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "offas-dyke-path-1-chepstow-knighton",
+  "styleSHA256": "8ce45b2bec6f7aa4535c95872975e817906d3637d1b8016e4f8e79a8370a0daf",
+  "terrainLockSHA256": "12d9f9e22a645359cb1fffa9e6b0136f72bc7adfe3ae8e7ec22945de8cafa66a",
+  "validation": "validation.json"
+}

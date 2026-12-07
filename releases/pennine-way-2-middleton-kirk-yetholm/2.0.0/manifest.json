@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pennine Way from Middleton-in-Teesdale to Kirk Yetholm, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 25796608,
+      "path": "releases/pennine-way-2-middleton-kirk-yetholm/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0f69daf37fa84b4f1c129b4b15c6762fb63be0c4f28fba36f2e3649184df0441",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1a93b36aa253185e1b59f10dce1ac23b81479931d4eb0798e18f6d3ede31f706",
+        "tile_count": 2615
+      }
+    },
+    "grid": {
+      "bytes": 753664,
+      "path": "releases/pennine-way-2-middleton-kirk-yetholm/2.0.0/maps/grid.mbtiles",
+      "sha256": "e6dc491c23c14f8c9c650fc772fc1ccdfd3b011580570bf29cfc1517837da38e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "48f8bb158bf77595dd63900b432629feb7ae4286cec7b55e36112a11cef08823",
+        "tile_count": 2553
+      }
+    },
+    "hillshade": {
+      "bytes": 4866048,
+      "path": "releases/pennine-way-2-middleton-kirk-yetholm/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "28196879d1f1984c540ca43c21555eee854eea35fafb0ecd59fde4e5b15c5fda",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ab131a8e478575f0a657f37043167ccc381d03c37b781829399ca37fe41b7e87",
+        "tile_count": 224
+      }
+    },
+    "topography": {
+      "bytes": 14696448,
+      "path": "releases/pennine-way-2-middleton-kirk-yetholm/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9c5d1fc2b94952f344a8c88606eaba5cc2da824d6e46b205593665d9d71db35d",
+      "validation": {
+        "empty_tile_count": 47231,
+        "logical_tiles_sha256": "e03bed74cd91befbb0b6d3d657f6585e17503d5eb87a70b0560beb5296e7dc66",
+        "tile_count": 52825
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12212224,
+    "path": "regions/pennine-way-2-middleton-kirk-yetholm/garmin/dist/OpenBareMap-Pennine-Way-2-of-2-Middleton-in-Teesdale-Kirk-Yetholm.img",
+    "sha256": "63efb3952a4b594a842d8798c0cf81e5bbea50d26697c62d434965db21effc11"
+  },
+  "geometryReport": {
+    "path": "build/pennine-way-2-middleton-kirk-yetholm-geometry/geometry-report.json",
+    "sha256": "3674b1f66f478a8beef5daf5502177e37713616b68e2a1d0584f11bb93291fc1"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 40278601,
+    "footprintSHA256": "adb530ae2399b09313afa7970179cc51c097617dd02c3c840cf1cae9a54fec64",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/pennine-way-2-middleton-kirk-yetholm/pennine-way-2-middleton-kirk-yetholm-261205.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "92f4cf85687cf6e42b8742853a7919764d5b18a4dae5e3cbe3c052bfc04f1969",
+    "snapshot_date": "2026-12-05",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 51812317,
+        "path": "regions/pennine-way-2-middleton-kirk-yetholm/android/OpenBareMap-Android.zip",
+        "sha256": "d89d529f082d6695c7c8861f1959d5fe57c8acd2439988b954ea753979210348"
+      },
+      "checksumsSHA256": "ccd38ef2aa742c90fe433eee8a5b55650aaa81e842bbe95aa4c01402c6743f87",
+      "manifestSHA256": "bafdce978237c525e6dae6d2f3f041c9da727640c01cf057b326171ff35d9694",
+      "path": "regions/pennine-way-2-middleton-kirk-yetholm/android",
+      "validationSHA256": "65cd68447f43edd4f7d3e069368cc615e21bdda00d518ff2de90bb1583487911"
+    },
+    "ios": {
+      "checksumsSHA256": "ea7aad00ec8d1dd685119fd4b9985eabcd2a60d4895452822784f3cd0bd1f9a5",
+      "manifestSHA256": "341c2a2ad581a96cdb215cc9c6a16cab6c065f0d7ff40b0de8222740610cb635",
+      "path": "regions/pennine-way-2-middleton-kirk-yetholm/ios",
+      "validationSHA256": "3322a54652c3624c1ba51710eddea672d2fd26bc9154d0dda4fdc02da165c8f5"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pennine-way-2-middleton-kirk-yetholm",
+  "styleSHA256": "688cde135e352f8fe72e04630bd3124e047fc1609b6922d6bb676829fcc70f2c",
+  "terrainLockSHA256": "36f0cfc8911b8d96d04ef1d5384675677c823031f9441fb0940c79a67397d137",
+  "validation": "validation.json"
+}

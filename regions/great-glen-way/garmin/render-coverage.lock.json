@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -5.282630294950412,
+    56.731075836891264,
+    -4.058654452533944,
+    57.56571291269315
+  ],
+  "contextEnvelope": [
+    -5.282630294950412,
+    56.731075836891264,
+    -4.058654452533944,
+    57.56571291269315
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 54226,
+    "path": "regions/great-glen-way/garmin/render-coverage.geojson",
+    "sha256": "362e4e76a2d600c43040fffee14664935c641017a28760d61a304a7fea81019d"
+  },
+  "inputs": [
+    {
+      "path": "regions/great-glen-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d15bc2c2232304ed2934e6c926cfbc4897a46af5bf53406880e8c035cf78ac11"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "drumnadrochit": [
+      -4.48,
+      57.335
+    ],
+    "fort-augustus": [
+      -4.682,
+      57.144
+    ],
+    "fort-william": [
+      -5.105,
+      56.817
+    ],
+    "inverness": [
+      -4.224,
+      57.477
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "great-glen-way",
+  "transparentNativeMap": true
+}

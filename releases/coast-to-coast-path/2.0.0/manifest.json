@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Coast to Coast Path from St Bees to Robin Hood\u2019s Bay, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 59117568,
+      "path": "releases/coast-to-coast-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "33bc1cb15463bdb9e47a1acc0983ae2e51d778081548aed2e818432c06fd39c3",
+      "validation": {
+        "empty_tile_count": 323,
+        "logical_tiles_sha256": "7356a5f776c407ca9178d5934cc8f32c8e52ab8159eb1260f44c7fe9100dd1b4",
+        "tile_count": 3722
+      }
+    },
+    "grid": {
+      "bytes": 1081344,
+      "path": "releases/coast-to-coast-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "1dc91f613a1816b8097479d6118c98a6f53cc39b5a06ca3c88084d7c7f8c046b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "73ff14ad4ac46902b00f1425acab0f6d2c111a9761e0a3c09615bfe0fce416af",
+        "tile_count": 3651
+      }
+    },
+    "hillshade": {
+      "bytes": 6533120,
+      "path": "releases/coast-to-coast-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e119e042a11d4626f8a2801b7b01654738afbee7ce4d9411db871e64e623dbcc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4b2d22f8e1a3aaaae853900a44fac1b6979382d86b53eda8d1bc00ab04c94d0f",
+        "tile_count": 301
+      }
+    },
+    "topography": {
+      "bytes": 20156416,
+      "path": "releases/coast-to-coast-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9351ae7ecf471643e7d88a456dbccf2469717d6245d6222f939cc39e56c79b9c",
+      "validation": {
+        "empty_tile_count": 48179,
+        "logical_tiles_sha256": "889accd6cc8ce3a7118aca26a5ee736e4ec460b2e3772f95f83c5ef8173771f8",
+        "tile_count": 54546
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21262336,
+    "path": "regions/coast-to-coast-path/garmin/dist/OpenBareMap-Coast-to-Coast-Path.img",
+    "sha256": "2f7de478ed33d11a929c3c3bf6cb10646eaf220820ea6193eebb49ae0c98858e"
+  },
+  "geometryReport": {
+    "path": "build/coast-to-coast-path-geometry/geometry-report.json",
+    "sha256": "8f9a258b2fe3d726aa062954decc180f80f7a6ae16cfa3d161e99515861983ec"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 60197163,
+    "footprintSHA256": "53f6c2ac67d15eba0627b90cc4a11422e80bcd24a94b9026026eb88428ef7e3f",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/coast-to-coast-path/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "368b9bcad755f530384d86c79b94cbd8c80fe02d51db915c0b82cf9de5443bdd",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 93465214,
+        "path": "regions/coast-to-coast-path/android/OpenBareMap-Android.zip",
+        "sha256": "85689b88ffd35b2e65a3b1671509ae810741378b5d0a40dff01e391ef93d6aac"
+      },
+      "checksumsSHA256": "9ffdb6c3df6b9cbc4abf654c91f2189e8e33e1aba8653802a25f907307855ee1",
+      "manifestSHA256": "fa7cfe126c3041c6e30b7fdd6a04817d14c6bf9d9b55e094c26f6bdb5e142b53",
+      "path": "regions/coast-to-coast-path/android",
+      "validationSHA256": "8d82497267960b6ab93e70353121403b2917ee6d0acff5b106dd14df1cc24b3c"
+    },
+    "ios": {
+      "checksumsSHA256": "4f9fc76026c333bedf84a99a30fa25b03400651fd7f50ab6ef3f775eb9c943ee",
+      "manifestSHA256": "d1659276a5df917d3c1a0830bdc294a17c43aa48462d141dfc303b7d30d7b407",
+      "path": "regions/coast-to-coast-path/ios",
+      "validationSHA256": "a65e98fa7dd064fdee6e02676c1c08bc97b7ce9ca8ff486e8e708d23411cfc39"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "coast-to-coast-path",
+  "styleSHA256": "c49c0f949f051e3ca29568f408ab6a6c900e1c9078b1c965b21e72b434dad987",
+  "terrainLockSHA256": "af5a0fb1e62c6caea968cceeadf14ea7adc769cef6dea785d6be7967547a48f3",
+  "validation": "validation.json"
+}

@@ -1770,6 +1770,42 @@ python3 scripts/stage_uk_ireland_trails.py \
   --worldwide-repo /path/to/BareGPS-Worldwide
 ```
 
+## British long-distance routes
+
+This batch adds six formally mapped British long-distance routes in nine
+route-corridor editions: Hadrian’s Wall Path and Great Glen Way as individual
+maps; the complete Coast to Coast Path as one map; and Pennine Way, Offa’s Dyke
+Path and Southern Upland Way as two-map sets. Numbered titles use the established
+`Route 1/X Section` convention, and every set has combined iOS, Android and
+Garmin downloads as well as its individual map pages.
+
+The route overlays expand pinned OpenStreetMap walking relations from the 5
+December 2026 Geofabrik extracts. Each map is clipped to a 10 km corridor around
+the actual linework; no straight connectors are invented. The route relations,
+source checksums, measured length and coverage checksum are recorded in each
+edition’s `boundary-source.json`. All maps use British National Grid,
+Copernicus GLO-30 terrain, 20 m contours, mobile build `r3`, Garmin package
+`2.0.0-r1` and dedicated Garmin family IDs in the 5079–5089 range.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/prepare_british_long_routes.py
+python3 scripts/build_british_long_routes.py --sources-only
+python3 scripts/build_british_long_routes.py
+python3 scripts/stage_british_long_routes.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+python3 scripts/build_map_set_packages.py \
+  --sets pennine-way offas-dyke-path southern-upland-way \
+  --catalog work/british-long-routes-publication/app-bundles-catalog.json \
+  --garmin-manifests work/british-long-routes-publication/garmin-manifests --upload
+```
+
+The shared collection publisher must regenerate and verify the Worldwide app
+catalogue, canonical regional grouping, Explore pages, map-set pages and
+packages, OpenBareMap sitemap, download statistics, Pages deployments and all
+three Git repositories. These are required release outputs.
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and
@@ -1834,7 +1870,7 @@ python3 scripts/build_map_set_packages.py \
 
 Before publication, verify the `1/X` member names in the app catalogue and set
 pages, all three complete-set packages, individual downloads, Explore cards,
-the 247-map count, the canonical Oceania grouping, the OpenBareMap sitemap and
+the 258-map count, the canonical Oceania grouping, the OpenBareMap sitemap and
 the download-statistics catalogue. The shared collection publisher performs
 the catalogue merge, coverage pages, sitemap and statistics updates; these are
 required release outputs rather than optional website follow-up.

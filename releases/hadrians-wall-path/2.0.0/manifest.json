@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Hadrian\u2019s Wall Path from Wallsend to Bowness-on-Solway, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 46698496,
+      "path": "releases/hadrians-wall-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b531e5b30f247bd66e518c9f0d5195086fe1427857b174e16fd043812be4d04f",
+      "validation": {
+        "empty_tile_count": 84,
+        "logical_tiles_sha256": "68981b42c639b9a4b16f4e66a6c2a98a1902a76493caefd1e8c95a24bda24f54",
+        "tile_count": 2082
+      }
+    },
+    "grid": {
+      "bytes": 602112,
+      "path": "releases/hadrians-wall-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "7e17f89cbf9636e0fd4d8070e78114dbe3c89d478004ff46e4fbf8e95883d688",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f642b34688c6b5fe24d6d471e66fbb2bf0551d4124aff1503e1c5dd200462303",
+        "tile_count": 2031
+      }
+    },
+    "hillshade": {
+      "bytes": 3502080,
+      "path": "releases/hadrians-wall-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "dd471804da68a8bbfd29982210bc287b4248ca0a3db3fed65c990f9050d47e3d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2e0de8ad3273f26e04d840633f3a0e60f468ade37f68da9cd3c75c56b5869083",
+        "tile_count": 185
+      }
+    },
+    "topography": {
+      "bytes": 9674752,
+      "path": "releases/hadrians-wall-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "803aafea1fd08bd11344ddb4fac7f53994f82664928327e4f7722656b9675927",
+      "validation": {
+        "empty_tile_count": 60687,
+        "logical_tiles_sha256": "26c4c47b372b36ddee717cc6d3228642e8e3b122807fc1b80b39798fd2acaa68",
+        "tile_count": 66485
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15883264,
+    "path": "regions/hadrians-wall-path/garmin/dist/OpenBareMap-Hadrians-Wall-Path.img",
+    "sha256": "b5b5cab686459e247f74f6e91685d475ecb66a73741b186ad40b035017af9a85"
+  },
+  "geometryReport": {
+    "path": "build/hadrians-wall-path-geometry/geometry-report.json",
+    "sha256": "55b27ed61db12c60fe99ca13098babdb7d29d6d7a3993ec85cbee73a347ee579"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 55758541,
+    "footprintSHA256": "92f81d0f73211addac9189d2657545249e99da12a41b81a587d3e844635d7782",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/hadrians-wall-path/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "d300a74539d5296e1363eecf6b8cfa4a15a856da7b26388732226ab6d49560f0",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 66486976,
+        "path": "regions/hadrians-wall-path/android/OpenBareMap-Android.zip",
+        "sha256": "bdadde43cd75df7a02477a4e2215450dcb34f936ee267376941a00af8c55e353"
+      },
+      "checksumsSHA256": "8c619f8d6e19dc3719494bf568e3058a7d5b92b9e817fa47a27d53d47a791715",
+      "manifestSHA256": "8b176a3eb6676854c7b85dccd619182da4fb67c418d8448e3cbce7abbfc9d49d",
+      "path": "regions/hadrians-wall-path/android",
+      "validationSHA256": "a944091289b90b02d958aaa6fd44d1298885c516e1844db1efa1455da8a628e2"
+    },
+    "ios": {
+      "checksumsSHA256": "1df4400776584c229f0b6a7b7aea79c30f486eb8fb96a3cf25db210937b4dd56",
+      "manifestSHA256": "e667d16c444bdbc23d23b660ddae5b2704b2b3750a248310ae2f85f2a594ffaa",
+      "path": "regions/hadrians-wall-path/ios",
+      "validationSHA256": "25f3b46bc74768b3d3e5a1856daf8efa394d8d9f3ff32bc9bdac17dc13f58436"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "hadrians-wall-path",
+  "styleSHA256": "b9278fe336929b52f5351073f86cacd9f4eb67e328341a26c5996f693c276da5",
+  "terrainLockSHA256": "29a78e0eeb3abaf4ce2a05a8eec0b0f74eb53ec76cd69c40520c32a54332936c",
+  "validation": "validation.json"
+}

@@ -91,6 +91,7 @@ COUNTRY_PRESENTATION = {
     'Cyprus': ('🇨🇾', 'Cyprus'),
     'Ecuador': ('🇪🇨', 'Ecuador'),
     'England': ('🇬🇧', 'England'),
+    'England & Scotland': ('🇬🇧', 'England / Scotland'),
     'England & Wales': ('🇬🇧', 'England / Wales'),
     'Finland': ('🇫🇮', 'Finland'),
     'France': ('🇫🇷', 'France'),

@@ -1,0 +1,61 @@
+{
+  "bounds": [
+    -3.793513882633827,
+    54.280279133186745,
+    -0.3674876174185927,
+    54.6311290366559
+  ],
+  "contextEnvelope": [
+    -3.793513882633827,
+    54.280279133186745,
+    -0.3674876174185927,
+    54.6311290366559
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 76617,
+    "path": "regions/coast-to-coast-path/garmin/render-coverage.geojson",
+    "sha256": "6fe15103a61b763cdd4646801c40c49f94d155565791a0e0f750da12562402a6"
+  },
+  "inputs": [
+    {
+      "path": "regions/coast-to-coast-path/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "53f6c2ac67d15eba0627b90cc4a11422e80bcd24a94b9026026eb88428ef7e3f"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "grosmont": [
+      -0.724,
+      54.436
+    ],
+    "kirkby-stephen": [
+      -2.349,
+      54.472
+    ],
+    "richmond": [
+      -1.737,
+      54.404
+    ],
+    "robin-hoods-bay": [
+      -0.534,
+      54.434
+    ],
+    "rosthwaite": [
+      -3.149,
+      54.523
+    ],
+    "shap": [
+      -2.677,
+      54.531
+    ],
+    "st-bees": [
+      -3.589,
+      54.491
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "coast-to-coast-path",
+  "transparentNativeMap": true
+}

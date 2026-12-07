@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Southern Upland Way from Portpatrick to Melrose, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26394624,
+      "path": "releases/southern-upland-way-1-portpatrick-melrose/2.0.0/maps/basemap.mbtiles",
+      "sha256": "491faa252241d93b4c5f14000e9116a5104d65c2f8ba26fe8502ffeb61f5b2aa",
+      "validation": {
+        "empty_tile_count": 173,
+        "logical_tiles_sha256": "72413fdc22ae94c98ab5ea74b2348609eed812c0f79106cc13506334150f1f13",
+        "tile_count": 3691
+      }
+    },
+    "grid": {
+      "bytes": 1097728,
+      "path": "releases/southern-upland-way-1-portpatrick-melrose/2.0.0/maps/grid.mbtiles",
+      "sha256": "383ce83b6edb76591cfdf4fa5ff8d47a8a15a8c85ccccadfb37d6615a1368c90",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b39647f47903d396440a0f425fa81bb97e1778bca7b028cad4a93e86d3f9e64f",
+        "tile_count": 3618
+      }
+    },
+    "hillshade": {
+      "bytes": 7454720,
+      "path": "releases/southern-upland-way-1-portpatrick-melrose/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5aef1d16bf8a20c750774c4ea8b1c31e05c9df4df1e7da8a4893b14821e64cfb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0e2aae5ba7069aabd6728102d624f47d4ba3f1f8aa9bb56cea97b482dbee4093",
+        "tile_count": 312
+      }
+    },
+    "topography": {
+      "bytes": 26218496,
+      "path": "releases/southern-upland-way-1-portpatrick-melrose/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "45b01c93dee5e047befb269cc7476bd712635ec10293f319514a8480fc369824",
+      "validation": {
+        "empty_tile_count": 75021,
+        "logical_tiles_sha256": "5217ca416c30ec503ea9665add04657832dd06a46eab383a70721142a5230cfc",
+        "tile_count": 83390
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15865856,
+    "path": "regions/southern-upland-way-1-portpatrick-melrose/garmin/dist/OpenBareMap-Southern-Upland-Way-1-of-2-Portpatrick-Melrose.img",
+    "sha256": "4d1a26cc81ecb43ad50d920f307c64be26a78af3d184c6715da16acf88b3dfbd"
+  },
+  "geometryReport": {
+    "path": "build/southern-upland-way-1-portpatrick-melrose-geometry/geometry-report.json",
+    "sha256": "5c30b0160ccb95c1207c98d6a90ed13bc8b4b8efc22cdd455109bc9fa86a787c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 25712924,
+    "footprintSHA256": "d782b75a96cddca54f62404efd318fbeedab68ba19836f901777501730799fb9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/southern-upland-way-1-portpatrick-melrose/scotland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "0cc51f08cb1981ec7160b338fcfd5212ef157977a2505b734e9886826cf7e0eb",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 69606625,
+        "path": "regions/southern-upland-way-1-portpatrick-melrose/android/OpenBareMap-Android.zip",
+        "sha256": "1fee5f300a66e0a4dd288c4a562df01e940d9b9a7c96cbbd9eb4628d1b4bd23f"
+      },
+      "checksumsSHA256": "8ede0af5bbb4fb83a85423561ed9e54aa182cdd4fc2ce9d93f428c8bd960ff09",
+      "manifestSHA256": "c5835bb20bed57f2bc3f956770c73dfc2c4d2091fb307710cee92b90b8a81f0b",
+      "path": "regions/southern-upland-way-1-portpatrick-melrose/android",
+      "validationSHA256": "f7f4b47e4dcdc3cfb72ab4b86554a9fe8c7feb57014291dafbeaf05f1c6fb8d7"
+    },
+    "ios": {
+      "checksumsSHA256": "ad1fcf9278f7fb9113535297e3a16bc4106a180353ea161d5a63830df4d0bf08",
+      "manifestSHA256": "05cc5dee7f569475fbef6f1ad2940a66a7d4468e82982fc6668ffe0193de1956",
+      "path": "regions/southern-upland-way-1-portpatrick-melrose/ios",
+      "validationSHA256": "59feb1d6ddfb223f9f99b78075c402e43eceb4cf03e1a7c6b019ec35ea81ebdd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "southern-upland-way-1-portpatrick-melrose",
+  "styleSHA256": "b0abdc34575f48bbf787ab525044df253e44c20d11d7c517aeeeea2516b86863",
+  "terrainLockSHA256": "e58d6b685974ac402ad2d41648689f9632c67ce79f59b383c79f1344fccbfd6a",
+  "validation": "validation.json"
+}

@@ -97,7 +97,15 @@ ISLANDS = canonical_topic_groups(ISLANDS)
 
 
 LONG_DISTANCE_WALKS = (
-    ('United Kingdom & Ireland', tuple(item(region) for region in UK_IRELAND_TRAILS)),
+    ('United Kingdom & Ireland', (
+        *(item(region) for region in UK_IRELAND_TRAILS),
+        item('hadrians-wall-path'),
+        item('coast-to-coast-path'),
+        set_entry('pennine-way'),
+        set_entry('offas-dyke-path'),
+        item('great-glen-way'),
+        set_entry('southern-upland-way'),
+    )),
     ('North American long trails', (
         set_entry('appalachian-trail'),
         set_entry('pacific-crest-trail'),

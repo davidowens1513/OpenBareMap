@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Offa\u2019s Dyke Path from Knighton to Prestatyn, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 40280064,
+      "path": "releases/offas-dyke-path-2-knighton-prestatyn/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0dfe3b57be858c14858a6399e594fc97685e0675a2a0c1575c27c4a302bdef59",
+      "validation": {
+        "empty_tile_count": 82,
+        "logical_tiles_sha256": "b3c38fc95b73d3afd66c5d9e45246fc975fc49f61aeb5e7a0f00144ff9e4ffc7",
+        "tile_count": 1996
+      }
+    },
+    "grid": {
+      "bytes": 593920,
+      "path": "releases/offas-dyke-path-2-knighton-prestatyn/2.0.0/maps/grid.mbtiles",
+      "sha256": "44c039d2ff037a01a55cd95c2889f394d647e47295b5666c1a72e6035eb488f6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c90cb4660eca1289bbe1d457521d4c23ce19c9548fc61d58c0ba8267edfcd986",
+        "tile_count": 1957
+      }
+    },
+    "hillshade": {
+      "bytes": 4014080,
+      "path": "releases/offas-dyke-path-2-knighton-prestatyn/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b7870953c9a5f035b650c454d3062c8ec65beff60bb5ca15fb1304ca8d126b9c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7310c63517d3af1f8a11b68f440556194a54471d484eb7bfd01d20fcb47d1d16",
+        "tile_count": 176
+      }
+    },
+    "topography": {
+      "bytes": 13680640,
+      "path": "releases/offas-dyke-path-2-knighton-prestatyn/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e91450cbc44c842e1d9be58846a50182bce92060d31a2fadb70b061786d893ee",
+      "validation": {
+        "empty_tile_count": 55945,
+        "logical_tiles_sha256": "3e15bcf720a6900d1cb0b46c040235b3abedae64f04849486cf05973b4b275d4",
+        "tile_count": 61420
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15042560,
+    "path": "regions/offas-dyke-path-2-knighton-prestatyn/garmin/dist/OpenBareMap-Offas-Dyke-Path-2-of-2-Knighton-Prestatyn.img",
+    "sha256": "393b2fbf7d3674c41d7519b38781772f8a30591452181db4c02b9d8beaf7d818"
+  },
+  "geometryReport": {
+    "path": "build/offas-dyke-path-2-knighton-prestatyn-geometry/geometry-report.json",
+    "sha256": "cc166de1da389935a3a35f6fa17310a9b4e20bbeab1611f730120e7ae85964ce"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 44692335,
+    "footprintSHA256": "e2852beb8fc3b3a64487d09f9e3700dcb3e6acfe5ef317d6ee501b00f3ece60c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/offas-dyke-path-2-knighton-prestatyn/offas-dyke-path-2-knighton-prestatyn-261205.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "9773c1729b86b747644181c9aacdfda8ab96de09cc8df4e61ae4b2cc9df24a65",
+    "snapshot_date": "2026-12-05",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64763713,
+        "path": "regions/offas-dyke-path-2-knighton-prestatyn/android/OpenBareMap-Android.zip",
+        "sha256": "dbfef1a68e04c497aa73c8b122ef5a27c42a017174c25aa759d985654065260b"
+      },
+      "checksumsSHA256": "c4dd4cdaf9d6d662ba1dac3c32f2c155f141ab8634fdc1f3f87cfb0a8100592d",
+      "manifestSHA256": "1eb39bb24a9232d497e3dabe9d41f47e5e227ab60333c6d99554fed0b566c53d",
+      "path": "regions/offas-dyke-path-2-knighton-prestatyn/android",
+      "validationSHA256": "b350d7f2f6901d6f76efdbd6e1dd624ea4ab0f40f1893b075ef82d10e204ae29"
+    },
+    "ios": {
+      "checksumsSHA256": "40b5d5acb71b7c8867edb3665138965b202a71bd52bf1696c92e71eeb9a38acc",
+      "manifestSHA256": "16412a7d8b753de59044ad3fb0bc2f9eafb81ab0e1751a6de84c064b2dd3d942",
+      "path": "regions/offas-dyke-path-2-knighton-prestatyn/ios",
+      "validationSHA256": "ae28230bf3e093e879f7d5dff2d2910a5a6173f40d28032b8d5a6aad2b267ddc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "offas-dyke-path-2-knighton-prestatyn",
+  "styleSHA256": "86e3b4b25ccd7e9c462c2ea6189f6099121a39b8bcfd11144dd13435f1986ecc",
+  "terrainLockSHA256": "aed5d2914d729fa61e0dfb6cc4f141e895e67dabb86a6d9c2fcb074691c48e62",
+  "validation": "validation.json"
+}

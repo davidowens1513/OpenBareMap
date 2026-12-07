@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Great Glen Way from Fort William to Inverness, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16134144,
+      "path": "releases/great-glen-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b208ac311173f946cade94b0314d7ea804c578eedca655841243c3c3812da3df",
+      "validation": {
+        "empty_tile_count": 22,
+        "logical_tiles_sha256": "52950bba1d50dbece43ced7d0d59b1870d3145745373c6317141bef7e6b26993",
+        "tile_count": 1970
+      }
+    },
+    "grid": {
+      "bytes": 581632,
+      "path": "releases/great-glen-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "86ed00b77aa8d20e342892f52bf0f541f9a5b595d80cfb0cef3e53de072b2857",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1dfa84edf04faaf6b6756c4363acb0091be37c078dd72b977ab9bdcda53b6d49",
+        "tile_count": 1922
+      }
+    },
+    "hillshade": {
+      "bytes": 4055040,
+      "path": "releases/great-glen-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "94390cf98b802fc051b726e50df6408fcb3eb16fb6c95900f3ad38fd1e2c7189",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e93ff0e42e2b6311c458bbcc4a3c0acfdb16b0720d529b2c712114a39fd4b407",
+        "tile_count": 173
+      }
+    },
+    "topography": {
+      "bytes": 17575936,
+      "path": "releases/great-glen-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "442f390e1e934e144d1810ada54b46bf707a26191efc0d41fd8f9b24b998bd4b",
+      "validation": {
+        "empty_tile_count": 54638,
+        "logical_tiles_sha256": "0ae9ad6073d83002e6c1ef030bcdab827b7961bde23180ca1577eb65d419d989",
+        "tile_count": 60118
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8056832,
+    "path": "regions/great-glen-way/garmin/dist/OpenBareMap-Great-Glen-Way.img",
+    "sha256": "6c94e4b561e7388507ff71ac43a507f8ceb9df800811754d23296264d523f0ac"
+  },
+  "geometryReport": {
+    "path": "build/great-glen-way-geometry/geometry-report.json",
+    "sha256": "3a039e5b6373325d39d9e48d6559e8c28ac4b7880841d6a5bb8b7ff19b218b8c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23269976,
+    "footprintSHA256": "d15bc2c2232304ed2934e6c926cfbc4897a46af5bf53406880e8c035cf78ac11",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/great-glen-way/scotland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "d15efa3277bb65a5e830387ac9d52c3cae78860d191de89d3e5b2ff4083614ad",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47011340,
+        "path": "regions/great-glen-way/android/OpenBareMap-Android.zip",
+        "sha256": "6046ca2902a1a6e35617798d5216dfb0f092c92a64160660e5173de9f58d3a2b"
+      },
+      "checksumsSHA256": "99a236f07d41c564bcd5ebf603798bb59b2321dc2cf4af7c543c796a40a5eb79",
+      "manifestSHA256": "acbbccb69f60182ab7471c80fdbc4e93be73ad2630d1319e373b23448c37c72a",
+      "path": "regions/great-glen-way/android",
+      "validationSHA256": "c9a35223dd0572fa8cda9305e3793ba655e6d9c5dea2da15815bdc75521cfe92"
+    },
+    "ios": {
+      "checksumsSHA256": "8e5a9f959424c03ccc061f2f68d1af64720f11e0d7d26baf90c6c38bccd92c6a",
+      "manifestSHA256": "e88013ddb47a516915e118552f6d26bf4878a16d22af3ca7dba9c19ad9d9757e",
+      "path": "regions/great-glen-way/ios",
+      "validationSHA256": "cbe429a6449627f80dc3f1936617ee9d87a3e78a37d928c462f564457f40845f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "great-glen-way",
+  "styleSHA256": "5bf189991c969829a95434efd2f247e8f0c2783114bc49a34d2ed58db483b55b",
+  "terrainLockSHA256": "df034233b4d0ecc5bb2964acd187c76d1e2a0c508669d447a7a396cf2ba1a655",
+  "validation": "validation.json"
+}

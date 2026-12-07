@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from catalogue_presentation import website_countries
 from map_sets import MAP_SETS, MAP_SETS_BY_SLUG, render_map_set_pages, render_set_page
-from regions import REGIONS
+from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
 
 
 class MapSetsTest(unittest.TestCase):
@@ -39,6 +39,18 @@ class MapSetsTest(unittest.TestCase):
         self.assertEqual(len(MAP_SETS_BY_SLUG['bibbulmun-track']['members']), 4)
         self.assertEqual(len(MAP_SETS_BY_SLUG['australian-alps-walking-track']['members']), 3)
         self.assertEqual(len(MAP_SETS_BY_SLUG['te-araroa']['members']), 11)
+
+    def test_long_route_sets_have_dedicated_route_outlines(self):
+        self.assertEqual(MAP_SETS_BY_SLUG['kungsleden']['kind'], 'Map collection')
+        for item in MAP_SETS:
+            if item['kind'] != 'Route set':
+                continue
+            for region in item['members']:
+                metadata = profile(region)
+                self.assertTrue(has_route_overlay(metadata), region)
+                self.assertTrue(metadata.get('routeOverlayLabel'), region)
+                overlay = region_path(region, route_overlay_id(metadata) + '.geojson')
+                self.assertTrue(overlay.is_file(), region)
 
     def test_set_page_links_every_member_once(self):
         for item in MAP_SETS:

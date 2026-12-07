@@ -5,7 +5,8 @@ from pathlib import Path
 import re
 
 from regions import (APPALACHIAN_TRAIL, AUSTRALIAN_ALPS_WALKING_TRACK,
-                     BIBBULMUN_TRACK, PACIFIC_CREST_TRAIL, TE_ARAROA,
+                     BIBBULMUN_TRACK, OFFAS_DYKE_PATH,
+                     PACIFIC_CREST_TRAIL, PENNINE_WAY, SOUTHERN_UPLAND_WAY, TE_ARAROA,
                      TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      US_PARK_REGIONS, VIA_FRANCIGENA, profile)
 
@@ -83,7 +84,7 @@ MAP_SETS = (
     {
         'slug': 'kungsleden',
         'title': 'Kungsleden',
-        'kind': 'Route set',
+        'kind': 'Map collection',
         'flags': '🇸🇪',
         'country': 'Sweden',
         'description': 'Northern, central and southern Kungsleden coverage presented as three adjoining offline map areas.',
@@ -163,6 +164,42 @@ MAP_SETS = (
         'packageName': 'Te-Araroa',
         'packageVersion': '1.0.0',
         'packages': package_urls('te-araroa', 'Te-Araroa'),
+    },
+    {
+        'slug': 'pennine-way',
+        'title': 'Pennine Way',
+        'kind': 'Route set',
+        'flags': '🇬🇧',
+        'country': 'England / Scotland',
+        'description': 'The complete Pennine Way from Edale to Kirk Yetholm, presented as two adjoining numbered maps.',
+        'members': PENNINE_WAY,
+        'packageName': 'Pennine-Way',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('pennine-way', 'Pennine-Way'),
+    },
+    {
+        'slug': 'offas-dyke-path',
+        'title': 'Offa’s Dyke Path',
+        'kind': 'Route set',
+        'flags': '🇬🇧',
+        'country': 'England / Wales',
+        'description': 'The complete Offa’s Dyke Path from Chepstow to Prestatyn, presented as two adjoining numbered maps.',
+        'members': OFFAS_DYKE_PATH,
+        'packageName': 'Offas-Dyke-Path',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('offas-dyke-path', 'Offas-Dyke-Path'),
+    },
+    {
+        'slug': 'southern-upland-way',
+        'title': 'Southern Upland Way',
+        'kind': 'Route set',
+        'flags': '🇬🇧',
+        'country': 'Scotland',
+        'description': 'The complete Southern Upland Way from Portpatrick to Cockburnspath, presented as two adjoining numbered maps.',
+        'members': SOUTHERN_UPLAND_WAY,
+        'packageName': 'Southern-Upland-Way',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('southern-upland-way', 'Southern-Upland-Way'),
     },
     {
         'slug': 'uk-national-parks',
