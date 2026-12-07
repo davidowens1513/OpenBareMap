@@ -1802,3 +1802,39 @@ Sarek & Padjelanta covers the Padjelantaleden between Ritsem and Kvikkjokk and t
 East Iceland & Víknaslóðir and Iceland – Tröllaskagi are grouped with the existing Iceland editions under Western Europe. Greenland – Arctic Circle Trail is filed under Atlantic Islands and covers the main Kangerlussuaq–Sisimiut route. The coverage graphic follows the overland route through the new Itinneq bridge. It omits the canoe crossing, ford, old bridge and parallel ATV detours from the highlight.
 
 Run `PYTHONPATH=work/python python3 -u scripts/build_nordic_atlantic_walking.py` to acquire inputs and build, or add `--sources-only` to lock sources and audit the trail relations. Stage with `scripts/stage_nordic_atlantic_walking.py` and the current website and Worldwide release checkouts. Review the coverage graphics, Garmin background, ice and the staged release before publishing.
+
+## Australia and New Zealand trails
+
+This batch adds 24 maps under the canonical Oceania group. Three long routes
+are numbered map sets using the established `Route 1/X Section` convention:
+Bibbulmun Track 1/4–4/4, Australian Alps Walking Track 1/3–3/3 and Te Araroa
+1/11–11/11. Great Ocean Walk, Cape to Cape Track, Paparoa Track, Lake
+Waikaremoana Track and Queen Charlotte Track are individual route-corridor
+maps. Rakiura / Stewart Island is a broader walking-area map with the Rakiura
+Track separately outlined.
+
+Te Araroa uses the official 2026–27 GPS release from Te Araroa Trust. The other
+routes use pinned OpenStreetMap hiking relation geometry and record the relation
+and checksum in `boundary-source.json`. Route editions use a 10 km coverage
+buffer. Garmin family IDs 5055–5078 are reserved consecutively.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/prepare_oceania_trails.py
+python3 scripts/build_oceania_trails.py --sources-only
+python3 scripts/build_oceania_trails.py
+python3 scripts/stage_oceania_trails.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+python3 scripts/build_map_set_packages.py \
+  --sets bibbulmun-track australian-alps-walking-track te-araroa \
+  --catalog work/oceania-trails-publication/app-bundles-catalog.json \
+  --garmin-manifests work/oceania-trails-publication/garmin-manifests --upload
+```
+
+Before publication, verify the `1/X` member names in the app catalogue and set
+pages, all three complete-set packages, individual downloads, Explore cards,
+the 247-map count, the canonical Oceania grouping, the OpenBareMap sitemap and
+the download-statistics catalogue. The shared collection publisher performs
+the catalogue merge, coverage pages, sitemap and statistics updates; these are
+required release outputs rather than optional website follow-up.

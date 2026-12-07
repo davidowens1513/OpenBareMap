@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Lake Waikaremoana Great Walk in Te Urewera, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2068480,
+      "path": "releases/lake-waikaremoana-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ea3730b140c43a49b72981b8e914d01f042633d4d00847c5a92ec2a564e1f4d4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e7e360b88f7a22644115090e212ef282dc29b75e2008952685365698a5118cc6",
+        "tile_count": 381
+      }
+    },
+    "grid": {
+      "bytes": 139264,
+      "path": "releases/lake-waikaremoana-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "9250e6ac75e841b84e22af1c347a363f0b1816444479f0fb0de78f7b44bbe79a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0620e6f28bf2b9072d64162fe847c22362edb474694cd049504d05c153f6228",
+        "tile_count": 362
+      }
+    },
+    "hillshade": {
+      "bytes": 1130496,
+      "path": "releases/lake-waikaremoana-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0fe4a83d4bc06d2ff88154eaab092b9c2c0047d75bf1d151ed9d6f724a3de1b6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6da28794c8b5c77146762dfcb4af6ce82a02ea32ceb26aa490c0552b72e78cea",
+        "tile_count": 39
+      }
+    },
+    "topography": {
+      "bytes": 8200192,
+      "path": "releases/lake-waikaremoana-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0581a191b0e9a3ad32335a52620d1a9b84e72832097c9dc6ec1cd6369322c9e0",
+      "validation": {
+        "empty_tile_count": 25502,
+        "logical_tiles_sha256": "51def41b687dbe31989e5d739e97fdd7efaa56c858b8ce3f50323fb7f9e21a0f",
+        "tile_count": 27563
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2730496,
+    "path": "regions/lake-waikaremoana-track/garmin/dist/OpenBareMap-Lake-Waikaremoana-Track.img",
+    "sha256": "0a2960370d2861f3bf58be128c96c37aefd0c7361ec524bf43ce8350b999b723"
+  },
+  "geometryReport": {
+    "path": "build/lake-waikaremoana-track-geometry/geometry-report.json",
+    "sha256": "41f3734e2e952a29bad6e24f0492efe8ecee2f446acc01aa0984b70652d46681"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1937507,
+    "footprintSHA256": "77989191a031a4c74e0e81176fe016ce9d0b1c95149aa48ed6699f8beea2dc45",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/lake-waikaremoana-track/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "717e3454bdbe7249e8afc23a2da04ec186804ee3770f815def59bc7bcbce0b01",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 16380676,
+        "path": "regions/lake-waikaremoana-track/android/OpenBareMap-Android.zip",
+        "sha256": "f9b9eac8bcadecb740561ac5f66d7466b73299c4e43755c124dee40fec2b60bb"
+      },
+      "checksumsSHA256": "5e45f8e824c95c29e4ee60889f52998dadda1e05be32d673be20ceb281657b5e",
+      "manifestSHA256": "d3cf9e3111818aa9bee4461212cdd1dbcf27f6013b5695c6bfd849f1dc9414b4",
+      "path": "regions/lake-waikaremoana-track/android",
+      "validationSHA256": "5b687390ed87837827ebfb37a4d44e1cc10e1d1b175fee8912e95e2f83111d52"
+    },
+    "ios": {
+      "checksumsSHA256": "1667b50a25c16b5c80602e6a1db08953f01e8296b8497a10f99cb24da2b943ad",
+      "manifestSHA256": "424bddac1dad8e3ce64c7ad148d2df1b6f1a9ace2b66fc6859cd92435b9aa917",
+      "path": "regions/lake-waikaremoana-track/ios",
+      "validationSHA256": "e07c6d2008243601de190ffdc0c151a75e26f27700a81e138234c7f2600110f7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "lake-waikaremoana-track",
+  "styleSHA256": "69c5fb11cc63d6cfc2ca45ac64e9a3a837004027a0ad714855c955ce57f3cdae",
+  "terrainLockSHA256": "60196d2c2246d5c74551464a1030c629bff5078fc3f4ba11384aa7e7079798af",
+  "validation": "validation.json"
+}

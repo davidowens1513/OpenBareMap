@@ -124,11 +124,34 @@ TRANSCAUCASIAN_TRAIL = (
     'transcaucasian-gabala-oghuz', 'transcaucasian-sheki',
     'transcaucasian-gakh', 'transcaucasian-zagatala',
 )
+BIBBULMUN_TRACK = (
+    'bibbulmun-track-1-kalamunda-dwellingup',
+    'bibbulmun-track-2-dwellingup-donnelly-river',
+    'bibbulmun-track-3-donnelly-river-walpole',
+    'bibbulmun-track-4-walpole-albany',
+)
+AUSTRALIAN_ALPS_WALKING_TRACK = (
+    'australian-alps-walking-track-1-walhalla-hotham',
+    'australian-alps-walking-track-2-hotham-dead-horse-gap',
+    'australian-alps-walking-track-3-dead-horse-gap-tharwa',
+)
+TE_ARAROA = (
+    'te-araroa-1-northland', 'te-araroa-2-auckland',
+    'te-araroa-3-waikato', 'te-araroa-4-whanganui',
+    'te-araroa-5-manawatu', 'te-araroa-6-wellington',
+    'te-araroa-7-marlborough', 'te-araroa-8-tasman',
+    'te-araroa-9-canterbury', 'te-araroa-10-otago',
+    'te-araroa-11-southland',
+)
+OCEANIA_TRAILS = BIBBULMUN_TRACK + AUSTRALIAN_ALPS_WALKING_TRACK + TE_ARAROA + (
+    'great-ocean-walk', 'cape-to-cape-track', 'paparoa-track',
+    'lake-waikaremoana-track', 'rakiura-stewart-island', 'queen-charlotte-track',
+)
 PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + TRANSCAUCASIAN_TRAIL
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS
 
 
 def clips_to_coverage(edition):
@@ -146,6 +169,10 @@ def region_path(region, name):
 
 def route_overlay_id(edition):
     return edition.get('routeOverlayId', 'camino-route')
+
+
+def has_route_overlay(edition):
+    return edition.get('routeCorridor') or edition.get('routeOverlay')
 
 
 def add_ireland_national_trails(style):
@@ -266,18 +293,18 @@ def region_style(region='ireland'):
             style['sources'][name]={'type':'geojson','data':json.loads(region_path(region,name+'.geojson').read_text()),'attribution':p.get('boundaryAttribution','Fuente: Organismo Autónomo Parques Nacionales · CC BY 4.0')}
         # Hide rectangular tile padding so the preview follows the actual buffer.
         style['layers'].append({'id':'coverage-mask','type':'fill','source':'coverage-mask','paint':{'fill-color':'#f5f3ec','fill-antialias':False}})
-        if p.get('routeCorridor'):
-            overlay = route_overlay_id(p)
-            style['sources'][overlay]={'type':'geojson','data':json.loads(region_path(region,overlay+'.geojson').read_text()),'attribution':p['boundaryAttribution']}
-            style['layers'].append({'id':overlay,'type':'line','source':overlay,'paint':{'line-color':'#743b83','line-width':['interpolate',['linear'],['zoom'],6,1.2,14,3.3],'line-opacity':0.88}})
-        elif not p.get('clipToCoverage'):
+        if not has_route_overlay(p) and not p.get('clipToCoverage'):
             style['layers'].append({'id':'park-boundary','type':'line','source':'park-boundary','paint':{'line-color':'#8c278b','line-width':2.5,'line-opacity':0.95}})
         style['layers'].append({'id':'coverage-boundary','type':'line','source':'coverage','paint':{'line-color':'#444444','line-width':2,'line-dasharray':[4,3]}})
+    if has_route_overlay(p):
+        overlay = route_overlay_id(p)
+        style['sources'][overlay]={'type':'geojson','data':json.loads(region_path(region,overlay+'.geojson').read_text()),'attribution':p['boundaryAttribution']}
+        style['layers'].append({'id':overlay,'type':'line','source':overlay,'paint':{'line-color':'#743b83','line-width':['interpolate',['linear'],['zoom'],6,1.2,14,3.3],'line-opacity':0.88}})
     return style
 
 def provenance_files(region='ireland'):
     edition = profile(region)
-    route = [region_path(region,route_overlay_id(edition)+'.geojson')] if edition.get('routeCorridor') else []
+    route = [region_path(region,route_overlay_id(edition)+'.geojson')] if has_route_overlay(edition) else []
     ireland_trails = ([ROOT / name for name in (
         'national-trails.geojson', 'national-trails-sources.json',
         'national-trails-summary.json',

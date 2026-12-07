@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    172.5553376279606,
+    -36.17115409395678,
+    174.7082613541249,
+    -34.33669969692515
+  ],
+  "contextEnvelope": [
+    172.5553376279606,
+    -36.17115409395678,
+    174.7082613541249,
+    -34.33669969692515
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 110425,
+    "path": "regions/te-araroa-1-northland/garmin/render-coverage.geojson",
+    "sha256": "5101532c4ec1ad3cb5c8372cea651a8ef23e801695d0a0a1a3a444ef0437bafd"
+  },
+  "inputs": [
+    {
+      "path": "regions/te-araroa-1-northland/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "7395534c5fbbd7abe5f4f35b4cc3347fce915303fd8fd8f473e8bc04c44e4be2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      174.49740255615455,
+      -35.82653259462522
+    ],
+    "middle": [
+      173.8243604733789,
+      -35.23535488802888
+    ],
+    "start": [
+      172.677591498303,
+      -34.426698783031185
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "te-araroa-1-northland",
+  "transparentNativeMap": true
+}

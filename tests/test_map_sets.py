@@ -35,6 +35,11 @@ class MapSetsTest(unittest.TestCase):
     def test_transcaucasian_set_contains_only_implemented_sections(self):
         self.assertEqual(len(MAP_SETS_BY_SLUG['transcaucasian-trail']['members']), 12)
 
+    def test_oceania_route_sets_have_expected_sizes(self):
+        self.assertEqual(len(MAP_SETS_BY_SLUG['bibbulmun-track']['members']), 4)
+        self.assertEqual(len(MAP_SETS_BY_SLUG['australian-alps-walking-track']['members']), 3)
+        self.assertEqual(len(MAP_SETS_BY_SLUG['te-araroa']['members']), 11)
+
     def test_set_page_links_every_member_once(self):
         for item in MAP_SETS:
             page = render_set_page(item, self.countries)

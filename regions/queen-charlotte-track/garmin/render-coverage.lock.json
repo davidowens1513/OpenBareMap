@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    173.80118305718918,
+    -41.35396626029305,
+    174.35336812847873,
+    -40.99580019641593
+  ],
+  "contextEnvelope": [
+    173.80118305718918,
+    -41.35396626029305,
+    174.35336812847873,
+    -40.99580019641593
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 15940,
+    "path": "regions/queen-charlotte-track/garmin/render-coverage.geojson",
+    "sha256": "959b0089c686774bc56d6a0eed85969d40fa04b7129bdbb9f239ccc31a1781d3"
+  },
+  "inputs": [
+    {
+      "path": "regions/queen-charlotte-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "05eaa66f1b2bf486039aae3469c5915c33e80404269fa0c4474cada96dfb53c3"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      173.9204187,
+      -41.2640057
+    ],
+    "middle": [
+      174.11511700338232,
+      -41.187892659018466
+    ],
+    "start": [
+      174.2125079,
+      -41.1152735
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "queen-charlotte-track",
+  "transparentNativeMap": true
+}

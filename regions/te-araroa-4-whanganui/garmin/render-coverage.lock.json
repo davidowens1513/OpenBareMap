@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    174.84569265395317,
+    -40.275326005678956,
+    175.804922891959,
+    -38.42358106320812
+  ],
+  "contextEnvelope": [
+    174.84569265395317,
+    -40.275326005678956,
+    175.804922891959,
+    -38.42358106320812
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 94336,
+    "path": "regions/te-araroa-4-whanganui/garmin/render-coverage.geojson",
+    "sha256": "f2e9f5cea0247acd0475d676eceab06080785a7923da2874cdb36be1a795f94d"
+  },
+  "inputs": [
+    {
+      "path": "regions/te-araroa-4-whanganui/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "47661cbdddb30e8dcebaf478618ea680d09edf165fa3fe3e6d8efc9bfeed92be"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      175.20102496622704,
+      -40.185265715463025
+    ],
+    "middle": [
+      175.35886435377762,
+      -39.16569535201386
+    ],
+    "start": [
+      175.5570031585239,
+      -38.513594855439734
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "te-araroa-4-whanganui",
+  "transparentNativeMap": true
+}

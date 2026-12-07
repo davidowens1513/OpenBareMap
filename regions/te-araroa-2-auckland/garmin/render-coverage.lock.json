@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    174.46100547596248,
+    -37.370501862396324,
+    175.18649042035665,
+    -35.99104399206578
+  ],
+  "contextEnvelope": [
+    174.46100547596248,
+    -37.370501862396324,
+    175.18649042035665,
+    -35.99104399206578
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 64060,
+    "path": "regions/te-araroa-2-auckland/garmin/render-coverage.geojson",
+    "sha256": "cb3753a94bf2d8985aae347e6a316dc10b25843b8bd497afb62a65a8b6c42ab3"
+  },
+  "inputs": [
+    {
+      "path": "regions/te-araroa-2-auckland/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "62a9f505ea8cf99b685a70f7e97d2011a216c463c564576853f6be437d77a0bf"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      174.7955768961867,
+      -36.83325271421048
+    ],
+    "middle": [
+      174.6013498754544,
+      -36.49364333797716
+    ],
+    "start": [
+      174.59732005686118,
+      -36.08109783080936
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "te-araroa-2-auckland",
+  "transparentNativeMap": true
+}

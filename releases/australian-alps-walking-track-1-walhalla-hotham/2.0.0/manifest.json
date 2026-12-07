@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Australian Alps Walking Track from Walhalla to Mount Hotham, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13053952,
+      "path": "releases/australian-alps-walking-track-1-walhalla-hotham/2.0.0/maps/basemap.mbtiles",
+      "sha256": "11efb838d6783b857e22852b911155e9cf7243485820eef9d905e0c774ac194d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a7254e5945ddb62fb97cbe49d680834a55a5fa3f3955405a299d1738df81f9d5",
+        "tile_count": 1620
+      }
+    },
+    "grid": {
+      "bytes": 573440,
+      "path": "releases/australian-alps-walking-track-1-walhalla-hotham/2.0.0/maps/grid.mbtiles",
+      "sha256": "15de31ff5d13fdce6b87d4e7deac448bfe87b93269ef7b54bd022a55012ac55f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "53e6d5bc200777a28e12a635328728c2c3b4504ae7b330a33ff15b4894c13bb5",
+        "tile_count": 1587
+      }
+    },
+    "hillshade": {
+      "bytes": 5312512,
+      "path": "releases/australian-alps-walking-track-1-walhalla-hotham/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8ba9d7f4d3cd536c8ca8443fc1ec877256578ed6c930079afc1728e85463e557",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "47f94bcd2f81a4334f232d55cb4f1e1e69156223f1cb491832a2e36342c5e9f7",
+        "tile_count": 149
+      }
+    },
+    "topography": {
+      "bytes": 39034880,
+      "path": "releases/australian-alps-walking-track-1-walhalla-hotham/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c7d94e3eeae3fd284a80df4375c75c5035418bc02a22425cf2a574192fe9f164",
+      "validation": {
+        "empty_tile_count": 45913,
+        "logical_tiles_sha256": "95ff9b3eacde77b482aec55b03fe3f089ae9879ace8a29aff161aea3e32c688b",
+        "tile_count": 50619
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17133568,
+    "path": "regions/australian-alps-walking-track-1-walhalla-hotham/garmin/dist/OpenBareMap-Australian-Alps-Walking-Track-1-of-3.img",
+    "sha256": "2270c109c6cc2777ed60a2afbbbaf6fc8030d8103934f0349f4bafea98f664f4"
+  },
+  "geometryReport": {
+    "path": "build/australian-alps-walking-track-1-walhalla-hotham-geometry/geometry-report.json",
+    "sha256": "f0e8cab7e3d2f2db66a94cc246b308ef1eeb758a7ef42a62ea77e68ebe84641e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5546779,
+    "footprintSHA256": "ead349a91ce35780baea38caad88fc341c5b4718045c6030634720c60b30f60c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/australian-alps-walking-track-1-walhalla-hotham/australian-alps-walking-track-1-walhalla-hotham-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "a1620bb7fc65bb98f9b69138156936c2184026852f42ad5a126e7df1ca419aad",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64007142,
+        "path": "regions/australian-alps-walking-track-1-walhalla-hotham/android/OpenBareMap-Android.zip",
+        "sha256": "472009ea1d34ff1a34bb2f759fcbfd5caac6e99efb369db835f3662636650f22"
+      },
+      "checksumsSHA256": "a571a09c00ad8696447f9a556cfd6da60eea63106a8625ca72e4cb4ae070c1f5",
+      "manifestSHA256": "bbf1fc1b93f4cf8eaad8cfd997ee81d49828fe4e5b45bbb8f3af10a9703c54f6",
+      "path": "regions/australian-alps-walking-track-1-walhalla-hotham/android",
+      "validationSHA256": "0e104ff3852b23741ce336a7780f07c2db863b8ff6d112fce6522f3337d1aec3"
+    },
+    "ios": {
+      "checksumsSHA256": "14fa9249784640e7e3564843ede1849c29f1e582b33e285fb0d06c057e214c32",
+      "manifestSHA256": "30d0208fd383e7ffaecb7c2663d799f4e77d4023f228ffa1e2aa9b75acfadb81",
+      "path": "regions/australian-alps-walking-track-1-walhalla-hotham/ios",
+      "validationSHA256": "930847218b84fbd52183b9ecd38ce93ca9869ee9db612c09405adb270b4a91cc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "australian-alps-walking-track-1-walhalla-hotham",
+  "styleSHA256": "bc13176785c32351ca2150de4ec63bb709565e13e4abd198c6cf26f19f20e25f",
+  "terrainLockSHA256": "9636b81c59922964a24d587e85d4cf1eeeb0fd9d84d6dde3574eba724fa6e740",
+  "validation": "validation.json"
+}

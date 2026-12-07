@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Australian Alps Walking Track from Mount Hotham to Dead Horse Gap, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4780032,
+      "path": "releases/australian-alps-walking-track-2-hotham-dead-horse-gap/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bf540449a6eddab7502eb6bb952fe00a236e4e766f77ed6bc4cad3030bc0a28b",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "260b6d4590dfed353b31435127cf48c71d3ecea4d940d2883ab852593fb5b927",
+        "tile_count": 1505
+      }
+    },
+    "grid": {
+      "bytes": 532480,
+      "path": "releases/australian-alps-walking-track-2-hotham-dead-horse-gap/2.0.0/maps/grid.mbtiles",
+      "sha256": "eebca424994aa2699ab60390547fd20ced88b168d567d1739fea94ab8b8f9bcc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7e7c8340c8a42fb37b876743bd76610b7be58d762874aa015af22c5c6a6e6c47",
+        "tile_count": 1467
+      }
+    },
+    "hillshade": {
+      "bytes": 4583424,
+      "path": "releases/australian-alps-walking-track-2-hotham-dead-horse-gap/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "62ef7b9bf8b85671d960d58599778e1204dd5e05e93c1ae764fb134aa562170d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "34741df0081cbbece28ac8d7645fa7736d8e9b057d95f31385aa365284f20f45",
+        "tile_count": 139
+      }
+    },
+    "topography": {
+      "bytes": 30330880,
+      "path": "releases/australian-alps-walking-track-2-hotham-dead-horse-gap/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "847a71c3803f247d90101d79acb48282879e04a2a0d56f9d67b4bbb4ce9d95b3",
+      "validation": {
+        "empty_tile_count": 41531,
+        "logical_tiles_sha256": "5412382f05e3f23ab87308a6744c2afe517a9a345d84447b080c5289d22ed133",
+        "tile_count": 45788
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12062720,
+    "path": "regions/australian-alps-walking-track-2-hotham-dead-horse-gap/garmin/dist/OpenBareMap-Australian-Alps-Walking-Track-2-of-3.img",
+    "sha256": "f39254a915864dd7b47a94c6eec59e90a82fa1635378b56bd253d172a95e6faa"
+  },
+  "geometryReport": {
+    "path": "build/australian-alps-walking-track-2-hotham-dead-horse-gap-geometry/geometry-report.json",
+    "sha256": "b12797d4041b23bfc9848d015a595471eac9bfe93b699ac3bfc144d59ad8d6c7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4275371,
+    "footprintSHA256": "cadea43fe36411c137d46eb1a7c3118fbd79aaec79cc3731b5454ccbb8e8182f",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/australian-alps-walking-track-2-hotham-dead-horse-gap/australian-alps-walking-track-2-hotham-dead-horse-gap-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "214dc74c5c9c6e3a2048cb859c4adc76eed81f9a52dfc85e433dfebce37c8913",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 46006049,
+        "path": "regions/australian-alps-walking-track-2-hotham-dead-horse-gap/android/OpenBareMap-Android.zip",
+        "sha256": "2b48341ad7807850e7be95ebd1f8febcada61399f69bfe7120e8dc74413fbd2e"
+      },
+      "checksumsSHA256": "ed7db768c5493370c9486574ac28e92f6d294650adb51edf054920003fcfb804",
+      "manifestSHA256": "a825d23c08aeebbc6c402fc54c58834c4a776c494309f84b54e35f0984f5ebdb",
+      "path": "regions/australian-alps-walking-track-2-hotham-dead-horse-gap/android",
+      "validationSHA256": "ba9ec19482ac1235de82577a516fcd9c494a90f9089ca3e5505511093dac9f3e"
+    },
+    "ios": {
+      "checksumsSHA256": "61e93b060b64a935b585137ec6d0974567b1cc148e0a7fed52b557244a64bb3d",
+      "manifestSHA256": "272cb59acc1557e669cedc05f3776aced7b0dcd742e1a8ec67cc778bbb39608c",
+      "path": "regions/australian-alps-walking-track-2-hotham-dead-horse-gap/ios",
+      "validationSHA256": "c069f85d9f4f3e655a4f85c31b79b6ae0c2fa94ab41c0bac2375d09473133a57"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "australian-alps-walking-track-2-hotham-dead-horse-gap",
+  "styleSHA256": "e89718e591c313d7766ba36f9ebe6f88e7055513170d43558cb218dc07f67ab1",
+  "terrainLockSHA256": "0a2c4c611a057772d93923de01cab53e936ee52b0e3f13dbfaa0bf51fa1c328d",
+  "validation": "validation.json"
+}

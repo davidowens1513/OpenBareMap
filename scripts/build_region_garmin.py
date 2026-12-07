@@ -10,7 +10,7 @@ import subprocess
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'garmin'))
 from openbaremap import ROOT,digest,write
-from regions import PERMANENT_ICE, terrain_file,profile,region_path,garmin_work,REGIONS
+from regions import PERMANENT_ICE, terrain_file,profile,region_path,garmin_work,has_route_overlay,REGIONS
 from build import java_path,tools,run
 from identities import validate_config,write_tile_args
 
@@ -84,7 +84,7 @@ def main(region, geometry=None):
             if p.get('coverageBoundaryLabel'):
                 typ.write_text(typ.read_text().replace('25 km coverage limit',p['coverageBoundaryLabel']))
             lines=style/'lines';lines.write_text('obm:park_boundary=yes [0x10009 resolution 16]\nobm:coverage_boundary=yes [0x1000a resolution 16]\n'+lines.read_text())
-        if p.get('routeCorridor') and 'Type=0x1000d' not in typ.read_text():
+        if has_route_overlay(p) and 'Type=0x1000d' not in typ.read_text():
             label = p.get('routeOverlayLabel', 'Camino Francés')
             typ.write_text(typ.read_text()+f'\n[_line]\nType=0x1000d\nString={label}\nUseOrientation=N\nXpm="32 2 1 1"\n"a c #743b83"\n"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"\n"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"\n[end]\n')
             lines=style/'lines';lines.write_text('obm:camino_route=yes [0x1000d resolution 18]\n'+lines.read_text())

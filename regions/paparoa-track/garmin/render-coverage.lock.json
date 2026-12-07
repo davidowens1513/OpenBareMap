@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    171.21886477489556,
+    -42.42750370105474,
+    171.57881569175703,
+    -42.016930587294574
+  ],
+  "contextEnvelope": [
+    171.21886477489556,
+    -42.42750370105474,
+    171.57881569175703,
+    -42.016930587294574
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 14201,
+    "path": "regions/paparoa-track/garmin/render-coverage.geojson",
+    "sha256": "21263fe4e150b017cfec11d29473cd1a7fde0678103acb0ae2360701b02c792a"
+  },
+  "inputs": [
+    {
+      "path": "regions/paparoa-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f0b7c24ea3450cd38f3983da26c113ec872da89b87e10f3be191df3ddaca848d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      171.398186,
+      -42.3374972
+    ],
+    "middle": [
+      171.44005551978321,
+      -42.21438518837835
+    ],
+    "start": [
+      171.3398104,
+      -42.1069916
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "paparoa-track",
+  "transparentNativeMap": true
+}

@@ -18,6 +18,10 @@ class TranscaucasianTrailTest(unittest.TestCase):
             tuple(MAP_SETS_BY_SLUG['transcaucasian-trail']['members']),
             TRANSCAUCASIAN_TRAIL,
         )
+        for index, region in enumerate(TRANSCAUCASIAN_TRAIL, 1):
+            label = profile(region)['label']
+            self.assertIn(f' {index}/12 ', label)
+            self.assertNotIn(f'{index} of 12', label)
 
     def test_every_section_has_a_locked_official_route_and_corridor(self):
         for region in TRANSCAUCASIAN_TRAIL:

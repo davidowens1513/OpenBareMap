@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete published Zagatala section of the Transcaucasian Trail from Mamrukh through Mishlesh, Zaqatala and Jar to Gabizdara.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1576960,
+      "path": "releases/transcaucasian-zagatala/2.0.0/maps/basemap.mbtiles",
+      "sha256": "096c37bac3406e94ee7558a2f2e300b57a18456455b9fc047caa3a631d35c1c9",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "f2074374391326d9d3d10852772669322dacc6ff9880ce278442d9e7f755537f",
+        "tile_count": 529
+      }
+    },
+    "grid": {
+      "bytes": 192512,
+      "path": "releases/transcaucasian-zagatala/2.0.0/maps/grid.mbtiles",
+      "sha256": "8b9cf4e54eb8d8aba79bd565d9b078c124cefd5b2609e0257df1569bee5ceda3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3627e620550b78457999b2b6d92dd2437f445efe8f9631bc904f3ee52c7c5434",
+        "tile_count": 516
+      }
+    },
+    "hillshade": {
+      "bytes": 1544192,
+      "path": "releases/transcaucasian-zagatala/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8f550994c2ee1d3c066bd46325f4cd8650477137fba7ea5882cb2f389e199250",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1922793e2f3af56f21bd8eece93b8bb26160036edc84793aa7bbf2bf8df2b27d",
+        "tile_count": 51
+      }
+    },
+    "topography": {
+      "bytes": 12136448,
+      "path": "releases/transcaucasian-zagatala/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "760885084848b0f3ba1fe887f5205e55a3a2109e55ace1c80e35f293d2282cb5",
+      "validation": {
+        "empty_tile_count": 30988,
+        "logical_tiles_sha256": "6b913be0d28dde84bfecf90b7bb2a8a1ffbfd05d89ba2d057f9dd7e6959a2169",
+        "tile_count": 33618
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3617280,
+    "path": "regions/transcaucasian-zagatala/garmin/dist/OpenBareMap-TCT-Zagatala.img",
+    "sha256": "3d3a464a3e978494db4f97e94c2ca684dfe6b43c25a0b4662390834e9ca21745"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-zagatala-geometry/geometry-report.json",
+    "sha256": "1a05b442b93c9a89193e1a3eb0a900d3d9acc04bf04a5dd42bd0aa0a8a8e2405"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 874680,
+    "footprintSHA256": "65f04abaac2bd56e5a5ee7adbb673c2059e661a3eb75d1e2e1baf212075b0d5a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-zagatala/azerbaijan-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "2793578e0d9a8886e5942659962c47ad08eba8c7b239baa34abd938db36fec76",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20497530,
+        "path": "regions/transcaucasian-zagatala/android/OpenBareMap-Android.zip",
+        "sha256": "510b4eeb7d5762a842cfaa40aebeb53d8d57863eb2962cfd2d6678e87b3e2bd7"
+      },
+      "checksumsSHA256": "07da17d5dd112d18e9a08563af3eebafd8c998723a7f88349a40d0c67d93261e",
+      "manifestSHA256": "d302d1bd229891baaa5d87e3061afd0bbb342aa74ed14cf2efc2527b2c0b87c6",
+      "path": "regions/transcaucasian-zagatala/android",
+      "validationSHA256": "116cfe70a55ebb84a430c5cde04eb3165b9459873bb257d005b42a0dbc47a04a"
+    },
+    "ios": {
+      "checksumsSHA256": "2872f8325ba644934409a4e61f0afde6bfc1e4f5de2b25649ebaac02c3abf8eb",
+      "manifestSHA256": "73e47b82a23011ba0cb8b6eaddbcd27901e3f79bffcac9b896e928fe94e2e42a",
+      "path": "regions/transcaucasian-zagatala/ios",
+      "validationSHA256": "f7aa2ccbcba45f0f2bcd44fa986a9d5f325e685a4a24360e1f1ac5a4a5b5dc36"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-zagatala",
+  "styleSHA256": "03050d46a81722711bb8cb6b8417d3425487987ff38b464e3d6883033cc20b7b",
+  "terrainLockSHA256": "6a4a1ca88f3c771536b2a29527e62fceabb0ecf0dc05a1b03158f62e2301ac12",
+  "validation": "validation.json"
+}

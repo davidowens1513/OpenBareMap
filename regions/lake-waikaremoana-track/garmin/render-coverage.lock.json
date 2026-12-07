@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    176.86441075022327,
+    -38.917189912746274,
+    177.23601198869576,
+    -38.61079201675079
+  ],
+  "contextEnvelope": [
+    176.86441075022327,
+    -38.917189912746274,
+    177.23601198869576,
+    -38.61079201675079
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 12307,
+    "path": "regions/lake-waikaremoana-track/garmin/render-coverage.geojson",
+    "sha256": "c1ec6494249aeb2cbc32d376dc8607e8155b78596792636ce5354f57de2941bb"
+  },
+  "inputs": [
+    {
+      "path": "regions/lake-waikaremoana-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "77989191a031a4c74e0e81176fe016ce9d0b1c95149aa48ed6699f8beea2dc45"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      177.1208548,
+      -38.799981
+    ],
+    "middle": [
+      176.99385868195802,
+      -38.783932499370785
+    ],
+    "start": [
+      177.0656176,
+      -38.7008274
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "lake-waikaremoana-track",
+  "transparentNativeMap": true
+}

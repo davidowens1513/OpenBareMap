@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official 2026\u201327 Te Araroa alignment through Northland, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19881984,
+      "path": "releases/te-araroa-1-northland/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7c711bac37f6e76c85656438a9265ce17b03aa7e417ba1a4cdf0b40ec33360ea",
+      "validation": {
+        "empty_tile_count": 616,
+        "logical_tiles_sha256": "b67c4a1eb32c218e0da9d4b658d5920b7b76bc1af104521844023a80c69f8c3d",
+        "tile_count": 2695
+      }
+    },
+    "grid": {
+      "bytes": 1028096,
+      "path": "releases/te-araroa-1-northland/2.0.0/maps/grid.mbtiles",
+      "sha256": "b6c77c0edd536b96ba46e9c6a3efccf49aef6553f84fc4b24312d9fa5e5bcad9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6ad2a33e7b4482aaa6ff1a694ee16d20d4d2ddfc9ab63a086358d7072fcd7f7b",
+        "tile_count": 2727
+      }
+    },
+    "hillshade": {
+      "bytes": 5787648,
+      "path": "releases/te-araroa-1-northland/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "483c2f3696ae7a7c135a21e60004df4760f53d7de9d48754e66de18f288c1262",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3d684a1cde578652c9263bb1556e51705595e05c72c87cc1c2a60237ff88d20f",
+        "tile_count": 252
+      }
+    },
+    "topography": {
+      "bytes": 25305088,
+      "path": "releases/te-araroa-1-northland/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8df6b999d9bd0346a4fb556509ffcfac045214e01129e5f8d860609cc9867909",
+      "validation": {
+        "empty_tile_count": 14499,
+        "logical_tiles_sha256": "d85dc59170c94d56c2caf589fc3045509e72e6106df1134eac6d25c2ca451115",
+        "tile_count": 17285
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20310016,
+    "path": "regions/te-araroa-1-northland/garmin/dist/OpenBareMap-Te-Araroa-1-of-11-Northland.img",
+    "sha256": "d70110099c1dcf6e22d5f7e99e26bd30530b345f1953996ea0171bb3daca4f79"
+  },
+  "geometryReport": {
+    "path": "build/te-araroa-1-northland-geometry/geometry-report.json",
+    "sha256": "b104e51aa182186d1b93dba02f83d551c0961d3839328805863bda1af669995e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13084572,
+    "footprintSHA256": "7395534c5fbbd7abe5f4f35b4cc3347fce915303fd8fd8f473e8bc04c44e4be2",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/te-araroa-1-northland/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "e04e72869b419737d2bfca4a7b0869a00b09402d4276161e86e57e01b6b7e262",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 58895662,
+        "path": "regions/te-araroa-1-northland/android/OpenBareMap-Android.zip",
+        "sha256": "43b0e4cada99035290b82b411549e06516009cebbde49f48ce797c4b32463e05"
+      },
+      "checksumsSHA256": "ee45206e6b9ea899e4498546752e7e122bdfec55f0e3303ec38a7d6b00ab4f0e",
+      "manifestSHA256": "a74c53b524e469300767f03af7cd63d3e9874e294db0c24a3954aa88f3ce36b8",
+      "path": "regions/te-araroa-1-northland/android",
+      "validationSHA256": "c21f13c97274923f7c704187708ddaeae31d2766da40a177f6b41f6528a34bdb"
+    },
+    "ios": {
+      "checksumsSHA256": "1b1c8977fac2b5bc884d2c42059ebdbbeff7d3503cba4b85e0c2351839a5304a",
+      "manifestSHA256": "71485433c6316f6981ea7825a5ddfa76364f35e48d0a905f4c375819d7dc2ff9",
+      "path": "regions/te-araroa-1-northland/ios",
+      "validationSHA256": "002f52dbc73dee1a6b6954cbbb244070fec43737d84693b85d636ef35837acbe"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "te-araroa-1-northland",
+  "styleSHA256": "67f166170a7e841fb67b819b4752a1c2308dd83f469f8f30c45f8c907a39027d",
+  "terrainLockSHA256": "059e55ffa83dda6c17fb9431b9b911397e0851af85314a9dad8b2c35b9b4fddc",
+  "validation": "validation.json"
+}

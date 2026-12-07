@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete published Gakh section of the Transcaucasian Trail from Gashgachay through Ilisu and the high pastures to Mamrukh.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1736704,
+      "path": "releases/transcaucasian-gakh/2.0.0/maps/basemap.mbtiles",
+      "sha256": "448a07778ea786313445bca659951bcfef0ea3850cbf10c2c075c8d62564976e",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "befea006e0b3c38b48755e9d5b58bd383e530e73bf258eab4dfca26ed7db809e",
+        "tile_count": 566
+      }
+    },
+    "grid": {
+      "bytes": 204800,
+      "path": "releases/transcaucasian-gakh/2.0.0/maps/grid.mbtiles",
+      "sha256": "bc65462a39e1cbfe89536b93a0d3b41f55de9f4a24836963256be56d92b27ee3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c0cad2b26111d43e9df82a24688bcbe7d1764d8c18770824e321daac7bd78857",
+        "tile_count": 551
+      }
+    },
+    "hillshade": {
+      "bytes": 1675264,
+      "path": "releases/transcaucasian-gakh/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c0e2fa3b7dc793e33ea2b676b42c28f6706c87e041804b9bf965e8edab55146b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7d2f4e589e4492a55b0d98573e8652a9a23939d692e6471740dd3f5ab50f815a",
+        "tile_count": 57
+      }
+    },
+    "topography": {
+      "bytes": 13901824,
+      "path": "releases/transcaucasian-gakh/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "badfb188c9166fa91b45cc538bd388e575880ec1842e76f2b163e4688871da5a",
+      "validation": {
+        "empty_tile_count": 38483,
+        "logical_tiles_sha256": "296c91817aee8caa0fbe91ea0c25acc15816e98d0a0b46311c25533cb3b4f6bc",
+        "tile_count": 41572
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4070912,
+    "path": "regions/transcaucasian-gakh/garmin/dist/OpenBareMap-TCT-Gakh.img",
+    "sha256": "2d439d65d85815bb59a4ebd480a4b81c16b32b443930dd19313acbe6b12bd09c"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-gakh-geometry/geometry-report.json",
+    "sha256": "0af093e243a81370dcdacaf58ed0f83e58ce7df902ea2b0361e083e3c70e25ba"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 820405,
+    "footprintSHA256": "9e923ade41010bf9de7d03c4a7bb736d7fe7a590e9ea3b3eb59c56ed037b9af0",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-gakh/azerbaijan-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "8ffe18c5ecaf512265a38d0be41b019392213abadb2ab829e81079cfea066fa9",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22608944,
+        "path": "regions/transcaucasian-gakh/android/OpenBareMap-Android.zip",
+        "sha256": "c72d244fda704c4b85020fda107a30756823b815e26dcfe501980e8f09e4d3ff"
+      },
+      "checksumsSHA256": "b3232b6c7dd80a15d54c4629a7fa539f39dc544721e95edb79b6449079442081",
+      "manifestSHA256": "dc8f09d58565290efdbfa37dcca7482c14462e5409da10d0afab76bd6bc61498",
+      "path": "regions/transcaucasian-gakh/android",
+      "validationSHA256": "faf7d3d3da36cc39b96c14fce5cdc77b4a9015661e2aee23cfd785721e05c385"
+    },
+    "ios": {
+      "checksumsSHA256": "88ea7549a8e91f1b41e798840a3b0a36f0cc55952b9274e3e4c4b7186ef28db3",
+      "manifestSHA256": "418e5d73130b063292cc0861df4e69e794d6b6b2c9d9c17eee2ff52be9205dd3",
+      "path": "regions/transcaucasian-gakh/ios",
+      "validationSHA256": "935a6f103a08c55e7441ece081cbe1b4bbc38e35b280c15539a294608a1c1c85"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-gakh",
+  "styleSHA256": "3ede4a61395feb8f75efbc97535314fae7fa0ccd5eaceb1bf078cc1aefe3c412",
+  "terrainLockSHA256": "760ed7c97e84ae09e5e630bb4fe501945095d644e68ba043c34fa9e90cae8406",
+  "validation": "validation.json"
+}

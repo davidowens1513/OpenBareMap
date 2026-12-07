@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official 2026\u201327 Te Araroa alignment through Canterbury, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15110144,
+      "path": "releases/te-araroa-9-canterbury/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5e501fce3155aec39cdc262fc5e1f4af43bf04ade22200f331e6b12b591bea23",
+      "validation": {
+        "empty_tile_count": 44,
+        "logical_tiles_sha256": "6e8e5cf6f04d91d2cef65d308da42651e3935d387db9722c0291677855031794",
+        "tile_count": 3944
+      }
+    },
+    "grid": {
+      "bytes": 1314816,
+      "path": "releases/te-araroa-9-canterbury/2.0.0/maps/grid.mbtiles",
+      "sha256": "0172ad7e4d2514f56b66038da00526184ae06ce86e89172e1a75a06bb7f88e1b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c6b96a819fd2fd9d69f07d3204dd2da722de81158f8b6524e3eb53d4c7d8e04f",
+        "tile_count": 3903
+      }
+    },
+    "hillshade": {
+      "bytes": 10551296,
+      "path": "releases/te-araroa-9-canterbury/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cdf1de9a28cf7bb68f6d134cdf21f3ecc8ba09163fc6ab493073dcae9781a35d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0fd7a41ffcb32c731eefb02102ac45da18ce7f03722901809d5c8252eaca1397",
+        "tile_count": 352
+      }
+    },
+    "topography": {
+      "bytes": 66076672,
+      "path": "releases/te-araroa-9-canterbury/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5c9a2b6624d8556a14154d19ed6f8c1b789d1327eba0f9844dd7f9eeda2745d1",
+      "validation": {
+        "empty_tile_count": 55845,
+        "logical_tiles_sha256": "a63bb0d5fcb597706d71173e72c227e3187db66e58feedd079ae12ce954e3f63",
+        "tile_count": 62959
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 32610304,
+    "path": "regions/te-araroa-9-canterbury/garmin/dist/OpenBareMap-Te-Araroa-9-of-11-Canterbury.img",
+    "sha256": "88e9353f55a8889e820646f92894ab3ba9fd5abf7bc18d985cd8bdd252878d40"
+  },
+  "geometryReport": {
+    "path": "build/te-araroa-9-canterbury-geometry/geometry-report.json",
+    "sha256": "aa0547de722c50d0d48b758f07bf8e54e8effc60f6be309c8cd671f94da90e7f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8139406,
+    "footprintSHA256": "3cd5345ffdd75c8db0ceebb8f2fd7769096fec5438c5dfe1c3345e2ed23c60af",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/te-araroa-9-canterbury/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "26fcb77eef9e2b4b948efcb11df376799d6c03f75acebdfeffb9f654c70484ac",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 99219916,
+        "path": "regions/te-araroa-9-canterbury/android/OpenBareMap-Android.zip",
+        "sha256": "ef2e517254ceb635edb01b4bab713da9440fcabd29884857b6a87bc348ac486f"
+      },
+      "checksumsSHA256": "da0622379ef8c663825cf7fcff953378def219b62780cc1ca4ad909edba98d1b",
+      "manifestSHA256": "39d5044f5762dd345ff3e530f7c652092fa38d5eb2d26e69892f7f56be3ef217",
+      "path": "regions/te-araroa-9-canterbury/android",
+      "validationSHA256": "f8d49f320914e647644a0b4854e8b09de93c7f3aaa3a0199130801546f3d0b06"
+    },
+    "ios": {
+      "checksumsSHA256": "be492709513f69c65fa03ca2ad96ad0fdd3c3c484ecfb71c33d3f5e6a460b629",
+      "manifestSHA256": "e703c54bf92dbe7dae863563d8a7131085d28cac1a05ad5f06ff669c0023d419",
+      "path": "regions/te-araroa-9-canterbury/ios",
+      "validationSHA256": "2be2c3b45e408f36d919219f65214c2289f9f3714192f485bc587198d1a0cdea"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "te-araroa-9-canterbury",
+  "styleSHA256": "9ab29db88f88f017e17329fe065906052e19eb482353cb2f3489a4326eac0eab",
+  "terrainLockSHA256": "d2d722ca10c6d719f0d862576191e22547012dfd949a40763783f16a4d11a13b",
+  "validation": "validation.json"
+}

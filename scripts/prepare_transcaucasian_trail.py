@@ -40,7 +40,7 @@ def gdrive(identifier):
 
 EDITIONS = {
     'transcaucasian-dilijan': {
-        'label': 'TCT – Dilijan', 'bundle': 'TCT-Dilijan', 'family': 5043, 'zone': 38,
+        'label': 'TCT 1/12 Dilijan', 'bundle': 'TCT-Dilijan', 'family': 5043, 'zone': 38,
         'country': 'Armenia', 'sources': ['armenia'], 'base': ARMENIA_BASE,
         'cache': 'transcaucasian-armenia-inputs', 'language': 'hy', 'glyphs': ARMENIAN,
         'guide': TCT + 'dilijan-national-park-armenia/',
@@ -51,7 +51,7 @@ EDITIONS = {
         'coverage': 'The published 85 km Transcaucasian Trail section through Dilijan National Park, including the Gosh, Haghartsin, Dilijan and Hovk areas.',
     },
     'transcaucasian-gegham-mountains': {
-        'label': 'TCT – Gegham Mountains', 'bundle': 'TCT-Gegham-Mountains', 'family': 5044, 'zone': 38,
+        'label': 'TCT 2/12 Gegham Mountains', 'bundle': 'TCT-Gegham-Mountains', 'family': 5044, 'zone': 38,
         'country': 'Armenia', 'sources': ['armenia'], 'base': ARMENIA_BASE,
         'cache': 'transcaucasian-armenia-inputs', 'language': 'hy', 'glyphs': ARMENIAN,
         'guide': TCT + 'gegham-mountains-armenia/',
@@ -62,7 +62,7 @@ EDITIONS = {
         'coverage': 'The published Transcaucasian Trail crossing of the Gegham Mountains between Selim Caravanserai and Sevan, including Mount Azhdahak.',
     },
     'transcaucasian-vayots-dzor': {
-        'label': 'TCT – Vayots Dzor', 'bundle': 'TCT-Vayots-Dzor', 'family': 5045, 'zone': 38,
+        'label': 'TCT 3/12 Vayots Dzor', 'bundle': 'TCT-Vayots-Dzor', 'family': 5045, 'zone': 38,
         'country': 'Armenia', 'sources': ['armenia'], 'base': ARMENIA_BASE,
         'cache': 'transcaucasian-armenia-inputs', 'language': 'hy', 'glyphs': ARMENIAN,
         'guide': TCT + 'vayots-dzor-armenia/', 'download': CALTOPO + 'JP89NUB?format=kml',
@@ -72,7 +72,7 @@ EDITIONS = {
         'coverage': 'The published Transcaucasian Trail through Vayots Dzor from Yeghegnadzor to Sisian, including the principal canyon, village and highland stages.',
     },
     'transcaucasian-upper-svaneti': {
-        'label': 'TCT – Upper Svaneti', 'bundle': 'TCT-Upper-Svaneti', 'family': 5046, 'zone': 38,
+        'label': 'TCT 4/12 Upper Svaneti', 'bundle': 'TCT-Upper-Svaneti', 'family': 5046, 'zone': 38,
         'country': 'Georgia', 'sources': ['georgia'], 'base': GEORGIA_BASE,
         'cache': 'transcaucasian-georgia-inputs', 'language': 'ka', 'glyphs': GEORGIAN,
         'guide': TCT + 'upper-svaneti-georgia/', 'download': CALTOPO + '27711?format=kml',
@@ -82,7 +82,7 @@ EDITIONS = {
         'coverage': 'The complete published Upper Svaneti stage of the Transcaucasian Trail from Kvemo Marghi through Mestia and Adishi to Ushguli.',
     },
     'transcaucasian-imereti-racha': {
-        'label': 'TCT – Imereti to Racha', 'bundle': 'TCT-Imereti-Racha', 'family': 5047, 'zone': 38,
+        'label': 'TCT 5/12 Imereti–Racha', 'bundle': 'TCT-Imereti-Racha', 'family': 5047, 'zone': 38,
         'country': 'Georgia', 'sources': ['georgia'], 'base': GEORGIA_BASE,
         'cache': 'transcaucasian-georgia-inputs', 'language': 'ka', 'glyphs': GEORGIAN,
         'guide': TCT + 'imereti-to-racha-georgia/', 'download': CALTOPO + '1A5CC?format=kml',
@@ -92,7 +92,7 @@ EDITIONS = {
         'coverage': 'The complete published Transcaucasian Trail section between Oni in Racha and the Tbilisi–Sachkhere road in Imereti, via Drbo.',
     },
     'transcaucasian-samtskhe-javakheti': {
-        'label': 'TCT – Samtskhe-Javakheti', 'bundle': 'TCT-Samtskhe-Javakheti', 'family': 5048, 'zone': 38,
+        'label': 'TCT 6/12 Samtskhe-Javakheti', 'bundle': 'TCT-Samtskhe-Javakheti', 'family': 5048, 'zone': 38,
         'country': 'Georgia', 'sources': ['georgia'], 'base': GEORGIA_BASE,
         'cache': 'transcaucasian-georgia-inputs', 'language': 'ka', 'glyphs': GEORGIAN,
         'guide': TCT + 'samtskhe-javakheti-georgia/', 'download': CALTOPO + 'FEK39NC?format=kml',
@@ -102,7 +102,7 @@ EDITIONS = {
         'coverage': 'The open 102 km Transcaucasian Trail stage from Borjomi to Gandzani across the Abul-Samsari volcanic range and Lake Tabatskuri.',
     },
     'transcaucasian-siyazan': {
-        'label': 'TCT – Siyazan', 'bundle': 'TCT-Siyazan', 'family': 5049, 'zone': 39,
+        'label': 'TCT 7/12 Siyazan', 'bundle': 'TCT-Siyazan', 'family': 5049, 'zone': 39,
         'country': 'Azerbaijan', 'sources': ['azerbaijan'], 'base': AZERBAIJAN_BASE,
         'cache': 'transcaucasian-azerbaijan-inputs', 'language': 'az', 'glyphs': AZERI,
         'guide': TCT + 'siyazan-azerbaijan/', 'download': CALTOPO + '63D18EF?format=kml',
@@ -112,7 +112,7 @@ EDITIONS = {
         'coverage': 'The published 130 km Siyazan section of the Transcaucasian Trail from Besh Barmag through the coastal foothills to Afurja.',
     },
     'transcaucasian-guba': {
-        'label': 'TCT – Guba', 'bundle': 'TCT-Guba', 'family': 5050, 'zone': 39,
+        'label': 'TCT 8/12 Guba', 'bundle': 'TCT-Guba', 'family': 5050, 'zone': 39,
         'country': 'Azerbaijan', 'sources': ['azerbaijan'], 'base': AZERBAIJAN_BASE,
         'cache': 'transcaucasian-azerbaijan-inputs', 'language': 'az', 'glyphs': AZERI,
         'guide': TCT + 'guba-azerbaijan/', 'download': CALTOPO + '42TPHD6?format=kml',
@@ -122,7 +122,7 @@ EDITIONS = {
         'coverage': 'The complete published Guba section of the Transcaucasian Trail from Afurja through Budug, Griz and Khinalig to Laza.',
     },
     'transcaucasian-gabala-oghuz': {
-        'label': 'TCT – Gabala & Oghuz', 'bundle': 'TCT-Gabala-Oghuz', 'family': 5051, 'zone': 39,
+        'label': 'TCT 9/12 Gabala & Oghuz', 'bundle': 'TCT-Gabala-Oghuz', 'family': 5051, 'zone': 39,
         'country': 'Azerbaijan', 'sources': ['azerbaijan'], 'base': AZERBAIJAN_BASE,
         'cache': 'transcaucasian-azerbaijan-inputs', 'language': 'az', 'glyphs': AZERI,
         'guide': TCT + 'gabala-oghuz-azerbaijan/', 'download': CALTOPO + 'M8PK01H?format=kml',
@@ -132,7 +132,7 @@ EDITIONS = {
         'coverage': 'The complete published Gabala–Oghuz section of the Transcaucasian Trail from Laza through Qamarvan and Abrix to Xalxal.',
     },
     'transcaucasian-sheki': {
-        'label': 'TCT – Sheki', 'bundle': 'TCT-Sheki', 'family': 5052, 'zone': 38,
+        'label': 'TCT 10/12 Sheki', 'bundle': 'TCT-Sheki', 'family': 5052, 'zone': 38,
         'country': 'Azerbaijan', 'sources': ['azerbaijan'], 'base': AZERBAIJAN_BASE,
         'cache': 'transcaucasian-azerbaijan-inputs', 'language': 'az', 'glyphs': AZERI,
         'guide': TCT + 'sheki-azerbaijan/', 'download': CALTOPO + 'NANRN0H?format=kml',
@@ -142,7 +142,7 @@ EDITIONS = {
         'coverage': 'The complete published Sheki section of the Transcaucasian Trail through Gashgachay, Kish, Sheki and the Greater Caucasus foothills.',
     },
     'transcaucasian-gakh': {
-        'label': 'TCT – Gakh', 'bundle': 'TCT-Gakh', 'family': 5053, 'zone': 38,
+        'label': 'TCT 11/12 Gakh', 'bundle': 'TCT-Gakh', 'family': 5053, 'zone': 38,
         'country': 'Azerbaijan', 'sources': ['azerbaijan'], 'base': AZERBAIJAN_BASE,
         'cache': 'transcaucasian-azerbaijan-inputs', 'language': 'az', 'glyphs': AZERI,
         'guide': TCT + 'gakh-azerbaijan/', 'download': CALTOPO + '0QB26CE?format=kml',
@@ -152,7 +152,7 @@ EDITIONS = {
         'coverage': 'The complete published Gakh section of the Transcaucasian Trail from Gashgachay through Ilisu and the high pastures to Mamrukh.',
     },
     'transcaucasian-zagatala': {
-        'label': 'TCT – Zagatala', 'bundle': 'TCT-Zagatala', 'family': 5054, 'zone': 38,
+        'label': 'TCT 12/12 Zagatala', 'bundle': 'TCT-Zagatala', 'family': 5054, 'zone': 38,
         'country': 'Azerbaijan', 'sources': ['azerbaijan'], 'base': AZERBAIJAN_BASE,
         'cache': 'transcaucasian-azerbaijan-inputs', 'language': 'az', 'glyphs': AZERI,
         'guide': TCT + 'zagatala-azerbaijan/', 'download': CALTOPO + '1EJK7R1?format=kml',

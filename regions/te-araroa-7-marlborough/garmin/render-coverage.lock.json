@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    173.1344434548977,
+    -41.5042244053363,
+    174.3541734538945,
+    -40.995853605622045
+  ],
+  "contextEnvelope": [
+    173.1344434548977,
+    -41.5042244053363,
+    174.3541734538945,
+    -40.995853605622045
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 44056,
+    "path": "regions/te-araroa-7-marlborough/garmin/render-coverage.geojson",
+    "sha256": "ae9c7723f0016e16d821b019830531ac393a0fff7656960f4d954f5d266be1d7"
+  },
+  "inputs": [
+    {
+      "path": "regions/te-araroa-7-marlborough/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "3b09c0175252f1bd9c150d9fe28ea5ee6d3f9e3a08e79723245b59baefe43aee"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      173.2540158831321,
+      -41.41269325724118
+    ],
+    "middle": [
+      173.83251023517715,
+      -41.292835974216636
+    ],
+    "start": [
+      174.23525241432367,
+      -41.09473748057099
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "te-araroa-7-marlborough",
+  "transparentNativeMap": true
+}

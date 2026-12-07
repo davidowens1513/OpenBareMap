@@ -4,8 +4,10 @@ from html import escape
 from pathlib import Path
 import re
 
-from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, TRANSCAUCASIAN_TRAIL,
-                     UK_IRELAND_NATIONAL_PARKS, US_PARK_REGIONS, VIA_FRANCIGENA, profile)
+from regions import (APPALACHIAN_TRAIL, AUSTRALIAN_ALPS_WALKING_TRACK,
+                     BIBBULMUN_TRACK, PACIFIC_CREST_TRAIL, TE_ARAROA,
+                     TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
+                     US_PARK_REGIONS, VIA_FRANCIGENA, profile)
 
 
 VIA_DE_LA_PLATA = (
@@ -125,6 +127,42 @@ MAP_SETS = (
         'packageName': 'Transcaucasian-Trail',
         'packageVersion': '1.0.0',
         'packages': package_urls('transcaucasian-trail', 'Transcaucasian-Trail'),
+    },
+    {
+        'slug': 'bibbulmun-track',
+        'title': 'Bibbulmun Track',
+        'kind': 'Route set',
+        'flags': '🇦🇺',
+        'country': 'Australia',
+        'description': 'The complete 1,003 km route from Kalamunda to Albany, presented as four adjoining numbered maps.',
+        'members': BIBBULMUN_TRACK,
+        'packageName': 'Bibbulmun-Track',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('bibbulmun-track', 'Bibbulmun-Track'),
+    },
+    {
+        'slug': 'australian-alps-walking-track',
+        'title': 'Australian Alps Walking Track',
+        'kind': 'Route set',
+        'flags': '🇦🇺',
+        'country': 'Australia',
+        'description': 'The complete Australian Alps Walking Track from Walhalla to Tharwa, presented as three adjoining numbered maps.',
+        'members': AUSTRALIAN_ALPS_WALKING_TRACK,
+        'packageName': 'Australian-Alps-Walking-Track',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('australian-alps-walking-track', 'Australian-Alps-Walking-Track'),
+    },
+    {
+        'slug': 'te-araroa',
+        'title': 'Te Araroa',
+        'kind': 'Route set',
+        'flags': '🇳🇿',
+        'country': 'New Zealand',
+        'description': 'The complete trail from Cape Reinga to Bluff, presented as eleven numbered maps following the official 2026–27 regions.',
+        'members': TE_ARAROA,
+        'packageName': 'Te-Araroa',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('te-araroa', 'Te-Araroa'),
     },
     {
         'slug': 'uk-national-parks',

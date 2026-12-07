@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete published Transcaucasian Trail section between Oni in Racha and the Tbilisi\u2013Sachkhere road in Imereti, via Drbo.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3301376,
+      "path": "releases/transcaucasian-imereti-racha/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7e686c7fdae3f6f68e932d58a230df38052e7cd1959973e32115f7abec2ec21c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e7e815aa51efc11a1c415ec404cd4c1e916fcc955327d9d42823e2b63dbbc148",
+        "tile_count": 643
+      }
+    },
+    "grid": {
+      "bytes": 233472,
+      "path": "releases/transcaucasian-imereti-racha/2.0.0/maps/grid.mbtiles",
+      "sha256": "957037a7a856cfedd9f79f1e8924c15fec676ab68b94b37c29fc943f7ba9e410",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "71c3bb56e493c8d4af8d9d3638344653e7228f08dbe8b6f9ac31bf1f6df75ed2",
+        "tile_count": 623
+      }
+    },
+    "hillshade": {
+      "bytes": 2015232,
+      "path": "releases/transcaucasian-imereti-racha/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "92f5a6c5adc46ca6d62e31f3c68f6c449fbebb45c4d033fb7530936119c4f89e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bbea9f9622278a24d485d8885e1f87f78c2987a5463b3e30e6207a5c0116e326",
+        "tile_count": 63
+      }
+    },
+    "topography": {
+      "bytes": 13414400,
+      "path": "releases/transcaucasian-imereti-racha/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b2626ba8714331980ff862fe84c0234b5f3ca76a2702d7ffe2c16ea89e2ff2f7",
+      "validation": {
+        "empty_tile_count": 31390,
+        "logical_tiles_sha256": "f7d6268f4cd9ca2779bb283f6074783248bb8885a3018d8fc60f025dc5a42ed6",
+        "tile_count": 34199
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4873216,
+    "path": "regions/transcaucasian-imereti-racha/garmin/dist/OpenBareMap-TCT-Imereti-Racha.img",
+    "sha256": "4d258e8bb2fb75d48d218466cdefb91a69c90482301fe043dc71893213b12cdb"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-imereti-racha-geometry/geometry-report.json",
+    "sha256": "dcac211e866629d2e86085ee9f38356fbb1fb5155e24a379e5d9745e86dc7018"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 2325883,
+    "footprintSHA256": "1d5790011a94846c9494e457eab6a432fc063daacd44448c1d1d797c6e5c565a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-imereti-racha/georgia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "360a1a193c2cff295667f5e542be1996055eb861f833a3ba3eb6ffc437191552",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/georgia/georgia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 23568272,
+        "path": "regions/transcaucasian-imereti-racha/android/OpenBareMap-Android.zip",
+        "sha256": "f21207f54c6987fe35f36fe9884802deb3ae06723db59fa2f7a113f5ad40eb11"
+      },
+      "checksumsSHA256": "09e2d3d9b1d7f8a008c2065a65211d328e48b933b8589101fc58cd12acf9c9e5",
+      "manifestSHA256": "2f278b9cf106bf96e4605ebcf15f0837b643f05eae4540aa37df4654ac8e9635",
+      "path": "regions/transcaucasian-imereti-racha/android",
+      "validationSHA256": "7a18637136935cd1904c39bb46a283ab67e4bdf0e4454678b041025f59053ba6"
+    },
+    "ios": {
+      "checksumsSHA256": "e2573ea999f94e4467de10ed020576c6e8c4762b8ab781b0e0b6fae51090b90c",
+      "manifestSHA256": "eee89543abc24f49e07a67f279da1402616951eda1bee16ccacb25f862962c5b",
+      "path": "regions/transcaucasian-imereti-racha/ios",
+      "validationSHA256": "d283e09f2902c3bc92de8a09e92abf2d4c1d1d014550d25d2f254f260d4c8b81"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-imereti-racha",
+  "styleSHA256": "ba08664a2f610d18c3745c39db88eea14e1d92f880f8e47dacc6f08c60aa39d8",
+  "terrainLockSHA256": "80639d6aa5d0e9d327e6ff4f1052b63b0399ab11788c3fbbc293b7912612be6a",
+  "validation": "validation.json"
+}

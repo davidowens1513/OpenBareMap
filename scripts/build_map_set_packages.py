@@ -61,7 +61,7 @@ def checked_local(candidates, expected_bytes, expected_sha):
     return None
 
 
-def sources_for(item, platform, app_catalogue):
+def sources_for(item, platform, app_catalogue, garmin_manifests):
     for region in item['members']:
         if platform in ('ios', 'android'):
             source = app_catalogue[region][platform]
@@ -77,7 +77,9 @@ def sources_for(item, platform, app_catalogue):
             }
             continue
 
-        manifest_path = ROOT / 'distribution/app-bundles-v1/garmin' / region / 'manifest.json'
+        manifest_path = garmin_manifests / region / 'manifest.json'
+        if not manifest_path.is_file():
+            manifest_path = ROOT / 'distribution/app-bundles-v1/garmin' / region / 'manifest.json'
         source = json.loads(manifest_path.read_text())
         image_url = source.get('downloadURL', source['url'])
         image_name = Path(urlsplit(image_url).path).name
@@ -138,7 +140,7 @@ def readme(item, platform):
     ).encode()
 
 
-def build_package(item, platform, app_catalogue):
+def build_package(item, platform, app_catalogue, garmin_manifests):
     version = item['packageVersion']
     directory = OUTPUT / item['slug'] / version
     directory.mkdir(parents=True, exist_ok=True)
@@ -146,7 +148,7 @@ def build_package(item, platform, app_catalogue):
     output = directory / filename
     temporary = output.with_suffix('.zip.part')
     temporary.unlink(missing_ok=True)
-    sources = list(sources_for(item, platform, app_catalogue))
+    sources = list(sources_for(item, platform, app_catalogue, garmin_manifests))
     print(f'Building {item["title"]} {PLATFORMS[platform]} ({len(sources)} files)', flush=True)
     try:
         with zipfile.ZipFile(temporary, 'w', compression=zipfile.ZIP_STORED, allowZip64=True) as archive:
@@ -222,6 +224,12 @@ def main():
     parser.add_argument('--upload', action='store_true', help='Publish and publicly verify the final packages')
     parser.add_argument('--skip-build', action='store_true', help='Publish already-built packages from the tracked manifest')
     parser.add_argument('--upload-workers', type=int, default=3, help='Concurrent R2 uploads (default: 3)')
+    parser.add_argument('--catalog', type=Path,
+                        default=ROOT / 'distribution/app-bundles-v1/catalog.json',
+                        help='App-bundle catalogue to package; use a staged catalogue for newly built maps')
+    parser.add_argument('--garmin-manifests', type=Path,
+                        default=ROOT / 'distribution/app-bundles-v1/garmin',
+                        help='Garmin manifest directory; use staged manifests for newly built maps')
     args = parser.parse_args()
     selected = list(MAP_SETS)
     if args.sets:
@@ -244,11 +252,11 @@ def main():
             if not path.is_file() or path.stat().st_size != asset['bytes'] or digest(path) != asset['sha256']:
                 raise ValueError('Built package does not match manifest: ' + asset['path'])
     else:
-        app_catalogue = json.loads((ROOT / 'distribution/app-bundles-v1/catalog.json').read_text())['regions']
+        app_catalogue = json.loads(args.catalog.read_text())['regions']
         assets = []
         for item in selected:
             for platform in PLATFORMS:
-                assets.append(build_package(item, platform, app_catalogue))
+                assets.append(build_package(item, platform, app_catalogue, args.garmin_manifests))
         records = {item['slug']: {
                 'title': item['title'], 'members': list(item['members']),
                 'packages': {asset['platform']: asset for asset in assets if f'/map-sets/{item["slug"]}/' in asset['key']},

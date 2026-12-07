@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Bibbulmun Track from Walpole to Albany, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4308992,
+      "path": "releases/bibbulmun-track-4-walpole-albany/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0b1a5bf51005ada331e6284027ae46310eaf88403ed48e029a75967b737a8958",
+      "validation": {
+        "empty_tile_count": 10,
+        "logical_tiles_sha256": "f8caff49a2f5f7aa2d2c6a9a2e8e08c5bf25550f5e31ee1855119e7abc529134",
+        "tile_count": 1014
+      }
+    },
+    "grid": {
+      "bytes": 450560,
+      "path": "releases/bibbulmun-track-4-walpole-albany/2.0.0/maps/grid.mbtiles",
+      "sha256": "b8291e99f46341dfe196a910920a38ccf2aad0346d53b2af724c46ad293203b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "032049df0092b04091881fe646967735913f0385206f82b6ad1bb7aa14c08bb8",
+        "tile_count": 1243
+      }
+    },
+    "hillshade": {
+      "bytes": 1908736,
+      "path": "releases/bibbulmun-track-4-walpole-albany/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0ebbe181f5406a15cebeb0642abf8587753dee6f23f7ee0d71ee282ba599753c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0f01f8e4d34dbb68c0a11a44b1d0c2def128162280ccb5b4f85f9f1fd9c596c",
+        "tile_count": 118
+      }
+    },
+    "topography": {
+      "bytes": 5861376,
+      "path": "releases/bibbulmun-track-4-walpole-albany/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "af96e721e30bd41126fd5736ec2c3a311cbdde73d06777dde41963477070f2fd",
+      "validation": {
+        "empty_tile_count": 24800,
+        "logical_tiles_sha256": "e89f5f63ab8463342b0e547ba627a7444e86e32a7c67bfc6ff1a27c72aa3ec4d",
+        "tile_count": 27099
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3608064,
+    "path": "regions/bibbulmun-track-4-walpole-albany/garmin/dist/OpenBareMap-Bibbulmun-Track-4-of-4.img",
+    "sha256": "bea28b9fcb87776409d29c8fbacfbed5e2cbca1b2481ae85cc0c90e0429bec6c"
+  },
+  "geometryReport": {
+    "path": "build/bibbulmun-track-4-walpole-albany-geometry/geometry-report.json",
+    "sha256": "6eaca6cf8ff164851b3c5d173d670b0f083c05c2a9aa6b4c957d7044a951362f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4926329,
+    "footprintSHA256": "65a300b07cd40b7282f6810c593a3334c900178d07862047d730a76b4063df45",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/bibbulmun-track-4-walpole-albany/western-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "c659aab4cacc207f2b33532819aa55c6d5f307b7a1bd1881b081eba61ef4809f",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/western-australia/western-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 18676241,
+        "path": "regions/bibbulmun-track-4-walpole-albany/android/OpenBareMap-Android.zip",
+        "sha256": "15874e048c58ad1ae50367d818c1adbf8edc4faa8ae4b3ae503d8ad7248ad23c"
+      },
+      "checksumsSHA256": "190a127782538f80f7af41a92004d37ada619db9e6b987a51b617ea41fc1ffe2",
+      "manifestSHA256": "a9eac372a8ee1f59367abe18aa1e7f145f99568b126385fd1cba2cbc1c4847b3",
+      "path": "regions/bibbulmun-track-4-walpole-albany/android",
+      "validationSHA256": "d727c939da90e77d52eb245b870e66b0460629a247b0947e42d9cd9c8b7aca92"
+    },
+    "ios": {
+      "checksumsSHA256": "5f12da552c0656f314b6b708df8dda01da5af4b5cb830e4fb17defa66877e5cc",
+      "manifestSHA256": "cc1a164bee78172feaf8153d205e38388ea08485ff4b6db8ef15ffa451b18fd0",
+      "path": "regions/bibbulmun-track-4-walpole-albany/ios",
+      "validationSHA256": "f99c065ba21908a5cf5750d6a910e4ed7575e34ebafee215430d0d526060e3e0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "bibbulmun-track-4-walpole-albany",
+  "styleSHA256": "bc686b9d914ebc8a0be53a38838eda8bb329bd035d1f42f23e2edb10cc71868f",
+  "terrainLockSHA256": "f3bd7b5b72a22245fef525f18364f2b4259b2232d6d3637551125e3a9297b3b7",
+  "validation": "validation.json"
+}

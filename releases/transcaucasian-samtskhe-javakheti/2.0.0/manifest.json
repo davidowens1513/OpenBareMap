@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The open 102 km Transcaucasian Trail stage from Borjomi to Gandzani across the Abul-Samsari volcanic range and Lake Tabatskuri.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4939776,
+      "path": "releases/transcaucasian-samtskhe-javakheti/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d60abe9f50abda9af8f5fa807376f1c84cfb46ccbd14d77d00a020ace872cfbb",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "8f8b6a52dd965ac693be4c780f6cdeb9865d87a74b77f7843aced539d1199aed",
+        "tile_count": 915
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/transcaucasian-samtskhe-javakheti/2.0.0/maps/grid.mbtiles",
+      "sha256": "1fdd53de7fe854693b4c15a1973e00b84d5c04582df2ec6eabf6544fc06faeee",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3e5a8aa9e23f94606f7b8d6ab786374410b6fc350f19271e5d504c43e520065c",
+        "tile_count": 915
+      }
+    },
+    "hillshade": {
+      "bytes": 2564096,
+      "path": "releases/transcaucasian-samtskhe-javakheti/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6dbf6b6dd200d2c9def39926000feb9892c1829ebb7c40beef348bd87df6853b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3e4fb0eed38f365ea832d0a9dc5aa12e26dd5ece0801e7b7537e5011c65ee147",
+        "tile_count": 86
+      }
+    },
+    "topography": {
+      "bytes": 13201408,
+      "path": "releases/transcaucasian-samtskhe-javakheti/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4d870c859959ce1e69e5bc6708cded3698a8a9893c18c602ac78b962d0473e18",
+      "validation": {
+        "empty_tile_count": 30581,
+        "logical_tiles_sha256": "2437de54954054028d0b636d3738a60478d09c8b6cba1d05989da2024e3f8177",
+        "tile_count": 33618
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5891584,
+    "path": "regions/transcaucasian-samtskhe-javakheti/garmin/dist/OpenBareMap-TCT-Samtskhe-Javakheti.img",
+    "sha256": "9c7c88999631c58bd7fab7dcdd964d051469cddf874e8b412b90e517dc6c9c31"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-samtskhe-javakheti-geometry/geometry-report.json",
+    "sha256": "305462ff1addb02abc69a9f2e59d3d48bab0b832da51c8ed5d5a5c2fc87f623d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3438814,
+    "footprintSHA256": "acce48f04f9b377bdb382b9cc1804cafa413ef21e4d8e00912a4828ce69c6b3a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-samtskhe-javakheti/georgia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "4cc791c43a636e7a0cbd32c2a4cb685b481611d9a07d9169a512d4e2f5bf5a3c",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/georgia/georgia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 25639903,
+        "path": "regions/transcaucasian-samtskhe-javakheti/android/OpenBareMap-Android.zip",
+        "sha256": "32b26d3540307fa9d3c590d89789f11e31e73526fe628406f6fae49dd959bfe1"
+      },
+      "checksumsSHA256": "01a5e97c545b822a9e850aaee3dc56879ca74738dde6002dde7291e898324644",
+      "manifestSHA256": "1b02c6e6309e6a9eed46668eb615e5749f3f1460ef5e981d7e8ff52d224a47de",
+      "path": "regions/transcaucasian-samtskhe-javakheti/android",
+      "validationSHA256": "90fa72b7f01abe07bbf322c1a14cb20d20b89caba1fbf3afd068cf2c4cae8c70"
+    },
+    "ios": {
+      "checksumsSHA256": "753210f9d3b120e974c92be53f1e391222e30c5f5a7175e86769bba3f9a381c2",
+      "manifestSHA256": "1e822dc9b24b205f5c83e3aec4dd04d031046e961f651aea838b0330127d1580",
+      "path": "regions/transcaucasian-samtskhe-javakheti/ios",
+      "validationSHA256": "e7a0e915400560e6d94ccfd254af010069564ca1c2e51edffa0733fa8412e528"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-samtskhe-javakheti",
+  "styleSHA256": "9d82dc0c27d257d66bd85d8b070966a7053c5826fcf9f6375fe1a52a45698cdb",
+  "terrainLockSHA256": "ab61d72fb2e2828869df17cb01acbe124baf9aacc5d866db0ad55606891787e8",
+  "validation": "validation.json"
+}

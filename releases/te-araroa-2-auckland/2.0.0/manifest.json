@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official 2026\u201327 Te Araroa alignment through Auckland, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 64970752,
+      "path": "releases/te-araroa-2-auckland/2.0.0/maps/basemap.mbtiles",
+      "sha256": "01449f03fdd4f56ce60480147d47b7556c79ff32c3141dd2951d5b33634494c2",
+      "validation": {
+        "empty_tile_count": 177,
+        "logical_tiles_sha256": "7d672cb55744bde5a1e8cfb8c96d2bbde06a94f59a6f3386b2f7b18c6c970d80",
+        "tile_count": 1582
+      }
+    },
+    "grid": {
+      "bytes": 577536,
+      "path": "releases/te-araroa-2-auckland/2.0.0/maps/grid.mbtiles",
+      "sha256": "96adafce6b5f4246ea1a99c84528a42d51e34e40ce2008c8dc171e4fc95cf51a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "85bb44510a86abb2901939b95faefe3b2999bea991b00723ee83b4d44b6dcaf8",
+        "tile_count": 1545
+      }
+    },
+    "hillshade": {
+      "bytes": 3383296,
+      "path": "releases/te-araroa-2-auckland/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4442739fc813243dacd5d7d04e81981055dd8fb13cf5a429e0293c4acb092245",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "41b0de681b8b52032c7cba225fc62a0de328163a3e98a191901e1b4919c365dd",
+        "tile_count": 144
+      }
+    },
+    "topography": {
+      "bytes": 13463552,
+      "path": "releases/te-araroa-2-auckland/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c1de9b7383b6495f4483bfcff7d3b91ed417e14c0db7022f6ed4530cd21b2854",
+      "validation": {
+        "empty_tile_count": 25647,
+        "logical_tiles_sha256": "b213427f48f27d0db85b25f04077ded0103929a3b531263121978548bbd86031",
+        "tile_count": 28403
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23757824,
+    "path": "regions/te-araroa-2-auckland/garmin/dist/OpenBareMap-Te-Araroa-2-of-11-Auckland.img",
+    "sha256": "6f6812f2536e827eac26194bac7fd093c8424130b0055d9c22091b04275b4e91"
+  },
+  "geometryReport": {
+    "path": "build/te-araroa-2-auckland-geometry/geometry-report.json",
+    "sha256": "6e82e7850de072b4bcdff01500a685fc8b3c5d49ce0ac411dc0e717c55de4ab8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 66697696,
+    "footprintSHA256": "62a9f505ea8cf99b685a70f7e97d2011a216c463c564576853f6be437d77a0bf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/te-araroa-2-auckland/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "7f34661063bdcea3490c547ba02aea0e253ae0051013a402659e6fcfd88c9e4c",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 88841877,
+        "path": "regions/te-araroa-2-auckland/android/OpenBareMap-Android.zip",
+        "sha256": "dcb196e78806ef677542ead4799e940f7f72f23e74b90672c2face1df9a23900"
+      },
+      "checksumsSHA256": "b744a293171bcfe64b1c2547facba9621cff83f1bc3e34d6e6ba463b2f6bc238",
+      "manifestSHA256": "107922d03c39f9643708c13fd6bdb1c49f6956695018ac3aa6417350e32073dd",
+      "path": "regions/te-araroa-2-auckland/android",
+      "validationSHA256": "0b30fb673e0da13b8a2b3922178c45cb1183b90258398baeb27157349816ccd3"
+    },
+    "ios": {
+      "checksumsSHA256": "ff073bcfc5d1b24b95c2d4c900103f0c4704562ed419cebee3934e013a7cb4f0",
+      "manifestSHA256": "e5d6ef6628907a86c97ee0ee95bc461e06df46479a812d3d5f2a00aea3e094be",
+      "path": "regions/te-araroa-2-auckland/ios",
+      "validationSHA256": "94e01f8d72a2c8ac1be344133b7de65f96548d54c4341e10625b67af9880be1e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "te-araroa-2-auckland",
+  "styleSHA256": "1d42ee0646ddcb3f29d97404eadc6cb28abfbe4ae8c0481f6df84a9442cf9aef",
+  "terrainLockSHA256": "77ec0e708c3a361101856a5845c431ea9e9dab8a91489c4f51fb5f68b7530c5f",
+  "validation": "validation.json"
+}

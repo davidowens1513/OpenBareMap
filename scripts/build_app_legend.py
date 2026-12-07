@@ -2,7 +2,7 @@
 """Export the active map legend to scalable SVG and 2x PNG (Pillow required)."""
 from pathlib import Path
 import argparse,base64,hashlib,html,io,json,math
-from regions import PERMANENT_ICE, REGIONS, profile, region_style, route_overlay_id
+from regions import PERMANENT_ICE, REGIONS, profile, region_style, has_route_overlay, route_overlay_id
 from PIL import Image,ImageDraw,ImageFont,ImageEnhance
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('--region',choices=REGIONS,default='ireland');args=parser.parse_args();edition=profile(args.region)
@@ -100,12 +100,13 @@ if edition.get('permanentIce'):
   fillrow(48,973+i*36,label,kind)
 heading(528,786,'Boundaries & grid')
 for i,(label,layer) in enumerate([('National boundary','administrative-boundaries'),('Province boundary' if edition.get('nativeLanguage')=='es' else 'County boundary','county-boundaries'),(edition['gridName']+' · 10 km',edition['gridSource']+'-10km'),(edition['gridName']+' · 1 km',edition['gridSource']+'-1km')]):linerow(528,837+i*36,label,layer)
-if edition.get('coverageBoundary'):
- if edition.get('routeCorridor'):
+if edition.get('coverageBoundary') or has_route_overlay(edition):
+ if has_route_overlay(edition):
   linerow(528,981,edition.get('routeOverlayLabel','Camino Francés'),route_overlay_id(edition))
  elif 'park-boundary' in LAYERS:
   linerow(528,981,'National park','park-boundary')
- linerow(528,1017,edition.get('coverageBoundaryLabel','25 km coverage limit'),'coverage-boundary')
+ if edition.get('coverageBoundary') and 'coverage-boundary' in LAYERS:
+  linerow(528,1017,edition.get('coverageBoundaryLabel','25 km coverage limit'),'coverage-boundary')
 heading(48,1065,'Points')
 # Use actual summit paint and actual parking atlas artwork.
 p=LAYERS['summit-dots-natural-labels']['paint'];cx,cy=96,1128;rad=max(3,p['circle-radius']*2.2)

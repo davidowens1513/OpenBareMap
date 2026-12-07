@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official 2026\u201327 Te Araroa alignment through Otago, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12021760,
+      "path": "releases/te-araroa-10-otago/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0723c5d5bc8dd57a3a9cf69a7907da055f4f6c3d5371caf486ff67f1b5eb820a",
+      "validation": {
+        "empty_tile_count": 13,
+        "logical_tiles_sha256": "e2ae9a2f89d960fa3c8ab95536a530e9fae1df5c1f5777459a217c5cec79d6ea",
+        "tile_count": 2132
+      }
+    },
+    "grid": {
+      "bytes": 724992,
+      "path": "releases/te-araroa-10-otago/2.0.0/maps/grid.mbtiles",
+      "sha256": "86fd0b5477fe182489c91078f6b935d9aa11f3a82873072db6bba8e45fd6f936",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "01d90ceadc4e531c856b5f6e615b4eeae2b3d743d611632c06944f4529694992",
+        "tile_count": 2082
+      }
+    },
+    "hillshade": {
+      "bytes": 5976064,
+      "path": "releases/te-araroa-10-otago/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c71776e3932a3566d0520748220e02d103abcb5711a8f0336a640e686c482887",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "734e6c01cff6afb6b6e9b4c643dcfc684a6c72599126dd1325e7cf703bba2e5a",
+        "tile_count": 206
+      }
+    },
+    "topography": {
+      "bytes": 39194624,
+      "path": "releases/te-araroa-10-otago/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4bf5e714d197abd251354d58c165f163993b6939f90fac9f736a9a5a2e1c26d0",
+      "validation": {
+        "empty_tile_count": 40464,
+        "logical_tiles_sha256": "de84ab78e6508bd0c1a5cf9b75e0386f7e96d33adf65fc8cf94cbc1de12f53a8",
+        "tile_count": 44998
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16642048,
+    "path": "regions/te-araroa-10-otago/garmin/dist/OpenBareMap-Te-Araroa-10-of-11-Otago.img",
+    "sha256": "8894acd2a46de161f1fe122f002d7decd3b58076dee9e8f2bdad419599bd4b1f"
+  },
+  "geometryReport": {
+    "path": "build/te-araroa-10-otago-geometry/geometry-report.json",
+    "sha256": "1f47117ffa796121360a194425224054badf9515d8b1f7d090eec13754c79422"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9053601,
+    "footprintSHA256": "7ba23b14a3b5c281b89942764cde9dc6a928ab56e1086e19f1c3d9040fada1a5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/te-araroa-10-otago/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "06f2b922acd1489bffdd46762b923b1d21a9f558fb22e2e8902d730b40691af9",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 63498590,
+        "path": "regions/te-araroa-10-otago/android/OpenBareMap-Android.zip",
+        "sha256": "df4d693be8fa48f5bab899e3523b670759625de0f69fb884207ac1144ddeff7e"
+      },
+      "checksumsSHA256": "3a3e538d0e21573cff7ffbc2b62c3062a1ca6725131b66cf9e1b17e00566ded4",
+      "manifestSHA256": "b94ca7583fc087b06ad7f89441868b13084a40f7c1480215f568be8551593079",
+      "path": "regions/te-araroa-10-otago/android",
+      "validationSHA256": "6838a8fcc8cbfe2ca9cdcd6a4344007fcbce993f48631c312ccdf12421cb98c4"
+    },
+    "ios": {
+      "checksumsSHA256": "e39b31156c5175768f246094685f9bb502aec27f95bb85105de6dc3f0e43e195",
+      "manifestSHA256": "6e19df9cc8c1e396aacf3cc15862c60179f5e4f80c173e561685d254c4969eea",
+      "path": "regions/te-araroa-10-otago/ios",
+      "validationSHA256": "e506dce555fad3dc176ef47aa87f2a6bd53d4a5df0c58ddca5a0b2173109d7b2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "te-araroa-10-otago",
+  "styleSHA256": "6e0e3d467558d23a958616c3b4b1cc536daec805ab8a0389366047463ebad62d",
+  "terrainLockSHA256": "14dddcc9beff4637fdc1555448667b74be2f35ee540eb93c2787f0739e313e0d",
+  "validation": "validation.json"
+}

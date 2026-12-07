@@ -89,6 +89,9 @@ ISLANDS = (
         'faroe-islands', 'azores', 'madeira', 'canary-islands',
     ))),
     ('Mediterranean islands', tuple(item(region) for region in MEDITERRANEAN_ISLANDS)),
+    ('Oceania', (
+        item('rakiura-stewart-island'),
+    )),
 )
 ISLANDS = canonical_topic_groups(ISLANDS)
 
@@ -107,6 +110,17 @@ LONG_DISTANCE_WALKS = (
     ('Asia', (
         item('jordan-trail-dana-petra-wadi-rum'),
         set_entry('transcaucasian-trail'),
+    )),
+    ('Oceania', (
+        set_entry('bibbulmun-track'),
+        set_entry('australian-alps-walking-track'),
+        set_entry('te-araroa'),
+        item('great-ocean-walk'),
+        item('cape-to-cape-track'),
+        item('paparoa-track'),
+        item('lake-waikaremoana-track'),
+        item('rakiura-stewart-island'),
+        item('queen-charlotte-track'),
     )),
 )
 LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
@@ -145,6 +159,7 @@ NATIONAL_PARKS = (
         'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
         'tongariro', 'abel-tasman-coast-track', 'blue-mountains',
         'larapinta-trail', 'grampians-gariwerd', 'heaphy-northwest-kahurangi',
+        'paparoa-track', 'lake-waikaremoana-track', 'rakiura-stewart-island',
     ))),
 )
 NATIONAL_PARKS = canonical_topic_groups(NATIONAL_PARKS)

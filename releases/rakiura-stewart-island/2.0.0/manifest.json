@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Stewart Island / Rakiura as a broad walking area, with the complete Rakiura Great Walk outlined.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5746688,
+      "path": "releases/rakiura-stewart-island/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f1d0dcdafcb4cfc235f562c84c85a6b2ea7a333ed1b5f94405ca02490b03e8b9",
+      "validation": {
+        "empty_tile_count": 2136,
+        "logical_tiles_sha256": "5863651185c01db562c63a3f99cf44392ddc157fe8e30a2160c601def4a5bce4",
+        "tile_count": 3827
+      }
+    },
+    "grid": {
+      "bytes": 2002944,
+      "path": "releases/rakiura-stewart-island/2.0.0/maps/grid.mbtiles",
+      "sha256": "74a10de5eec03315580aa903b3e2e099d764e1517669e0c4aee22a3f565afb1a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a121890bab73de0ebb5cbd6e3c2bd4afd2b3201ce9ee2fd044e370172a1ff70a",
+        "tile_count": 5679
+      }
+    },
+    "hillshade": {
+      "bytes": 3072000,
+      "path": "releases/rakiura-stewart-island/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "34359ac6e7f1fc9d84bea5a89f3e4756969b232d9e03b4b323d68691e4a1ef4b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "558cdf4c9cc42bd896b99af0a76aa9b5de7c02911eb52e998899370d43ebbd60",
+        "tile_count": 141
+      }
+    },
+    "topography": {
+      "bytes": 12267520,
+      "path": "releases/rakiura-stewart-island/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "22f060f49f83db07aa95af03963bfc4e4bab55833c9038b801fd0dd2e0494ace",
+      "validation": {
+        "empty_tile_count": 20168,
+        "logical_tiles_sha256": "e8859cff22e922d4e2e133174990ec762588be738b21022c501257d113b2def1",
+        "tile_count": 22770
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5724160,
+    "path": "regions/rakiura-stewart-island/garmin/dist/OpenBareMap-Rakiura-Stewart-Island.img",
+    "sha256": "56f0571365eef82eb539808b10ff7d36040025d928192e4d38f0fa933961e4b8"
+  },
+  "geometryReport": {
+    "path": "build/rakiura-stewart-island-geometry/geometry-report.json",
+    "sha256": "8f81c882c9a3b11dc4be0d88f36b5d6b7aac45563c94a477dcf4462d4dcbabb4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6038893,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/rakiura-stewart-island/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "00796f39d456c82d4d1734a26adf1f5ad5ba2c437853d5dca0f562faea809521",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 28746495,
+        "path": "regions/rakiura-stewart-island/android/OpenBareMap-Android.zip",
+        "sha256": "f30c0c9d9e61f6be758465c170664580be0a8f722bc3136e65a1a2978411b14b"
+      },
+      "checksumsSHA256": "fe7bd673b3e6cff72f13182c660d1d843bf80f748a998386be6e1545b34900ab",
+      "manifestSHA256": "e5d13a78108a710c01437e66368872c07b3f8ff481d31cc2d8a0d276ba0cc12b",
+      "path": "regions/rakiura-stewart-island/android",
+      "validationSHA256": "b6893aab1b9021a74d1da2afabaeb8de4108dfd06f7c6e6f812312c1559e0060"
+    },
+    "ios": {
+      "checksumsSHA256": "74fbaf76460429c4bcf9358a212b32603f4b4e80890ab1d83a83de15e01087df",
+      "manifestSHA256": "35f2e27350196fd41e0b9006a11d36defe669e1d2cd0e5a5137f4c5e53699eca",
+      "path": "regions/rakiura-stewart-island/ios",
+      "validationSHA256": "f84f0bca374f39b8d85a12bdbfe3d0cf3612444a354e18faa29636297107c068"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "rakiura-stewart-island",
+  "styleSHA256": "08ce78f3c3b9691513da5a6b8da2ae95861f8f5d211e95d73157580e586e31aa",
+  "terrainLockSHA256": "3c3632e7fc01d364f253dc05a1546d0993fb63ab14219828f394391aba2c86a6",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete published Gabala\u2013Oghuz section of the Transcaucasian Trail from Laza through Qamarvan and Abrix to Xalxal.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1376256,
+      "path": "releases/transcaucasian-gabala-oghuz/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0a709639413ac8ca1986b19e39393348944e376ed849c04c570c9aad0ae50fb2",
+      "validation": {
+        "empty_tile_count": 11,
+        "logical_tiles_sha256": "5a89a02b018202d3b399177ccae849cb342937b095d102bde1a507711a6afaa4",
+        "tile_count": 557
+      }
+    },
+    "grid": {
+      "bytes": 200704,
+      "path": "releases/transcaucasian-gabala-oghuz/2.0.0/maps/grid.mbtiles",
+      "sha256": "5e13db1d61ae8c30d91f69be56fc1492901076b3eb528c75910a4378648f1faf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c0e955177a91f0711b0c8f7894446d0b08858443fe83db50a8f7f2174b5c4abc",
+        "tile_count": 528
+      }
+    },
+    "hillshade": {
+      "bytes": 1675264,
+      "path": "releases/transcaucasian-gabala-oghuz/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "99139d4d0a3778862339d0cd5da7dc18e2b8ee3ee33291f45e93544f1a559db0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b9930a0219992f8c208bca6623d7b7dd658ee2551ae8785ee87961d35a9eee4c",
+        "tile_count": 57
+      }
+    },
+    "topography": {
+      "bytes": 14659584,
+      "path": "releases/transcaucasian-gabala-oghuz/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1d755264151bb0c52c99c63a8116a6d504016dd4c02f2d4d0d387d84e58e8928",
+      "validation": {
+        "empty_tile_count": 43746,
+        "logical_tiles_sha256": "1244ef959da27fb1763d4246f840e0f0b2cf78eaa19362227e79a102a27c5e0a",
+        "tile_count": 47149
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4047872,
+    "path": "regions/transcaucasian-gabala-oghuz/garmin/dist/OpenBareMap-TCT-Gabala-Oghuz.img",
+    "sha256": "408b549fbe03ff0ec4d32b39cd9266b2ab3d519c5de1be4a5cc9dd6ac8745b26"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-gabala-oghuz-geometry/geometry-report.json",
+    "sha256": "ab46f98c72d55f519171455afab6660251ff710c15f9b34e05923a8989911a31"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 843832,
+    "footprintSHA256": "385959eeeb9efd2364902aecb59cf0328580f87502913cfaa3087f17219abbd2",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-gabala-oghuz/azerbaijan-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "3fafd9f969c3ba7b2cdf1904caec2f5f2edae175540cca9ff78426a5db1316af",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 23183223,
+        "path": "regions/transcaucasian-gabala-oghuz/android/OpenBareMap-Android.zip",
+        "sha256": "b25be5ce27b39b7e3624dc94d60916c71e16752ea6acfe88407a7cbdb5471e27"
+      },
+      "checksumsSHA256": "4203f82df84c0e43507c4eb4650cc47a2c15d628dd6cad0a578b2d88a5a7dd3f",
+      "manifestSHA256": "2defe2829f2cdf70889d4b96fed19b0399bc3fe52f07b1eb226f6a2bb279001c",
+      "path": "regions/transcaucasian-gabala-oghuz/android",
+      "validationSHA256": "68ad421dc9b993da09e99b28792157a0e18a488e41a62bcc3087cf4f4a673fc8"
+    },
+    "ios": {
+      "checksumsSHA256": "f6974691a34daf7cc7ed11d9e55b233687ae34eb6511bd2bf547b2f50b6dbbf5",
+      "manifestSHA256": "0e319caa1026978a5ccea8617e5d001d9f16b22cfdd2c49577bc6eedab8a0544",
+      "path": "regions/transcaucasian-gabala-oghuz/ios",
+      "validationSHA256": "dae3e27771106adb57cda060604c9e4c8b9e37ba75a4ef8434f6a84b063fbc51"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-gabala-oghuz",
+  "styleSHA256": "fcd52e810cffe82b2bc9a4641a6e97ece9b633b0ccd9acf678e174cc24daaeeb",
+  "terrainLockSHA256": "f485e5315ba645174970ddf1dcc8aae71e1aa0302f20454de5e339a47d6d980e",
+  "validation": "validation.json"
+}

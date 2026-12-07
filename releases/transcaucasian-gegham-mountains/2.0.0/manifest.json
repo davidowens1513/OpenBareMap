@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The published Transcaucasian Trail crossing of the Gegham Mountains between Selim Caravanserai and Sevan, including Mount Azhdahak.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5226496,
+      "path": "releases/transcaucasian-gegham-mountains/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f991c05b4925e5e8bf5b42aad6b8c7949ca9b37c5dc10f05f56e5dbb56abcc37",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21ae534a9139de59789b084f4d92bbc47175c1bb3232f577d2506a080541a1fd",
+        "tile_count": 978
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/transcaucasian-gegham-mountains/2.0.0/maps/grid.mbtiles",
+      "sha256": "c71f2806708c95b02c76fc2537a425ac9436fdf64ea1d5668bdbed7d3b7dbbbf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "967ca16c859945f1622cc2997d79687732c028a66364949326f6b1e719043ce8",
+        "tile_count": 946
+      }
+    },
+    "hillshade": {
+      "bytes": 2478080,
+      "path": "releases/transcaucasian-gegham-mountains/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e5cbc04f99d62bb416415c400eaa409eee37d311ed81a1e1f1380fbafa073251",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "53bd1d8b2c21cde15afd3d8bd484b976e77bb251c95faa42767d5a61b0f0cc23",
+        "tile_count": 92
+      }
+    },
+    "topography": {
+      "bytes": 12476416,
+      "path": "releases/transcaucasian-gegham-mountains/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f04c5817bcddcdf73723dc588ab4cd75b486b9597e4b302217db43fcb18c4fce",
+      "validation": {
+        "empty_tile_count": 53881,
+        "logical_tiles_sha256": "5b5dc96a9e83c331a697189e583435e312cd56ce97bad7a29126306140208b65",
+        "tile_count": 58482
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5246976,
+    "path": "regions/transcaucasian-gegham-mountains/garmin/dist/OpenBareMap-TCT-Gegham-Mountains.img",
+    "sha256": "7d7e6fe79d7358d2065dd3535b4853356756af084306095947eb195e4e13a8d0"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-gegham-mountains-geometry/geometry-report.json",
+    "sha256": "e8322b0501dcabad681bfdb89c44b7a230a1057e2f481cdfeea1e4af9b8ee41d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3943316,
+    "footprintSHA256": "48a233afa98993e0bc47ad5ab280cd1c56adf612c6aef0095ee5afb6de17208e",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-gegham-mountains/armenia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "e00680e5830be6b75b29161fac152ac2b892d44fc48d22e4016c33cce4d1d225",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/asia/armenia/armenia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 25513648,
+        "path": "regions/transcaucasian-gegham-mountains/android/OpenBareMap-Android.zip",
+        "sha256": "598f15e5f9eb06a72dc53c12bcb9deb59abd359b72177e2872b465d75381a80d"
+      },
+      "checksumsSHA256": "9020df963a7c9476a59b3144706539976769570f22b75a35156e551cc1e0e725",
+      "manifestSHA256": "30a7b83c174ba44f99371ec04d505fcaad10122092dd27a687271fa7a9d69229",
+      "path": "regions/transcaucasian-gegham-mountains/android",
+      "validationSHA256": "e5e14841ccfebfa2b68d272eae11750c8605ebe67823a52ef3fdb736e91d787a"
+    },
+    "ios": {
+      "checksumsSHA256": "b26c060d3b1aa4fe6190403bec5e6391c0faea1bce1143031dc5e5d04d197c35",
+      "manifestSHA256": "4f3f06cca3668e42bfb3846e8a107897d2c20c27816aa5fa21b0079da26610f1",
+      "path": "regions/transcaucasian-gegham-mountains/ios",
+      "validationSHA256": "4ab2f095e646b6d995fbd372911e4e3a0356ef3b0036076570d78f6ee67f5535"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-gegham-mountains",
+  "styleSHA256": "6d1379878a6be81b9ac629d5df33ffcd8eb3bdee7ec1f1a17d682a4ec337d6b6",
+  "terrainLockSHA256": "d122fbe27ffa22af8767cbd78a475c5506bebf442152c642d66f0afc7cdf646a",
+  "validation": "validation.json"
+}

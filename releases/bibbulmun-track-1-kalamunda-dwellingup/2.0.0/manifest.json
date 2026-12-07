@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Bibbulmun Track from Kalamunda to Dwellingup, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11104256,
+      "path": "releases/bibbulmun-track-1-kalamunda-dwellingup/2.0.0/maps/basemap.mbtiles",
+      "sha256": "99111f9a1943e200281dd7a4ecdfc5c2f3ecd2faa6da205f9423e9d657ca4bc8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "05557d202b2cac38c645552903969a96b18aedaef5b2e8ba74ed9b1b1afca46e",
+        "tile_count": 1110
+      }
+    },
+    "grid": {
+      "bytes": 405504,
+      "path": "releases/bibbulmun-track-1-kalamunda-dwellingup/2.0.0/maps/grid.mbtiles",
+      "sha256": "22b30124930151ef5eb428fdfc69bc54613b4e0ac1b1587e554abe4bb6ff49ec",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2356f68e938390d060c6e74cbd7d9239afcb83d9e0dd54b8fed746a44eb7915c",
+        "tile_count": 1081
+      }
+    },
+    "hillshade": {
+      "bytes": 2629632,
+      "path": "releases/bibbulmun-track-1-kalamunda-dwellingup/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "693232bc946005d96334cbe7428423d3e90cd719e72990fd1e8ebba026fd3038",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f29edeac14caead3ee5af1791d7a7da2756df789f5a7e48c22a38614c01bef3f",
+        "tile_count": 111
+      }
+    },
+    "topography": {
+      "bytes": 9433088,
+      "path": "releases/bibbulmun-track-1-kalamunda-dwellingup/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "14d420b4a18f235ab5b522ffb03e289b3d60d3507feadb6242b7f30570fbee51",
+      "validation": {
+        "empty_tile_count": 33708,
+        "logical_tiles_sha256": "5395867ed756ff4ded5ae8d55ea366361806c3600f254041f90931b875162204",
+        "tile_count": 36942
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7986176,
+    "path": "regions/bibbulmun-track-1-kalamunda-dwellingup/garmin/dist/OpenBareMap-Bibbulmun-Track-1-of-4.img",
+    "sha256": "007bea2437bff59555c5ecf1e7567f76fde3d77948de213e7811731f60984c33"
+  },
+  "geometryReport": {
+    "path": "build/bibbulmun-track-1-kalamunda-dwellingup-geometry/geometry-report.json",
+    "sha256": "cc73e8e6eb703ee32b371c9d113280ee4dbc7a20b5bf826c052a2e79b03b224d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6693445,
+    "footprintSHA256": "a08f1795668c485fc68d4b4940d1acace2735b4cdde1fbaf624aecf9afe3d3f2",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/bibbulmun-track-1-kalamunda-dwellingup/western-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "dfdc332b67e779b3c96ee198fecc509466c2601ba94a1fe8e2f84018b482b46d",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/western-australia/western-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 28899244,
+        "path": "regions/bibbulmun-track-1-kalamunda-dwellingup/android/OpenBareMap-Android.zip",
+        "sha256": "2dab47c830e9d8b7764ea955dee3a9811ad910648eaf2ad9538585e95ba17fa0"
+      },
+      "checksumsSHA256": "9039c579f07668f990aa432dbc65e24de89d132b7ae53d9cc921633cff1095c5",
+      "manifestSHA256": "4ef48a94914e3c963f81ffe11325f316e0705ac29a2cb727d4ab905cd9fa649f",
+      "path": "regions/bibbulmun-track-1-kalamunda-dwellingup/android",
+      "validationSHA256": "61cab83822a01bd4b593fefc8f90b2f3cd3c530bd6ecd5f243f147ded53f36cc"
+    },
+    "ios": {
+      "checksumsSHA256": "6de32b70ef9f5e8ef03fadc5ef766c949afcc36c2e7272eeb6b338c1562560f2",
+      "manifestSHA256": "7593bccb4385bf83831c98ea60bd4bee2d878e26e6f24e0f2139d5e9ed8e95d9",
+      "path": "regions/bibbulmun-track-1-kalamunda-dwellingup/ios",
+      "validationSHA256": "674e0c49f511919c548be33c5d39aae6bb07b93d9ebee76df465741d68e821e9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "bibbulmun-track-1-kalamunda-dwellingup",
+  "styleSHA256": "83ce4f5755d97e7ca22df74c067ab56974d3e35e417067fa06e3f678d228e932",
+  "terrainLockSHA256": "2440532aa8f0672549af38c42db9f2af129ece2339bb174a8c50315008bdd6d5",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Cape to Cape Track from Cape Naturaliste to Cape Leeuwin, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4169728,
+      "path": "releases/cape-to-cape-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "35df074d85ff645b0c7df928e6777f750dd82d1e78ce529b3c8894198ddacd7f",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "1e58683d655648bb1d80e208ad774f6fd2f8ee1e0322dbae1bb6ea74fa2c4ab9",
+        "tile_count": 659
+      }
+    },
+    "grid": {
+      "bytes": 348160,
+      "path": "releases/cape-to-cape-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "2580592c951a2cd1ebeb18a93f9587b6509d1ec1dedf4804f2e0e603074866a4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3a32f1da32e4ff0e7a1f6972c5288cb2c3425f79c833d473d2940a1c9818b558",
+        "tile_count": 902
+      }
+    },
+    "hillshade": {
+      "bytes": 1064960,
+      "path": "releases/cape-to-cape-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "877e03e2f497648e441aad34acfad531c4d39ac15ed134b61bc5f30dc3e3410c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "68b2953877b7a7ab0b30d5a11c179b2dd7578a0e21b6d8b273ac8413467c7695",
+        "tile_count": 89
+      }
+    },
+    "topography": {
+      "bytes": 3203072,
+      "path": "releases/cape-to-cape-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0a502b7f1429c9cac53c42201eef0b8c3bd5044e890507d1763dccfd530230c0",
+      "validation": {
+        "empty_tile_count": 16439,
+        "logical_tiles_sha256": "13b3e3ff6b1df607804997e28aa60afec00aaf6f58e924b6dd6eb33f9cf9819d",
+        "tile_count": 17893
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2710016,
+    "path": "regions/cape-to-cape-track/garmin/dist/OpenBareMap-Cape-to-Cape-Track.img",
+    "sha256": "8113b0e98c818f975063493a8e5b7e4a48dcff388400a09dbb5501550433c2d3"
+  },
+  "geometryReport": {
+    "path": "build/cape-to-cape-track-geometry/geometry-report.json",
+    "sha256": "41cd0ae4a375e8b831d2782dd9497c2d3052eb7a1607b9c9e191ea20afbb41a5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4486300,
+    "footprintSHA256": "4d2bbc3e626da6c3a9a3fe2dc7a53d993c642ce9257fe7ca96c699686648e006",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/cape-to-cape-track/western-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "20f0647fd5e4b51ac7343d03379769ebf77732e4f896d9566c56ccac9ce68b40",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/western-australia/western-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 14396639,
+        "path": "regions/cape-to-cape-track/android/OpenBareMap-Android.zip",
+        "sha256": "4b81c4603709b2555bda1eceab3595e8146811da01c60c219766322eaba2c0a6"
+      },
+      "checksumsSHA256": "6645ed6a4be91024a7d18d3d118bd12946784b164af8e6de16c64e218b8e7d07",
+      "manifestSHA256": "c43d6f547a82ad148ddc0b562693e89d188eb0b5556ca28c6c5c8ab3a7ba65f4",
+      "path": "regions/cape-to-cape-track/android",
+      "validationSHA256": "46aba6f014f724ddf350e85a904d492dba75e0fbb1f672d50ba02eb79bf19197"
+    },
+    "ios": {
+      "checksumsSHA256": "bd75bb9bc39c28cc8bd76e8c53aee529e04fe56067190b519c2b72f9ee8c468a",
+      "manifestSHA256": "544b1baa23b0d3f88784927fb5a1188199e69e31e985b9b426876887e454296a",
+      "path": "regions/cape-to-cape-track/ios",
+      "validationSHA256": "dc950f25e3b0f6ddda8768fbfb07cafa95ea2d07780707351e74ec55acf4c2cd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "cape-to-cape-track",
+  "styleSHA256": "769c6949fc3c029e3a7e2ccf071b394b50b5d2b851ae3b0ea8b87f60cc933675",
+  "terrainLockSHA256": "d1cffaa25e944717d062242ac34273049290de7b733c5a6f57456f464675181e",
+  "validation": "validation.json"
+}

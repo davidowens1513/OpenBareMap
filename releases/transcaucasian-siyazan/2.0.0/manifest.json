@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The published 130 km Siyazan section of the Transcaucasian Trail from Besh Barmag through the coastal foothills to Afurja.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2035712,
+      "path": "releases/transcaucasian-siyazan/2.0.0/maps/basemap.mbtiles",
+      "sha256": "67da17a799438b2003f126b83f943818a6d145c053a939991b2984ec26886cda",
+      "validation": {
+        "empty_tile_count": 32,
+        "logical_tiles_sha256": "8a784d83e81609b1e6d955a20f31c6775546453c5d7a9dd6a2e3d81f98a6d1b3",
+        "tile_count": 941
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/transcaucasian-siyazan/2.0.0/maps/grid.mbtiles",
+      "sha256": "8f17eba0685c39ee8d07c1c4edec1c996247cf904921e9894c1d7dde8f3060ce",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e8134d307f559e89a6e0c5b116382594afcc9a00b812f5249b91c6b7ff10092c",
+        "tile_count": 908
+      }
+    },
+    "hillshade": {
+      "bytes": 2486272,
+      "path": "releases/transcaucasian-siyazan/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b026dbd2c96fd8b18e89547985683c82e091f3aff3fcf7d567395fadf2fb2658",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c729ee6bc820dced1e2b3f140a9bf39664d70042e160b929bf44faa62b2ebf51",
+        "tile_count": 96
+      }
+    },
+    "topography": {
+      "bytes": 12451840,
+      "path": "releases/transcaucasian-siyazan/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f59ca18d86367bc93a72caf874dc76dd5782dca550483dc791c53a967aee2cf0",
+      "validation": {
+        "empty_tile_count": 30114,
+        "logical_tiles_sha256": "21fe280e194f8365d022a6d93d4409e03f566b7bd1863ea85e0cbb625c7524ef",
+        "tile_count": 32920
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4665344,
+    "path": "regions/transcaucasian-siyazan/garmin/dist/OpenBareMap-TCT-Siyazan.img",
+    "sha256": "b44f4d0017b52569a21ffe3ede45f7060dddca951a37232e1dbb42e04a282242"
+  },
+  "geometryReport": {
+    "path": "build/transcaucasian-siyazan-geometry/geometry-report.json",
+    "sha256": "76ad5706d53c086be14cef722bce91361b46f31834eea30a23dbc7cc8cf21bf7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1587735,
+    "footprintSHA256": "3fde27b27f63067ce124f81f00d8b3a7bb6dea4727b9bd87a39b88ab938be6c4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/transcaucasian-siyazan/azerbaijan-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "1aedd337b8e0ce4cf2d426c506c9d504097ae6598e91201313e423586726273d",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22648902,
+        "path": "regions/transcaucasian-siyazan/android/OpenBareMap-Android.zip",
+        "sha256": "8f687da37d09cf8d407c9c11a4abaa9f662a3821afe28740298a7bd1509b953d"
+      },
+      "checksumsSHA256": "8bccb13bfccdb4f05a4e367ce28b88f692d0b79fb7f1e529849e9a71ddbc725c",
+      "manifestSHA256": "9f358d706624a80c4cec4c6f700cfc3cb13fc0f62366996c288aff6309621563",
+      "path": "regions/transcaucasian-siyazan/android",
+      "validationSHA256": "3d4b016628c364e17a8a499f09926ad8bf114317f6a1599b830d97e94de769fa"
+    },
+    "ios": {
+      "checksumsSHA256": "3b5a25f5ecbb3951d69743e72c6003879f42efc5cc1a7768b0e21765660a86bd",
+      "manifestSHA256": "c5cb3e55b54c7b70a70fdabd16357a88717e287c3e6a7ccaa14ba498d4f5150e",
+      "path": "regions/transcaucasian-siyazan/ios",
+      "validationSHA256": "4ac2b2572f76dbb90c0a3e3210228b88be50e1787a392d0447cddda51d03add6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "transcaucasian-siyazan",
+  "styleSHA256": "8ced7cb56eaf4af6ef18aa256d30c14be05feadb8b817a865183dcec3554f79e",
+  "terrainLockSHA256": "e491a6a63b62bb6d63fa34bf1bec91392f94e2c017635b13814afe9e7e7f078c",
+  "validation": "validation.json"
+}

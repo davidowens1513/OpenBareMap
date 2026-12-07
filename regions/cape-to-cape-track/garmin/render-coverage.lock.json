@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    114.87017786196132,
+    -34.459005083509545,
+    115.24654733681125,
+    -33.44928809754897
+  ],
+  "contextEnvelope": [
+    114.87017786196132,
+    -34.459005083509545,
+    115.24654733681125,
+    -33.44928809754897
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 31901,
+    "path": "regions/cape-to-cape-track/garmin/render-coverage.geojson",
+    "sha256": "b30b7c9f5f981bf6cc049d10cd44b37350f365a97d2194b33598d0c8f2b9f2ea"
+  },
+  "inputs": [
+    {
+      "path": "regions/cape-to-cape-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "4d2bbc3e626da6c3a9a3fe2dc7a53d993c642ce9257fe7ca96c699686648e006"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      115.0199158,
+      -33.5394446
+    ],
+    "middle": [
+      114.99823693860837,
+      -33.77227125887179
+    ],
+    "start": [
+      115.0034222,
+      -33.9830238
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "cape-to-cape-track",
+  "transparentNativeMap": true
+}

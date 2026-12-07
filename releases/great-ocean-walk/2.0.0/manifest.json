@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Great Ocean Walk from Apollo Bay to the Twelve Apostles, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1814528,
+      "path": "releases/great-ocean-walk/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7254f52103cd214c6b8d45fb758eca58529ae094601fd1eb16209e8e392b872d",
+      "validation": {
+        "empty_tile_count": 47,
+        "logical_tiles_sha256": "8abf028f9ded9894e59d96f898a7b91d885d38a5bde09828cefa31c390fde903",
+        "tile_count": 574
+      }
+    },
+    "grid": {
+      "bytes": 266240,
+      "path": "releases/great-ocean-walk/2.0.0/maps/grid.mbtiles",
+      "sha256": "b38cdc33175647200aacbab986ace42f82b11f350114d5c3148d7453446befa7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "290bb20e03123f1835fe15b9361f0afc166765afcc333b75d7213b9e2ba573fc",
+        "tile_count": 707
+      }
+    },
+    "hillshade": {
+      "bytes": 1044480,
+      "path": "releases/great-ocean-walk/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7d2a66723791ea919cd1cbc9de0e28daad081db7ee849078595af4f5c09e0daa",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ee7dbe8832c4bf182d9f1834d166b71092512c8e319d0144c024afb79d76f708",
+        "tile_count": 71
+      }
+    },
+    "topography": {
+      "bytes": 4980736,
+      "path": "releases/great-ocean-walk/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b9ef8429c278a08a60e78a9ee9df8b7a6a2093bb632080e6650db081d37ead32",
+      "validation": {
+        "empty_tile_count": 21612,
+        "logical_tiles_sha256": "c5cfa901cf66f960288937bdbd98bd0cc2469fb49935224cde70191923f52ef5",
+        "tile_count": 23416
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2134016,
+    "path": "regions/great-ocean-walk/garmin/dist/OpenBareMap-Great-Ocean-Walk.img",
+    "sha256": "83ad9b279ba81248fc58c5376300b3c36db2263358f10ca904e4e6bfd8a13b20"
+  },
+  "geometryReport": {
+    "path": "build/great-ocean-walk-geometry/geometry-report.json",
+    "sha256": "d3cd16217c2fb45410cf7471a0348d66a2763c96232e09e94e16e9a94e3ad3c5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 2361094,
+    "footprintSHA256": "994400feaaf64e501e32b794ab2f98b2d8642ef5746bd85a53c81af7b61cffc5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/great-ocean-walk/victoria-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "6b57c347d0c2da28548abb384c2a0e5948f386992f99324510898be2445849d1",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/victoria/victoria-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 13362134,
+        "path": "regions/great-ocean-walk/android/OpenBareMap-Android.zip",
+        "sha256": "a439e5767655b2b8f8bf7ecb77cf9938a48ecbd9c63ac5ed95b62a5874a9bc02"
+      },
+      "checksumsSHA256": "6908b9a8c4890833cbcda7112ed0b8beac3b2f410466f57c823178cb6489cba0",
+      "manifestSHA256": "a204c1464871f0e711bb8dddecaa2d3191666c90011da42f18de6b81f0b81575",
+      "path": "regions/great-ocean-walk/android",
+      "validationSHA256": "52456635a6c0691d49f244b36dd992c3e0a93d5c4f9c0b43a713897f10889de8"
+    },
+    "ios": {
+      "checksumsSHA256": "0d962393ccfcd00fdc98fa828cdee3ed495a421838ed2d44d8779524b6b58ab7",
+      "manifestSHA256": "e7214c4ccd2109473ad6fe3ca88685fa7e01f589b02df1c54bc53707399563f7",
+      "path": "regions/great-ocean-walk/ios",
+      "validationSHA256": "57bcb825d772e2738c117e34b3c30ce135b6e233e6648d51dd48811a90e47170"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "great-ocean-walk",
+  "styleSHA256": "abff879b051149950d656dd8c87c227c65788b5663cbf316ce973370dce0762f",
+  "terrainLockSHA256": "1bdc2d1860aade5c11e4e3b8b36fbce3b3073e8e9d5572eccf52fc6a1fb44760",
+  "validation": "validation.json"
+}

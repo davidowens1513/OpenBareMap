@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Queen Charlotte Track from Ship Cove to Anakiwa, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3248128,
+      "path": "releases/queen-charlotte-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "42bebae88ce03d3a0419f1ce0dc35d05c77a03a029b485cdc33758f9cda9e9d3",
+      "validation": {
+        "empty_tile_count": 15,
+        "logical_tiles_sha256": "823f6aa8b43c0b23c0a46fb4e99fb8a323914d4316c937e5f5cc3915ce8bf7ad",
+        "tile_count": 528
+      }
+    },
+    "grid": {
+      "bytes": 200704,
+      "path": "releases/queen-charlotte-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "8766dd7c47af204ad9e70f28ee1eec43c5bb19b3e7fa3a3415a0fdc596caab45",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2c067df608b962a87abc92fca9e18bcf427c771f0c0c4fd3577d8caa5aa3c7da",
+        "tile_count": 508
+      }
+    },
+    "hillshade": {
+      "bytes": 1216512,
+      "path": "releases/queen-charlotte-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4986e9a64a6f0324f056678a10c792fab609223dc9ae3d626e836cb22b5c2411",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "60539c140e79e1934df76ba22e234cc969871fced6c333b195b7cd0892c0ae4d",
+        "tile_count": 46
+      }
+    },
+    "topography": {
+      "bytes": 9932800,
+      "path": "releases/queen-charlotte-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "dc682d7260108131866153948dd56e6ad7e168b7179815dd2142320fb20d8010",
+      "validation": {
+        "empty_tile_count": 30639,
+        "logical_tiles_sha256": "c9ee52c764b6be75bf82c6b86d5a135ab1d8008d8bbb9bb4546ed9bc0aed22fa",
+        "tile_count": 33058
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3401216,
+    "path": "regions/queen-charlotte-track/garmin/dist/OpenBareMap-Queen-Charlotte-Track.img",
+    "sha256": "21c845cf225acdb38a7ce5831a0f14b6ead051a8ee8d9f2063582a120924c48d"
+  },
+  "geometryReport": {
+    "path": "build/queen-charlotte-track-geometry/geometry-report.json",
+    "sha256": "7dedf25b6a52127916cd2825c8ac1ab038563276dff9985b9d2054003030db11"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4637584,
+    "footprintSHA256": "05eaa66f1b2bf486039aae3469c5915c33e80404269fa0c4474cada96dfb53c3",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/queen-charlotte-track/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "abfcc79890cd506053d7e735c9e45f06b031cdcf4762c68206e50dd7d91905a0",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20113124,
+        "path": "regions/queen-charlotte-track/android/OpenBareMap-Android.zip",
+        "sha256": "33f275ccfc9395ba5cc7cff6f81b21f65e40eab22607fd24917ec1a8225271b5"
+      },
+      "checksumsSHA256": "f547bffd4e02ab2876886783277d1e4c90928c0795ab7daea61f000832808d18",
+      "manifestSHA256": "0fca720510998470b40bf40f0edb9510bed45ca19ac04fd7ff7eed67026ee1b4",
+      "path": "regions/queen-charlotte-track/android",
+      "validationSHA256": "15a4b3aa5e147e7705aea60fb7cc262effb4528d323719dd846e8070578be5bb"
+    },
+    "ios": {
+      "checksumsSHA256": "25a2e73f657961c35f849a3db70f221855e6edcebce1c764ea3e17b6d807e342",
+      "manifestSHA256": "12136406d6bacc1b23cca812f2c037ac334e45602399b05faf9d15ad45833f8d",
+      "path": "regions/queen-charlotte-track/ios",
+      "validationSHA256": "715a6afb2d024be9142cf46fcfbadeaec4d44b15ee683ba06b1767b6c354cbd6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "queen-charlotte-track",
+  "styleSHA256": "23c933a3648f88109a395f3bf069b804dc9dee595f5c0453a10dcab9b925a126",
+  "terrainLockSHA256": "c804787ac72312f3c94489c65093e04e1e34bbb461cf2dcec6bea134f60aea1b",
+  "validation": "validation.json"
+}

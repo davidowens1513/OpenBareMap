@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official 2026\u201327 Te Araroa alignment through Marlborough, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9138176,
+      "path": "releases/te-araroa-7-marlborough/2.0.0/maps/basemap.mbtiles",
+      "sha256": "89674dcd94cf9cf4ec0592ae4ac435c5feaad4bb324bb8f07cfeeb0324d8b868",
+      "validation": {
+        "empty_tile_count": 15,
+        "logical_tiles_sha256": "6e377323592efd392060b859954728d38a971f673939e8b382d3687279d09ed2",
+        "tile_count": 1124
+      }
+    },
+    "grid": {
+      "bytes": 405504,
+      "path": "releases/te-araroa-7-marlborough/2.0.0/maps/grid.mbtiles",
+      "sha256": "b5d7af7898f69703fe8ad1e24a7af264956a4cab8e46c13372fb7f6e87aad500",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c7b12ae1e391fb14954dc91f639b173c44efd4aaa1be7f770f09f70f537dfb09",
+        "tile_count": 1092
+      }
+    },
+    "hillshade": {
+      "bytes": 3182592,
+      "path": "releases/te-araroa-7-marlborough/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "11a65f964ee6fcbd0e7af4a7296d6d83684cfaf0831439d7059a372e9f76acda",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "432ae14f3af7f800651c241617f668db4e986cfd214765491f574fd2c0cda8f7",
+        "tile_count": 98
+      }
+    },
+    "topography": {
+      "bytes": 24260608,
+      "path": "releases/te-araroa-7-marlborough/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e9638a3cd8c51dd920cf30091f4777df3d257d1c09f468dd4365f3abf749ed33",
+      "validation": {
+        "empty_tile_count": 30094,
+        "logical_tiles_sha256": "45bf930cc802163c04d01ac0282fe99df91d51f4f3e38896e9336cd0e21bdcba",
+        "tile_count": 33058
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9527296,
+    "path": "regions/te-araroa-7-marlborough/garmin/dist/OpenBareMap-Te-Araroa-7-of-11-Marlborough.img",
+    "sha256": "05b11901ad5d0ed0b01a2bf96efc4750c537d094e61d4c8d5e871103807afc9e"
+  },
+  "geometryReport": {
+    "path": "build/te-araroa-7-marlborough-geometry/geometry-report.json",
+    "sha256": "f34dadc2013f6652874e1aedd4d088176da188c1acdeb5a54e894d164b172c8f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8314388,
+    "footprintSHA256": "3b09c0175252f1bd9c150d9fe28ea5ee6d3f9e3a08e79723245b59baefe43aee",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/te-araroa-7-marlborough/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "83eb85c02cb864581b9cfb19f379f811eb7b775edb63a575eff591cd97d2ab63",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 42494082,
+        "path": "regions/te-araroa-7-marlborough/android/OpenBareMap-Android.zip",
+        "sha256": "7ddb8990a17704d0d3dd1c3669a4ae053639637038eb48713f1883f33ce7dcd6"
+      },
+      "checksumsSHA256": "ebc8b4b7a6e6939f7a2580bda882a02b3eff8373746ef330f31b03c11d4f0123",
+      "manifestSHA256": "5cdbbd2c55b303b8ec2de941ba1fc729c8e320cff226bf38ceb08ce128cc61a7",
+      "path": "regions/te-araroa-7-marlborough/android",
+      "validationSHA256": "f452fe5e851fabac2ea3c7c316f8e9e167a1da9f1057158e91dc53faa231b454"
+    },
+    "ios": {
+      "checksumsSHA256": "6484c1bead0107a384b850f724f90801474281c827945480094bf956fa855671",
+      "manifestSHA256": "f55333b4365d88f49e1e1c62c32b5940f9dd59ac23774f9f7bd0b712c40e1614",
+      "path": "regions/te-araroa-7-marlborough/ios",
+      "validationSHA256": "e700d9e67f3938a63c6f094b648ff602f0939373f47d75b20557c93b4f3802cf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "te-araroa-7-marlborough",
+  "styleSHA256": "730a7d5ef139663ebc27f4ba5de80d276b5d3c2ed478c574acb9ec0e653f7e2d",
+  "terrainLockSHA256": "f23eb4e61819ee62fcbd82d53d31aa202d139ee82156fd121f3296a039c4f79e",
+  "validation": "validation.json"
+}

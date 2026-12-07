@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    142.9901118084561,
+    -38.944426975617084,
+    143.78649605004327,
+    -38.57215839609827
+  ],
+  "contextEnvelope": [
+    142.9901118084561,
+    -38.944426975617084,
+    143.78649605004327,
+    -38.57215839609827
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 22647,
+    "path": "regions/great-ocean-walk/garmin/render-coverage.geojson",
+    "sha256": "19505c47109c1dd575291627f3bb7e7964fedef0c46fd5bf173a94f41db70e9a"
+  },
+  "inputs": [
+    {
+      "path": "regions/great-ocean-walk/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "994400feaaf64e501e32b794ab2f98b2d8642ef5746bd85a53c81af7b61cffc5"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      143.1049681,
+      -38.6622074
+    ],
+    "middle": [
+      143.42051686831118,
+      -38.77991928935254
+    ],
+    "start": [
+      143.6704031,
+      -38.7568043
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "great-ocean-walk",
+  "transparentNativeMap": true
+}

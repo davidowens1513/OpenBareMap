@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Australian Alps Walking Track from Dead Horse Gap to Tharwa, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8953856,
+      "path": "releases/australian-alps-walking-track-3-dead-horse-gap-tharwa/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d8a97ceea4e43b268dc0ce1c0deb54cf052be5f6dc6795dfe8dc13f474ea78bc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "802ea9c41bcf6ad58919331310274b1078edc670032cb70702bdef9820c831e7",
+        "tile_count": 1587
+      }
+    },
+    "grid": {
+      "bytes": 573440,
+      "path": "releases/australian-alps-walking-track-3-dead-horse-gap-tharwa/2.0.0/maps/grid.mbtiles",
+      "sha256": "67beab89c83e5023eb62594f293af6689c96dfa35bb8b98bd33833385364c4a2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5e4864e759734623b62f22d26ee682a5420b5e1cae452f8405ea8bf6e62000ad",
+        "tile_count": 1546
+      }
+    },
+    "hillshade": {
+      "bytes": 4472832,
+      "path": "releases/australian-alps-walking-track-3-dead-horse-gap-tharwa/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6bb3d132135c0c619192efce3ec9a8e5fa9d55d0f4a50cb36f65fe290ec52679",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a9ece6b64d82a9521ed14cf4e9e867eec60ceb07ebc7dacf79b97e8c7516b98c",
+        "tile_count": 155
+      }
+    },
+    "topography": {
+      "bytes": 23564288,
+      "path": "releases/australian-alps-walking-track-3-dead-horse-gap-tharwa/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "89fd8232147e27697d55524bee7d3b5baff19963359b9e0662a96de8d2f5da5c",
+      "validation": {
+        "empty_tile_count": 42572,
+        "logical_tiles_sha256": "d7d298b5561b64e29c8edf39da7db0ec32a221566aaf9155adb768d300625122",
+        "tile_count": 46983
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11208704,
+    "path": "regions/australian-alps-walking-track-3-dead-horse-gap-tharwa/garmin/dist/OpenBareMap-Australian-Alps-Walking-Track-3-of-3.img",
+    "sha256": "b4c8a9d1f895f3d76008a528a20104bab2bc23847abcaf0329ac484859c5a7a3"
+  },
+  "geometryReport": {
+    "path": "build/australian-alps-walking-track-3-dead-horse-gap-tharwa-geometry/geometry-report.json",
+    "sha256": "30bfa3a0e4e1632685a87f4380cf39e0226a6e9b040fb2714673c1238658db15"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6184061,
+    "footprintSHA256": "06cbf7b7643d4881639a2c419a45ee9050ce9b169af9a50bda4a9a1af5162e97",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/australian-alps-walking-track-3-dead-horse-gap-tharwa/australian-alps-walking-track-3-dead-horse-gap-tharwa-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "200da55eec53eb48612b0c97c1ca69020889084fe2984fdd61d913a115e907c2",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 43534458,
+        "path": "regions/australian-alps-walking-track-3-dead-horse-gap-tharwa/android/OpenBareMap-Android.zip",
+        "sha256": "5820ac49f91bf87fe75d9761e9d4a41a491d395a3ed82119deffdf3b0f23ad72"
+      },
+      "checksumsSHA256": "fdb96050feef59af50fb45482ef4093691bacc4a4127a58e2e8cccef4c2795aa",
+      "manifestSHA256": "89b518e2228acfadd5d4fdc2d145ccaf3280d72d4876027bd3026e8fa7a9bb0e",
+      "path": "regions/australian-alps-walking-track-3-dead-horse-gap-tharwa/android",
+      "validationSHA256": "78dea55973fc68e6fecb0ffada1289ba2e005d341229af96607405d59b907419"
+    },
+    "ios": {
+      "checksumsSHA256": "50e2439a2f4cc1b84d9a836ba0388084f48ff4084f30b2d8008bbbe46f86b859",
+      "manifestSHA256": "6e3bd51775b69a72d88a7d1df9c35028de14f806fbac8170d42e007901c46a04",
+      "path": "regions/australian-alps-walking-track-3-dead-horse-gap-tharwa/ios",
+      "validationSHA256": "84584426bfcee4691c6b7945b7a22a42668a2b131cbadb6e9df0a57b6edcc53f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "australian-alps-walking-track-3-dead-horse-gap-tharwa",
+  "styleSHA256": "b77adacd682d29f579a1221b03a795bf92f14348703f1e926716c2fe8befdf3f",
+  "terrainLockSHA256": "698e658088cdd4cbc990248752b9d92a73a98feb3d6449cf6351dbc62436cb3e",
+  "validation": "validation.json"
+}

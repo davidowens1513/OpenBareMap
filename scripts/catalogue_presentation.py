@@ -164,6 +164,11 @@ def website_countries(map_pages):
                 countries[region] = unescape(match.group(1))
         if region not in countries and region in COUNTRY_FALLBACKS:
             countries[region] = COUNTRY_FALLBACKS[region]
+        # Freshly prepared maps do not have website pages until staging. Keep
+        # their country in the region profile so Explore, map-set and catalogue
+        # generation can all run before the first publication.
+        if region not in countries and profile(region).get('country'):
+            countries[region] = profile(region)['country']
     return countries
 
 

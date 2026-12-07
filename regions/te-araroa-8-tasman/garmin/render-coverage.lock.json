@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    172.26395780498825,
+    -42.61229939128867,
+    173.4236699205091,
+    -41.32261439052369
+  ],
+  "contextEnvelope": [
+    172.26395780498825,
+    -42.61229939128867,
+    173.4236699205091,
+    -41.32261439052369
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 55554,
+    "path": "regions/te-araroa-8-tasman/garmin/render-coverage.geojson",
+    "sha256": "ed65e8a2e74734db8f0df0650e4a9a2534405665c33ed7120cd50e27b0c170be"
+  },
+  "inputs": [
+    {
+      "path": "regions/te-araroa-8-tasman/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "66407db00167395896a916157ff1d2da5466e177ce7650dfe4107fa7ca2ce0e2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      172.38561225667715,
+      -42.5168358212793
+    ],
+    "middle": [
+      172.8217836191741,
+      -41.868841620494564
+    ],
+    "start": [
+      173.2540158831321,
+      -41.41269325724118
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "te-araroa-8-tasman",
+  "transparentNativeMap": true
+}
