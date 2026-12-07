@@ -10,6 +10,7 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 import collection_delivery as delivery
+from map_sets import MAP_SET_URLS
 from stage_map_collection import (APP_COUNT_PATTERNS, PageLinks, area_page, update_counts,
                                   update_sitemap, validate_coverage_graphic)
 import stage_us_national_parks as publisher
@@ -129,6 +130,10 @@ class CollectionPublicationTests(unittest.TestCase):
                 page = website / 'openbaremap/explore' / route / 'index.html'
                 page.parent.mkdir(parents=True, exist_ok=True)
                 page.write_text(route)
+            for route in MAP_SET_URLS:
+                page = website / 'openbaremap' / route.lstrip('/') / 'index.html'
+                page.parent.mkdir(parents=True, exist_ok=True)
+                page.write_text(route)
             sitemap = website / 'openbaremap/sitemap.xml'
             sitemap.write_text('<urlset/>')
 
@@ -138,6 +143,9 @@ class CollectionPublicationTests(unittest.TestCase):
                 if '/explore/' in url:
                     route = url.split('/explore/', 1)[1].split('/', 1)[0]
                     return (website / 'openbaremap/explore' / route / 'index.html').read_bytes()
+                if '/sets/' in url:
+                    route = url.split('openbaremap.com', 1)[-1].split('?', 1)[0]
+                    return (website / 'openbaremap' / route.lstrip('/') / 'index.html').read_bytes()
                 if '/sitemap.xml' in url:
                     return sitemap.read_bytes()
                 return b'Explore 137 maps with'

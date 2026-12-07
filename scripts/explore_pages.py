@@ -4,8 +4,8 @@ from html import escape
 from pathlib import Path
 
 from area_groups import area_groups, groups_by_region
-from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, VIA_FRANCIGENA,
-                     UK_IRELAND_NATIONAL_PARKS, UK_IRELAND_TRAILS, profile)
+from map_sets import map_set
+from regions import UK_IRELAND_TRAILS, profile
 
 
 EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks', 'national-parks')
@@ -19,11 +19,13 @@ def item(region, *, title=None, description=None):
     }
 
 
-def series(title, description, *regions):
+def set_entry(slug):
+    item = map_set(slug)
     return {
-        'regions': regions,
-        'title': title,
-        'description': description,
+        'regions': item['members'],
+        'title': item['title'],
+        'description': item['description'],
+        'set': slug,
     }
 
 
@@ -59,33 +61,11 @@ CAMINOS = (
         item('via-tolosana-camino-aragones'),
     )),
     ('Longer Camino routes', (
-        series(
-            'Vía de la Plata',
-            'The route from Seville to Granja de Moreruela via Mérida, Cáceres, '
-            'Salamanca and Zamora. From Granja de Moreruela, the Camino Sanabrés '
-            'continues west to Santiago de Compostela.',
-            'via-de-la-plata-1-seville-zafra',
-            'via-de-la-plata-2-zafra-caceres',
-            'via-de-la-plata-3-caceres-salamanca',
-            'via-de-la-plata-4-salamanca-granja-de-moreruela',
-        ),
-        series(
-            'Camino Mozárabe',
-            'Routes from Almería, Granada, Málaga and Jaén converge before '
-            'continuing through Córdoba to Mérida, where the Camino Mozárabe '
-            'meets the Vía de la Plata.',
-            'camino-mozarabe-1-almeria-granada',
-            'camino-mozarabe-2-granada-malaga-jaen-cordoba',
-            'camino-mozarabe-3-cordoba-merida',
-        ),
+        set_entry('via-de-la-plata'),
+        set_entry('camino-mozarabe'),
     )),
     ('Other pilgrimage routes', (
-        series(
-            'Via Francigena',
-            'The full pilgrimage route from Canterbury to Santa Maria di Leuca, '
-            'via Reims, Lausanne, Rome, Benevento and Bari, divided into nine maps.',
-            *VIA_FRANCIGENA,
-        ),
+        set_entry('via-francigena'),
         item('via-di-francesco'),
         item('camino-ignaciano'),
         item('fatima-ways'),
@@ -116,18 +96,8 @@ ISLANDS = canonical_topic_groups(ISLANDS)
 LONG_DISTANCE_WALKS = (
     ('United Kingdom & Ireland', tuple(item(region) for region in UK_IRELAND_TRAILS)),
     ('North American long trails', (
-        series(
-            'Appalachian Trail',
-            'The complete Appalachian Trail from Springer Mountain in Georgia '
-            'to Katahdin in Maine, divided into eight adjoining offline maps.',
-            *APPALACHIAN_TRAIL,
-        ),
-        series(
-            'Pacific Crest Trail',
-            'The complete Pacific Crest Trail from Campo at the Mexican border '
-            'to the Canadian border, divided into ten adjoining offline maps.',
-            *PACIFIC_CREST_TRAIL,
-        ),
+        set_entry('appalachian-trail'),
+        set_entry('pacific-crest-trail'),
         item('john-muir-trail'),
     )),
     ('European routes', (
@@ -142,15 +112,18 @@ LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
 
 
 NATIONAL_PARKS = (
-    ('United Kingdom & Ireland', tuple(item(region) for region in UK_IRELAND_NATIONAL_PARKS)),
-    ('United States', tuple(item(region) for region in (
-        'us-yosemite', 'us-great-smoky-mountains', 'us-zion',
-        'us-yellowstone-grand-teton', 'us-grand-canyon', 'us-rocky-mountain',
-        'us-acadia', 'us-olympic', 'us-glacier', 'mount-rainier',
+    ('United Kingdom & Ireland', (
+        set_entry('uk-national-parks'), set_entry('ireland-national-parks'),
+    )),
+    ('United States', (
+        set_entry('us-national-parks'),
+        *(item(region) for region in (
+        'mount-rainier',
         'north-cascades', 'us-sequoia-kings-canyon', 'us-shenandoah',
         'us-canyonlands-needles', 'us-capitol-reef', 'us-big-bend',
         'us-guadalupe-mountains', 'us-isle-royale', 'us-denali-park-road',
-    ))),
+        )),
+    )),
     ('Canada', tuple(item(region) for region in (
         'canadian-rockies-banff', 'canadian-rockies-jasper',
         'canadian-rockies-kananaskis-waterton',
@@ -267,6 +240,11 @@ def render_entry(entry, available, countries):
             f'<a class="explore-map-link" href="/maps/{regions[0]}/">'
             f'View {escape(metadata[0]["label"])} map details</a>'
         )
+    elif entry.get('set'):
+        links = (
+            f'<a class="explore-map-link" href="/sets/{entry["set"]}/">'
+            f'View all {len(regions)} maps in this set</a>'
+        )
     else:
         links = '<p class="map-section-label">Map sections</p><ul class="map-section-links">' + ''.join(
             f'<li><a href="/maps/{region}/">{escape(details["label"])}</a></li>'
@@ -317,7 +295,7 @@ def render_topic(route, available, countries):
   <header class="site-header">
     <div class="wrap topbar">
       <a class="brand" href="/"><img src="/assets/openbaremap.png" width="32" height="32" alt="">OpenBareMap</a>
-      <nav aria-label="Main navigation"><a href="/maps/">All map areas</a> <a href="/install/">Installation help</a> <a href="https://baregps.com/">BareGPS apps</a></nav>
+      <nav aria-label="Main navigation"><a href="/maps/">All map areas</a> <a href="/sets/">Map sets</a> <a href="/install/">Installation help</a> <a href="https://baregps.com/">BareGPS apps</a></nav>
     </div>
   </header>
   <main class="wrap explore-page" id="main">

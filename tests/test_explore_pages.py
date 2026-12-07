@@ -30,9 +30,12 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(caminos.count('<h3>Vía de la Plata</h3>'), 1)
         self.assertEqual(caminos.count('<h3>Camino Mozárabe</h3>'), 1)
         self.assertEqual(caminos.count('<h3>Via Francigena</h3>'), 1)
-        self.assertEqual(caminos.count('href="/maps/via-de-la-plata-'), 4)
-        self.assertEqual(caminos.count('href="/maps/camino-mozarabe-'), 3)
-        self.assertEqual(caminos.count('href="/maps/via-francigena-'), 9)
+        self.assertIn('href="/sets/via-de-la-plata/"', caminos)
+        self.assertIn('href="/sets/camino-mozarabe/"', caminos)
+        self.assertIn('href="/sets/via-francigena/"', caminos)
+        self.assertNotIn('href="/maps/via-de-la-plata-', caminos)
+        self.assertNotIn('href="/maps/camino-mozarabe-', caminos)
+        self.assertNotIn('href="/maps/via-francigena-', caminos)
         for region in ('via-podiensis', 'via-tolosana-camino-aragones',
                        'via-di-francesco', 'camino-ignaciano', 'fatima-ways'):
             self.assertIn(f'href="/maps/{region}/"', caminos)
@@ -42,8 +45,10 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertEqual(walks.count('<h3>Appalachian Trail</h3>'), 1)
         self.assertEqual(walks.count('<h3>Pacific Crest Trail</h3>'), 1)
         self.assertNotIn('<h3>Via Francigena</h3>', walks)
-        self.assertEqual(walks.count('href="/maps/appalachian-trail-'), 8)
-        self.assertEqual(walks.count('href="/maps/pacific-crest-trail-'), 10)
+        self.assertIn('href="/sets/appalachian-trail/"', walks)
+        self.assertIn('href="/sets/pacific-crest-trail/"', walks)
+        self.assertNotIn('href="/maps/appalachian-trail-', walks)
+        self.assertNotIn('href="/maps/pacific-crest-trail-', walks)
         self.assertNotIn('href="/maps/via-francigena-', walks)
         self.assertNotIn('href="/maps/rota-vicentina/"', walks)
 
@@ -77,11 +82,13 @@ class ExplorePagesTest(unittest.TestCase):
 
     def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
         parks = render_topic('national-parks', set(REGIONS), self.countries)
-        for region in ('us-yosemite', 'gros-morne', 'sierra-nevada',
+        for region in ('mount-rainier', 'gros-morne', 'sierra-nevada',
                        'patagonia-torres-del-paine', 'mount-kenya', 'tongariro'):
             self.assertIn(f'href="/maps/{region}/"', parks)
+        for slug in ('uk-national-parks', 'ireland-national-parks', 'us-national-parks'):
+            self.assertIn(f'href="/sets/{slug}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 84)
+        self.assertEqual(len(linked), 52)
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:

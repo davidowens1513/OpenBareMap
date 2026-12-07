@@ -11,6 +11,7 @@ from zipfile import ZipFile
 
 from openbaremap import ROOT, digest
 from explore_pages import EXPLORE_ROUTES
+from map_sets import MAP_SET_URLS
 from stage_us_national_parks import CATALOGUES, PUBLIC, REMOTE
 
 
@@ -145,7 +146,8 @@ def verify_site(site, website, output, count, revision):
                 raise ValueError(f'Missing map area link at {origin}/: {href}')
     if site == 'openbaremap':
         published = {}
-        for path in ('/sitemap.xml', *(f'/explore/{route}/' for route in EXPLORE_ROUTES)):
+        for path in ('/sitemap.xml', *(f'/explore/{route}/' for route in EXPLORE_ROUTES),
+                     *MAP_SET_URLS):
             published[path] = read(path)
             source = website / site / path.lstrip('/')
             if source.is_dir():
@@ -212,9 +214,11 @@ def record_and_push(output, website, worldwide, regions, project_paths=()):
         ]),
         (website, 'Publish OpenBareMap collection pages', [
             'cloudflare/download-stats/catalog.json',
-            'openbaremap/index.html', 'openbaremap/home.css', 'openbaremap/maps/index.html',
+            'openbaremap/index.html', 'openbaremap/home.css', 'openbaremap/catalogue.js',
+            'openbaremap/explore.css', 'openbaremap/maps/index.html',
             'openbaremap/sitemap.xml', 'site/index.html',
             *(f'openbaremap/explore/{route}/index.html' for route in EXPLORE_ROUTES),
+            *(f'openbaremap/{route.lstrip("/")}index.html' for route in MAP_SET_URLS),
             *(f'openbaremap/maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
         ]),
         (worldwide, 'Sync published OpenBareMap catalogue', [

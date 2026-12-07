@@ -20,6 +20,7 @@ from area_groups import collection_groups
 from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
+from map_sets import MAP_SET_URLS, render_map_set_pages
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
@@ -227,6 +228,15 @@ def update_sitemap(path, regions, lastmod=None):
         if item is None:
             item = ET.SubElement(existing[url], namespace + 'lastmod')
         item.text = modified
+    for route in MAP_SET_URLS:
+        url = SITE_URL + route
+        if url not in existing:
+            existing[url] = ET.SubElement(root, namespace + 'url')
+            ET.SubElement(existing[url], namespace + 'loc').text = url
+        item = existing[url].find(namespace + 'lastmod')
+        if item is None:
+            item = ET.SubElement(existing[url], namespace + 'lastmod')
+        item.text = modified
     for region in regions:
         url = f'{SITE_URL}/maps/{region}/'
         if url not in existing:
@@ -314,6 +324,7 @@ def validate_release(output, website):
     require_ids('OpenBareMap sitemap', sitemap, {
         f'{SITE_URL}/', f'{SITE_URL}/maps/', f'{SITE_URL}/install/',
         *(f'{SITE_URL}/explore/{route}/' for route in EXPLORE_ROUTES),
+        *(SITE_URL + route for route in MAP_SET_URLS),
         *(f'{SITE_URL}/maps/{region}/' for region in expected),
     })
     old_sitemap = ET.parse(website / 'site/sitemap.xml')
@@ -401,6 +412,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
             changed += [page, coverage]
         update_directory(maps / 'index.html', countries, groups)
         changed += render_explore_pages(standalone, REGIONS, countries)
+        changed += render_map_set_pages(standalone, REGIONS, countries)
         update_sitemap(standalone / 'sitemap.xml', entries)
         validate_release(output, prepared)
         archives = [('openbaremap', 'openbaremap-pages.zip'), ('site', 'appsbyonzy-pages.zip')]
@@ -419,6 +431,7 @@ def validate_pages_archives(output, website, regions):
     pages = [
         'index.html', 'maps/index.html', 'sitemap.xml',
         *(f'explore/{route}/index.html' for route in EXPLORE_ROUTES),
+        *(route.lstrip('/') + 'index.html' for route in MAP_SET_URLS),
         *(f'maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
     ]
     for name, root, paths in (('openbaremap', 'openbaremap', pages), ('appsbyonzy', 'site', ['index.html'])):

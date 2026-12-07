@@ -10,6 +10,8 @@ from xml.etree import ElementTree as ET
 
 from area_groups import area_groups
 from explore_pages import render_explore_pages
+from map_sets import MAP_SET_URLS, render_map_set_pages
+from catalogue_presentation import website_countries
 from regions import REGIONS
 
 
@@ -120,7 +122,9 @@ def update_website(site):
     site = Path(site)
     regroup_homepage(site / 'index.html')
     regroup_directory(site / 'maps/index.html')
-    pages = render_explore_pages(site, REGIONS)
+    countries = website_countries(site / 'maps')
+    pages = render_explore_pages(site, REGIONS, countries)
+    pages += render_map_set_pages(site, REGIONS, countries)
     sitemap = site / 'sitemap.xml'
     tree = ET.parse(sitemap)
     root = tree.getroot()
@@ -130,7 +134,13 @@ def update_website(site):
         'https://openbaremap.com/maps/',
         *(f'https://openbaremap.com/explore/{route}/' for route in (
             'caminos', 'islands', 'long-distance-walks', 'national-parks')),
+        *(f'https://openbaremap.com{route}' for route in MAP_SET_URLS),
     }
+    existing = {item.findtext(namespace + 'loc'): item for item in root}
+    for url in changed - existing.keys():
+        item = ET.SubElement(root, namespace + 'url')
+        ET.SubElement(item, namespace + 'loc').text = url
+        existing[url] = item
     for item in root:
         if item.findtext(namespace + 'loc') in changed:
             modified = item.find(namespace + 'lastmod')

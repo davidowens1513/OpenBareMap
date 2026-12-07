@@ -1,0 +1,296 @@
+"""Map-set metadata and website rendering for related OpenBareMap editions."""
+
+from html import escape
+from pathlib import Path
+import re
+
+from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, UK_IRELAND_NATIONAL_PARKS,
+                     US_PARK_REGIONS, VIA_FRANCIGENA, profile)
+
+
+VIA_DE_LA_PLATA = (
+    'via-de-la-plata-1-seville-zafra',
+    'via-de-la-plata-2-zafra-caceres',
+    'via-de-la-plata-3-caceres-salamanca',
+    'via-de-la-plata-4-salamanca-granja-de-moreruela',
+)
+
+CAMINO_MOZARABE = (
+    'camino-mozarabe-1-almeria-granada',
+    'camino-mozarabe-2-granada-malaga-jaen-cordoba',
+    'camino-mozarabe-3-cordoba-merida',
+)
+
+KUNGSLEDEN = ('northern-kungsleden', 'central-kungsleden', 'southern-kungsleden')
+UK_NATIONAL_PARKS = UK_IRELAND_NATIONAL_PARKS[:15]
+IRELAND_NATIONAL_PARKS = UK_IRELAND_NATIONAL_PARKS[15:]
+
+US_NATIONAL_PARK_PACKAGES = {
+    'iOS': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-iOS.zip',
+    'Android': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-Android.zip',
+    'Garmin': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-Garmin.zip',
+}
+
+
+MAP_SETS = (
+    {
+        'slug': 'via-francigena',
+        'title': 'Via Francigena',
+        'kind': 'Route set',
+        'flags': '🇬🇧 🇫🇷 🇨🇭 🇮🇹',
+        'country': 'United Kingdom / France / Switzerland / Italy',
+        'description': 'The complete pilgrimage route from Canterbury to Santa Maria di Leuca, via Reims, Lausanne, Rome, Benevento and Bari.',
+        'members': VIA_FRANCIGENA,
+    },
+    {
+        'slug': 'via-de-la-plata',
+        'title': 'Vía de la Plata',
+        'kind': 'Route set',
+        'flags': '🇪🇸',
+        'country': 'Spain',
+        'description': 'The route from Seville to Granja de Moreruela via Mérida, Cáceres, Salamanca and Zamora. The Camino Sanabrés continues west from Granja de Moreruela to Santiago de Compostela.',
+        'members': VIA_DE_LA_PLATA,
+    },
+    {
+        'slug': 'camino-mozarabe',
+        'title': 'Camino Mozárabe',
+        'kind': 'Route set',
+        'flags': '🇪🇸',
+        'country': 'Spain',
+        'description': 'Routes from Almería, Granada, Málaga and Jaén converge before continuing through Córdoba to Mérida, where the Camino Mozárabe meets the Vía de la Plata.',
+        'members': CAMINO_MOZARABE,
+    },
+    {
+        'slug': 'kungsleden',
+        'title': 'Kungsleden',
+        'kind': 'Route set',
+        'flags': '🇸🇪',
+        'country': 'Sweden',
+        'description': 'Northern, central and southern Kungsleden coverage presented as three adjoining offline map areas.',
+        'members': KUNGSLEDEN,
+    },
+    {
+        'slug': 'appalachian-trail',
+        'title': 'Appalachian Trail',
+        'kind': 'Route set',
+        'flags': '🇺🇸',
+        'country': 'United States',
+        'description': 'The complete Appalachian Trail from Springer Mountain in Georgia to Katahdin in Maine.',
+        'members': APPALACHIAN_TRAIL,
+    },
+    {
+        'slug': 'pacific-crest-trail',
+        'title': 'Pacific Crest Trail',
+        'kind': 'Route set',
+        'flags': '🇺🇸',
+        'country': 'United States',
+        'description': 'The complete Pacific Crest Trail from Campo at the Mexican border to the Canadian border.',
+        'members': PACIFIC_CREST_TRAIL,
+    },
+    {
+        'slug': 'uk-national-parks',
+        'title': 'UK National Parks',
+        'kind': 'Map collection',
+        'flags': '🇬🇧',
+        'country': 'United Kingdom',
+        'description': 'All fifteen UK national parks, from the South Downs and Pembrokeshire Coast to the Lake District, Cairngorms and Loch Lomond & The Trossachs.',
+        'members': UK_NATIONAL_PARKS,
+    },
+    {
+        'slug': 'ireland-national-parks',
+        'title': 'Ireland National Parks',
+        'kind': 'Map collection',
+        'flags': '🇮🇪',
+        'country': 'Ireland',
+        'description': 'All eight Irish national parks, including Killarney, Connemara, the Burren, Wicklow Mountains and the newly designated parks.',
+        'members': IRELAND_NATIONAL_PARKS,
+    },
+    {
+        'slug': 'us-national-parks',
+        'title': 'US National Parks',
+        'kind': 'Map collection',
+        'flags': '🇺🇸',
+        'country': 'United States',
+        'description': 'The original nine-map collection covering Yosemite, Great Smoky Mountains, Zion, Yellowstone and Grand Teton, Grand Canyon, Rocky Mountain, Acadia, Olympic and Glacier national parks.',
+        'members': US_PARK_REGIONS,
+        'packages': US_NATIONAL_PARK_PACKAGES,
+    },
+)
+
+MAP_SETS_BY_SLUG = {item['slug']: item for item in MAP_SETS}
+MAP_SET_URLS = ('/sets/', *(f'/sets/{item["slug"]}/' for item in MAP_SETS))
+
+
+def map_set(slug):
+    try:
+        return MAP_SETS_BY_SLUG[slug]
+    except KeyError as error:
+        raise ValueError(f'Unknown map set: {slug}') from error
+
+
+def available_set(item, available):
+    return set(item['members']) <= set(available)
+
+
+def country_line(item):
+    return (
+        '<p class="explore-country"><span class="country-flags" aria-hidden="true">'
+        f'{escape(item["flags"])}</span> {escape(item["country"])}</p>'
+    )
+
+
+def member_title(region, countries):
+    title = profile(region)['label']
+    country = countries[region]
+    suffix = ' · ' + country
+    if title.endswith(suffix):
+        title = title[:-len(suffix)]
+    return f'{title} · {country}'
+
+
+def render_set_card(item):
+    count = len(item['members'])
+    return (
+        '<article class="explore-card map-set-card">'
+        f'<p class="map-set-kind">{escape(item["kind"])}</p>'
+        f'<h3>{escape(item["title"])}</h3>{country_line(item)}'
+        f'<p>{escape(item["description"])}</p>'
+        f'<a class="explore-map-link" href="/sets/{item["slug"]}/">'
+        f'View all {count} maps in this set</a></article>'
+    )
+
+
+def page_shell(title, description, canonical, eyebrow, heading, lede, content):
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{escape(description, quote=True)}">
+  <meta name="theme-color" content="#f7f8f2">
+  <link rel="canonical" href="https://openbaremap.com{canonical}">
+  <link rel="icon" href="/assets/openbaremap.png">
+  <link rel="stylesheet" href="/maps/area.css">
+  <link rel="stylesheet" href="/explore.css?v=20261207-map-sets">
+  <title>{escape(title)} | OpenBareMap</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap topbar">
+    <a class="brand" href="/"><img src="/assets/openbaremap.png" width="32" height="32" alt="">OpenBareMap</a>
+    <nav aria-label="Main navigation"><a href="/maps/">All map areas</a> <a href="/sets/">Map sets</a> <a href="/install/">Installation help</a> <a href="https://baregps.com/">BareGPS apps</a></nav>
+  </div></header>
+  <main class="wrap explore-page map-set-page" id="main">
+    <header class="explore-header"><p class="eyebrow">{escape(eyebrow)}</p><h1>{escape(heading)}</h1><p class="lede">{escape(lede)}</p></header>
+    {content}
+  </main>
+  <footer><div class="wrap"><a href="https://github.com/davidowens1513/OpenBareMap">OpenBareMap project and source</a><a href="https://www.openstreetmap.org/copyright">OpenStreetMap data and licence</a></div></footer>
+</body>
+</html>
+'''
+
+
+def render_set_index(available):
+    items = [item for item in MAP_SETS if available_set(item, available)]
+    routes = ''.join(render_set_card(item) for item in items if item['kind'] == 'Route set')
+    collections = ''.join(render_set_card(item) for item in items if item['kind'] == 'Map collection')
+    content = (
+        '<section class="explore-group"><h2>Long routes</h2><div class="explore-grid">'
+        f'{routes}</div></section>'
+        '<section class="explore-group"><h2>Collections</h2><div class="explore-grid">'
+        f'{collections}</div></section>'
+    )
+    return page_shell(
+        'Offline hiking map sets',
+        'Browse complete long-distance routes and related OpenBareMap collections without losing access to each individual map.',
+        '/sets/', 'Explore · Map sets', 'Map sets',
+        'Complete routes and related collections assembled from individual OpenBareMap editions.', content,
+    )
+
+
+def render_set_page(item, countries):
+    rows = ''.join(
+        '<li class="card"><div><span class="map-set-number" aria-hidden="true">'
+        f'{index}</span><h2>{escape(member_title(region, countries))}</h2>'
+        f'<p>{escape(profile(region)["coverage"])}</p></div>'
+        f'<a href="/maps/{region}/">View map details</a></li>'
+        for index, region in enumerate(item['members'], 1)
+    )
+    packages = item.get('packages', {})
+    downloads = ''
+    if packages:
+        links = ''.join(
+            f'<li><a href="{escape(url, quote=True)}">Download complete {escape(platform)} set</a></li>'
+            for platform, url in packages.items()
+        )
+        downloads = (
+            '<section class="explore-group map-set-downloads"><h2>Download the complete set</h2>'
+            '<p>These combined packages contain all maps in this collection. The individual map pages remain available below.</p>'
+            f'<ul>{links}</ul></section>'
+        )
+    count = len(item['members'])
+    content = (
+        f'<div class="map-set-summary">{country_line(item)}<p class="map-set-count">{count} maps</p></div>'
+        f'{downloads}<section class="explore-group"><h2>Maps in this set</h2>'
+        f'<ol class="map-set-list">{rows}</ol></section>'
+    )
+    return page_shell(
+        f'{item["title"]} offline map set', item['description'], f'/sets/{item["slug"]}/',
+        f'{item["kind"]} · {count} maps', item['title'], item['description'], content,
+    )
+
+
+def homepage_set_links(available, countries):
+    links = []
+    for item in MAP_SETS:
+        if not available_set(item, available):
+            continue
+        search = ' '.join((
+            item['title'], item['country'], item['description'],
+            *(member_title(region, countries) for region in item['members']),
+        ))
+        count = len(item['members'])
+        result = f'{item["title"]} · {item["country"]} · {count}-map set'
+        links.append(
+            f'<a class="map-set-link" href="/sets/{item["slug"]}/" '
+            f'data-search="{escape(search, quote=True)}" data-result-title="{escape(result, quote=True)}">'
+            f'<span>{escape(item["title"])}</span><small>{count} maps</small></a>'
+        )
+    return (
+        '<!-- map-sets:start -->\n'
+        '<nav id="map-set-links" class="map-set-links" aria-label="Browse complete map sets">'
+        '<span class="map-set-links-label">Map sets</span>' + ''.join(links) + '</nav>\n'
+        '<!-- map-sets:end -->'
+    )
+
+
+def update_homepage_sets(path, available, countries):
+    page = Path(path).read_text()
+    block = homepage_set_links(available, countries)
+    pattern = re.compile(r'\s*<!-- map-sets:start -->.*?<!-- map-sets:end -->', re.S)
+    if pattern.search(page):
+        page = pattern.sub('\n        ' + block, page)
+    else:
+        marker = '        <p class="finder-divider"><span>or browse by region</span></p>'
+        if marker not in page:
+            raise ValueError('Homepage lacks the map-finder insertion point')
+        page = page.replace(marker, '        ' + block + '\n' + marker)
+    Path(path).write_text(page)
+
+
+def render_map_set_pages(site, available, countries):
+    site = Path(site)
+    sets = site / 'sets'
+    index = sets / 'index.html'
+    index.parent.mkdir(parents=True, exist_ok=True)
+    index.write_text(render_set_index(available))
+    paths = [index]
+    for item in MAP_SETS:
+        if not available_set(item, available):
+            continue
+        destination = sets / item['slug'] / 'index.html'
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(render_set_page(item, countries))
+        paths.append(destination)
+    update_homepage_sets(site / 'index.html', available, countries)
+    return paths
