@@ -43,6 +43,11 @@ class MapSetsTest(unittest.TestCase):
             page = render_set_page(item, self.countries)
             self.assertEqual(page.count('Download complete '), 3, item['slug'])
             self.assertEqual(set(item['packages']), {'iOS', 'Android', 'Garmin'})
+            expected_path = f'/OpenBareMap/map-sets/{item["slug"]}/{item["packageVersion"]}/'
+            self.assertTrue(
+                all(expected_path in url for url in item['packages'].values()),
+                item['slug'],
+            )
             self.assertIn(f'OpenBareMap-{item["packageName"]}-Garmin.zip', page)
             self.assertIn('<summary>iOS and Android bundles for app developers</summary>', page)
             self.assertLess(page.index('Download complete Garmin set'), page.index('<details class="card developers">'))

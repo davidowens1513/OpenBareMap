@@ -16,7 +16,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 import zipfile
 
-from map_sets import MAP_SETS, MAP_SET_PACKAGE_VERSION
+from map_sets import MAP_SETS
 from openbaremap import ROOT, digest, write
 
 
@@ -134,12 +134,13 @@ def readme(item, platform):
     }[platform]
     return (
         f'OpenBareMap — {item["title"]} complete {PLATFORMS[platform]} set\n'
-        f'Package version: {MAP_SET_PACKAGE_VERSION}\n\n{instructions}\n\nIncluded maps:\n{members}\n'
+        f'Package version: {item["packageVersion"]}\n\n{instructions}\n\nIncluded maps:\n{members}\n'
     ).encode()
 
 
 def build_package(item, platform, app_catalogue):
-    directory = OUTPUT / item['slug'] / MAP_SET_PACKAGE_VERSION
+    version = item['packageVersion']
+    directory = OUTPUT / item['slug'] / version
     directory.mkdir(parents=True, exist_ok=True)
     filename = f'OpenBareMap-{item["packageName"]}-{PLATFORMS[platform]}.zip'
     output = directory / filename
@@ -163,7 +164,7 @@ def build_package(item, platform, app_catalogue):
     except Exception:
         temporary.unlink(missing_ok=True)
         raise
-    key = f'OpenBareMap/map-sets/{item["slug"]}/{MAP_SET_PACKAGE_VERSION}/{filename}'
+    key = f'OpenBareMap/map-sets/{item["slug"]}/{version}/{filename}'
     return {
         'platform': PLATFORMS[platform], 'key': key, 'url': PUBLIC + key,
         'path': str(output.relative_to(ROOT)), 'bytes': output.stat().st_size,
@@ -215,45 +216,28 @@ def update_inventory(assets):
     write(ASSET_INVENTORY, inventory)
 
 
-def legacy_us_set_record():
-    inventory = {entry['url']: entry for entry in json.loads(ASSET_INVENTORY.read_text())['assets']}
-    item = next(item for item in MAP_SETS if item['slug'] == 'us-national-parks')
-    return item['slug'], {
-        'title': item['title'], 'members': list(item['members']),
-        'packages': {
-            platform: {
-                'platform': platform,
-                'key': urlsplit(url).path.lstrip('/'),
-                **inventory[url],
-            }
-            for platform, url in item['packages'].items()
-        },
-    }
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--sets', nargs='+', help='Set slugs; defaults to every set except the already-published US collection')
+    parser.add_argument('--sets', nargs='+', help='Set slugs; defaults to every map set')
     parser.add_argument('--upload', action='store_true', help='Publish and publicly verify the final packages')
     parser.add_argument('--skip-build', action='store_true', help='Publish already-built packages from the tracked manifest')
     parser.add_argument('--upload-workers', type=int, default=3, help='Concurrent R2 uploads (default: 3)')
     args = parser.parse_args()
-    selected = [item for item in MAP_SETS if item['slug'] != 'us-national-parks']
+    selected = list(MAP_SETS)
     if args.sets:
         requested = set(args.sets)
         selected = [item for item in selected if item['slug'] in requested]
         unknown = requested - {item['slug'] for item in selected}
         if unknown:
-            parser.error('Unknown or pre-existing set: ' + ', '.join(sorted(unknown)))
+            parser.error('Unknown set: ' + ', '.join(sorted(unknown)))
     if args.skip_build:
-        if not args.upload or args.sets:
-            parser.error('--skip-build requires --upload and cannot be combined with --sets')
+        if not args.upload:
+            parser.error('--skip-build requires --upload')
         manifest = json.loads(MANIFEST.read_text())
-        slug, record = legacy_us_set_record()
-        manifest['sets'][slug] = record
         assets = [
-            asset for item in manifest['sets'].values() for asset in item['packages'].values()
-            if '/map-sets/' in asset['key']
+            asset
+            for item in selected
+            for asset in manifest['sets'][item['slug']]['packages'].values()
         ]
         for asset in assets:
             path = ROOT / asset['path']
@@ -265,17 +249,20 @@ def main():
         for item in selected:
             for platform in PLATFORMS:
                 assets.append(build_package(item, platform, app_catalogue))
-        manifest = {
-            'format': 'openbaremap-map-sets-v1', 'version': MAP_SET_PACKAGE_VERSION,
-            'builtUTC': datetime.now(timezone.utc).isoformat(),
-            'sets': {item['slug']: {
+        records = {item['slug']: {
                 'title': item['title'], 'members': list(item['members']),
                 'packages': {asset['platform']: asset for asset in assets if f'/map-sets/{item["slug"]}/' in asset['key']},
-            } for item in selected},
+            } for item in selected}
+        if args.sets and MANIFEST.is_file():
+            manifest = json.loads(MANIFEST.read_text())
+            manifest['sets'].update(records)
+        else:
+            manifest = {'format': 'openbaremap-map-sets-v1', 'sets': records}
+        manifest['packageVersions'] = {
+            item['slug']: item['packageVersion'] for item in MAP_SETS
+            if item['slug'] in manifest['sets']
         }
-        if not args.sets:
-            slug, record = legacy_us_set_record()
-            manifest['sets'][slug] = record
+        manifest['builtUTC'] = datetime.now(timezone.utc).isoformat()
         write(MANIFEST, manifest)
     if args.upload:
         with ThreadPoolExecutor(max_workers=args.upload_workers) as pool:

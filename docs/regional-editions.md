@@ -1274,8 +1274,8 @@ PYTHONPATH=work/python python3 scripts/build_us_national_parks.py --source-date 
 ```
 
 Once all nine editions pass validation, stage iOS, Android and Garmin
-downloads, the three collection ZIPs, the website, the browser previews and
-the BareGPS Worldwide catalogue.
+downloads, the website, the browser previews and the BareGPS Worldwide
+catalogue.
 
 ```sh
 PYTHONPATH=work/python python3 scripts/stage_us_national_parks.py
@@ -1283,6 +1283,17 @@ PYTHONPATH=work/python python3 scripts/stage_us_national_parks.py
 
 The output is in `work/us-national-parks-release/`. The collection downloads
 are about 1.60 GB for iOS, 1.60 GB for Android and 286 MB for Garmin.
+
+US National Parks is a normal, expandable map set rather than a fixed legacy
+package. Its membership and independent `packageVersion` are declared in
+`scripts/map_sets.py`. After adding or updating a member, increment that set's
+version and rebuild all three complete aggregate packages. The partial build
+updates the US record while preserving every other set in the tracked manifest.
+
+```sh
+PYTHONPATH=scripts python3 scripts/build_map_set_packages.py \
+  --sets us-national-parks --upload
+```
 
 Publish from a network-enabled terminal with the production R2 remote
 configured in rclone. The command checks public download hashes and preview

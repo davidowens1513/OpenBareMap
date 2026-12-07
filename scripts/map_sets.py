@@ -25,17 +25,11 @@ KUNGSLEDEN = ('northern-kungsleden', 'central-kungsleden', 'southern-kungsleden'
 UK_NATIONAL_PARKS = UK_IRELAND_NATIONAL_PARKS[:15]
 IRELAND_NATIONAL_PARKS = UK_IRELAND_NATIONAL_PARKS[15:]
 
-US_NATIONAL_PARK_PACKAGES = {
-    'iOS': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-iOS.zip',
-    'Android': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-Android.zip',
-    'Garmin': 'https://downloads.appsbyonzy.dev/OpenBareMap/us-national-parks/2.0.1/OpenBareMap-US-National-Parks-Garmin.zip',
-}
-
 MAP_SET_PACKAGE_VERSION = '1.0.0'
 
 
-def package_urls(slug, package_name):
-    base = f'https://downloads.appsbyonzy.dev/OpenBareMap/map-sets/{slug}/{MAP_SET_PACKAGE_VERSION}'
+def package_urls(slug, package_name, version=MAP_SET_PACKAGE_VERSION):
+    base = f'https://downloads.appsbyonzy.dev/OpenBareMap/map-sets/{slug}/{version}'
     return {
         platform: f'{base}/OpenBareMap-{package_name}-{platform}.zip'
         for platform in ('iOS', 'Android', 'Garmin')
@@ -52,6 +46,7 @@ MAP_SETS = (
         'description': 'The complete pilgrimage route from Canterbury to Santa Maria di Leuca, via Reims, Lausanne, Rome, Benevento and Bari.',
         'members': VIA_FRANCIGENA,
         'packageName': 'Via-Francigena',
+        'packageVersion': '1.0.0',
         'packages': package_urls('via-francigena', 'Via-Francigena'),
     },
     {
@@ -63,6 +58,7 @@ MAP_SETS = (
         'description': 'The route from Seville to Granja de Moreruela via Mérida, Cáceres, Salamanca and Zamora. The Camino Sanabrés continues west from Granja de Moreruela to Santiago de Compostela.',
         'members': VIA_DE_LA_PLATA,
         'packageName': 'Via-de-la-Plata',
+        'packageVersion': '1.0.0',
         'packages': package_urls('via-de-la-plata', 'Via-de-la-Plata'),
     },
     {
@@ -74,6 +70,7 @@ MAP_SETS = (
         'description': 'Routes from Almería, Granada, Málaga and Jaén converge before continuing through Córdoba to Mérida, where the Camino Mozárabe meets the Vía de la Plata.',
         'members': CAMINO_MOZARABE,
         'packageName': 'Camino-Mozarabe',
+        'packageVersion': '1.0.0',
         'packages': package_urls('camino-mozarabe', 'Camino-Mozarabe'),
     },
     {
@@ -85,6 +82,7 @@ MAP_SETS = (
         'description': 'Northern, central and southern Kungsleden coverage presented as three adjoining offline map areas.',
         'members': KUNGSLEDEN,
         'packageName': 'Kungsleden',
+        'packageVersion': '1.0.0',
         'packages': package_urls('kungsleden', 'Kungsleden'),
     },
     {
@@ -96,6 +94,7 @@ MAP_SETS = (
         'description': 'The complete Appalachian Trail from Springer Mountain in Georgia to Katahdin in Maine.',
         'members': APPALACHIAN_TRAIL,
         'packageName': 'Appalachian-Trail',
+        'packageVersion': '1.0.0',
         'packages': package_urls('appalachian-trail', 'Appalachian-Trail'),
     },
     {
@@ -107,6 +106,7 @@ MAP_SETS = (
         'description': 'The complete Pacific Crest Trail from Campo at the Mexican border to the Canadian border.',
         'members': PACIFIC_CREST_TRAIL,
         'packageName': 'Pacific-Crest-Trail',
+        'packageVersion': '1.0.0',
         'packages': package_urls('pacific-crest-trail', 'Pacific-Crest-Trail'),
     },
     {
@@ -118,6 +118,7 @@ MAP_SETS = (
         'description': 'All fifteen UK national parks, from the South Downs and Pembrokeshire Coast to the Lake District, Cairngorms and Loch Lomond & The Trossachs.',
         'members': UK_NATIONAL_PARKS,
         'packageName': 'UK-National-Parks',
+        'packageVersion': '1.0.0',
         'packages': package_urls('uk-national-parks', 'UK-National-Parks'),
     },
     {
@@ -129,6 +130,7 @@ MAP_SETS = (
         'description': 'All eight Irish national parks, including Killarney, Connemara, the Burren, Wicklow Mountains and the newly designated parks.',
         'members': IRELAND_NATIONAL_PARKS,
         'packageName': 'Ireland-National-Parks',
+        'packageVersion': '1.0.0',
         'packages': package_urls('ireland-national-parks', 'Ireland-National-Parks'),
     },
     {
@@ -137,10 +139,11 @@ MAP_SETS = (
         'kind': 'Map collection',
         'flags': '🇺🇸',
         'country': 'United States',
-        'description': 'The original nine-map collection covering Yosemite, Great Smoky Mountains, Zion, Yellowstone and Grand Teton, Grand Canyon, Rocky Mountain, Acadia, Olympic and Glacier national parks.',
+        'description': 'The current collection covering Yosemite, Great Smoky Mountains, Zion, Yellowstone and Grand Teton, Grand Canyon, Rocky Mountain, Acadia, Olympic and Glacier national parks.',
         'members': US_PARK_REGIONS,
         'packageName': 'US-National-Parks',
-        'packages': US_NATIONAL_PARK_PACKAGES,
+        'packageVersion': '1.0.0',
+        'packages': package_urls('us-national-parks', 'US-National-Parks'),
     },
 )
 
