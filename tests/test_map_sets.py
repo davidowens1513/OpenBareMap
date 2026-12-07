@@ -32,6 +32,9 @@ class MapSetsTest(unittest.TestCase):
         self.assertEqual(len(MAP_SETS_BY_SLUG['ireland-national-parks']['members']), 8)
         self.assertEqual(len(MAP_SETS_BY_SLUG['us-national-parks']['members']), 19)
 
+    def test_transcaucasian_set_contains_only_implemented_sections(self):
+        self.assertEqual(len(MAP_SETS_BY_SLUG['transcaucasian-trail']['members']), 12)
+
     def test_set_page_links_every_member_once(self):
         for item in MAP_SETS:
             page = render_set_page(item, self.countries)

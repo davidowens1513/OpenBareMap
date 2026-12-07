@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    45.099280679780684,
+    39.43351186711218,
+    46.13973208153376,
+    39.85232640304408
+  ],
+  "contextEnvelope": [
+    45.099280679780684,
+    39.43351186711218,
+    46.13973208153376,
+    39.85232640304408
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 29408,
+    "path": "regions/transcaucasian-vayots-dzor/garmin/render-coverage.geojson",
+    "sha256": "b15ecebf9ab1a84c4e24fa4d864f85c0c46be216405ca10c89d894e03e5fcee5"
+  },
+  "inputs": [
+    {
+      "path": "regions/transcaucasian-vayots-dzor/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "58db94c3558a1c82f51f1b2c7ed94e04d8e0dd3819d1161ecd9bc13fa95928be"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      46.02349645401824,
+      39.523537850064855
+    ],
+    "middle": [
+      45.6072943165395,
+      39.62401171911904
+    ],
+    "start": [
+      45.331636407645966,
+      39.7622682206875
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "transcaucasian-vayots-dzor",
+  "transparentNativeMap": true
+}

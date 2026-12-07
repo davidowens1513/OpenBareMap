@@ -1,0 +1,79 @@
+{
+  "accessed_utc": "2026-12-07T10:55:27.953225+00:00",
+  "assets": [
+    {
+      "bytes": 14414595,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-vayots-dzor/elevation/N39E045.hgt.gz",
+      "sha256": "dbe3de0d123d8ab917cc8ef8dc14bc0f7e6ba8fa01f07ed8b228ab39937c2d6f",
+      "url": null
+    },
+    {
+      "bytes": 16197857,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-vayots-dzor/elevation/N39E046.hgt.gz",
+      "sha256": "cf3270ba7364ae0b8e2a13dc570ddfd18b4a24140691642db3b86e88045a4d11",
+      "url": null
+    }
+  ],
+  "commands": [],
+  "coverage": [
+    45,
+    39,
+    47,
+    40
+  ],
+  "dataset": "Copernicus DEM GLO-30 Public, AWS 2021 release with pinned Mapzen padding fallback",
+  "fallbackDocumentation": "https://github.com/tilezen/joerd/tree/master/docs",
+  "grid": "3601 by 3601 signed 16-bit point-aligned HGT cells; ocean cells zero",
+  "oceanCellReview": [
+    {
+      "cell": "N39E045.hgt",
+      "coastalLandSHA256": "73d725639cd301e13d3bc638c223e1f2b2bd741a12d0c8be98eea9487b6c8f5e",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N39E046.hgt",
+      "coastalLandSHA256": "73d725639cd301e13d3bc638c223e1f2b2bd741a12d0c8be98eea9487b6c8f5e",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    }
+  ],
+  "sourceAssets": [
+    {
+      "bytes": 1110900,
+      "path": "data/regions/transcaucasian-trail-inputs/copernicus/tileList.txt",
+      "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt"
+    },
+    {
+      "bytes": 14414607,
+      "path": "data/regions/transcaucasian-vayots-dzor/mapzen-padding/N39E045.hgt.gz",
+      "sha256": "dd052ad9e746337c073e1262a14e794fbbdd93dbc9ae2423dd1a8f84f91214d8",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N39/N39E045.hgt.gz"
+    },
+    {
+      "bytes": 16197869,
+      "path": "data/regions/transcaucasian-vayots-dzor/mapzen-padding/N39E046.hgt.gz",
+      "sha256": "dc746ae6aad02d3b31d3c3b0be52bd8bb0950a9fa662521740156a9a7fa9e0e9",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N39/N39E046.hgt.gz"
+    }
+  ],
+  "sourceDocumentation": "https://registry.opendata.aws/copernicus-dem/",
+  "toolchain": {
+    "gdal_translate": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "sha256": "20bee1aad39868f3aa506312cad8415bbe12fa004cbf75b27114f527178b632a"
+    },
+    "gdalbuildvrt": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "sha256": "5694fb873506db8342bedbf18635fe6d3dbf97971dc25f2ea7f94ff4f6f77b30"
+    },
+    "gdalwarp": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "sha256": "da68256b5787bd76d876a409fd452cc8290be13c6f28aece569242682a003057"
+    }
+  },
+  "verticalDatum": "EGM2008 orthometric metres"
+}

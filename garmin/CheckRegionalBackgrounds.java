@@ -225,6 +225,18 @@ public class CheckRegionalBackgrounds {
    case "kerry-way" -> new double[][]{{-10.446,51.910},{-9.267,51.910},{-9.857,51.587},{-9.857,52.234}};
    case "dingle-way" -> new double[][]{{-10.690,52.206},{-9.480,52.206},{-10.085,51.929},{-10.085,52.483}};
    case "wicklow-way" -> new double[][]{{-6.876,52.986},{-5.975,52.986},{-6.426,52.526},{-6.426,53.447}};
+   case "transcaucasian-dilijan" -> new double[][]{{44.68591,40.59625},{45.17806,40.59625},{44.68591,40.92110},{45.17806,40.92110}};
+   case "transcaucasian-gegham-mountains" -> new double[][]{{44.77656,39.84478},{45.35785,39.84478},{44.77656,40.63762},{45.35785,40.63762}};
+   case "transcaucasian-vayots-dzor" -> new double[][]{{45.09928,39.43351},{46.13973,39.43351},{45.09928,39.85233},{46.13973,39.85233}};
+   case "transcaucasian-upper-svaneti" -> new double[][]{{42.06706,42.82319},{43.14250,42.82319},{42.06706,43.17792},{43.14250,43.17792}};
+   case "transcaucasian-imereti-racha" -> new double[][]{{43.28710,42.12416},{43.69241,42.12416},{43.28710,42.67112},{43.69241,42.67112}};
+   case "transcaucasian-samtskhe-javakheti" -> new double[][]{{43.31373,41.25288},{43.87691,41.25288},{43.31373,41.98025},{43.87691,41.98025}};
+   case "transcaucasian-siyazan" -> new double[][]{{48.49259,40.80400},{49.36185,40.80400},{48.49259,41.25719},{49.36185,41.25719}};
+   case "transcaucasian-guba" -> new double[][]{{47.79657,40.95783},{48.73286,40.95783},{47.79657,41.32957},{48.73286,41.32957}};
+   case "transcaucasian-gabala-oghuz" -> new double[][]{{47.43883,40.95831},{48.03578,40.95831},{47.43883,41.22303},{48.03578,41.22303}};
+   case "transcaucasian-sheki" -> new double[][]{{46.91690,41.05582},{47.53951,41.05582},{46.91690,41.49042},{47.53951,41.49042}};
+   case "transcaucasian-gakh" -> new double[][]{{46.64725,41.29847},{47.19487,41.29847},{46.64725,41.64546},{47.19487,41.64546}};
+   case "transcaucasian-zagatala" -> new double[][]{{46.47100,41.44826},{46.93538,41.44826},{46.47100,41.80976},{46.93538,41.80976}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

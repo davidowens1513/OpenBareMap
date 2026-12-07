@@ -163,6 +163,7 @@ def main(region, geometry=None):
     properties=[]
     if not p.get('requireBogFeatures',True):properties.append('-Dopenbaremap.requireBog=false')
     if not p.get('requireIndexContours',True):properties.append('-Dopenbaremap.requireIndexContours=false')
+    if p.get('inspectionNames') == []:properties.append('-Dopenbaremap.allowNoAnchors=true')
     command=[str(java),*properties,'-Xmx2g','-cp',str(work)+':'+str(jar),'InspectMap',str(compile_dir),*p.get('inspectionNames',['London','Cardiff','Newcastle upon Tyne','Plymouth','Carlisle'])]
     with (dest/'inspection.json').open('w') as out:subprocess.run(command,stdout=out,check=True)
     inspection = json.loads((dest/'inspection.json').read_text())

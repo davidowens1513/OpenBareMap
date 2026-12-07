@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    46.47099569528192,
+    41.448260921668776,
+    46.935375106218565,
+    41.80975638205001
+  ],
+  "contextEnvelope": [
+    46.47099569528192,
+    41.448260921668776,
+    46.935375106218565,
+    41.80975638205001
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 14090,
+    "path": "regions/transcaucasian-zagatala/garmin/render-coverage.geojson",
+    "sha256": "808e8db2ce695c7fa295c39582fc01d760c3bbf93ddc777298fab366dd152090"
+  },
+  "inputs": [
+    {
+      "path": "regions/transcaucasian-zagatala/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "65f04abaac2bd56e5a5ee7adbb673c2059e661a3eb75d1e2e1baf212075b0d5a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      46.59104985830394,
+      41.70047448448316
+    ],
+    "middle": [
+      46.65155755174337,
+      41.631526657384754
+    ],
+    "start": [
+      46.76803159303586,
+      41.53823211004816
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "transcaucasian-zagatala",
+  "transparentNativeMap": true
+}

@@ -116,11 +116,19 @@ UK_IRELAND_TRAILS = (
     'south-west-coast-path', 'west-highland-way',
     'kerry-way', 'dingle-way', 'wicklow-way',
 )
+TRANSCAUCASIAN_TRAIL = (
+    'transcaucasian-dilijan', 'transcaucasian-gegham-mountains',
+    'transcaucasian-vayots-dzor', 'transcaucasian-upper-svaneti',
+    'transcaucasian-imereti-racha', 'transcaucasian-samtskhe-javakheti',
+    'transcaucasian-siyazan', 'transcaucasian-guba',
+    'transcaucasian-gabala-oghuz', 'transcaucasian-sheki',
+    'transcaucasian-gakh', 'transcaucasian-zagatala',
+)
 PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + TRANSCAUCASIAN_TRAIL
 
 
 def clips_to_coverage(edition):

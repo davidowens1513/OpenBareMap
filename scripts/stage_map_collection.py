@@ -18,7 +18,7 @@ from zipfile import ZipFile
 
 from area_groups import collection_groups
 from detailed_coverage_maps import SPECS, coverage_svg
-from catalogue_presentation import apply_catalogue_presentation
+from catalogue_presentation import apply_catalogue_presentation, website_countries
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
 from map_sets import MAP_SET_URLS, render_map_set_pages
 from openbaremap import ROOT
@@ -372,6 +372,7 @@ def validate_release(output, website):
 
 
 def stage_websites(output, website, entries, countries, groups, count, *, refresh_coverage=()):
+    countries = {**website_countries(website / 'openbaremap/maps'), **countries}
     with TemporaryDirectory(prefix='website-', dir=output) as directory:
         prepared = Path(directory)
         # Use tracked files so Finder duplicates and unrelated local files cannot enter either ZIP.

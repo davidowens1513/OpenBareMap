@@ -1,0 +1,364 @@
+{
+  "accessed_utc": "2026-12-07T10:55:09.471009+00:00",
+  "assets": [
+    {
+      "bytes": 10787148,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N38E043.hgt.gz",
+      "sha256": "c0261d6ec3cb8729cb0b9782f71c0e73dca815ba34b41819ab1ef43239b61e31",
+      "url": null
+    },
+    {
+      "bytes": 13858400,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N38E044.hgt.gz",
+      "sha256": "b735a53d21da2f9818128f5b888716faf4526dce972db0cfcdd7168dd6caff82",
+      "url": null
+    },
+    {
+      "bytes": 11522436,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N38E045.hgt.gz",
+      "sha256": "230afa08bda95315b5abb9fbd2db730a35be52ae963c0b23c2ba14e47eacf260",
+      "url": null
+    },
+    {
+      "bytes": 14250993,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N38E046.hgt.gz",
+      "sha256": "8653b7b3b8c6977db12c04cfb01134e7cbcc3c16702bd9b745617722cc93516a",
+      "url": null
+    },
+    {
+      "bytes": 12435713,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N39E043.hgt.gz",
+      "sha256": "135a5277a673f80d404adac4ed62e938b944aa3a6500650933f4031bc4a2266d",
+      "url": null
+    },
+    {
+      "bytes": 16197857,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N39E046.hgt.gz",
+      "sha256": "cf3270ba7364ae0b8e2a13dc570ddfd18b4a24140691642db3b86e88045a4d11",
+      "url": null
+    },
+    {
+      "bytes": 11895498,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N40E043.hgt.gz",
+      "sha256": "2841e1219169ab52d7ba37f84a4199312872d747af2151419bff719b7ff8e696",
+      "url": null
+    },
+    {
+      "bytes": 12384318,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N40E046.hgt.gz",
+      "sha256": "16d3c382205bdb0ffa049048fdab17087ad4becb921551533d4b8316fee4afef",
+      "url": null
+    },
+    {
+      "bytes": 13797833,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N41E043.hgt.gz",
+      "sha256": "67bd991b2a8c2b9a922f3e36b8476807d6387fc836133953895b80b0ff22ea7e",
+      "url": null
+    },
+    {
+      "bytes": 13522426,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N41E044.hgt.gz",
+      "sha256": "97a67ed47651e8181afdfd09c7efa1be7ccc8d92b8f06811c4b338c6f9426fdf",
+      "url": null
+    },
+    {
+      "bytes": 10821798,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N41E045.hgt.gz",
+      "sha256": "60596830b75d5dce0a1d9ce9736932a09465f9118421a1a4df3001e2136bc890",
+      "url": null
+    },
+    {
+      "bytes": 12506494,
+      "operation": "Mapzen Terrain Tiles skadi composite elevation fallback for missing Copernicus land tile",
+      "path": "data/regions/transcaucasian-gegham-mountains/elevation/N41E046.hgt.gz",
+      "sha256": "7d3c702fd1b59b1f4ecb011072bd97d459a847b4f796e816b68070051ff3420f",
+      "url": null
+    }
+  ],
+  "commands": [
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/source.vrt",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/transcaucasian-trail-inputs/copernicus/Copernicus_DSM_COG_10_N38_00_E043_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/transcaucasian-trail-inputs/copernicus/Copernicus_DSM_COG_10_N38_00_E044_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/transcaucasian-trail-inputs/copernicus/Copernicus_DSM_COG_10_N39_00_E043_00_DEM.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "42.99986111111111",
+      "37.99986111111111",
+      "44.00013888888889",
+      "39.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N38E043.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N38E043.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N38E043.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "43.99986111111111",
+      "37.99986111111111",
+      "45.00013888888889",
+      "39.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N38E044.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N38E044.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N38E044.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "42.99986111111111",
+      "38.99986111111111",
+      "44.00013888888889",
+      "40.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N39E043.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N39E043.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-wp_qx35p/N39E043.hgt"
+    ]
+  ],
+  "coverage": [
+    43,
+    38,
+    47,
+    42
+  ],
+  "dataset": "Copernicus DEM GLO-30 Public, AWS 2021 release with pinned Mapzen padding fallback",
+  "fallbackDocumentation": "https://github.com/tilezen/joerd/tree/master/docs",
+  "grid": "3601 by 3601 signed 16-bit point-aligned HGT cells; ocean cells zero",
+  "oceanCellReview": [
+    {
+      "cell": "N38E045.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N38E046.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N39E046.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N40E043.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N40E046.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N41E043.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N41E044.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N41E045.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    },
+    {
+      "cell": "N41E046.hgt",
+      "coastalLandSHA256": "d31673b1963b3ff0647c406d77a4f898453eaca9c621cd05043604d9ce89648a",
+      "fallback": "Mapzen Terrain Tiles skadi composite elevation",
+      "landIntersectionSquareDegrees": 1.0
+    }
+  ],
+  "sourceAssets": [
+    {
+      "bytes": 1110900,
+      "path": "data/regions/transcaucasian-trail-inputs/copernicus/tileList.txt",
+      "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt"
+    },
+    {
+      "bytes": 32342165,
+      "path": "data/regions/transcaucasian-trail-inputs/copernicus/Copernicus_DSM_COG_10_N38_00_E043_00_DEM.tif",
+      "sha256": "dd8d48f8f6122a5d0c9653af1d01a66a49504d1bb19210304b50f2d5ebb8d50c",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E043_00_DEM/Copernicus_DSM_COG_10_N38_00_E043_00_DEM.tif"
+    },
+    {
+      "bytes": 39854561,
+      "path": "data/regions/transcaucasian-trail-inputs/copernicus/Copernicus_DSM_COG_10_N38_00_E044_00_DEM.tif",
+      "sha256": "9e2ebfe846069147b02eac97b18290357ed5c2d13a843c02245f4d7c0b65d1a6",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E044_00_DEM/Copernicus_DSM_COG_10_N38_00_E044_00_DEM.tif"
+    },
+    {
+      "bytes": 39041891,
+      "path": "data/regions/transcaucasian-trail-inputs/copernicus/Copernicus_DSM_COG_10_N39_00_E043_00_DEM.tif",
+      "sha256": "4ee74a763bf34c5df048a8f024e9a2df3317828b2219f99e643ad0229141a475",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N39_00_E043_00_DEM/Copernicus_DSM_COG_10_N39_00_E043_00_DEM.tif"
+    },
+    {
+      "bytes": 11522448,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N38E045.hgt.gz",
+      "sha256": "860be3937d64af4cd7a2b0572fb88463066700cdc0957844f0ce012afe00478e",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N38/N38E045.hgt.gz"
+    },
+    {
+      "bytes": 14251005,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N38E046.hgt.gz",
+      "sha256": "ea2ea8f3f2d6af90b1e3addef65d31c15598992cee74ccd73abf0d21832b202c",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N38/N38E046.hgt.gz"
+    },
+    {
+      "bytes": 16197869,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N39E046.hgt.gz",
+      "sha256": "dc746ae6aad02d3b31d3c3b0be52bd8bb0950a9fa662521740156a9a7fa9e0e9",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N39/N39E046.hgt.gz"
+    },
+    {
+      "bytes": 11895510,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N40E043.hgt.gz",
+      "sha256": "b43345133b1cc6af6c6c07548a1f072c2d9282ad37aeaa190c42b2ac15ad2240",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N40/N40E043.hgt.gz"
+    },
+    {
+      "bytes": 12384330,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N40E046.hgt.gz",
+      "sha256": "aab5a567a5e33f7242d3df819ab879410b1772b74ce59695910eab42ab12f327",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N40/N40E046.hgt.gz"
+    },
+    {
+      "bytes": 13797845,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N41E043.hgt.gz",
+      "sha256": "75d8c6f0cae49a61ffae3563b160f2513e2c7de56cfa7b34be5f2c23ef94eef0",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N41/N41E043.hgt.gz"
+    },
+    {
+      "bytes": 13522438,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N41E044.hgt.gz",
+      "sha256": "f041348942e9193794b4d3aad80d72ad8d9e279a7e826f5277c27faee4ea3337",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N41/N41E044.hgt.gz"
+    },
+    {
+      "bytes": 10821810,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N41E045.hgt.gz",
+      "sha256": "cd72aa5d9d362709fd47202f532656d003a57d93da9580f4bfd9a79a90f8f9ae",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N41/N41E045.hgt.gz"
+    },
+    {
+      "bytes": 12506506,
+      "path": "data/regions/transcaucasian-gegham-mountains/mapzen-padding/N41E046.hgt.gz",
+      "sha256": "5462e3f5a3e4068a00401dae86d3f904eacf0aa73a65d6b9f6391e0eba4b58e6",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N41/N41E046.hgt.gz"
+    }
+  ],
+  "sourceDocumentation": "https://registry.opendata.aws/copernicus-dem/",
+  "toolchain": {
+    "gdal_translate": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "sha256": "20bee1aad39868f3aa506312cad8415bbe12fa004cbf75b27114f527178b632a"
+    },
+    "gdalbuildvrt": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "sha256": "5694fb873506db8342bedbf18635fe6d3dbf97971dc25f2ea7f94ff4f6f77b30"
+    },
+    "gdalwarp": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "sha256": "da68256b5787bd76d876a409fd452cc8290be13c6f28aece569242682a003057"
+    }
+  },
+  "verticalDatum": "EGM2008 orthometric metres"
+}

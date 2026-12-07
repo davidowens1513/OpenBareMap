@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    44.68591225133651,
+    40.59625203025347,
+    45.17805818536794,
+    40.921100045716784
+  ],
+  "contextEnvelope": [
+    44.68591225133651,
+    40.59625203025347,
+    45.17805818536794,
+    40.921100045716784
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 15324,
+    "path": "regions/transcaucasian-dilijan/garmin/render-coverage.geojson",
+    "sha256": "a47d69e71c9a590af4c5f59097dcc94a0d0dfc99419dfd6b8d3d46b1775a9222"
+  },
+  "inputs": [
+    {
+      "path": "regions/transcaucasian-dilijan/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "29eab3fb9d34336055ab83b2f0638bc48a5d1e2c3c81b1d13f24175516615e67"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      45.028547,
+      40.7914405
+    ],
+    "middle": [
+      44.805620915418444,
+      40.75481107251348
+    ],
+    "start": [
+      45.0596598,
+      40.7213744
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "transcaucasian-dilijan",
+  "transparentNativeMap": true
+}

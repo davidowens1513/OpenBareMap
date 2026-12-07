@@ -106,6 +106,7 @@ LONG_DISTANCE_WALKS = (
     )),
     ('Asia', (
         item('jordan-trail-dana-petra-wadi-rum'),
+        set_entry('transcaucasian-trail'),
     )),
 )
 LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)

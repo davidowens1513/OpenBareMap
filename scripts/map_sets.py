@@ -4,8 +4,8 @@ from html import escape
 from pathlib import Path
 import re
 
-from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, UK_IRELAND_NATIONAL_PARKS,
-                     US_PARK_REGIONS, VIA_FRANCIGENA, profile)
+from regions import (APPALACHIAN_TRAIL, PACIFIC_CREST_TRAIL, TRANSCAUCASIAN_TRAIL,
+                     UK_IRELAND_NATIONAL_PARKS, US_PARK_REGIONS, VIA_FRANCIGENA, profile)
 
 
 VIA_DE_LA_PLATA = (
@@ -113,6 +113,18 @@ MAP_SETS = (
         'packageName': 'Pacific-Crest-Trail',
         'packageVersion': '1.0.0',
         'packages': package_urls('pacific-crest-trail', 'Pacific-Crest-Trail'),
+    },
+    {
+        'slug': 'transcaucasian-trail',
+        'title': 'Transcaucasian Trail',
+        'kind': 'Route set',
+        'flags': '🇦🇲 🇬🇪 🇦🇿',
+        'country': 'Armenia / Georgia / Azerbaijan',
+        'description': 'The twelve officially published implemented sections: three in Armenia, three in Georgia and six in Azerbaijan. Unpublished and still-evolving connections are excluded.',
+        'members': TRANSCAUCASIAN_TRAIL,
+        'packageName': 'Transcaucasian-Trail',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('transcaucasian-trail', 'Transcaucasian-Trail'),
     },
     {
         'slug': 'uk-national-parks',

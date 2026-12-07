@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    47.79657274233254,
+    40.957832906064645,
+    48.732861939015415,
+    41.329566971879075
+  ],
+  "contextEnvelope": [
+    47.79657274233254,
+    40.957832906064645,
+    48.732861939015415,
+    41.329566971879075
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 24757,
+    "path": "regions/transcaucasian-guba/garmin/render-coverage.geojson",
+    "sha256": "e3fab747a055411c5522422646d3a9eed146f278f6e81fd9a0f0398400a9318e"
+  },
+  "inputs": [
+    {
+      "path": "regions/transcaucasian-guba/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5c552d0a91d7e87da9a2156100e6b17e372349a48912834701e3be2f0dd5a4b2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      47.915451,
+      41.047835
+    ],
+    "middle": [
+      48.25018977991113,
+      41.22156920457786
+    ],
+    "start": [
+      48.61314641210451,
+      41.16585705907838
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "transcaucasian-guba",
+  "transparentNativeMap": true
+}

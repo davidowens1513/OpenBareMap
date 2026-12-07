@@ -37,7 +37,9 @@ public class InspectMap {
         return HexFormat.of().formatHex(digest.digest());
     }
     public static void main(String[] args) throws Exception {
-        List<String> targets = args.length > 1 ? Arrays.asList(args).subList(1,args.length) : List.of("Carrauntoohil","Dublin","Belfast","Galway","Cork");
+        List<String> targets = args.length > 1 ? Arrays.asList(args).subList(1,args.length)
+            : Boolean.getBoolean("openbaremap.allowNoAnchors") ? List.of()
+            : List.of("Carrauntoohil","Dublin","Belfast","Galway","Cork");
         Path directory=Path.of(args[0]);Map<String,Long> lines=new TreeMap<>(),polygons=new TreeMap<>(),points=new TreeMap<>(),sizes=new TreeMap<>();
         SortedMap<String,String> anchors=new TreeMap<>(),hashes=new TreeMap<>();
         Map<Integer,Map<String,Long>> contourLevels=new TreeMap<>(),coastLevels=new TreeMap<>();

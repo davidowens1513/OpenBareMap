@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    46.91690190678488,
+    41.05581699498392,
+    47.53950803322963,
+    41.49042402507582
+  ],
+  "contextEnvelope": [
+    46.91690190678488,
+    41.05581699498392,
+    47.53950803322963,
+    41.49042402507582
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17393,
+    "path": "regions/transcaucasian-sheki/garmin/render-coverage.geojson",
+    "sha256": "146aa682f336d1ec3a508808a671cb97dacf2d6bc38ef6324f89897c0651b5da"
+  },
+  "inputs": [
+    {
+      "path": "regions/transcaucasian-sheki/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5c854f195b2c756d4cacefadd11c545e323497575fb1807bdc1a7a7054e7835b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      47.03729698438388,
+      41.39884181546028
+    ],
+    "middle": [
+      47.210668308487975,
+      41.2227066541689
+    ],
+    "start": [
+      47.42041230524165,
+      41.16339457720776
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "transcaucasian-sheki",
+  "transparentNativeMap": true
+}

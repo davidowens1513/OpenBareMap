@@ -55,8 +55,8 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 11)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 27)
+        self.assertEqual(len(entries), 12)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 39)
         for entry in entries:
             for region in entry['regions']:
                 metadata = profile(region)

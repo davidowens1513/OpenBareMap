@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    42.06706439252376,
+    42.82319231731486,
+    43.14249843052442,
+    43.177916685135415
+  ],
+  "contextEnvelope": [
+    42.06706439252376,
+    42.82319231731486,
+    43.14249843052442,
+    43.177916685135415
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 27411,
+    "path": "regions/transcaucasian-upper-svaneti/garmin/render-coverage.geojson",
+    "sha256": "805af8c0aff81a847db54ad7b0ad78933c3f8612f5aa85ad3fc1c5e17e45ee24"
+  },
+  "inputs": [
+    {
+      "path": "regions/transcaucasian-upper-svaneti/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "08399be5c9e251f4b5b2b10a467c40ad7ebab8dd5e1fe295eddff3cffcb77dfb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      43.02001,
+      42.91877
+    ],
+    "middle": [
+      42.65739558407559,
+      43.08476930011147
+    ],
+    "start": [
+      42.189822793006904,
+      43.01836921587576
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "transcaucasian-upper-svaneti",
+  "transparentNativeMap": true
+}

@@ -9,7 +9,7 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import (NORDIC_ATLANTIC_WALKING, UK_IRELAND_NATIONAL_PARKS,
+from regions import (NORDIC_ATLANTIC_WALKING, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING, profile)
 
 
@@ -839,6 +839,16 @@ for _region in UK_IRELAND_TRAILS:
     _labels = [(key, 10 if index % 2 == 0 else -110, -12 if index % 2 == 0 else 24)
                for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]
     SPECS[_region] = {'labels': _labels, 'road_refs': (), 'scale': 20}
+
+for _region in TRANSCAUCASIAN_TRAIL:
+    _edition = profile(_region)
+    _labels = [(key, 10 if index % 2 == 0 else -150, -12 if index % 2 == 0 else 24)
+               for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]
+    SPECS[_region] = {
+        'labels': _labels, 'road_refs': (), 'scale': 20,
+        'route': f'regions/{_region}/transcaucasian-trail-route.geojson',
+        'route_label': 'Transcaucasian Trail',
+    }
 
 SPECS['south-west-coast-path']['labels'] = [
     ('minehead', 10, -12), ('st-ives', -110, 24), ('plymouth', 10, -12),
