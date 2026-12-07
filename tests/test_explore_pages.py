@@ -82,13 +82,15 @@ class ExplorePagesTest(unittest.TestCase):
 
     def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
         parks = render_topic('national-parks', set(REGIONS), self.countries)
-        for region in ('mount-rainier', 'gros-morne', 'sierra-nevada',
+        for region in ('gros-morne', 'sierra-nevada',
                        'patagonia-torres-del-paine', 'mount-kenya', 'tongariro'):
             self.assertIn(f'href="/maps/{region}/"', parks)
         for slug in ('uk-national-parks', 'ireland-national-parks', 'us-national-parks'):
             self.assertIn(f'href="/sets/{slug}/"', parks)
+        self.assertIn('View all 19 maps in this set', parks)
+        self.assertNotIn('href="/maps/mount-rainier/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 52)
+        self.assertEqual(len(linked), 42)
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:

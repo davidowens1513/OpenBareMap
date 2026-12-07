@@ -1281,14 +1281,18 @@ catalogue.
 PYTHONPATH=work/python python3 scripts/stage_us_national_parks.py
 ```
 
-The output is in `work/us-national-parks-release/`. The collection downloads
-are about 1.60 GB for iOS, 1.60 GB for Android and 286 MB for Garmin.
+The output is in `work/us-national-parks-release/`. This original nine-edition
+staging workflow produces legacy collection downloads of about 1.60 GB for
+iOS, 1.60 GB for Android and 286 MB for Garmin.
 
-US National Parks is a normal, expandable map set rather than a fixed legacy
-package. Its membership and independent `packageVersion` are declared in
-`scripts/map_sets.py`. After adding or updating a member, increment that set's
-version and rebuild all three complete aggregate packages. The partial build
-updates the US record while preserving every other set in the tracked manifest.
+The public US National Parks map set is a normal, expandable collection rather
+than that fixed legacy package. It currently combines all 19 published US
+national-park map editions. Its membership and independent `packageVersion`
+are declared in `scripts/map_sets.py`. After adding or updating a member,
+increment that set's version and rebuild all three complete aggregate packages.
+The partial build updates the US record while preserving every other set in the
+tracked manifest. Version 1.1.0 is about 2.25 GB for iOS, 2.25 GB for Android
+and 442 MB for Garmin.
 
 ```sh
 PYTHONPATH=scripts python3 scripts/build_map_set_packages.py \

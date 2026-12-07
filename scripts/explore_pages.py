@@ -117,12 +117,6 @@ NATIONAL_PARKS = (
     )),
     ('United States', (
         set_entry('us-national-parks'),
-        *(item(region) for region in (
-        'mount-rainier',
-        'north-cascades', 'us-sequoia-kings-canyon', 'us-shenandoah',
-        'us-canyonlands-needles', 'us-capitol-reef', 'us-big-bend',
-        'us-guadalupe-mountains', 'us-isle-royale', 'us-denali-park-road',
-        )),
     )),
     ('Canada', tuple(item(region) for region in (
         'canadian-rockies-banff', 'canadian-rockies-jasper',

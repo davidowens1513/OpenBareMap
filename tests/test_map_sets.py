@@ -30,7 +30,7 @@ class MapSetsTest(unittest.TestCase):
     def test_national_park_collections_have_expected_sizes(self):
         self.assertEqual(len(MAP_SETS_BY_SLUG['uk-national-parks']['members']), 15)
         self.assertEqual(len(MAP_SETS_BY_SLUG['ireland-national-parks']['members']), 8)
-        self.assertEqual(len(MAP_SETS_BY_SLUG['us-national-parks']['members']), 9)
+        self.assertEqual(len(MAP_SETS_BY_SLUG['us-national-parks']['members']), 19)
 
     def test_set_page_links_every_member_once(self):
         for item in MAP_SETS:

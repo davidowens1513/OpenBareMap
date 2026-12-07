@@ -24,6 +24,11 @@ CAMINO_MOZARABE = (
 KUNGSLEDEN = ('northern-kungsleden', 'central-kungsleden', 'southern-kungsleden')
 UK_NATIONAL_PARKS = UK_IRELAND_NATIONAL_PARKS[:15]
 IRELAND_NATIONAL_PARKS = UK_IRELAND_NATIONAL_PARKS[15:]
+US_NATIONAL_PARKS = US_PARK_REGIONS + (
+    'mount-rainier', 'north-cascades', 'us-sequoia-kings-canyon', 'us-shenandoah',
+    'us-canyonlands-needles', 'us-capitol-reef', 'us-big-bend',
+    'us-guadalupe-mountains', 'us-isle-royale', 'us-denali-park-road',
+)
 
 MAP_SET_PACKAGE_VERSION = '1.0.0'
 
@@ -139,11 +144,11 @@ MAP_SETS = (
         'kind': 'Map collection',
         'flags': '🇺🇸',
         'country': 'United States',
-        'description': 'The current collection covering Yosemite, Great Smoky Mountains, Zion, Yellowstone and Grand Teton, Grand Canyon, Rocky Mountain, Acadia, Olympic and Glacier national parks.',
-        'members': US_PARK_REGIONS,
+        'description': 'All nineteen currently published US national-park map editions, from Acadia and Shenandoah to Yellowstone, Yosemite, Denali and the desert parks of Utah and Texas.',
+        'members': US_NATIONAL_PARKS,
         'packageName': 'US-National-Parks',
-        'packageVersion': '1.0.0',
-        'packages': package_urls('us-national-parks', 'US-National-Parks'),
+        'packageVersion': '1.1.0',
+        'packages': package_urls('us-national-parks', 'US-National-Parks', '1.1.0'),
     },
 )
 
