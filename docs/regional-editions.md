@@ -824,8 +824,9 @@ changes. Define the next collection using the same
 new region IDs, countries, groups and work folder. Register each edition
 in the appropriate group in `config/preview-region-groups.json`.
 
-For every new edition, check whether it belongs in one or more of the three
-curated front-page topics: **Caminos**, **Islands** and **Long Distance Walks**.
+For every new edition, check whether it belongs in one or more of the four
+curated front-page topics: **Caminos**, **Islands**, **Long Distance Walks** and
+**National Parks**.
 Add qualifying editions to the appropriate group in `scripts/explore_pages.py`
 and extend `tests/test_explore_pages.py` to cover the classification. An edition
 may appear in more than one topic; if it fits none, leave the topic lists
@@ -886,6 +887,48 @@ verify the map cards, catalogues, preview selector, area directory, sitemap,
 attribution and totals in both site archives and the relevant READMEs. Commit the
 reviewed build metadata in the OpenBareMap checkout before publishing.
 
+### Website, sitemap and statistics completion
+
+A map publication is not complete when the map assets or Pages site alone are
+live. Every new map and every map-package URL change must also update the
+OpenBareMap sitemap and the download-statistics catalogue and Worker routes.
+Do not use a standalone `wrangler pages deploy` as the final map publication
+step: it does not rebuild or deploy download tracking.
+
+After the staged pages have been copied into the AppsByOnzy-Website checkout,
+rebuild the tracked statistics catalogue from that exact website source, then
+use the coordinated map publisher:
+
+```sh
+cd /path/to/AppsByOnzy-Website
+python3 cloudflare/download-stats/build-catalog.py --source . \
+  --output cloudflare/download-stats/catalog.json
+bash cloudflare/publish.sh maps --source .
+```
+
+For a prepared collection directory containing `openbaremap-pages.zip` and
+`appsbyonzy-pages.zip`, the deployment command may instead use
+`bash cloudflare/publish.sh maps --release-dir /path/to/release`. The tracked
+`cloudflare/download-stats/catalog.json` must still be rebuilt in the website
+checkout and committed with the sitemap and map pages.
+
+Before recording the release as complete, verify all of the following:
+
+- `openbaremap/sitemap.xml` contains exactly one canonical map URL for every
+  published region, with no missing or obsolete map URLs;
+- the live `https://openbaremap.com/sitemap.xml` matches the committed file;
+- `cloudflare/download-stats/catalog.json` contains every published region,
+  uses the current canonical area headings and points at the current packages;
+- the `baregps-download-stats` Worker has a new successful deployment, and the
+  owner dashboard shows each new map in the expected area; and
+- the sitemap and statistics catalogue are included in the website commit and
+  pushed to GitHub.
+
+The coordinated publisher rebuilds the deployable statistics catalogue,
+installs the resulting download routes, checks the dashboard password challenge
+and verifies the live sitemap. A successful Pages readback without these
+statistics checks is not sufficient.
+
 Use the same arguments for each stage. For example, from the five-map OpenBareMap
 checkout, substituting the relevant script and checkout paths for a future batch:
 
@@ -912,6 +955,9 @@ URL. Rerun the same command to resume. It reuses verified upload receipts and
 checks each public site before redeploying it. Keep the stage folder and commits
 until the release is verified. Publish one collection at a time. If only one
 catalogue write succeeds, retry the same staged release or restore the saved originals.
+Complete the website, sitemap and statistics checklist above after this command;
+the release is not finished until the coordinated website publisher and stats
+Worker deployment have succeeded.
 
 Use **Check for New Maps** in BareGPS Worldwide and verify rendering on a phone
 and Garmin. Record which device checks were performed and which remain pending.
