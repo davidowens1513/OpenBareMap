@@ -845,8 +845,8 @@ BareGPS Worldwide catalogue title: **Long-distance trail**, **National park**,
 uses Long-distance trail only when `routeCorridor` proves the named route is
 outlined. Geographical region is reserved for genuinely broad coverage; a
 smaller non-mountainous destination such as Amalfi or Chianti is a Walking
-area. The collection staging workflow adds the country flag, country name and
-classification to each new catalogue title without requiring an app release.
+area. The collection staging workflow puts the country flag, country name and
+classification on a forced second title line without requiring an app release.
 
 Every edition must also belong to exactly one canonical large-area group in
 `config/preview-region-groups.json`: **Ireland & British Isles**, **Western

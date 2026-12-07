@@ -39,15 +39,19 @@ class CataloguePresentationTest(unittest.TestCase):
     def test_titles_match_the_no_app_update_layout(self):
         self.assertEqual(
             catalogue_title('ie-burren', 'Ireland'),
-            'Burren National Park · 🇮🇪 Ireland · National park',
+            'Burren National Park\n🇮🇪 Ireland · National park',
         )
         self.assertEqual(
             catalogue_title('camino-frances', 'France & Spain'),
-            'Camino Francés · 🇫🇷 🇪🇸 France / Spain · Long-distance trail',
+            'Camino Francés\n🇫🇷 🇪🇸 France / Spain · Long-distance trail',
         )
         self.assertEqual(
             catalogue_title('amalfi-bay-of-naples', 'Italy'),
-            'Sorrento, Amalfi & Bay of Naples · 🇮🇹 Italy · Walking area',
+            'Sorrento, Amalfi & Bay of Naples\n🇮🇹 Italy · Walking area',
+        )
+        self.assertEqual(
+            presented_location('Azores\n🇵🇹 Portugal · Islands'),
+            '🇵🇹 Portugal',
         )
         self.assertEqual(
             presented_location('Azores · 🇵🇹 Portugal · Islands'),
@@ -65,7 +69,7 @@ class CataloguePresentationTest(unittest.TestCase):
             target.write_bytes(source.read_bytes())
             document = apply_catalogue_presentation(target, countries, require_all=True)
             self.assertEqual(len(document['regions']), len(REGIONS))
-            self.assertTrue(all(' · ' in entry['title'] for entry in document['regions']))
+            self.assertTrue(all(entry['title'].count('\n') == 1 for entry in document['regions']))
             self.assertLess(target.stat().st_size, 5_000_000)
 
 

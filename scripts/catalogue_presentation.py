@@ -175,7 +175,7 @@ def base_title(region):
 
 
 def title_with_location(region, location):
-    result = f'{base_title(region)} · {location} · {classification_for(region)}'
+    result = f'{base_title(region)}\n{location} · {classification_for(region)}'
     if len(result) > 160:
         raise ValueError(f'Catalogue title exceeds the app limit for {region}: {result}')
     return result
@@ -191,7 +191,9 @@ def catalogue_title(region, country):
 
 def presented_location(title):
     classifications = '|'.join(map(re.escape, CLASSIFICATIONS))
-    match = re.search(rf' · (.+) · (?:{classifications})$', title)
+    # Accept both the original one-line presentation and the current forced
+    # two-line form so a published baseline can always be regenerated.
+    match = re.search(rf'(?: · |\n)(.+) · (?:{classifications})$', title)
     return match.group(1) if match else None
 
 
