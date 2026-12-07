@@ -373,7 +373,6 @@ def validate_release(output, website):
 
 def stage_websites(output, website, entries, countries, groups, count, *, refresh_coverage=()):
     countries = {**website_countries(website / 'openbaremap/maps'), **countries}
-    groups = collection_groups(REGIONS)
     with TemporaryDirectory(prefix='website-', dir=output) as directory:
         prepared = Path(directory)
         # Use tracked files so Finder duplicates and unrelated local files cannot enter either ZIP.
@@ -412,7 +411,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
                 else:
                     raise ValueError(f'{region}: add a contextual coverage graphic or a renderer specification')
             changed += [page, coverage]
-        update_directory(maps / 'index.html', countries, groups)
+        update_directory(maps / 'index.html', countries, collection_groups(REGIONS))
         changed += render_explore_pages(standalone, REGIONS, countries)
         changed += render_map_set_pages(standalone, REGIONS, countries)
         update_sitemap(standalone / 'sitemap.xml', entries)
