@@ -488,7 +488,8 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
 
     if args.preflight or args.publish_release:
         from collection_delivery import (assets_already_published, deploy_sites, phase, preflight,
-                                         record_and_push, record_worldwide, verify_catalogues)
+                                         publish_download_stats, record_and_push, record_worldwide,
+                                         verify_catalogues)
         if args.publish_release:
             plan = json.loads((output / 'release-plan.json').read_text())
             require_ids('Staged collection', plan['regions'].keys(), set(regions))
@@ -500,6 +501,7 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
         if not assets_already_published(output):
             phase('Publish Cloudflare R2 assets and catalogues', publish_assets)
         phase('Verify live download catalogues', verify_catalogues, output)
+        phase('Refresh download statistics and website snapshots', publish_download_stats, website)
         phase('Deploy and verify production Pages', deploy_sites, output, website, wrangler, projects)
         project_paths = phase('Update the OpenBareMap README and release records', record_project, output) if record_project else []
         if args.git_with_desktop:

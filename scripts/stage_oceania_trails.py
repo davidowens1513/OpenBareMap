@@ -32,6 +32,7 @@ def record_project(output):
         'scripts/regions.py', 'scripts/map_sets.py', 'scripts/explore_pages.py',
         'scripts/catalogue_presentation.py', 'scripts/prepare_oceania_trails.py',
         'scripts/build_oceania_trails.py', 'scripts/stage_oceania_trails.py',
+        'scripts/collection_delivery.py',
         'scripts/detailed_coverage_maps.py', 'scripts/build_map_set_packages.py',
         'scripts/prepare_transcaucasian_trail.py', 'scripts/build_region_garmin.py',
         'scripts/build_app_legend.py', 'scripts/stage_map_collection.py',

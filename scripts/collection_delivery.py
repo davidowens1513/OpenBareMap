@@ -103,6 +103,17 @@ def verify_catalogues(output):
             raise ValueError(f'Public catalogue differs from the staged file: {url}')
 
 
+def publish_download_stats(website):
+    stats = website / 'cloudflare/download-stats'
+    subprocess.run([
+        sys.executable, stats / 'build-catalog.py', '--source', website,
+        '--output', stats / 'catalog.json',
+    ], check=True)
+    subprocess.run([
+        'bash', website / 'cloudflare/publish.sh', 'maps', '--source', website,
+    ], cwd=website, check=True)
+
+
 def assets_already_published(output):
     receipt_path = output / 'public-verification.json'
     if not receipt_path.is_file():
