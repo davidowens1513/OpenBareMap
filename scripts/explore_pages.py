@@ -187,7 +187,7 @@ TOPICS = {
         'title': 'Camino hiking maps',
         'eyebrow': 'Explore · Caminos',
         'description': 'Follow Camino routes across Spain, Portugal and France with free offline maps for Garmin and BareGPS Worldwide.',
-        'lede': 'Camino routes to Santiago de Compostela and connected pilgrim ways, grouped by walk. Multi-map routes are described once, followed by every map section.',
+        'lede': 'Camino routes to Santiago de Compostela and other pilgrim ways, grouped by walk. Multi-map routes are described once, followed by every map section.',
         'groups': CAMINOS,
     },
     'islands': {
