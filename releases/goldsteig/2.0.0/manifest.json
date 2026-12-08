@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Goldsteig, including its principal official alternatives, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 145932288,
+      "path": "releases/goldsteig/2.0.0/maps/basemap.mbtiles",
+      "sha256": "98a26b69d5969b95bac91aaf9a9498974175588d10d2b56b9e02f1e21e2edbda",
+      "validation": {
+        "empty_tile_count": 67,
+        "logical_tiles_sha256": "a6ff2bce2229ae00bf98e1cbb2d9ba69b22639648852103d9c6f89d651a22d32",
+        "tile_count": 5717
+      }
+    },
+    "grid": {
+      "bytes": 1970176,
+      "path": "releases/goldsteig/2.0.0/maps/grid.mbtiles",
+      "sha256": "2b099a2e44f13cf715b332254df77ec09f1ec127f398e037e020499e60b7f88b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a6ee7da00a6220977281dd9023738415a74bb76c3f2bd5a57af5d35c52959647",
+        "tile_count": 5865
+      }
+    },
+    "hillshade": {
+      "bytes": 16166912,
+      "path": "releases/goldsteig/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f410217e646dcd6384d7114c728d8b52d7a69d5d0c9379fa48dfb5124e9888ed",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c83bc2ddedead31256d1e08bada1237c150c1afc36f954a1d6cb15d5992f0cab",
+        "tile_count": 464
+      }
+    },
+    "topography": {
+      "bytes": 51482624,
+      "path": "releases/goldsteig/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "146a4ec8cc893676ed09c5050bd561764a20e232dc0d57fc43afc09d428cf746",
+      "validation": {
+        "empty_tile_count": 95174,
+        "logical_tiles_sha256": "5497b02b0a5dfc36a1510f0d56faa4560f2ef4b23a26606c4c644fcf5beca2a2",
+        "tile_count": 107613
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 54712320,
+    "path": "regions/goldsteig/garmin/dist/OpenBareMap-Goldsteig.img",
+    "sha256": "8b420b776a416ecbb8e0c9e1257dd759df030d6d1324de3228faaaa0b75d76d3"
+  },
+  "geometryReport": {
+    "path": "build/goldsteig-geometry/geometry-report.json",
+    "sha256": "04b5fad5ca5368293ab830cbc181a665d984f03e631641a7e7dec4845518ea98"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 109007594,
+    "footprintSHA256": "82e3fa64aa0c763ccec62af0c4d5df4809efbca30867271a7da78bd894335f1d",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/goldsteig/goldsteig-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "a1f65fa55bb6224f4e76db5471bf3414977d97e88d8655d060b6549df147de99",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 223223931,
+        "path": "regions/goldsteig/android/OpenBareMap-Android.zip",
+        "sha256": "4a5ba9c93aa0c87d3906f5f2a8f549ae29a401e32d123c0528a04caf31b24d59"
+      },
+      "checksumsSHA256": "9d5b0916a8948fba56f246d4bebadc61b8eef4f8fb251eef1a42d03fd4ba5210",
+      "manifestSHA256": "19f1411271084b8259ba5df1d49b81b81dd62172a0101c1812a32c413e5d3563",
+      "path": "regions/goldsteig/android",
+      "validationSHA256": "71c54dfc3cf92687d7069b455547f817232388a06ea76245c8725edf167e2b79"
+    },
+    "ios": {
+      "checksumsSHA256": "bbd3d9aa1be5fe865c75a47e13b048d2dc0540fc251fa95303dcc784e7331f31",
+      "manifestSHA256": "66056a940f72ac1a9a29ebc149b3ed7ab2481312ec1cbb1e1df694a81e58945c",
+      "path": "regions/goldsteig/ios",
+      "validationSHA256": "180d6be806a2c0f55a86f92d4b49ad65853430506b2aaf729f7bea93eb9641e7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "goldsteig",
+  "styleSHA256": "b11dc6ad7e2ac7fcf16f5c7e5015bd1538ac855cbbba75838228ce19bc4ad32d",
+  "terrainLockSHA256": "728a6b8a7d0d3e1a145afd29f8e55d9df7d0769aa66baddcb97bf2c2daa8453d",
+  "validation": "validation.json"
+}

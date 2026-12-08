@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Eifelsteig, including its principal official alternatives, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 100274176,
+      "path": "releases/eifelsteig/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b1537dd62c8fe06ea23d58005ad60dd41687fb2debe63e3d688d2d36d8ac2687",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "69dfdfda9cf702fa9d1cb7f985c1eb0c0620ed708a6bb812a2c405bb399993cd",
+        "tile_count": 2282
+      }
+    },
+    "grid": {
+      "bytes": 745472,
+      "path": "releases/eifelsteig/2.0.0/maps/grid.mbtiles",
+      "sha256": "3b93177d187e633cd5304120b41c5d756f0f1fc206080ee051119de8cf4650af",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f42fbdb80feb9bd80b674f076d7d39c1149289c79dc11fe2b0caef236ccc3d85",
+        "tile_count": 2235
+      }
+    },
+    "hillshade": {
+      "bytes": 5939200,
+      "path": "releases/eifelsteig/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "36148caf6fc61f3d345535bcb5308789c494d85566fdf671737a0e992a15e04e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0e6b434e951dedfdc978a4c4edb6290db5d0ec20376cde89b397ca21409eeb58",
+        "tile_count": 196
+      }
+    },
+    "topography": {
+      "bytes": 19419136,
+      "path": "releases/eifelsteig/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "00fa9462b2c44aac94c748881c8b4b97f364f57e97e516f872433e3e8e0d4463",
+      "validation": {
+        "empty_tile_count": 63235,
+        "logical_tiles_sha256": "939e7a09a959f414ce9aebdfbdb700db8c115686b2053a17f5540a31b3bfa39b",
+        "tile_count": 69865
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 29093888,
+    "path": "regions/eifelsteig/garmin/dist/OpenBareMap-Eifelsteig.img",
+    "sha256": "4ff2d3a588b696581a2c8550bcd4989c2650a32d6ee10f4a1fbc0937bc3801bf"
+  },
+  "geometryReport": {
+    "path": "build/eifelsteig-geometry/geometry-report.json",
+    "sha256": "1391ce2a4cfb89ba8d198c87f9cc18d929f9116593c4d12c9920956726fe818c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 112527276,
+    "footprintSHA256": "6146c6cfbca8d2f95cd869ae700472cea09bba1e66d1184e5a821f58e02d5315",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/eifelsteig/eifelsteig-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "8115907fac781ccf0c711bdb47d56d675062ad87a13284b906c38fe6584915eb",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 131927712,
+        "path": "regions/eifelsteig/android/OpenBareMap-Android.zip",
+        "sha256": "64ea3286022e074c1dc258de3237a30f4cb7405b1b34c18364c6b6588989c08e"
+      },
+      "checksumsSHA256": "833d8c0eea933d1386b552ff1f11bf199bfa38da4a53ae6be10ca7c3e28b744a",
+      "manifestSHA256": "e3fe4f837a38eb82321434ae8671a1197963622b03680bf996d3c37592e78613",
+      "path": "regions/eifelsteig/android",
+      "validationSHA256": "7bf9ea7b34045b2ec2bf817c0742e21a14e3fd627f4bb2b0bccf0f52d4b38ac8"
+    },
+    "ios": {
+      "checksumsSHA256": "9d5f2493995faf434601b9b9b43214a451784bd786b04707d6dad98f0ba773d6",
+      "manifestSHA256": "9d1a1d8d663460c250f96a69dd2bebe3a2dfcfc0882d904dd2d7a0ad70c68755",
+      "path": "regions/eifelsteig/ios",
+      "validationSHA256": "c17499f00c3221fda37503854ce6f5e572308e01f7381a522e5b78a2d7e4f519"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "eifelsteig",
+  "styleSHA256": "d492bc83082d05c74d2995347d6aa9f0f8cf5eb6ac387805137267b99edec591",
+  "terrainLockSHA256": "a64ec33a79d9d088c238b61475cab1f70807a500ae7c8eb23734135c41f536a0",
+  "validation": "validation.json"
+}

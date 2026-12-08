@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Westweg, including its principal official alternatives, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 142184448,
+      "path": "releases/westweg/2.0.0/maps/basemap.mbtiles",
+      "sha256": "87dc81ae158c46591bdc890bf82338548e7ab15119b829bff2bedfee75dd1331",
+      "validation": {
+        "empty_tile_count": 6,
+        "logical_tiles_sha256": "cd220d092064539e4b40c8eb5ce65ebecc8a11353d15715841d6dd6220d4979c",
+        "tile_count": 2868
+      }
+    },
+    "grid": {
+      "bytes": 925696,
+      "path": "releases/westweg/2.0.0/maps/grid.mbtiles",
+      "sha256": "272356783d73011e82e44d79dccb16c971cbc902358425b2009741187bfd9fa1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7956d2413c0b904e6b8543a6d5d87638bd3fd4f3aa18c7f8c77f8763eec08d67",
+        "tile_count": 2827
+      }
+    },
+    "hillshade": {
+      "bytes": 8032256,
+      "path": "releases/westweg/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f3350f3efe3756001b4f71f535bcb15b937ffaaaf8cf8d6741f174207fd6c047",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "555e6af4dda233ea9e006b0abcfe194f698f97fb6544d4bd33f235dcac9cc6d4",
+        "tile_count": 245
+      }
+    },
+    "topography": {
+      "bytes": 37740544,
+      "path": "releases/westweg/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ac53416e458c0259b1f7d0204ce5989dfc23c64ad506aa55cacb30ce5edbe575",
+      "validation": {
+        "empty_tile_count": 59964,
+        "logical_tiles_sha256": "047b1e2dcfd681fddfd885b7e306a5d75d4da0e9ba2e9d6c354ac85aafa5c9cd",
+        "tile_count": 66862
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 43202560,
+    "path": "regions/westweg/garmin/dist/OpenBareMap-Westweg.img",
+    "sha256": "2456920f4047c41223587627a096df3601721ffe458172f7d260a75d2362d3d6"
+  },
+  "geometryReport": {
+    "path": "build/westweg-geometry/geometry-report.json",
+    "sha256": "15eff456e14ed86ba86e68c5f04d103c14b900442c3691c5bd73eb02f34bebe2"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 116587134,
+    "footprintSHA256": "d5075ec71d1d5f784f360a7d8f42abef41ea67017b154dee82d352992421596c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/westweg/westweg-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "54f1c9d8a63f3a21e07d46e07a2d41aa32bd8e2c0bb3e6ffa07003cc0c120b9c",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 194662445,
+        "path": "regions/westweg/android/OpenBareMap-Android.zip",
+        "sha256": "2365e4727ba19940af68d0bd99a55a392c4bb3396748f80a94774ed707bb6ece"
+      },
+      "checksumsSHA256": "582160d9ad2369a9df0159a976a3456dbd49858b07cf418fab308ebeb787cb22",
+      "manifestSHA256": "b58792951db67056ae5a2ae21e402765609475c153e7365c9a53f9ba4b6d1dc4",
+      "path": "regions/westweg/android",
+      "validationSHA256": "898806ad3b6d8bd4cfbc85aa0bde6ea6a3a8584dd4675eba578f0743b238d8aa"
+    },
+    "ios": {
+      "checksumsSHA256": "1afc16207e6b2c4338ad2d50c45519f76853e8b24dfd5a0333f5c80b1e08c0a4",
+      "manifestSHA256": "9c61bf8bfb1c2345b1820f80096264c0e88672f21cf4de6a85a0afaa4482c79b",
+      "path": "regions/westweg/ios",
+      "validationSHA256": "db1a7ef810ddbb27d81b919f5599c539967e8cf43c008b7cc8fc18e1d1a6cb5c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "westweg",
+  "styleSHA256": "58cca83e70b1fa40997c0c81b5bf9a358466b38db096cc4b506114465a72dbee",
+  "terrainLockSHA256": "8301208e82a80ccc10e8c95dcc22a4e3836cf23af0f70672f36761eb747d3633",
+  "validation": "validation.json"
+}

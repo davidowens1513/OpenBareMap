@@ -20,6 +20,10 @@ public class ValidateMapSet {
     for(var p:mps.getProducts()){String key=p.getFamilyId()+":"+p.getProductId();if(!identities.add(key))throw new IllegalStateException("Duplicate family/product "+key+" in "+file);families.add(p.getFamilyId());if(p.getDescription().contains("Ireland"))ireland=true;if(p.getDescription().contains("England"))ew=true;if(p.getDescription().contains("Scotland"))scotland=true;if(p.getDescription().contains("Sierra Nevada"))sierra=true;if(p.getDescription().contains("Pyrenees"))pyrenees=true;if(p.getDescription().contains("Dolomites"))dolomites=true;if(p.getDescription().contains("Faroe Islands"))faroe=true;}
     for(var m:mps.getMaps())if(!families.contains(m.getFamilyId()))throw new IllegalStateException("Map has wrong family");
    }
+   // The special broad-Pyrenees land probes belong only to the legacy regional
+   // family. Route-corridor editions may legitimately include "Pyrenees" in
+   // their description without covering the old rectangular region.
+   pyrenees=families.contains(4836);
    int norwayFamily=families.contains(4839)?4839:families.contains(4840)?4840:families.contains(4841)?4841:0;
    boolean norway=norwayFamily!=0;
    for(var e:fs.list()){

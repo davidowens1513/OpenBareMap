@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    7.471780847543176,
+    47.463431367574664,
+    8.835485247308192,
+    48.96819350632607
+  ],
+  "contextEnvelope": [
+    7.471780847543176,
+    47.463431367574664,
+    8.835485247308192,
+    48.96819350632607
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 80778,
+    "path": "regions/westweg/garmin/render-coverage.geojson",
+    "sha256": "abada496e4adc7f367913841358e6f124dc931df288aaca711cbf4bdaccbbbc4"
+  },
+  "inputs": [
+    {
+      "path": "regions/westweg/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d5075ec71d1d5f784f360a7d8f42abef41ea67017b154dee82d352992421596c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      8.1500952,
+      47.9008816
+    ],
+    "middle": [
+      7.879781626538478,
+      47.693021813670924
+    ],
+    "start": [
+      7.612579700000002,
+      47.55928939999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "westweg",
+  "transparentNativeMap": true
+}

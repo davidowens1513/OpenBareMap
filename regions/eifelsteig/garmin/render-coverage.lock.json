@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.026350189976756,
+    49.67902339303971,
+    7.001505707518956,
+    50.818169168649405
+  ],
+  "contextEnvelope": [
+    6.026350189976756,
+    49.67902339303971,
+    7.001505707518956,
+    50.818169168649405
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 57876,
+    "path": "regions/eifelsteig/garmin/render-coverage.geojson",
+    "sha256": "c368c0657411b296e20d57de520a4422671f2d6001c7f8e7f4fdb0a1c0fe4aa2"
+  },
+  "inputs": [
+    {
+      "path": "regions/eifelsteig/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6146c6cfbca8d2f95cd869ae700472cea09bba1e66d1184e5a821f58e02d5315"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      6.6441298,
+      49.86510739999999
+    ],
+    "middle": [
+      6.746435425470146,
+      50.32611471601169
+    ],
+    "start": [
+      6.182475500000001,
+      50.728273599999994
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "eifelsteig",
+  "transparentNativeMap": true
+}

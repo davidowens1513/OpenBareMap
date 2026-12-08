@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Malerweg, including its principal official alternatives, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 36859904,
+      "path": "releases/malerweg/2.0.0/maps/basemap.mbtiles",
+      "sha256": "cb0c6cb18d01284bc82054d8ab0386f500a659716246cd4075c28bed316847e2",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "84fe7ccdb251ee9ef3c4f6b149ac5ef3f8c1e62a2e2f0ce9054bb1269d72b8cd",
+        "tile_count": 708
+      }
+    },
+    "grid": {
+      "bytes": 237568,
+      "path": "releases/malerweg/2.0.0/maps/grid.mbtiles",
+      "sha256": "e84829a65d2cd2dbb54751b1b7e2f56a852fec602d66c5d9bfc34ece840cedcc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "743c38e6e6077efd68b6742097fdfceebd7c685237561c9ea0da80b3f9c1bf0a",
+        "tile_count": 707
+      }
+    },
+    "hillshade": {
+      "bytes": 1753088,
+      "path": "releases/malerweg/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6ebb55dfc4c28d20c7d6379f7c8db691e58be02b5d103fef3f51ad23169f3dcd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c3d18d4af53a1aa28e7a2b3e54ae3d4b4c8a770b6ab27da3fa6dd3b6e1133744",
+        "tile_count": 65
+      }
+    },
+    "topography": {
+      "bytes": 8994816,
+      "path": "releases/malerweg/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b4e37593836d16b78bd80afe2b1aeb4f179c54f7d0832fe238290237df2c2af4",
+      "validation": {
+        "empty_tile_count": 65845,
+        "logical_tiles_sha256": "6a23be00e22584de2a8c80ab38a487aaff2f992cef70c252cd427bda25bf5feb",
+        "tile_count": 71139
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10218496,
+    "path": "regions/malerweg/garmin/dist/OpenBareMap-Malerweg.img",
+    "sha256": "0378a9821c797d5a12afc654e227c2f9dd93a65cae88b56fb7001573c557a0f0"
+  },
+  "geometryReport": {
+    "path": "build/malerweg-geometry/geometry-report.json",
+    "sha256": "278e64d66c9a826e9e39357aef76edd1bc9434857876cb63c7705eb37b5dbfe0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28751018,
+    "footprintSHA256": "08decc54589908a9b1f3e423c21e9ac4cc66b9d8f5ffd9c15389135e05b29bcf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/malerweg/sachsen-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "0d3c20ca6b24c67a8b92aaeb9543102ec829f305f0d2ce4c71edc80a2f728093",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/germany/sachsen/sachsen-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 52749647,
+        "path": "regions/malerweg/android/OpenBareMap-Android.zip",
+        "sha256": "dc2109c6d15943c1d0b580c5b91ddc7532ae70099ac1fc405262eff85ed053bf"
+      },
+      "checksumsSHA256": "26d6c4fbdfae63e277e407d70941f178be680a9f4fbc921532f0514fb499b87d",
+      "manifestSHA256": "8578e3ca12f0524268333328d7f5032047a506d20f5a94144790b51d2f48810b",
+      "path": "regions/malerweg/android",
+      "validationSHA256": "fc982b64adbad3b5a9d6a775f3c2aeb2fdd8801536e713fb86fdb17e570a2f09"
+    },
+    "ios": {
+      "checksumsSHA256": "d2c60ed18de6a0fec8ae8264dded52a972fdab757171a4e667333445d3459a08",
+      "manifestSHA256": "6544566ce5b30fc1cdc69db6b8f7a3f957974b0893c649c17d0cf1613fe6a69c",
+      "path": "regions/malerweg/ios",
+      "validationSHA256": "61bf0d6a5ee7ffcfb77854ec551403fc44f6d2c014ca6ce797ad80fc45a456c2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "malerweg",
+  "styleSHA256": "f6da594d05f2c158d549a50d38fa98a882a14a0f20419934848f442c652a2060",
+  "terrainLockSHA256": "4d2f1df3774a7d1fbbef9d4e9811d25a3f905a409e197ac872e8e525514d76c6",
+  "validation": "validation.json"
+}

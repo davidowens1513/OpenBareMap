@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    10.115445658566168,
+    51.600253857924706,
+    11.175860113317862,
+    51.894632945575715
+  ],
+  "contextEnvelope": [
+    10.115445658566168,
+    51.600253857924706,
+    11.175860113317862,
+    51.894632945575715
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 34321,
+    "path": "regions/harzer-hexenstieg/garmin/render-coverage.geojson",
+    "sha256": "599a7a042cd0eaef10aecc1c53492393abe7accfa7bcab2773cecff28e7bfb8e"
+  },
+  "inputs": [
+    {
+      "path": "regions/harzer-hexenstieg/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "e15c60ea36e4b4b5f75aafeb3694aa38e8a68fc0681f6228e05aa0df5d16e437"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      10.540386600000001,
+      51.7985205
+    ],
+    "middle": [
+      10.570829356975818,
+      51.72178172499994
+    ],
+    "start": [
+      10.745457,
+      51.7551231
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "harzer-hexenstieg",
+  "transparentNativeMap": true
+}

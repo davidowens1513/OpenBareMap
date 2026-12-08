@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Moselsteig, including its principal official alternatives, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 82722816,
+      "path": "releases/moselsteig/2.0.0/maps/basemap.mbtiles",
+      "sha256": "548926c0da1e0e8b5aca414d6eb3833581d612a62a7e1a985c8a29b6ee0b9ca5",
+      "validation": {
+        "empty_tile_count": 44,
+        "logical_tiles_sha256": "e9cba77cc57eea1e15a1328f3e64c72b189ace89f83468a64e3e2208eece9952",
+        "tile_count": 2080
+      }
+    },
+    "grid": {
+      "bytes": 733184,
+      "path": "releases/moselsteig/2.0.0/maps/grid.mbtiles",
+      "sha256": "d4f62b34b7a6bdd97933003c0c633cb638ee74289f7a7d481f14cffb276ef9ef",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a36d3f616c7dfe92f0669c2137ec12688735ac269b21d81f84651d8de39252cf",
+        "tile_count": 2216
+      }
+    },
+    "hillshade": {
+      "bytes": 5820416,
+      "path": "releases/moselsteig/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f7824e646bbd0ea81760a42967731d1d82e2c051b51194f0e364784722718784",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8b1bd21c3f6d416f462425c9021349d9fc8cdff14ffddb8e26d16cd0aea6fa50",
+        "tile_count": 195
+      }
+    },
+    "topography": {
+      "bytes": 20647936,
+      "path": "releases/moselsteig/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "241df00a99695b5d078fc1c21a67579b7a2808c210c160d95eeabdcc5d084707",
+      "validation": {
+        "empty_tile_count": 63262,
+        "logical_tiles_sha256": "0173a42b811bd82db5ff0dec818879e7b9deaee84aad2d1bdd2dc7dae093f34c",
+        "tile_count": 69865
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 24642560,
+    "path": "regions/moselsteig/garmin/dist/OpenBareMap-Moselsteig.img",
+    "sha256": "5992f90eed1dce7e7b2e15d1fb8fe8b2b8d37089442f83060a1f4a63c2044c63"
+  },
+  "geometryReport": {
+    "path": "build/moselsteig-geometry/geometry-report.json",
+    "sha256": "1cb6af42d9cf9e0d365f685af7cdcc5ff43c2f944f607d5f4cb5d93337493157"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 59415292,
+    "footprintSHA256": "474cc6d2261b07e6f3284603a5cc071ef9dc07e82c9c2ecd6a2fd462a26c4589",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/moselsteig/moselsteig-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "192efcef72b4b76efa498dc2719ae1906af169afd9e7007123891f2bdd21ece4",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 115656543,
+        "path": "regions/moselsteig/android/OpenBareMap-Android.zip",
+        "sha256": "598a65253a7de28932a373525b3025c4847de25ef57fd9eb7924efb4c0654201"
+      },
+      "checksumsSHA256": "eee29e4bbb32cb6f23713d35e0426680e27545573f218d80752005d128af75c8",
+      "manifestSHA256": "ca1dbe8d43e19224a9bea0d7f0e12ec9c4f18c3a87eb8342aa64cb023d30fcc9",
+      "path": "regions/moselsteig/android",
+      "validationSHA256": "b5537209b97924eb47eacf7aebc2a063907eaeac41d5eb8c444850cf4a4f2828"
+    },
+    "ios": {
+      "checksumsSHA256": "8d71591e8862518bf3c51129731ad87da3e25bf053a95e5219a18b9a02339a2a",
+      "manifestSHA256": "616e51da86c89baeeed48ec1d32560e6650a0f829d6c56f1be1cee3c81e0d285",
+      "path": "regions/moselsteig/ios",
+      "validationSHA256": "bd800335569508caeac67ed526259195a3764aba9d26780fe5e4951291ec3e0d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "moselsteig",
+  "styleSHA256": "9d308610d0672bad1c1449d9cff23fc397abad17cd0adc276a9997358c730e15",
+  "terrainLockSHA256": "fbe60210239fd123afef0d72b88f7acbd94f0ce13c34c84bb0ecf169458267c8",
+  "validation": "validation.json"
+}

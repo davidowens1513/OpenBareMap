@@ -367,6 +367,24 @@ def map_set(slug):
         raise ValueError(f'Unknown map set: {slug}') from error
 
 
+def sets_for_member(region):
+    """Return every route set or collection containing an individual map."""
+    return tuple(item for item in MAP_SETS if region in item['members'])
+
+
+def member_set_links(region):
+    """Render backlinks from an individual map page to its set landing pages."""
+    rows = ''.join(
+        f'<p class="map-set-membership">{escape(item["title"])} '
+        f'<a href="/sets/{item["slug"]}/">Main Page</a></p>'
+        for item in sets_for_member(region)
+    )
+    return (
+        '<!-- map-memberships:start -->' + rows + '<!-- map-memberships:end -->'
+        if rows else ''
+    )
+
+
 def available_set(item, available):
     return set(item['members']) <= set(available)
 

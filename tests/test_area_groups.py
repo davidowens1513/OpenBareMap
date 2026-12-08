@@ -7,7 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from area_groups import area_groups, collection_groups, groups_by_region
-from explore_pages import TOPICS
+from catalogue_presentation import classification_for
+from explore_pages import TOPICS, topic_region_ids
 from regions import REGIONS
 
 
@@ -18,11 +19,11 @@ class AreaGroupsTest(unittest.TestCase):
             [(group['title'], len(group['regions'])) for group in groups],
             [
                 ('Ireland & British Isles', 44),
-                ('Western Europe', 68),
+                ('Western Europe', 76),
                 ('European Alps', 14),
                 ('Eastern Europe', 17),
                 ('Caucasus', 13),
-                ('Mediterranean Islands', 19),
+                ('Mediterranean Islands', 20),
                 ('Atlantic Islands', 5),
                 ('Asia & Africa', 15),
                 ('North America', 64),
@@ -36,6 +37,11 @@ class AreaGroupsTest(unittest.TestCase):
 
     def test_upper_svaneti_is_caucasus(self):
         self.assertEqual(groups_by_region()['upper-svaneti']['title'], 'Caucasus')
+
+    def test_gr20_is_a_long_distance_trail_in_mediterranean_islands(self):
+        self.assertEqual(classification_for('gr20'), 'Long-distance trail')
+        self.assertEqual(groups_by_region()['gr20']['title'], 'Mediterranean Islands')
+        self.assertIn('gr20', topic_region_ids(TOPICS['long-distance-walks']))
 
     def test_collections_use_only_canonical_groups(self):
         grouped = collection_groups(('upper-svaneti', 'mount-kenya', 'dolomites'))

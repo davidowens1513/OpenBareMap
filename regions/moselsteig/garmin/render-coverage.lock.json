@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.231697487289994,
+    49.37522339067885,
+    7.690532495994869,
+    50.42730003634776
+  ],
+  "contextEnvelope": [
+    6.231697487289994,
+    49.37522339067885,
+    7.690532495994869,
+    50.42730003634776
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 55304,
+    "path": "regions/moselsteig/garmin/render-coverage.geojson",
+    "sha256": "f16efb647b4d43cba50c08c71bad5d66269c4b3e5a253896d50160193f159ed2"
+  },
+  "inputs": [
+    {
+      "path": "regions/moselsteig/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "474cc6d2261b07e6f3284603a5cc071ef9dc07e82c9c2ecd6a2fd462a26c4589"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      7.5501253,
+      50.33744550000001
+    ],
+    "middle": [
+      7.234897732481845,
+      50.11987623825788
+    ],
+    "start": [
+      7.008155500000001,
+      49.95543349999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "moselsteig",
+  "transparentNativeMap": true
+}

@@ -81,6 +81,7 @@
     "dolomites": "2.0.1",
     "durmitor": "2.0.0",
     "east-iceland-viknaslodir": "2.0.0",
+    "eifelsteig": "2.0.0",
     "england-wales": "2.0.1",
     "evia-sporades": "2.0.0",
     "fagaras-mountains": "2.0.0",
@@ -88,6 +89,8 @@
     "fatima-ways": "2.0.0",
     "fiordland": "2.0.0",
     "garibaldi-whistler": "2.0.0",
+    "goldsteig": "2.0.0",
+    "gr10-gr11-pyrenees": "2.0.0",
     "gr20": "2.0.0",
     "grampians-gariwerd": "2.0.0",
     "gran-sasso": "2.0.0",
@@ -96,6 +99,7 @@
     "greenland-arctic-circle-trail": "2.0.0",
     "gros-morne": "2.0.0",
     "hadrians-wall-path": "2.0.0",
+    "harzer-hexenstieg": "2.0.0",
     "heaphy-northwest-kahurangi": "2.0.0",
     "heaphy-track": "2.0.0",
     "heysen-trail-1-cape-jervis-kuitpo-forest": "2.0.0",
@@ -137,11 +141,13 @@
     "lycian-way": "2.0.0",
     "maclehose-trail": "2.0.0",
     "madeira": "2.0.0",
+    "malerweg": "2.0.0",
     "malta": "2.0.0",
     "manaslu-circuit": "2.0.0",
     "menalon-trail": "2.0.0",
     "milford-track": "2.0.0",
     "montserrat-sant-llorenc-del-munt": "2.0.0",
+    "moselsteig": "2.0.0",
     "mount-fuji-five-lakes": "2.0.0",
     "mount-kenya": "2.0.0",
     "mount-olympus": "2.0.0",
@@ -188,7 +194,9 @@
     "queen-charlotte-track": "2.0.0",
     "rakiura-stewart-island": "2.0.0",
     "rakiura-track": "2.0.0",
+    "rennsteig": "2.0.0",
     "reunion": "2.0.0",
+    "rheinsteig": "2.0.0",
     "rila-bulgaria": "2.0.0",
     "rota-vicentina": "2.0.0",
     "routeburn-track": "2.0.0",
@@ -316,6 +324,7 @@
     "wales-coast-path-3-aberystwyth-tenby": "2.0.0",
     "wales-coast-path-4-tenby-chepstow": "2.0.0",
     "west-highland-way": "2.0.0",
+    "westweg": "2.0.0",
     "white-mountains": "2.0.0",
     "wicklow-way": "2.0.0",
     "zagori-vikos-gorge": "2.0.0"
@@ -5921,6 +5930,76 @@
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/east-iceland-viknaslodir/2.0.0/app-bundles-v1/ios/OpenBareMap-East-Iceland-Viknaslodir-iOS-Bundle.zip"
       }
     },
+    "eifelsteig": {
+      "android": {
+        "bytes": 131956197,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "b1537dd62c8fe06ea23d58005ad60dd41687fb2debe63e3d688d2d36d8ac2687"
+          },
+          "coast": {
+            "derivedFrom": "00fa9462b2c44aac94c748881c8b4b97f364f57e97e516f872433e3e8e0d4463",
+            "path": "maps/coast.mbtiles",
+            "sha256": "6e78ed784656dd0e68e4a3476f61f8857dab2ab71abc2947fcf89f32611dd9d5"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "3b93177d187e633cd5304120b41c5d756f0f1fc206080ee051119de8cf4650af"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "36148caf6fc61f3d345535bcb5308789c494d85566fdf671737a0e992a15e04e"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "00fa9462b2c44aac94c748881c8b4b97f364f57e97e516f872433e3e8e0d4463"
+          }
+        },
+        "instructionsSHA256": "c9f49ba3e98ec66c5929eee3708ba5f5b091880a2c34d068fc74d4fac5d0c5a3",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/eifelsteig/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/eifelsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Eifelsteig-Android-Bundle.zip",
+        "mapManifestSHA256": "e3fe4f837a38eb82321434ae8671a1197963622b03680bf996d3c37592e78613",
+        "r2Key": "OpenBareMap/eifelsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Eifelsteig-Android-Bundle.zip",
+        "sha256": "10a5f3513eb64a4faaf9b756241c6e80c558c4e61b127e1715cb2a2a6c06a125",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/eifelsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Eifelsteig-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 131959539,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "b1537dd62c8fe06ea23d58005ad60dd41687fb2debe63e3d688d2d36d8ac2687"
+          },
+          "coast": {
+            "derived_from": "00fa9462b2c44aac94c748881c8b4b97f364f57e97e516f872433e3e8e0d4463",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "6e78ed784656dd0e68e4a3476f61f8857dab2ab71abc2947fcf89f32611dd9d5"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "3b93177d187e633cd5304120b41c5d756f0f1fc206080ee051119de8cf4650af"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "36148caf6fc61f3d345535bcb5308789c494d85566fdf671737a0e992a15e04e"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "00fa9462b2c44aac94c748881c8b4b97f364f57e97e516f872433e3e8e0d4463"
+          }
+        },
+        "instructionsSHA256": "ab5b7f25cddc318f6671007986c2535b4a9c02714c922b32ead21934f369ca8c",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/eifelsteig/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/eifelsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Eifelsteig-iOS-Bundle.zip",
+        "mapManifestSHA256": "9d1a1d8d663460c250f96a69dd2bebe3a2dfcfc0882d904dd2d7a0ad70c68755",
+        "r2Key": "OpenBareMap/eifelsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Eifelsteig-iOS-Bundle.zip",
+        "sha256": "058cf0e0182c6fc655403dd4c8ba0f38a2a0e685c1d2a269cb4bb7da618cea0d",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/eifelsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Eifelsteig-iOS-Bundle.zip"
+      }
+    },
     "england-wales": {
       "android": {
         "bytes": 3483104475,
@@ -6409,6 +6488,146 @@
         "r2Key": "OpenBareMap/garibaldi-whistler/2.0.0/app-bundles-v1/ios/OpenBareMap-Garibaldi-Whistler-iOS-Bundle.zip",
         "sha256": "08371bf619c455354072869c3246e7e018f36f874605e9b7174dc53701db7e23",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/garibaldi-whistler/2.0.0/app-bundles-v1/ios/OpenBareMap-Garibaldi-Whistler-iOS-Bundle.zip"
+      }
+    },
+    "goldsteig": {
+      "android": {
+        "bytes": 223252417,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "98a26b69d5969b95bac91aaf9a9498974175588d10d2b56b9e02f1e21e2edbda"
+          },
+          "coast": {
+            "derivedFrom": "146a4ec8cc893676ed09c5050bd561764a20e232dc0d57fc43afc09d428cf746",
+            "path": "maps/coast.mbtiles",
+            "sha256": "a3d9c7a142cbdabda373283107d3cb0a050b3d94073d1537e5928541c80a7167"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "2b099a2e44f13cf715b332254df77ec09f1ec127f398e037e020499e60b7f88b"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "f410217e646dcd6384d7114c728d8b52d7a69d5d0c9379fa48dfb5124e9888ed"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "146a4ec8cc893676ed09c5050bd561764a20e232dc0d57fc43afc09d428cf746"
+          }
+        },
+        "instructionsSHA256": "358afe74ed48be3f9aa359e4dc08716e8f758a202b92b6754e78bd2ab04207b8",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/goldsteig/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/goldsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Goldsteig-Android-Bundle.zip",
+        "mapManifestSHA256": "19f1411271084b8259ba5df1d49b81b81dd62172a0101c1812a32c413e5d3563",
+        "r2Key": "OpenBareMap/goldsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Goldsteig-Android-Bundle.zip",
+        "sha256": "c6705c4224a5b08aa5ca377666d7f976b3cdaf6b7f42b3b0f0f153e000939319",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/goldsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Goldsteig-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 223255765,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "98a26b69d5969b95bac91aaf9a9498974175588d10d2b56b9e02f1e21e2edbda"
+          },
+          "coast": {
+            "derived_from": "146a4ec8cc893676ed09c5050bd561764a20e232dc0d57fc43afc09d428cf746",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "a3d9c7a142cbdabda373283107d3cb0a050b3d94073d1537e5928541c80a7167"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "2b099a2e44f13cf715b332254df77ec09f1ec127f398e037e020499e60b7f88b"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "f410217e646dcd6384d7114c728d8b52d7a69d5d0c9379fa48dfb5124e9888ed"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "146a4ec8cc893676ed09c5050bd561764a20e232dc0d57fc43afc09d428cf746"
+          }
+        },
+        "instructionsSHA256": "7c8989efec69bf9def20bfb94b5f33fba69573bda2072a20f5f342766756723e",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/goldsteig/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/goldsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Goldsteig-iOS-Bundle.zip",
+        "mapManifestSHA256": "66056a940f72ac1a9a29ebc149b3ed7ab2481312ec1cbb1e1df694a81e58945c",
+        "r2Key": "OpenBareMap/goldsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Goldsteig-iOS-Bundle.zip",
+        "sha256": "7d77c6771312a93cee37313dbb3ac83c0e67afd409f584ae3024f19e03dff35a",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/goldsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Goldsteig-iOS-Bundle.zip"
+      }
+    },
+    "gr10-gr11-pyrenees": {
+      "android": {
+        "bytes": 413071292,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "ba3a6de3e4edfc2fa6ac527d40dda206db710c11b9e19747b9038791e529e76f"
+          },
+          "coast": {
+            "derivedFrom": "4bd12e437a00572a689692d62c8336c7a628547933062640686875be271e890d",
+            "path": "maps/coast.mbtiles",
+            "sha256": "434dc0a754da9de946f069519912e95e9c63dcd1298d05ef2cb436ccdc7e5ada"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "c031d23cc2d0776c6e8f7af0ad1c3275e0f3c782ecbd188b3bf23b093aad19c7"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "45e219ba25508578cd2dd97254be32e83abb0e688a9f98e0994de425534bdaad"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "4bd12e437a00572a689692d62c8336c7a628547933062640686875be271e890d"
+          }
+        },
+        "instructionsSHA256": "71970f07386dcce3a288a869bbe8429c5f6ed1b5214ebf098405d9b4980515f4",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/android/OpenBareMap-GR10-and-GR11-Pyrenees-Android-Bundle.zip",
+        "mapManifestSHA256": "2add788df595153529d51678ee4a5cd68b11cf58a943d9cf2487274043be8bfd",
+        "r2Key": "OpenBareMap/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/android/OpenBareMap-GR10-and-GR11-Pyrenees-Android-Bundle.zip",
+        "sha256": "17004786205e9b5d2040aa57e001f316c9d71f03b7697b1560c97ecfdf80a4d2",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/android/OpenBareMap-GR10-and-GR11-Pyrenees-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 413074661,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "ba3a6de3e4edfc2fa6ac527d40dda206db710c11b9e19747b9038791e529e76f"
+          },
+          "coast": {
+            "derived_from": "4bd12e437a00572a689692d62c8336c7a628547933062640686875be271e890d",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "434dc0a754da9de946f069519912e95e9c63dcd1298d05ef2cb436ccdc7e5ada"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "c031d23cc2d0776c6e8f7af0ad1c3275e0f3c782ecbd188b3bf23b093aad19c7"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "45e219ba25508578cd2dd97254be32e83abb0e688a9f98e0994de425534bdaad"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "4bd12e437a00572a689692d62c8336c7a628547933062640686875be271e890d"
+          }
+        },
+        "instructionsSHA256": "77862dcf4a91d54dae096a46e2885be144433a7a30b569f9e65b5a1c79fadd27",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/ios/OpenBareMap-GR10-and-GR11-Pyrenees-iOS-Bundle.zip",
+        "mapManifestSHA256": "57e08a1efd1d6c1e0a52f84ac87d71ee8a5840566f56e3e01b8c09cc49a27994",
+        "r2Key": "OpenBareMap/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/ios/OpenBareMap-GR10-and-GR11-Pyrenees-iOS-Bundle.zip",
+        "sha256": "5f113ce8f7bbc8b5505c7f2994f89752290b0343c24930b280845538b38c6e44",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/gr10-gr11-pyrenees/2.0.0/app-bundles-v1/ios/OpenBareMap-GR10-and-GR11-Pyrenees-iOS-Bundle.zip"
       }
     },
     "gr20": {
@@ -6969,6 +7188,76 @@
         "r2Key": "OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Hadrians-Wall-Path-iOS-Bundle.zip",
         "sha256": "060d05fb3f6d713a2938988ce1b955f5ab582da4ed2e253da8904a15da671ac1",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/hadrians-wall-path/2.0.0/app-bundles-v1/ios/OpenBareMap-Hadrians-Wall-Path-iOS-Bundle.zip"
+      }
+    },
+    "harzer-hexenstieg": {
+      "android": {
+        "bytes": 56324226,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "6995f62d1f71b4ded331ba741bc58696b16d847f9d7a8f93ad4c59b6088fa77c"
+          },
+          "coast": {
+            "derivedFrom": "e6921194d29949172b6d45d13d7d7a7d6be766e7e4017a701a72d384cb202749",
+            "path": "maps/coast.mbtiles",
+            "sha256": "9ddfbd1b394cdc8ea3d6521051d5a05b8b30317a8c9f7c8d816ee106afefd045"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "0afc513dd1339960068e543943bff850d9e063d5814360c9bf81b80f06e08bb7"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "ea42ef504636100f73fd48c36bb8415c5af9a4454e6f7727ce2f44f7845b8682"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "e6921194d29949172b6d45d13d7d7a7d6be766e7e4017a701a72d384cb202749"
+          }
+        },
+        "instructionsSHA256": "7c7a3e0af83c813d374c59552335a8770b42e9478fdfb11585e23ace3dcb3549",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/harzer-hexenstieg/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/harzer-hexenstieg/2.0.0/app-bundles-v1/android/OpenBareMap-Harzer-Hexenstieg-Android-Bundle.zip",
+        "mapManifestSHA256": "3e47f6caaa3516cfd180dc1588869fc52c8b85426394bd1cef1616b34259d7ba",
+        "r2Key": "OpenBareMap/harzer-hexenstieg/2.0.0/app-bundles-v1/android/OpenBareMap-Harzer-Hexenstieg-Android-Bundle.zip",
+        "sha256": "422c53c9a6ac8f8ca6b39483a3eeb828a958999caecf7a27fc2cc570ee036d40",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/harzer-hexenstieg/2.0.0/app-bundles-v1/android/OpenBareMap-Harzer-Hexenstieg-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 56327582,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "6995f62d1f71b4ded331ba741bc58696b16d847f9d7a8f93ad4c59b6088fa77c"
+          },
+          "coast": {
+            "derived_from": "e6921194d29949172b6d45d13d7d7a7d6be766e7e4017a701a72d384cb202749",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "9ddfbd1b394cdc8ea3d6521051d5a05b8b30317a8c9f7c8d816ee106afefd045"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "0afc513dd1339960068e543943bff850d9e063d5814360c9bf81b80f06e08bb7"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "ea42ef504636100f73fd48c36bb8415c5af9a4454e6f7727ce2f44f7845b8682"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "e6921194d29949172b6d45d13d7d7a7d6be766e7e4017a701a72d384cb202749"
+          }
+        },
+        "instructionsSHA256": "eb891f5c5ff93f6f9fe300c37120254910fe231e336f3e5170ff5405188ea816",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/harzer-hexenstieg/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/harzer-hexenstieg/2.0.0/app-bundles-v1/ios/OpenBareMap-Harzer-Hexenstieg-iOS-Bundle.zip",
+        "mapManifestSHA256": "b1f9e9f1ea364fa14dac1cd78bf01e3b543b1c7814ad4811e9201eec57f42e94",
+        "r2Key": "OpenBareMap/harzer-hexenstieg/2.0.0/app-bundles-v1/ios/OpenBareMap-Harzer-Hexenstieg-iOS-Bundle.zip",
+        "sha256": "2361a4feeaecd3cac147d0d0b8f8b672668c397b837215d846e31b25a4e54941",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/harzer-hexenstieg/2.0.0/app-bundles-v1/ios/OpenBareMap-Harzer-Hexenstieg-iOS-Bundle.zip"
       }
     },
     "heaphy-northwest-kahurangi": {
@@ -9841,6 +10130,76 @@
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/madeira/2.0.0/app-bundles-v1/ios/OpenBareMap-Madeira-iOS-Bundle.zip"
       }
     },
+    "malerweg": {
+      "android": {
+        "bytes": 52778124,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "cb0c6cb18d01284bc82054d8ab0386f500a659716246cd4075c28bed316847e2"
+          },
+          "coast": {
+            "derivedFrom": "b4e37593836d16b78bd80afe2b1aeb4f179c54f7d0832fe238290237df2c2af4",
+            "path": "maps/coast.mbtiles",
+            "sha256": "368b380be785ee6b5ed578a218003031568dcaa9cf7ec695223f2a704f435b72"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "e84829a65d2cd2dbb54751b1b7e2f56a852fec602d66c5d9bfc34ece840cedcc"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "6ebb55dfc4c28d20c7d6379f7c8db691e58be02b5d103fef3f51ad23169f3dcd"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "b4e37593836d16b78bd80afe2b1aeb4f179c54f7d0832fe238290237df2c2af4"
+          }
+        },
+        "instructionsSHA256": "a0f949ba60bd819101b3c629b6368f7818a058c0f3dc4d5569885da6ed9f3b86",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/malerweg/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/malerweg/2.0.0/app-bundles-v1/android/OpenBareMap-Malerweg-Android-Bundle.zip",
+        "mapManifestSHA256": "8578e3ca12f0524268333328d7f5032047a506d20f5a94144790b51d2f48810b",
+        "r2Key": "OpenBareMap/malerweg/2.0.0/app-bundles-v1/android/OpenBareMap-Malerweg-Android-Bundle.zip",
+        "sha256": "d19e0a29d9f46a640e491432c5c6186333ed5e78eab583260457fbdce10b8f81",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/malerweg/2.0.0/app-bundles-v1/android/OpenBareMap-Malerweg-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 52781459,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "cb0c6cb18d01284bc82054d8ab0386f500a659716246cd4075c28bed316847e2"
+          },
+          "coast": {
+            "derived_from": "b4e37593836d16b78bd80afe2b1aeb4f179c54f7d0832fe238290237df2c2af4",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "368b380be785ee6b5ed578a218003031568dcaa9cf7ec695223f2a704f435b72"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "e84829a65d2cd2dbb54751b1b7e2f56a852fec602d66c5d9bfc34ece840cedcc"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "6ebb55dfc4c28d20c7d6379f7c8db691e58be02b5d103fef3f51ad23169f3dcd"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "b4e37593836d16b78bd80afe2b1aeb4f179c54f7d0832fe238290237df2c2af4"
+          }
+        },
+        "instructionsSHA256": "5f55d680e2187f26e6a10e06dd19ed55e3f3363506968721bd846ad933744b6d",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/malerweg/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/malerweg/2.0.0/app-bundles-v1/ios/OpenBareMap-Malerweg-iOS-Bundle.zip",
+        "mapManifestSHA256": "6544566ce5b30fc1cdc69db6b8f7a3f957974b0893c649c17d0cf1613fe6a69c",
+        "r2Key": "OpenBareMap/malerweg/2.0.0/app-bundles-v1/ios/OpenBareMap-Malerweg-iOS-Bundle.zip",
+        "sha256": "09cfc8cf0c2b0acd0cb7d5c2a12969b4c47936c5d96cbcb6b87e5f5d2ed14c9b",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/malerweg/2.0.0/app-bundles-v1/ios/OpenBareMap-Malerweg-iOS-Bundle.zip"
+      }
+    },
     "malta": {
       "android": {
         "bytes": 20264257,
@@ -10189,6 +10548,76 @@
         "r2Key": "OpenBareMap/montserrat-sant-llorenc-del-munt/2.0.0/app-bundles-v1/ios/OpenBareMap-Montserrat-Sant-Llorenc-del-Munt-iOS-Bundle.zip",
         "sha256": "c2834bf43f29d4d2b656c847d23998fa62fd064aa8550ce378917eea555bb7b1",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/montserrat-sant-llorenc-del-munt/2.0.0/app-bundles-v1/ios/OpenBareMap-Montserrat-Sant-Llorenc-del-Munt-iOS-Bundle.zip"
+      }
+    },
+    "moselsteig": {
+      "android": {
+        "bytes": 115685028,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "548926c0da1e0e8b5aca414d6eb3833581d612a62a7e1a985c8a29b6ee0b9ca5"
+          },
+          "coast": {
+            "derivedFrom": "241df00a99695b5d078fc1c21a67579b7a2808c210c160d95eeabdcc5d084707",
+            "path": "maps/coast.mbtiles",
+            "sha256": "f81a5b8eff2a74a057446f5bf95a8877fecc1ff3dfd16dd2a6c909af28328ad3"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "d4f62b34b7a6bdd97933003c0c633cb638ee74289f7a7d481f14cffb276ef9ef"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "f7824e646bbd0ea81760a42967731d1d82e2c051b51194f0e364784722718784"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "241df00a99695b5d078fc1c21a67579b7a2808c210c160d95eeabdcc5d084707"
+          }
+        },
+        "instructionsSHA256": "3bd054865c4ba55dc8a0ac625d63c91d350b2d529ff40a898fa40f6c154d7674",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/moselsteig/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/moselsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Moselsteig-Android-Bundle.zip",
+        "mapManifestSHA256": "ca1dbe8d43e19224a9bea0d7f0e12ec9c4f18c3a87eb8342aa64cb023d30fcc9",
+        "r2Key": "OpenBareMap/moselsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Moselsteig-Android-Bundle.zip",
+        "sha256": "ed40cc97364b9432b535d5b5c52bf2d981a15ea36f8258b956d31588e04c8b99",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/moselsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Moselsteig-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 115688369,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "548926c0da1e0e8b5aca414d6eb3833581d612a62a7e1a985c8a29b6ee0b9ca5"
+          },
+          "coast": {
+            "derived_from": "241df00a99695b5d078fc1c21a67579b7a2808c210c160d95eeabdcc5d084707",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "f81a5b8eff2a74a057446f5bf95a8877fecc1ff3dfd16dd2a6c909af28328ad3"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "d4f62b34b7a6bdd97933003c0c633cb638ee74289f7a7d481f14cffb276ef9ef"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "f7824e646bbd0ea81760a42967731d1d82e2c051b51194f0e364784722718784"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "241df00a99695b5d078fc1c21a67579b7a2808c210c160d95eeabdcc5d084707"
+          }
+        },
+        "instructionsSHA256": "17afae3c9cbfc8acccddb67023e588c4dd0ac6ad614067001294bcf91215a44e",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/moselsteig/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/moselsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Moselsteig-iOS-Bundle.zip",
+        "mapManifestSHA256": "616e51da86c89baeeed48ec1d32560e6650a0f829d6c56f1be1cee3c81e0d285",
+        "r2Key": "OpenBareMap/moselsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Moselsteig-iOS-Bundle.zip",
+        "sha256": "b515e63a61d4ce561a137e71a2a9c634dafcf19dab8eeaa7f8fcf0af87e2dba6",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/moselsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Moselsteig-iOS-Bundle.zip"
       }
     },
     "mount-fuji-five-lakes": {
@@ -13411,6 +13840,76 @@
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/rakiura-track/2.0.0/app-bundles-v1-r2/ios/OpenBareMap-Rakiura-Track-iOS-Bundle.zip"
       }
     },
+    "rennsteig": {
+      "android": {
+        "bytes": 90942747,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "fb849c271e102fbf79ee52bec3e321a4dade361d6a533f3d88c8c56a68b32965"
+          },
+          "coast": {
+            "derivedFrom": "d9b26aa04c16c4c62473f7df83bd957bd50040e6c5a7c3381516ac20822b0cb9",
+            "path": "maps/coast.mbtiles",
+            "sha256": "a40b221fa5e363aa456521c527ad5ac6804819b9b4662d19da249a5567cfdc56"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "ab5f7dcea3f03ce666600d894b329ac4048510b9cc0a54dff60d73be8c6ecd0b"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "3668d022d397404813e9eac1b2d67d0123dd577a5d9fb309ecf353e017e0b61a"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "d9b26aa04c16c4c62473f7df83bd957bd50040e6c5a7c3381516ac20822b0cb9"
+          }
+        },
+        "instructionsSHA256": "e7cad485b2c5c5117da5633b67e26e5b359b0c68c54cf233e161fe26de2d2d54",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/rennsteig/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/rennsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Rennsteig-Android-Bundle.zip",
+        "mapManifestSHA256": "975924935f7ca245d45de3b957ee7a100e5a129d3c32cd8ec1cb8b2c1c2a5ee6",
+        "r2Key": "OpenBareMap/rennsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Rennsteig-Android-Bundle.zip",
+        "sha256": "c93b24fc1f46cc95d5ee3c94ede0314b5c4479a252d08a008fda08c327b4f133",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/rennsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Rennsteig-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 90946087,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "fb849c271e102fbf79ee52bec3e321a4dade361d6a533f3d88c8c56a68b32965"
+          },
+          "coast": {
+            "derived_from": "d9b26aa04c16c4c62473f7df83bd957bd50040e6c5a7c3381516ac20822b0cb9",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "a40b221fa5e363aa456521c527ad5ac6804819b9b4662d19da249a5567cfdc56"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "ab5f7dcea3f03ce666600d894b329ac4048510b9cc0a54dff60d73be8c6ecd0b"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "3668d022d397404813e9eac1b2d67d0123dd577a5d9fb309ecf353e017e0b61a"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "d9b26aa04c16c4c62473f7df83bd957bd50040e6c5a7c3381516ac20822b0cb9"
+          }
+        },
+        "instructionsSHA256": "d5b7fa469b8039d7dce25e58fddd6a0d0fc9b2368b81f02930c6702200ce6b85",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/rennsteig/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/rennsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Rennsteig-iOS-Bundle.zip",
+        "mapManifestSHA256": "b3660fbb75b1fd7a23f5d82978be13ef92574f3bcee91e1dfc7887de722bb373",
+        "r2Key": "OpenBareMap/rennsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Rennsteig-iOS-Bundle.zip",
+        "sha256": "e8c235552f18d056104fec69a127fd61f10ed350e431401a48ca5e9a1e438864",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/rennsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Rennsteig-iOS-Bundle.zip"
+      }
+    },
     "reunion": {
       "android": {
         "bytes": 61345451,
@@ -13479,6 +13978,76 @@
         "r2Key": "OpenBareMap/reunion/2.0.0/app-bundles-v1/ios/OpenBareMap-Reunion-iOS-Bundle.zip",
         "sha256": "9896bc65658d2b99423b00c078232c55e1afb93fec7d22568990143a88143e5f",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/reunion/2.0.0/app-bundles-v1/ios/OpenBareMap-Reunion-iOS-Bundle.zip"
+      }
+    },
+    "rheinsteig": {
+      "android": {
+        "bytes": 164353836,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "45bd46d1302c78fda22c8f3898d451c8e5c887ae9f747f52243e2423ec22be46"
+          },
+          "coast": {
+            "derivedFrom": "61f5d06b2e3fc3652ad1c295b4b3d1e092ed5aea963c3f912731029cb6c90496",
+            "path": "maps/coast.mbtiles",
+            "sha256": "78a123d4f9e71a595191dfdcf5f0a3e07074fe1c68f205ec5019171164c7a85d"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "f62d527b503c583c1017ef4588b2b6d08076f432409e99b827f5fe3417c8b12a"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "d76068f8800dbca409b491d801afd2d6e53f67d3619b3a3523ee216f847b3ab5"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "61f5d06b2e3fc3652ad1c295b4b3d1e092ed5aea963c3f912731029cb6c90496"
+          }
+        },
+        "instructionsSHA256": "d4cee61d1f112934f9f4e7798fe0e3838f302587895ca8745e68055998eeb342",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/rheinsteig/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/rheinsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Rheinsteig-Android-Bundle.zip",
+        "mapManifestSHA256": "c544e78abde65000ed1bd415070caeacd9f3696cf6bd41d5447478ac3d874e98",
+        "r2Key": "OpenBareMap/rheinsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Rheinsteig-Android-Bundle.zip",
+        "sha256": "477732e2f3fd95c85aa699acc9b4409924ed0d4b13937a0e02fb55147a031e82",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/rheinsteig/2.0.0/app-bundles-v1/android/OpenBareMap-Rheinsteig-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 164357179,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "45bd46d1302c78fda22c8f3898d451c8e5c887ae9f747f52243e2423ec22be46"
+          },
+          "coast": {
+            "derived_from": "61f5d06b2e3fc3652ad1c295b4b3d1e092ed5aea963c3f912731029cb6c90496",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "78a123d4f9e71a595191dfdcf5f0a3e07074fe1c68f205ec5019171164c7a85d"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "f62d527b503c583c1017ef4588b2b6d08076f432409e99b827f5fe3417c8b12a"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "d76068f8800dbca409b491d801afd2d6e53f67d3619b3a3523ee216f847b3ab5"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "61f5d06b2e3fc3652ad1c295b4b3d1e092ed5aea963c3f912731029cb6c90496"
+          }
+        },
+        "instructionsSHA256": "2b1bfddd0b6ca67b57a0d33baf9619db50df7c7aaa0b62f751afeeb5cf8b974f",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/rheinsteig/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/rheinsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Rheinsteig-iOS-Bundle.zip",
+        "mapManifestSHA256": "878e9eed8c075f49520378be20842ecf48e359333dd475ab1d782c53dc51de6b",
+        "r2Key": "OpenBareMap/rheinsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Rheinsteig-iOS-Bundle.zip",
+        "sha256": "d132fd8b59d2d3303310b9c02eff0949be31dfcf431b621169130dbe1c87eaeb",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/rheinsteig/2.0.0/app-bundles-v1/ios/OpenBareMap-Rheinsteig-iOS-Bundle.zip"
       }
     },
     "rila-bulgaria": {
@@ -22369,6 +22938,76 @@
         "r2Key": "OpenBareMap/west-highland-way/2.0.0/app-bundles-v1/ios/OpenBareMap-West-Highland-Way-iOS-Bundle.zip",
         "sha256": "f898b43ed13ed4dcc196f7fbb8793b110e3b397ebc5e7b5307b46164a7cf5b37",
         "url": "https://downloads.appsbyonzy.dev/OpenBareMap/west-highland-way/2.0.0/app-bundles-v1/ios/OpenBareMap-West-Highland-Way-iOS-Bundle.zip"
+      }
+    },
+    "westweg": {
+      "android": {
+        "bytes": 194690923,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "87dc81ae158c46591bdc890bf82338548e7ab15119b829bff2bedfee75dd1331"
+          },
+          "coast": {
+            "derivedFrom": "ac53416e458c0259b1f7d0204ce5989dfc23c64ad506aa55cacb30ce5edbe575",
+            "path": "maps/coast.mbtiles",
+            "sha256": "b826670caebff6ce1c5381ebc291403c9c05be2d48f37f9b654cbc54469fb3f7"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "272356783d73011e82e44d79dccb16c971cbc902358425b2009741187bfd9fa1"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "f3350f3efe3756001b4f71f535bcb15b937ffaaaf8cf8d6741f174207fd6c047"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "ac53416e458c0259b1f7d0204ce5989dfc23c64ad506aa55cacb30ce5edbe575"
+          }
+        },
+        "instructionsSHA256": "c16f58926589183c153901945346e6e4a84eef77b8e312a0ef03a59395768166",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/westweg/2.0.0/app-bundles-v1/android/instructions.txt",
+        "localPath": "releases/westweg/2.0.0/app-bundles-v1/android/OpenBareMap-Westweg-Android-Bundle.zip",
+        "mapManifestSHA256": "b58792951db67056ae5a2ae21e402765609475c153e7365c9a53f9ba4b6d1dc4",
+        "r2Key": "OpenBareMap/westweg/2.0.0/app-bundles-v1/android/OpenBareMap-Westweg-Android-Bundle.zip",
+        "sha256": "a2043f772a717ccccabfa805de9a868878824f7d195d15606cdc3f7439e1f7cf",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/westweg/2.0.0/app-bundles-v1/android/OpenBareMap-Westweg-Android-Bundle.zip"
+      },
+      "ios": {
+        "bytes": 194694260,
+        "datasets": {
+          "basemap": {
+            "path": "maps/basemap.mbtiles",
+            "sha256": "87dc81ae158c46591bdc890bf82338548e7ab15119b829bff2bedfee75dd1331"
+          },
+          "coast": {
+            "derived_from": "ac53416e458c0259b1f7d0204ce5989dfc23c64ad506aa55cacb30ce5edbe575",
+            "maxzoom": 12,
+            "operation": "Preserve land-layer MVT bytes only through zoom 12; omit other layers.",
+            "path": "maps/coast.mbtiles",
+            "sha256": "b826670caebff6ce1c5381ebc291403c9c05be2d48f37f9b654cbc54469fb3f7"
+          },
+          "grid": {
+            "path": "maps/grid.mbtiles",
+            "sha256": "272356783d73011e82e44d79dccb16c971cbc902358425b2009741187bfd9fa1"
+          },
+          "hillshade": {
+            "path": "maps/hillshade.mbtiles",
+            "sha256": "f3350f3efe3756001b4f71f535bcb15b937ffaaaf8cf8d6741f174207fd6c047"
+          },
+          "topography": {
+            "path": "maps/topography.mbtiles",
+            "sha256": "ac53416e458c0259b1f7d0204ce5989dfc23c64ad506aa55cacb30ce5edbe575"
+          }
+        },
+        "instructionsSHA256": "bb90d5e2febd9fe1619fd295e20d1eca771b58063a7e0b7a9a80bf333347a094",
+        "instructionsURL": "https://downloads.appsbyonzy.dev/OpenBareMap/westweg/2.0.0/app-bundles-v1/ios/instructions.txt",
+        "localPath": "releases/westweg/2.0.0/app-bundles-v1/ios/OpenBareMap-Westweg-iOS-Bundle.zip",
+        "mapManifestSHA256": "9c61bf8bfb1c2345b1820f80096264c0e88672f21cf4de6a85a0afaa4482c79b",
+        "r2Key": "OpenBareMap/westweg/2.0.0/app-bundles-v1/ios/OpenBareMap-Westweg-iOS-Bundle.zip",
+        "sha256": "fdd13cb5618e3deba9a511fd6030168bc20edb7ae61b542d380a5bc0241f3c31",
+        "url": "https://downloads.appsbyonzy.dev/OpenBareMap/westweg/2.0.0/app-bundles-v1/ios/OpenBareMap-Westweg-iOS-Bundle.zip"
       }
     },
     "white-mountains": {

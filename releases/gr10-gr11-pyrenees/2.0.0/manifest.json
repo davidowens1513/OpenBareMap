@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR10 and GR11 Pyrenees crossings, shown as two labelled route lines within a shared 10 km offline topographic corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 191787008,
+      "path": "releases/gr10-gr11-pyrenees/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ba3a6de3e4edfc2fa6ac527d40dda206db710c11b9e19747b9038791e529e76f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a42c0b6959041409fa4e09a0ab00c40e79828ddf53c27a84bc92e03b4b5fde89",
+        "tile_count": 7972
+      }
+    },
+    "grid": {
+      "bytes": 2904064,
+      "path": "releases/gr10-gr11-pyrenees/2.0.0/maps/grid.mbtiles",
+      "sha256": "c031d23cc2d0776c6e8f7af0ad1c3275e0f3c782ecbd188b3bf23b093aad19c7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "df20d52f7ac259423a27b58824863bb09fac893665cbb3933de18dce210949eb",
+        "tile_count": 8140
+      }
+    },
+    "hillshade": {
+      "bytes": 26066944,
+      "path": "releases/gr10-gr11-pyrenees/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "45e219ba25508578cd2dd97254be32e83abb0e688a9f98e0994de425534bdaad",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bea6ce245957ab99e9e83de0c0c57ed3717f33e4ac0ab6c8d2c3fc7de3757b76",
+        "tile_count": 651
+      }
+    },
+    "topography": {
+      "bytes": 179834880,
+      "path": "releases/gr10-gr11-pyrenees/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4bd12e437a00572a689692d62c8336c7a628547933062640686875be271e890d",
+      "validation": {
+        "empty_tile_count": 84706,
+        "logical_tiles_sha256": "f601cd2f9eddbc5ae0b1d692a68666ade9336d830b431aac3c9eb12281904598",
+        "tile_count": 97979
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 102170624,
+    "path": "regions/gr10-gr11-pyrenees/garmin/dist/OpenBareMap-GR10-and-GR11-Pyrenees.img",
+    "sha256": "aaa0d18c269e0d845a60404269e2abd34be0511915b3be1b3d89f52ec3cbee24"
+  },
+  "geometryReport": {
+    "path": "build/gr10-gr11-pyrenees-geometry/geometry-report.json",
+    "sha256": "06d66c7a8c5a2ca95ee45ec146d6d1add1095f3b62c384424e7add68971cb63a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 119953932,
+    "footprintSHA256": "302e82aa96072cc54ee4829948981a9942a68d7f79e9b03b2193bc1f46e8c5f8",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr10-gr11-pyrenees/gr10-gr11-pyrenees-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "7bb7bd693c678eb9c986a9d5c4c9f375b7f494e8b0d9e0549ba30e4f7b20f624",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 413042779,
+        "path": "regions/gr10-gr11-pyrenees/android/OpenBareMap-Android.zip",
+        "sha256": "060a90c13178f5919db30ee3ae671e58a56ddfdb8fca567f6c3fc1d982224092"
+      },
+      "checksumsSHA256": "f838b0bab0240ec600abc5375691d4d5bb90729360cb06af9d8de72b5b33ad77",
+      "manifestSHA256": "2add788df595153529d51678ee4a5cd68b11cf58a943d9cf2487274043be8bfd",
+      "path": "regions/gr10-gr11-pyrenees/android",
+      "validationSHA256": "8747df68cdbca2d7fc692185599fc632ceb3087b97cb22ffafefc0e278cd82dd"
+    },
+    "ios": {
+      "checksumsSHA256": "9ca1554f68f90cde62df5b79749ef6aa71fa0bba92f63a4c006b660597c504da",
+      "manifestSHA256": "57e08a1efd1d6c1e0a52f84ac87d71ee8a5840566f56e3e01b8c09cc49a27994",
+      "path": "regions/gr10-gr11-pyrenees/ios",
+      "validationSHA256": "4cf19148cdb0b1a5d8889bf03db19ed450f43f8b1930f9b2a82b2eb38e7cdf94"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr10-gr11-pyrenees",
+  "styleSHA256": "457695a3dd2f67c55951a5fa5e4cbfda21b335c7b8380214000e20c87787652c",
+  "terrainLockSHA256": "2f651bab40e3c44d194e4c8458768d2ad7726bb3bb0c139f80efb3b766b58de3",
+  "validation": "validation.json"
+}

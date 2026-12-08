@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Rennsteig, including its principal official alternatives, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 59162624,
+      "path": "releases/rennsteig/2.0.0/maps/basemap.mbtiles",
+      "sha256": "fb849c271e102fbf79ee52bec3e321a4dade361d6a533f3d88c8c56a68b32965",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "165ae8059d1a31e46aeb74458f48ad4997c8657f7f1afa2166331b70fce010dc",
+        "tile_count": 2046
+      }
+    },
+    "grid": {
+      "bytes": 655360,
+      "path": "releases/rennsteig/2.0.0/maps/grid.mbtiles",
+      "sha256": "ab5f7dcea3f03ce666600d894b329ac4048510b9cc0a54dff60d73be8c6ecd0b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9594c9e6b1d34aeee1780fb1272a8523f408b1427160e186c66c9dd222019f09",
+        "tile_count": 2003
+      }
+    },
+    "hillshade": {
+      "bytes": 5324800,
+      "path": "releases/rennsteig/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3668d022d397404813e9eac1b2d67d0123dd577a5d9fb309ecf353e017e0b61a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "de8730b7ffa79a78e924bba6167fa9818a6b28109dff5062ba6e12551c1b3d72",
+        "tile_count": 177
+      }
+    },
+    "topography": {
+      "bytes": 20672512,
+      "path": "releases/rennsteig/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d9b26aa04c16c4c62473f7df83bd957bd50040e6c5a7c3381516ac20822b0cb9",
+      "validation": {
+        "empty_tile_count": 64659,
+        "logical_tiles_sha256": "5e4b9c47efba15bb2ec7288d8ed6e16f2bbcdac720c130a706fdea8a35e25854",
+        "tile_count": 71042
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19611648,
+    "path": "regions/rennsteig/garmin/dist/OpenBareMap-Rennsteig.img",
+    "sha256": "8fe4f6c624e26b9e5f55a3e30eae096cc5905604702b1cab5848124c18a3e0ab"
+  },
+  "geometryReport": {
+    "path": "build/rennsteig-geometry/geometry-report.json",
+    "sha256": "5a556539efbf6b0a7aaf841fd94f7c59a4b348b9dd5c169795f065b87160d1c4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 46125958,
+    "footprintSHA256": "c174183f38c55476dd2630ba2261f4e032d36d9c90e41738d5004503fea9e412",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/rennsteig/rennsteig-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "040e4c4c4f17d37c9a1ff546a9ab12865affdd9db9aaebf141ec4653a40528a8",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 90914263,
+        "path": "regions/rennsteig/android/OpenBareMap-Android.zip",
+        "sha256": "e9a9318973fb0271c5bb6cccae738f4b514baf3815de8a945aaf4009228e9eb1"
+      },
+      "checksumsSHA256": "64ff38441f40c2f963481ba0e2c28957d40ea56697fc1c6fa6a5a8604e7e9089",
+      "manifestSHA256": "975924935f7ca245d45de3b957ee7a100e5a129d3c32cd8ec1cb8b2c1c2a5ee6",
+      "path": "regions/rennsteig/android",
+      "validationSHA256": "076852f83f5a2b5dbd9e5a3ce093fe82b6adfe9c5a27f0978305fc4e07003b43"
+    },
+    "ios": {
+      "checksumsSHA256": "99cd7c16a4fb2dd3421850b408dbf17f83c7500c5eff77961eb86e551e6d367e",
+      "manifestSHA256": "b3660fbb75b1fd7a23f5d82978be13ef92574f3bcee91e1dfc7887de722bb373",
+      "path": "regions/rennsteig/ios",
+      "validationSHA256": "0e9a07eba4488c6975a689c024a8cb1eb125bb99fd006db694c023252a0cfca7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "rennsteig",
+  "styleSHA256": "055ab7c71adeb6525d9ac1104b2a6a2c55fb8b78c04c112308a8bfda3945e3e5",
+  "terrainLockSHA256": "14395fb7324a017df84790be3e09041dacc354bc8e64ad9bd22130e532ee212c",
+  "validation": "validation.json"
+}

@@ -11,11 +11,15 @@ from zipfile import ZipFile
 
 from openbaremap import ROOT, digest
 from explore_pages import EXPLORE_ROUTES
-from map_sets import MAP_SET_URLS
+from map_sets import MAP_SETS, MAP_SET_URLS
 from stage_us_national_parks import CATALOGUES, PUBLIC, REMOTE
 
 
 SITES = {'openbaremap': 'openbaremap.com', 'appsbyonzy': 'appsbyonzy.dev'}
+MAP_SET_MEMBER_PAGES = tuple(sorted({
+    f'openbaremap/maps/{region}/index.html'
+    for item in MAP_SETS for region in item['members']
+}))
 
 
 def capture(*command):
@@ -249,9 +253,11 @@ def record_and_push(output, website, worldwide, regions, project_paths=()):
             'cloudflare/download-stats/catalog.json',
             'openbaremap/index.html', 'openbaremap/home.css', 'openbaremap/catalogue.js',
             'openbaremap/explore.css', 'openbaremap/maps/index.html',
+            'openbaremap/maps/area.css',
             'openbaremap/sitemap.xml', 'site/index.html',
             *(f'openbaremap/explore/{route}/index.html' for route in EXPLORE_ROUTES),
             *(f'openbaremap/{route.lstrip("/")}index.html' for route in MAP_SET_URLS),
+            *MAP_SET_MEMBER_PAGES,
             *(f'openbaremap/maps/{region}/{filename}' for region in regions for filename in ('index.html', 'coverage.svg')),
         ]),
         (worldwide, 'Sync published OpenBareMap catalogue', [
@@ -282,9 +288,11 @@ def record_and_push_web_only(output, website, regions, project_paths=()):
             'cloudflare/download-stats/catalog.json',
             'openbaremap/index.html', 'openbaremap/home.css', 'openbaremap/catalogue.js',
             'openbaremap/explore.css', 'openbaremap/maps/index.html',
+            'openbaremap/maps/area.css',
             'openbaremap/sitemap.xml', 'site/index.html',
             *(f'openbaremap/explore/{route}/index.html' for route in EXPLORE_ROUTES),
             *(f'openbaremap/{route.lstrip("/")}index.html' for route in MAP_SET_URLS),
+            *MAP_SET_MEMBER_PAGES,
             *(f'openbaremap/maps/{region}/{filename}' for region in regions
               for filename in ('index.html', 'coverage.svg')),
         ]),

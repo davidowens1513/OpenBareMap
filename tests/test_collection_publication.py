@@ -10,13 +10,20 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 import collection_delivery as delivery
-from map_sets import MAP_SET_URLS
+from map_sets import MAP_SETS, MAP_SET_URLS
 from stage_map_collection import (APP_COUNT_PATTERNS, PageLinks, area_page, update_counts,
                                   update_sitemap, validate_coverage_graphic)
 import stage_us_national_parks as publisher
 
 
 class CollectionPublicationTests(unittest.TestCase):
+    def test_release_commit_includes_every_generated_map_set_member_page(self):
+        expected = {
+            f'openbaremap/maps/{region}/index.html'
+            for item in MAP_SETS for region in item['members']
+        }
+        self.assertEqual(set(delivery.MAP_SET_MEMBER_PAGES), expected)
+
     def test_sitemap_records_modified_date_for_new_and_existing_release_urls(self):
         with TemporaryDirectory() as temp:
             sitemap = Path(temp) / 'sitemap.xml'

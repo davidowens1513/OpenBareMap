@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    13.801920629272377,
+    50.79294542644434,
+    14.467361153789954,
+    51.08999208024177
+  ],
+  "contextEnvelope": [
+    13.801920629272377,
+    50.79294542644434,
+    14.467361153789954,
+    51.08999208024177
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 21388,
+    "path": "regions/malerweg/garmin/render-coverage.geojson",
+    "sha256": "020c522f2d7c9252331e08dba9f2a64bf413746b6fd2e322a5060e28eceae72a"
+  },
+  "inputs": [
+    {
+      "path": "regions/malerweg/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "08decc54589908a9b1f3e423c21e9ac4cc66b9d8f5ffd9c15389135e05b29bcf"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      14.100994417750496,
+      50.98000373915356
+    ],
+    "middle": [
+      14.22974375516208,
+      50.8914093767895
+    ],
+    "start": [
+      13.944250200000003,
+      50.96213660000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "malerweg",
+  "transparentNativeMap": true
+}

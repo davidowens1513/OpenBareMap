@@ -1947,3 +1947,38 @@ publication. The web-only publisher snapshots both live app catalogues and
 verifies that they remain byte-for-byte unchanged. Do not copy the expanded
 staged catalogues into either app repository until the compatible iOS release
 is live.
+
+## German trails and combined Pyrenees crossings
+
+Eight German long-distance trails are published as independent maps: Rheinsteig,
+Moselsteig, Eifelsteig, Goldsteig, Westweg, Malerweg, Harzer Hexenstieg and
+Rennsteig. They are not a map set and must not receive numbering or a combined
+download. Goldsteig retains its northern and southern main routes, Westweg its
+official principal variants, and Harzer Hexenstieg its Brocken alternative.
+The official Eifelsteig relation briefly crosses Belgium, Goldsteig reaches
+Austria, and Westweg reaches Switzerland; their route extraction, basemap
+sources and catalogue country labels must retain those cross-border sections.
+
+GR10 and GR11 share one standalone Pyrenees download. The overlay contains two
+separately named features, while the map footprint is the union of their 10 km
+corridors rather than the rectangular footprint of the broad Pyrenees area map.
+All nine maps use pinned OpenStreetMap relation geometry and Garmin family IDs
+5153–5161.
+
+```sh
+export PYTHONPATH=scripts:work/python
+.venv/bin/python scripts/prepare_german_pyrenees_trails.py
+.venv/bin/python scripts/build_german_pyrenees_trails.py --sources-only
+.venv/bin/python scripts/build_german_pyrenees_trails.py
+.venv/bin/python scripts/stage_german_pyrenees_trails.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+```
+
+Every individual map belonging to either a route set or a map collection must
+show `<Set title> Main Page` below the primary map actions, with only `Main
+Page` linked to the set landing page. The shared website staging code generates
+these backlinks for new pages and updates every existing set-member page. A new
+map workflow must still decide explicitly whether the map is independent or a
+member of an existing or new set; German trail geography alone does not imply a
+set.

@@ -25,7 +25,7 @@ from catalogue_limits import (
 from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation, website_countries
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
-from map_sets import MAP_SET_URLS, render_map_set_pages
+from map_sets import MAP_SETS, MAP_SET_URLS, member_set_links, render_map_set_pages
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
@@ -148,7 +148,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
   <meta name="description" content="Free offline OpenBareMap for {label}. {coverage}">
   <meta name="theme-color" content="#146b35">
   <link rel="canonical" href="{SITE_URL}/maps/{region}/">
-  <link rel="stylesheet" href="../area.css">
+  <link rel="stylesheet" href="../area.css?v=20261208-map-set-links">
   <title>{label} Offline Hiking Map for Garmin &amp; BareGPS | OpenBareMap</title>
 </head>
 <body>
@@ -161,6 +161,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
         <p class="lede">Free offline topographic mapping for compatible Garmin devices and BareGPS Worldwide.</p>
         <p class="version">Version {metadata['mapVersion']} · mobile build r3 / Garmin build {metadata['garminPackageRevision']}</p>
         <div class="hero-actions"><a class="button" href="#download">Get the offline map</a><a href="{preview}">Open interactive map</a></div>
+        {member_set_links(region)}
       </section>
       <section class="hero-coverage" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Map coverage and detail</h2>
@@ -440,6 +441,33 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
                 else:
                     raise ValueError(f'{region}: add a contextual coverage graphic or a renderer specification')
             changed += [page, coverage]
+        # Existing set-member pages retain their published download metadata,
+        # but receive the same generated backlink as newly released pages.
+        set_members = {region for item in MAP_SETS for region in item['members']}
+        for region in sorted(set_members):
+            page = maps / region / 'index.html'
+            if not page.is_file():
+                raise ValueError(f'Map-set member page is missing: {region}')
+            source = page.read_text()
+            source = re.sub(
+                r'\s*<!-- map-memberships:start -->.*?<!-- map-memberships:end -->',
+                '', source, flags=re.S,
+            )
+            source = re.sub(
+                r'href="\.\./area\.css(?:\?[^\"]*)?"',
+                'href="../area.css?v=20261208-map-set-links"', source,
+            )
+            marker = '</div>'
+            hero = source.find('<div class="hero-actions">')
+            if hero == -1:
+                raise ValueError(f'Map-set member page lacks hero actions: {region}')
+            closing = source.find(marker, hero)
+            if closing == -1:
+                raise ValueError(f'Map-set member page has unclosed hero actions: {region}')
+            closing += len(marker)
+            source = source[:closing] + '\n        ' + member_set_links(region) + source[closing:]
+            page.write_text(source)
+            changed.append(page)
         update_directory(maps / 'index.html', countries, collection_groups(REGIONS))
         changed += render_explore_pages(standalone, REGIONS, countries)
         changed += render_map_set_pages(standalone, REGIONS, countries)

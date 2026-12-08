@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    11.802728310979834,
+    48.486753382841435,
+    13.973929210193457,
+    50.11858310943757
+  ],
+  "contextEnvelope": [
+    11.802728310979834,
+    48.486753382841435,
+    13.973929210193457,
+    50.11858310943757
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 114678,
+    "path": "regions/goldsteig/garmin/render-coverage.geojson",
+    "sha256": "cb8a80398c09dd77b47d91c93ff71c69f017a455ca50a6fb0f9a1d57545f157f"
+  },
+  "inputs": [
+    {
+      "path": "regions/goldsteig/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "82e3fa64aa0c763ccec62af0c4d5df4809efbca30867271a7da78bd894335f1d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      12.7082189,
+      49.38564769999999
+    ],
+    "middle": [
+      12.401426940681876,
+      49.726447151050166
+    ],
+    "start": [
+      12.2764271,
+      50.0286575
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "goldsteig",
+  "transparentNativeMap": true
+}

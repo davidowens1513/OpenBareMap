@@ -1,0 +1,34 @@
+{
+  "areaSquareDegrees": 0.8913225910306807,
+  "bounds": [
+    7.471780847543176,
+    47.463431367574664,
+    8.835485247308192,
+    48.96819350632607
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/westweg/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 11113,
+      "path": "data/regions/westweg/baden-wuerttemberg.poly",
+      "sha256": "7f6efa982f9e22cad15bba8b01120c2ff61f8d45c40e9e0c8d6d77c2e81af541",
+      "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/baden-wuerttemberg.poly"
+    },
+    {
+      "bytes": 26551,
+      "path": "data/regions/westweg/switzerland.poly",
+      "sha256": "4f254d87aaa51f0903df76052c114685672ccf2de043a334c246d7a3fb8db179",
+      "url": "https://download.geofabrik.de/europe/switzerland.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "finish",
+    "island",
+    "middle",
+    "start"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "9d5b975578ea2d4aab20bb61b0e62ecbba7ef1f5b3487ff985659bf152623dd2"
+}

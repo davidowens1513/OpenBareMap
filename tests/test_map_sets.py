@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from catalogue_presentation import website_countries
-from map_sets import MAP_SETS, MAP_SETS_BY_SLUG, render_map_set_pages, render_set_page
+from map_sets import (MAP_SETS, MAP_SETS_BY_SLUG, member_set_links,
+                      render_map_set_pages, render_set_page)
 from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
 from stage_mediterranean_islands_batch import add_rows
 
@@ -111,6 +112,13 @@ class MapSetsTest(unittest.TestCase):
             page = render_set_page(item, self.countries)
             linked = re.findall(r'href="/maps/([a-z0-9-]+)/"', page)
             self.assertEqual(linked, list(item['members']), item['slug'])
+
+    def test_every_member_page_links_back_to_every_parent_set(self):
+        for item in MAP_SETS:
+            for region in item['members']:
+                links = member_set_links(region)
+                self.assertIn(f'href="/sets/{item["slug"]}/"', links)
+                self.assertIn('>Main Page</a>', links)
 
     def test_every_set_has_all_three_complete_downloads(self):
         for item in MAP_SETS:

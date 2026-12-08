@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.960178980714266,
+    49.88751648239272,
+    8.37623749894842,
+    50.82851104538698
+  ],
+  "contextEnvelope": [
+    6.960178980714266,
+    49.88751648239272,
+    8.37623749894842,
+    50.82851104538698
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 59655,
+    "path": "regions/rheinsteig/garmin/render-coverage.geojson",
+    "sha256": "fd3e71da30dafeec300541b15d4ee44224f31d576d5d0191fe2c7ced6212faa1"
+  },
+  "inputs": [
+    {
+      "path": "regions/rheinsteig/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "21a0a39d8c6b09c74b9970d1b9cfbb092b7d8f4d658c1bfda6c82cd9411d1bf2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      7.656389399999999,
+      50.2466
+    ],
+    "middle": [
+      7.509931014300828,
+      50.47680307515776
+    ],
+    "start": [
+      7.2511308,
+      50.58398239999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "rheinsteig",
+  "transparentNativeMap": true
+}
