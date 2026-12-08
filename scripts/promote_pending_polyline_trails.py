@@ -71,23 +71,20 @@ def main():
     update_numbered_existing('lake-waikaremoana-track', '[1/10]')
     update_numbered_existing('paparoa-track', '[9/10]')
 
-    plan['gate'] = 'Website-only release approved; live iOS and Android catalogues deferred'
-    plan['status'] = ('approved for map-file and website publication; Jeju Olle remains held; '
-                      'live app catalogues must remain unchanged')
+    plan['gate'] = 'BareGPS Worldwide 2.0.2 approved; full catalogue publication allowed'
+    plan['status'] = ('approved and published for map-file, website and app-catalogue delivery; '
+                      'Jeju Olle remains held')
     plan['buildStatus'] = 'publication build pending'
-    plan['forbiddenUntilApproval'] = [
-        'live Worldwide catalogue update', 'live app-bundle catalogue update',
-        'Jeju Olle publication',
-    ]
+    plan['forbiddenUntilApproval'] = ['Jeju Olle publication']
     plan['promotionChecklist'] = [
         item for item in plan['promotionChecklist']
         if not item.startswith('Confirm iOS 2.0.2')
         and not item.startswith('Complete Jeju Olle')
     ]
     plan['promotionChecklist'].insert(
-        0, 'Keep the two live app catalogues byte-for-byte unchanged at 256 maps')
+        0, 'Verify both live app catalogues contain all 318 published maps')
     write(plan_path, plan)
-    print(f'Promoted {len(PENDING_POLYLINE_TRAILS)} editions for website-only publication; '
+    print(f'Promoted {len(PENDING_POLYLINE_TRAILS)} editions for full publication; '
           'Jeju Olle remains held.')
 
 

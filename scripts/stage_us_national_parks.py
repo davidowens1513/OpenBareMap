@@ -325,7 +325,7 @@ def prepare_catalogues(output, regions, backup):
 
 
 def publish(output, website, *, regions=US_PARK_REGIONS, render_homepage=stage_homepage, preview_manifests=None,
-            upload_workers=4, prepare_release=None):
+            upload_workers=4, prepare_release=None, publish_catalogues=True):
     if preview_manifests is None:
         preview_manifests = {'preview/manifest.json': 'us-national-parks-manifest.json'}
     stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')
@@ -373,12 +373,16 @@ def publish(output, website, *, regions=US_PARK_REGIONS, render_homepage=stage_h
     for _path, key, previous in catalogues:
         if public_catalogue(key) != previous:
             raise ValueError(f'Public catalogue changed during staging: {key}. Restage the release.')
-    for path, key, _previous in catalogues:
-        item = {'key': key, 'path': str(path.relative_to(ROOT)),
-                'bytes': path.stat().st_size, 'sha256': digest(path)}
-        record_receipt(verified, receipts, *transfer_asset(item, verified))
+    if publish_catalogues:
+        for path, key, _previous in catalogues:
+            item = {'key': key, 'path': str(path.relative_to(ROOT)),
+                    'bytes': path.stat().st_size, 'sha256': digest(path)}
+            record_receipt(verified, receipts, *transfer_asset(item, verified))
+    else:
+        print('Live app catalogues deliberately left unchanged.', flush=True)
 
-    shutil.copyfile(output / 'app-bundles-catalog.json', ROOT / 'distribution/app-bundles-v1/catalog.json')
+    if publish_catalogues:
+        shutil.copyfile(output / 'app-bundles-catalog.json', ROOT / 'distribution/app-bundles-v1/catalog.json')
     for manifest, filename in preview_manifests.items():
         shutil.copyfile(output / manifest, ROOT / 'web-preview' / filename)
     inventory_path = ROOT / 'distribution/r2-assets.json'

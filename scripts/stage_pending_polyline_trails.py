@@ -28,6 +28,7 @@ def record_project(output):
         'scripts/openbaremap.py',
         'scripts/build_map_set_packages.py', 'scripts/build_region_garmin.py',
         'scripts/stage_map_collection.py', 'scripts/collection_delivery.py',
+        'scripts/stage_us_national_parks.py',
         'scripts/prepare_pending_polyline_trails.py',
         'scripts/prepare_japanese_glyphs.py',
         'scripts/requirements-regions.txt',

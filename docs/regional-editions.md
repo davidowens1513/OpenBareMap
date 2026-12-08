@@ -1884,11 +1884,13 @@ the download-statistics catalogue. The shared collection publisher performs
 the catalogue merge, coverage pages, sitemap and statistics updates; these are
 required release outputs rather than optional website follow-up.
 
-## Polyline trails with deferred app catalogues
+## December 2026 polyline trails
 
 The December 2026 polyline batch adds 62 new public map IDs and converts the
-existing Abel Tasman edition to a route corridor, bringing the website to 318
-maps while the live BareGPS Worldwide catalogues deliberately remain at 256.
+existing Abel Tasman edition to a route corridor, bringing the website and
+both live BareGPS Worldwide catalogues to 318 maps. The catalogue expansion
+was published after BareGPS Worldwide 2.0.2 reached the App Store on 8 December
+2026.
 The batch contains the Continental Divide Trail, GR20, Via Alpina, Wales Coast
 Path, Arizona Trail, Pacific Northwest Trail, Tour du Mont Blanc, the ten
 walking New Zealand Great Walks, St Olav Ways, Laugavegur & Fimmvörðuháls,
@@ -1906,8 +1908,7 @@ export PYTHONPATH=scripts
 .venv/bin/python scripts/build_pending_polyline_trails.py --jobs 2
 .venv/bin/python scripts/stage_pending_polyline_trails.py \
   --website-repo work/AppsByOnzy-Website \
-  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide \
-  --defer-app-catalogues
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
 .venv/bin/python scripts/build_map_set_packages.py \
   --sets continental-divide-trail via-alpina-red-trail wales-coast-path \
     arizona-trail pacific-northwest-trail new-zealand-great-walks \

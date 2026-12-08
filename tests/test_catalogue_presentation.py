@@ -69,7 +69,7 @@ class CataloguePresentationTest(unittest.TestCase):
             target = Path(temporary) / source.name
             target.write_bytes(source.read_bytes())
             document = apply_catalogue_presentation(target, countries, require_all=True)
-            self.assertEqual(len(document['regions']), 256)
+            self.assertEqual(len(document['regions']), 318)
             self.assertEqual(
                 {entry['id'] for entry in document['regions']},
                 set(REGIONS) - set(DEFERRED_APP_CATALOGUE_REGIONS),

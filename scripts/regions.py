@@ -237,10 +237,9 @@ PENDING_POLYLINE_TRAILS = (
     *ST_OLAV_WAYS, 'laugavegur-fimmvorduhals', *HEYSEN_TRAIL,
     'maclehose-trail',
 )
-DEFERRED_APP_CATALOGUE_REGIONS = tuple(
-    region for region in PENDING_POLYLINE_TRAILS
-    if region != 'abel-tasman-coast-track'
-)
+# BareGPS Worldwide 2.0.2 was released on 8 December 2026; no completed map is
+# now held out of the app catalogues. Jeju Olle is not registered in REGIONS.
+DEFERRED_APP_CATALOGUE_REGIONS = ()
 PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
