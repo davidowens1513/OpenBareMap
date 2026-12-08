@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR247 Bosques del Sur circuit and its formal variants, with 10 km of offline topographic coverage on each side of the mapped routes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12566528,
+      "path": "releases/gr247-bosques-del-sur/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e1291c975271de6de91d72de71d74c86e11cde96265786a170f9227b39ae0f67",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "38dc60e7e0ae61580640407678dc1d5c139d8f351e972e88df3f14e0c5db62ca",
+        "tile_count": 1292
+      }
+    },
+    "grid": {
+      "bytes": 454656,
+      "path": "releases/gr247-bosques-del-sur/2.0.0/maps/grid.mbtiles",
+      "sha256": "50ea99492810a15148b10b3ee4d96089295c5fdad4d8beebde51c166d8ef76d9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bc87f1a9d11c475e597ff1d8ed11d98364c88a128d172ddbd93a899e33267e87",
+        "tile_count": 1259
+      }
+    },
+    "hillshade": {
+      "bytes": 4083712,
+      "path": "releases/gr247-bosques-del-sur/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "751783911135c7dbec73947c281041258b12d3ee06e479b8338b111d465ba18c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "60f097c71d4dd9f920a14da13ccd9e35e91bf4c039146f8ea131f25bd1f1f676",
+        "tile_count": 113
+      }
+    },
+    "topography": {
+      "bytes": 26296320,
+      "path": "releases/gr247-bosques-del-sur/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2cc1c5fcd221948cd81ccf453616fa097b4a8db53d7a56322000d3e5203b6ee9",
+      "validation": {
+        "empty_tile_count": 43047,
+        "logical_tiles_sha256": "3f0292fb25f5587b1f24280c22784d7009eb81a1e3a5799d0ca6b9b7f5ac19ca",
+        "tile_count": 47184
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10483712,
+    "path": "regions/gr247-bosques-del-sur/garmin/dist/OpenBareMap-GR247-Bosques-del-Sur.img",
+    "sha256": "649c3d378df7ba7fbc50b4aca7a63f8a9c9a580f3c845cfaac45598bff75c47d"
+  },
+  "geometryReport": {
+    "path": "build/gr247-bosques-del-sur-geometry/geometry-report.json",
+    "sha256": "fb610599cbf5d70c9501ce826c225c968e0559509cae944f7e70639c97d767d5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 20377040,
+    "footprintSHA256": "7ed5ef3c3dff6f2dba74a12e6abc4f51141b130b0e62122b7e1f8cc95e6ae5be",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr247-bosques-del-sur/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "5c616fbaf7ab82d822baead0ce928c89734549bdadd4856a2019ed30b2f1eeaa",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49464227,
+        "path": "regions/gr247-bosques-del-sur/android/OpenBareMap-Android.zip",
+        "sha256": "62b416067fb1c7b1edcbd8e2400e2b4578ee5bb61b422aefef8f50f481c60fdf"
+      },
+      "checksumsSHA256": "7939d68039beb0b66031dbbfb51cdc21d2cac8203149153317389fbd272e7750",
+      "manifestSHA256": "45205cb9cbc4a674fd70641963575a468e4b40dba83b269935a844535550f158",
+      "path": "regions/gr247-bosques-del-sur/android",
+      "validationSHA256": "661b2bf03fcb8484f0caeb5938a3582ede1392a5170626e095781d932442eee7"
+    },
+    "ios": {
+      "checksumsSHA256": "67eef910f93879ab3692d6a93ffde213692cec47009f9057fd7875391bd03647",
+      "manifestSHA256": "772baf1a34145a9b164071a725d01873ccde5256d685861f03cd0ed28001bb8e",
+      "path": "regions/gr247-bosques-del-sur/ios",
+      "validationSHA256": "80a0ba0aae4a5608a8e759d7350fa91fef4a532cff2dc0069ae1789f02671dc8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr247-bosques-del-sur",
+  "styleSHA256": "4b89ff1ba5e1d28b1eb55b350eb75688168d67aec80a8ad3edfd34b9a65a6113",
+  "terrainLockSHA256": "79904ce6fad78a0a158a210f5f61358fd3359e4b0c0a5b341e1e3cbfa9ed67a2",
+  "validation": "validation.json"
+}

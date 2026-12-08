@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The implemented GR48 Sierra Morena route from Barrancos to Santa Elena, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 20299776,
+      "path": "releases/gr48-sierra-morena/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a6ebbb9485f91be23a18847624d0ead7798c199708083034bc479c9a1501b170",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "139c8193250fba846489a956ad9d9bedd1d4ded9fb9fba8d79c46ad5f3fe4707",
+        "tile_count": 3580
+      }
+    },
+    "grid": {
+      "bytes": 1286144,
+      "path": "releases/gr48-sierra-morena/2.0.0/maps/grid.mbtiles",
+      "sha256": "883f60e89e037c8df9793a07fc7ae23584746bd42181afa47f51a3eec971bf32",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2d8a70d85e99f519649106580896ab80e21fd6d2a0f5f315f8502c939da977f4",
+        "tile_count": 3542
+      }
+    },
+    "hillshade": {
+      "bytes": 10432512,
+      "path": "releases/gr48-sierra-morena/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f113312703e8ce1d0797ffe50d960c52ab87ccf238d45234f8668795e0b0285b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6f6b00ba4ddb6b33bb75eb28a16549736975bc713493b20d0442d5f5f30854fd",
+        "tile_count": 325
+      }
+    },
+    "topography": {
+      "bytes": 47120384,
+      "path": "releases/gr48-sierra-morena/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c6c41e5fe953838f11059425f501d688ff3f605ad556debe6dc56148b7a6cb10",
+      "validation": {
+        "empty_tile_count": 75622,
+        "logical_tiles_sha256": "60e396246c1260c44f49c01a22cc44e17f20d0055b0eec38900453a007763d1e",
+        "tile_count": 84198
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27938816,
+    "path": "regions/gr48-sierra-morena/garmin/dist/OpenBareMap-GR48-Sierra-Morena.img",
+    "sha256": "df26337a2c9f9c035123fba669fae69cef521a94fd1b21a3e7ef9c0d6c127ae5"
+  },
+  "geometryReport": {
+    "path": "build/gr48-sierra-morena-geometry/geometry-report.json",
+    "sha256": "afc031c1d4ca10d716ec982b91b88f61b4750e9eb30d265cead87bff60806b79"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 27792920,
+    "footprintSHA256": "17700d91e16ff46b1e5a2d9e70072d2cda5c5fd13727461d1c833f8fbadd69d4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr48-sierra-morena/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "a22ac5a5ff93037959f411f9d27da71faa11644e75050fe02264a353604edfaf",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 86169484,
+        "path": "regions/gr48-sierra-morena/android/OpenBareMap-Android.zip",
+        "sha256": "114fe8d6c08d3947c8e59cb11713fd9c1babdeb1aad47cbb8e6a51b1affc4bc3"
+      },
+      "checksumsSHA256": "637a4a2a0fe95d56f3252b8d4082c9a70090f20321bdba101d534bb240107ac1",
+      "manifestSHA256": "93f9414efb9ccd5a60a05b581dc21a282a83a644f6899f653fd6c976e1d393d0",
+      "path": "regions/gr48-sierra-morena/android",
+      "validationSHA256": "585255eb938ab103384984b3f6bb69eaf4cc8bc60b8ed1a3142babb826a4778c"
+    },
+    "ios": {
+      "checksumsSHA256": "c113a6a236ec61a07cfc4a4e67574f63ab46fb58fa68d66c8b7628e4dc1187ed",
+      "manifestSHA256": "d75ce9e9b9a8fc953d636af16db18a0b9881066667268d0ed664e3f61e697e5c",
+      "path": "regions/gr48-sierra-morena/ios",
+      "validationSHA256": "d4a288d7ea10a4016819ecd5136f7dd786796916f70c1459688fa9beb71c0f92"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr48-sierra-morena",
+  "styleSHA256": "0915617a912f064cdff0f1359e462a0155f4d72c02955eeecc08a82512a60715",
+  "terrainLockSHA256": "6b827deec3b1ac87289ff54801e6bbffa8762176c9888ff3a203261dce08576f",
+  "validation": "validation.json"
+}

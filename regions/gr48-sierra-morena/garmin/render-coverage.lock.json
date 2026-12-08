@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -7.085138327697231,
+    37.6904474819375,
+    -3.4248797803966866,
+    38.432307598746924
+  ],
+  "contextEnvelope": [
+    -7.085138327697231,
+    37.6904474819375,
+    -3.4248797803966866,
+    38.432307598746924
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 146606,
+    "path": "regions/gr48-sierra-morena/garmin/render-coverage.geojson",
+    "sha256": "7b1b50c3d1f28b40493e505865593ed65563c2b32a46eafcba9c2deb0c25bf4d"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr48-sierra-morena/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "17700d91e16ff46b1e5a2d9e70072d2cda5c5fd13727461d1c833f8fbadd69d4"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -5.6196607,
+      37.8681977
+    ],
+    "middle": [
+      -5.41090907280771,
+      37.83986104849485
+    ],
+    "start": [
+      -5.103577,
+      37.809636
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr48-sierra-morena",
+  "transparentNativeMap": true
+}

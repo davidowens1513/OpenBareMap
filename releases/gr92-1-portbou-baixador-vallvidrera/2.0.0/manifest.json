@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The formal GR92 stages from Portbou to Baixador de Vallvidrera, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 101023744,
+      "path": "releases/gr92-1-portbou-baixador-vallvidrera/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f4b6437f30a9714677d5f1ef71a4b59a48dcca969f84e5fe529221203033933a",
+      "validation": {
+        "empty_tile_count": 18,
+        "logical_tiles_sha256": "8604861e511809740d9dc0ceacf7e40d98fb203c1dc22b54de26b4ff35404872",
+        "tile_count": 1632
+      }
+    },
+    "grid": {
+      "bytes": 700416,
+      "path": "releases/gr92-1-portbou-baixador-vallvidrera/2.0.0/maps/grid.mbtiles",
+      "sha256": "3348a73eda2c12beaac673afa95313e8a79abe26e8a30b3dddb0164746949e97",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0f325a1b83772325fa7cbd0d57a956c331c670454cba5d15e73dec5049ced967",
+        "tile_count": 2029
+      }
+    },
+    "hillshade": {
+      "bytes": 3825664,
+      "path": "releases/gr92-1-portbou-baixador-vallvidrera/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "01b4e928bfdce287d49b50c016f229bf6729c121114f1474e006c0d75911a3b6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "622895677ed4bb077545e78d9374f8b4bb030555984a0d5b7e9db1fa43890e38",
+        "tile_count": 187
+      }
+    },
+    "topography": {
+      "bytes": 15998976,
+      "path": "releases/gr92-1-portbou-baixador-vallvidrera/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c43d5ef9a025aec5c9b0793be469bb0ae550a17f252077a0ace28138178af260",
+      "validation": {
+        "empty_tile_count": 40873,
+        "logical_tiles_sha256": "df06b7c2e6fda3f428fd12280d59ef485a8afa9249f1b7db0f422bbaee28b3f2",
+        "tile_count": 44712
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 26087424,
+    "path": "regions/gr92-1-portbou-baixador-vallvidrera/garmin/dist/OpenBareMap-GR92-1-Portbou-Baixador-de-Vallvidrera.img",
+    "sha256": "1bcedcbd5c8f4a3530691daf91fb254fb1807e845e0059955c2d7efc6cf11711"
+  },
+  "geometryReport": {
+    "path": "build/gr92-1-portbou-baixador-vallvidrera-geometry/geometry-report.json",
+    "sha256": "ec69ff2a2856b24a1bf0fb6c689600cd17dffa27ccf15663b80df8d0024d1d6c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 97227977,
+    "footprintSHA256": "2191db4962c785acedff3650fd4c773e8d3596e4e652e58c0cda083fabacf71c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr92-1-portbou-baixador-vallvidrera/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "1db2e9f4a6718fc4610a1e04ab941378c90f141e861a3b9c3b59fe13b9623510",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 127636581,
+        "path": "regions/gr92-1-portbou-baixador-vallvidrera/android/OpenBareMap-Android.zip",
+        "sha256": "dc1918122ebcd8abe2c4a5656259ce88f2a5cf5b6b54bfd96330ac9a9fe2b80f"
+      },
+      "checksumsSHA256": "5b06fc8d52d24f4392aef4dd9eabe3d4c8ee8e7a4b5ba8bcf215bd7c2a1f03cf",
+      "manifestSHA256": "d9182aef3b83a8ab9d68ad529a654c08ef0f1dd498e4e6b741799d61129bda8f",
+      "path": "regions/gr92-1-portbou-baixador-vallvidrera/android",
+      "validationSHA256": "1c1437205bacdc59a9be85a9634293c83054e1a88b7ad59a01a5bff31be9229a"
+    },
+    "ios": {
+      "checksumsSHA256": "ffcee216d80608e144612a30958b24f737cd8cf37bf51bb254cdd296df6a9776",
+      "manifestSHA256": "99732d1f87226f42faba82f8a9ba9d942434cf1a5fb781abf9e5e9eb671eacb7",
+      "path": "regions/gr92-1-portbou-baixador-vallvidrera/ios",
+      "validationSHA256": "41e6baaf2f1df0f8951703818f04ff9e0b6094b88be56c832fad6a93a6efd03a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr92-1-portbou-baixador-vallvidrera",
+  "styleSHA256": "4286d196a1cfd600ca3b0184c360d03051925390be752c158015ba44042a729c",
+  "terrainLockSHA256": "588e0d337a9fbad206ddf8de5d662a5bc4c7ca4c73dc2a8895131ce04a3405dd",
+  "validation": "validation.json"
+}

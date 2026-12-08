@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -3.1518448120553284,
+    37.66258203584601,
+    -2.4254455622970186,
+    38.46427816894056
+  ],
+  "contextEnvelope": [
+    -3.1518448120553284,
+    37.66258203584601,
+    -2.4254455622970186,
+    38.46427816894056
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 46099,
+    "path": "regions/gr247-bosques-del-sur/garmin/render-coverage.geojson",
+    "sha256": "507f8cb3347a84d1b2fa7d9696f7cbd12197533f18c19a0d96f844c657b7fb69"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr247-bosques-del-sur/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "7ed5ef3c3dff6f2dba74a12e6abc4f51141b130b0e62122b7e1f8cc95e6ae5be"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -2.8488211,
+      37.900952
+    ],
+    "middle": [
+      -2.9667254443914644,
+      37.76697816184133
+    ],
+    "start": [
+      -2.9997380000000002,
+      37.83845699999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr247-bosques-del-sur",
+  "transparentNativeMap": true
+}

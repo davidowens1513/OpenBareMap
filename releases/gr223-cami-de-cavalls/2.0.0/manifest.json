@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR223 Cam\u00ed de Cavalls circuit around Menorca, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8450048,
+      "path": "releases/gr223-cami-de-cavalls/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d0dddc841a69534fb2a0475ac8563d61208ed9874de53a88c8a80be8f44f98de",
+      "validation": {
+        "empty_tile_count": 201,
+        "logical_tiles_sha256": "3e9b129915d500d28ba78e6b74b398cab61bb8937dd5222b7592b9e9edd5b9f5",
+        "tile_count": 676
+      }
+    },
+    "grid": {
+      "bytes": 344064,
+      "path": "releases/gr223-cami-de-cavalls/2.0.0/maps/grid.mbtiles",
+      "sha256": "920c00a45010a510d6b166686d0dc5e8144f079e0ff0a64fbf0509aa44a209e5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1d9eb0d32827bdcbca3c5f390931ab8c2a1972b26227e8de22bda7a694494717",
+        "tile_count": 942
+      }
+    },
+    "hillshade": {
+      "bytes": 950272,
+      "path": "releases/gr223-cami-de-cavalls/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "11188725aaf80289064205f7cc990c5aad7514770b3ccd340b4e269f625225f9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "73dd4b461e3f366d6c12cd1719d71c22d408db98b51218cf83832acce6a0c510",
+        "tile_count": 88
+      }
+    },
+    "topography": {
+      "bytes": 2793472,
+      "path": "releases/gr223-cami-de-cavalls/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c9d344730e8fe9ee14ddf862f3f5ee61c28b615f7cb4531dba049ddd161619db",
+      "validation": {
+        "empty_tile_count": 5742,
+        "logical_tiles_sha256": "bf99b8c074cb1d1235052d6179a83fb4c77cd9ee36e25e60d54d4868c22ae2ea",
+        "tile_count": 6426
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3088384,
+    "path": "regions/gr223-cami-de-cavalls/garmin/dist/OpenBareMap-GR223-Cami-de-Cavalls.img",
+    "sha256": "b1246b3c4c5a28a372dba2bb2149ef7159b53d1a27a29619af75cb59a36c3bf2"
+  },
+  "geometryReport": {
+    "path": "build/gr223-cami-de-cavalls-geometry/geometry-report.json",
+    "sha256": "24974c0192c0d19adca00ffdaeac7826fdb729a853b844f4978ed6e05d927dfa"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26172032,
+    "footprintSHA256": "b73b44cb5fae1607077e44b22acf509f0b632ba3fd89221e72c55d9eb9c0e6a9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr223-cami-de-cavalls/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "0d96dd12c7f437e026c5c5764ca72f68e9534cf79efcd8a1e118d1686c9056ce",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 17771823,
+        "path": "regions/gr223-cami-de-cavalls/android/OpenBareMap-Android.zip",
+        "sha256": "ac54c3c87cb246aafd17f99997233d8a3cfdb0051848eca21a291bcf6ea62aaf"
+      },
+      "checksumsSHA256": "5898f024f6b5806180b44f44e8af71963ca5174b225bb640b66be4c65fcf709e",
+      "manifestSHA256": "d9787ad4a38ad3ae4c0ac9520b571fa6a4ddb23e4c10178ae2502dd639746476",
+      "path": "regions/gr223-cami-de-cavalls/android",
+      "validationSHA256": "af6aa53edb4259f7d05f1d9c1c64df2c6440c9e52b093a564d369ca9a8f5646c"
+    },
+    "ios": {
+      "checksumsSHA256": "71105345591395e060b9156421c1ebbe61568d0b30ef1321224dd41e3d18e35e",
+      "manifestSHA256": "a3bce299894a948eb9c2efd8c5b4430b8e754e9d56f6acae83b625744e89bbaa",
+      "path": "regions/gr223-cami-de-cavalls/ios",
+      "validationSHA256": "45e0a631d3d035f2a3e911d5844d5a847c456feb9547608d3c87c297a5a393ca"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr223-cami-de-cavalls",
+  "styleSHA256": "2958840a5e716f84bba5ba7bb4a802c9185efb1ca95896fb4c0e4de506909fca",
+  "terrainLockSHA256": "f04bfb289dfe592561759d0a0508e97eba3ea15a9b0a82d5b6b699666a84055f",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    3.6780182797395446,
+    39.719336563698185,
+    4.418460961570614,
+    40.15763608150898
+  ],
+  "contextEnvelope": [
+    3.6780182797395446,
+    39.719336563698185,
+    4.418460961570614,
+    40.15763608150898
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 39135,
+    "path": "regions/gr223-cami-de-cavalls/garmin/render-coverage.geojson",
+    "sha256": "625285ebb6e42ddb48c4a0fabc9a8154d53bfb8337ed9ba749348bc92ed06be2"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr223-cami-de-cavalls/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "b73b44cb5fae1607077e44b22acf509f0b632ba3fd89221e72c55d9eb9c0e6a9"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      4.1160514,
+      40.02450019999999
+    ],
+    "middle": [
+      4.00841013421373,
+      39.93967135011605
+    ],
+    "start": [
+      4.1160514,
+      40.02450019999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr223-cami-de-cavalls",
+  "transparentNativeMap": true
+}

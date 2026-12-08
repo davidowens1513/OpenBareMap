@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The two currently homologated GR92 stages from Guardamar del Segura to Pilar de la Horadada, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15237120,
+      "path": "releases/gr92-3-guardamar-pilar-horadada/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a9b444fe8ad7e2405ebd02a8d4fef45e6fa562b852771736c07909275e0b01eb",
+      "validation": {
+        "empty_tile_count": 6,
+        "logical_tiles_sha256": "cfeec6b4afb10edf99f0f0543af8ec3810a70b1741e6c46c87b2f81949894d24",
+        "tile_count": 319
+      }
+    },
+    "grid": {
+      "bytes": 172032,
+      "path": "releases/gr92-3-guardamar-pilar-horadada/2.0.0/maps/grid.mbtiles",
+      "sha256": "ce0b2772bc48010cf87fb22bfa596f3021076755ccfb31b629ab8bdd6c0cae1c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fcb3fae94857281a5931c78ea5003b2921a3bde4f4584cab951a49bc65fe0103",
+        "tile_count": 439
+      }
+    },
+    "hillshade": {
+      "bytes": 499712,
+      "path": "releases/gr92-3-guardamar-pilar-horadada/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a16eb3520cfdbdd0e874c35f2e779f688d9442e823bcf21f6efd52b2b3d4b4c8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "831535e351eb5179e1a110aeeea6af1864124a935bf4e8974788505db469ba43",
+        "tile_count": 41
+      }
+    },
+    "topography": {
+      "bytes": 1941504,
+      "path": "releases/gr92-3-guardamar-pilar-horadada/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "243fc982beb5251bcebfee85d464a64d64635436f54932f5d03052e75155d600",
+      "validation": {
+        "empty_tile_count": 19432,
+        "logical_tiles_sha256": "aea7fa3d3b9ddf118d29bc16176655b7c33c960815cf0b4814069399b5c77397",
+        "tile_count": 20812
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4103680,
+    "path": "regions/gr92-3-guardamar-pilar-horadada/garmin/dist/OpenBareMap-GR92-3-Guardamar-Pilar-de-la-Horadada.img",
+    "sha256": "87c137337617d13c0d835cd01a9ccb8e3de62b9892d6f0b9437158c7866c7258"
+  },
+  "geometryReport": {
+    "path": "build/gr92-3-guardamar-pilar-horadada-geometry/geometry-report.json",
+    "sha256": "839b2f4e20a2173cb1be8e6c42bad6723fff6bb62b5868f32d97ef487d584977"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 32610695,
+    "footprintSHA256": "33d48730860b7a7d0f9686a94ce9d70d5fd7fd48a17162e025282ecc51374517",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr92-3-guardamar-pilar-horadada/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "37a0ac134624bd2ed6a9ba7e5c420fe678890972860fabadec11b86e40cc69bb",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22477807,
+        "path": "regions/gr92-3-guardamar-pilar-horadada/android/OpenBareMap-Android.zip",
+        "sha256": "49720c371e5272f0560ef1207677d635af30ddf14e24081ea7b28fb8e83638b8"
+      },
+      "checksumsSHA256": "a09d7a4ec1bcdb07cac47870151c85f1f81953694dcd21a6d470bcd4828a1dfd",
+      "manifestSHA256": "6708220fe8e2e1b8f37f6a1d4e95fe114f793c649de578629ede5562e98e1a93",
+      "path": "regions/gr92-3-guardamar-pilar-horadada/android",
+      "validationSHA256": "e202c820de2995a3fe1e04070145c1abac1c3a9151f6aa38ecb7982f1829dfa9"
+    },
+    "ios": {
+      "checksumsSHA256": "9e85294a7622b74f942112c4b63f53445d73e4f4c1bd0d07c90796878245750e",
+      "manifestSHA256": "e8667c121a1fad18ee11887d74686eedba3e43fac6e65f2eba21c406f1b6a098",
+      "path": "regions/gr92-3-guardamar-pilar-horadada/ios",
+      "validationSHA256": "005c0786797b522ec30fbbeeb4df72e4e799ddbd16a08aa408099b4c07d6fed0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr92-3-guardamar-pilar-horadada",
+  "styleSHA256": "43375b07241a245437db17434b6e90a1e282a13181d6fe1f8ce20f793aeb7001",
+  "terrainLockSHA256": "1b2f74b1ef76df2ea8b71c2e8c88e0c1af552ff727e34e14b9a729731a8a6df1",
+  "validation": "validation.json"
+}

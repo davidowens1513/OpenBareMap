@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The implemented GR92 sections from Nerja through M\u00e1laga and C\u00e1diz to Tarifa, with 10 km of offline topographic coverage on each side of the mapped route. Unmapped discontinuities are not bridged.",
+  "datasets": {
+    "basemap": {
+      "bytes": 42500096,
+      "path": "releases/gr92-5-nerja-tarifa/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3047b23ee8daf0011ffd4b03fc9931c58e526f7569ff655d3a9640d5ac8134bf",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "ee7e4d03776f58b5ebfd88dab97c795107618ab1771af9709ba0de994e8d7d34",
+        "tile_count": 1165
+      }
+    },
+    "grid": {
+      "bytes": 618496,
+      "path": "releases/gr92-5-nerja-tarifa/2.0.0/maps/grid.mbtiles",
+      "sha256": "a8862b4c4e31aa7d111b5a0be50d65a8077bd50a35ca1e17fa653cd4c1014585",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bb02111bd4a1a63eee30f4c409c40b894b0d857b44790aab8257b088f660c267",
+        "tile_count": 1684
+      }
+    },
+    "hillshade": {
+      "bytes": 2924544,
+      "path": "releases/gr92-5-nerja-tarifa/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "49b85df4d97ec8303ce03f5c2a3fb9435c2d770332eededa15552704f732ee84",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "374e34a2dbdc410009f8b90049c9aa74fc0f1bf06702ab09540ffd37a8737092",
+        "tile_count": 159
+      }
+    },
+    "topography": {
+      "bytes": 16306176,
+      "path": "releases/gr92-5-nerja-tarifa/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "cf326cefd4e5164d80aa9b52d8ed3526d360a6bd7962412ede4bdfcf51209fb1",
+      "validation": {
+        "empty_tile_count": 47786,
+        "logical_tiles_sha256": "d354d3523b22919d5e35be9d6f22788ace72d90091495372e4c335b57bf388ed",
+        "tile_count": 51863
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14880768,
+    "path": "regions/gr92-5-nerja-tarifa/garmin/dist/OpenBareMap-GR92-5-Nerja-Tarifa.img",
+    "sha256": "f03fcd5bd41fb919b4b88c709e4a8ab61d2796b4e9cbc658c391975863f53c04"
+  },
+  "geometryReport": {
+    "path": "build/gr92-5-nerja-tarifa-geometry/geometry-report.json",
+    "sha256": "344ffddbbb7221813414fada33c4579e0f41c6a47d1061ecce9146a1d9a652c8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 57094502,
+    "footprintSHA256": "5ea5c11c2863989e5ba91edeeef1797378dc2239c781b9f63365a1791ddbdff6",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr92-5-nerja-tarifa/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "4917461c523af08b9333838d8021ff3f032513e993855c1e6677d989a1d5bf1a",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 67867576,
+        "path": "regions/gr92-5-nerja-tarifa/android/OpenBareMap-Android.zip",
+        "sha256": "1baad1a463188a2dd41ed96d5f5541012ae2bce8352a99421995b6bddf33a26b"
+      },
+      "checksumsSHA256": "ef2f6991e1b2db9c883b2c1686120a048a3a3fdad286faa364e1af9e02ec4d47",
+      "manifestSHA256": "38f86893cc06f9722005a1ab898815761ab6cd97d300652c4f67cfa66e42048c",
+      "path": "regions/gr92-5-nerja-tarifa/android",
+      "validationSHA256": "a75c61a089249e7d34fa0b00ecef1262d6fb28035c93506eb8d948e99038e2ed"
+    },
+    "ios": {
+      "checksumsSHA256": "0aa47fdb0acb7651ccf972236c2a3d6f71d4737409de916701735d0eaadb1152",
+      "manifestSHA256": "e8d4fe781cd050c48692b55d798646d2259181d2cbf6963794619d8dea17f086",
+      "path": "regions/gr92-5-nerja-tarifa/ios",
+      "validationSHA256": "bd830efe7e02105ab0388b160e01f48363119032cc56100ce5420dbee4ef4b79"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr92-5-nerja-tarifa",
+  "styleSHA256": "4f98cbecb4f074da48b51034102216fbadc60e94563089cc43f3c62814c29198",
+  "terrainLockSHA256": "a3b1accfdaf75a373349c6408f3b4e3aece46cd350288a1d252eb66c84f1d399",
+  "validation": "validation.json"
+}

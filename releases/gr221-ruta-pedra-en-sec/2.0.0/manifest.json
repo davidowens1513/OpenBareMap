@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The nine formal GR221 Ruta de Pedra en Sec stages from Port d\u2019Andratx to Port de Pollen\u00e7a, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16670720,
+      "path": "releases/gr221-ruta-pedra-en-sec/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1019febb6195c608241cf695980f93fadad599a77998549b95826885bb1e936c",
+      "validation": {
+        "empty_tile_count": 218,
+        "logical_tiles_sha256": "633ba421a5e8a48568fc7955d47db9b7bd365359a4a96dd271e74a8ba3243caa",
+        "tile_count": 888
+      }
+    },
+    "grid": {
+      "bytes": 323584,
+      "path": "releases/gr221-ruta-pedra-en-sec/2.0.0/maps/grid.mbtiles",
+      "sha256": "4f4dc6939f9d8b86ccf888438d8793c944d495a33f579146be0720d57b31e472",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "221a9a56951054f6a98f0fe727bc5d8943fecddc945cc5c4e6ff25029634e453",
+        "tile_count": 907
+      }
+    },
+    "hillshade": {
+      "bytes": 1634304,
+      "path": "releases/gr221-ruta-pedra-en-sec/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "12955cf08fe05ffd88a1d771fc151e4d2a28bfe8a72906b32607a86bf497aad7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bf176e47d2689e887e29ab8391b36b42f3a7653f728f19808fff0647c1c94d7b",
+        "tile_count": 90
+      }
+    },
+    "topography": {
+      "bytes": 8613888,
+      "path": "releases/gr221-ruta-pedra-en-sec/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f7d4a4b287acf8ed7f04b8d8c688fb31218742cbc3d59724070fad1174ba2dc6",
+      "validation": {
+        "empty_tile_count": 3189,
+        "logical_tiles_sha256": "47d8368da3d0b6d0b8031a8d66d32194ac078a1f41e00d70c3b1e6a22a87cebf",
+        "tile_count": 3959
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6764544,
+    "path": "regions/gr221-ruta-pedra-en-sec/garmin/dist/OpenBareMap-GR221-Ruta-de-Pedra-en-Sec.img",
+    "sha256": "a8df4538037da2e1826f548d4080dddf31ff3dce0794d68fa413cf256b8a86ab"
+  },
+  "geometryReport": {
+    "path": "build/gr221-ruta-pedra-en-sec-geometry/geometry-report.json",
+    "sha256": "9b8daf36d607ed5c56671fe73fb3e4b6453d693bb64cf7fda1ac12153e16f0b7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26698453,
+    "footprintSHA256": "37f052afb530614765ce59a9b17cc1610659264c4b7c8a9a9e548dddb502b60e",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr221-ruta-pedra-en-sec/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "d6d3a0c9f5d622867b4fa9b7cdfb01c4c3d87a024bde9424189ff68fe9e3a693",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32465916,
+        "path": "regions/gr221-ruta-pedra-en-sec/android/OpenBareMap-Android.zip",
+        "sha256": "1425951f0ef9b14e87d2729255ec21cf633f292953cad0fddc5b5598802b19f5"
+      },
+      "checksumsSHA256": "2664098b103fe0ea4d4f70cc99d609f8e795231ca13c21c6283e81018a419cc5",
+      "manifestSHA256": "8435fe8e7373c459ca53116f194164ae890812093ff21786a20b0f20586bd7b4",
+      "path": "regions/gr221-ruta-pedra-en-sec/android",
+      "validationSHA256": "bc08c7d67a158018b2a6c416c4c00fcd08b518e3b55cd3391e75194c0d4f801b"
+    },
+    "ios": {
+      "checksumsSHA256": "ed0e9751141e9f271c2b55c16b1c29e7fa74d682732a8f532c6cdbf47d7dfa78",
+      "manifestSHA256": "10a9dc0a7d594cae105025e9b8d5013962fd28d04c4184df35600a32398b8aa1",
+      "path": "regions/gr221-ruta-pedra-en-sec/ios",
+      "validationSHA256": "26cb43b93aed4d48cb42f1a31660207e107d8c66d3f87a15c7d2252c6f12b2d8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr221-ruta-pedra-en-sec",
+  "styleSHA256": "0ff2aecb3ec45874b3a94992199d1bb866e90e907c34993544517cd6c4b04812",
+  "terrainLockSHA256": "2eb4064d2d4d36ba05d0efb5aa17c8c80084b1259cffc78a484bde21bc93510d",
+  "validation": "validation.json"
+}

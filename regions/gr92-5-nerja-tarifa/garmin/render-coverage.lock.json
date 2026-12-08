@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -5.719451216670847,
+    35.91631641549045,
+    -3.763339667348024,
+    36.862219163320646
+  ],
+  "contextEnvelope": [
+    -5.719451216670847,
+    35.91631641549045,
+    -3.763339667348024,
+    36.862219163320646
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 113978,
+    "path": "regions/gr92-5-nerja-tarifa/garmin/render-coverage.geojson",
+    "sha256": "3415b324de709c4eaeb3970de2eb76aee363a59620ee46caa9c2d43612237b47"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr92-5-nerja-tarifa/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5ea5c11c2863989e5ba91edeeef1797378dc2239c781b9f63365a1791ddbdff6"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -5.440402299999999,
+      36.1040126
+    ],
+    "middle": [
+      -5.476427139239781,
+      36.0702586534967
+    ],
+    "start": [
+      -5.526880799999999,
+      36.0357158
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr92-5-nerja-tarifa",
+  "transparentNativeMap": true
+}

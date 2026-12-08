@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The implemented GR92 route across Murcia from San Pedro del Pinatar towards \u00c1guilas, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18939904,
+      "path": "releases/gr92-4-san-pedro-pinatar-aguilas/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5516fc59e33e9e837c92f027dc67de31d8985df843e9a97ae8e40503001525b3",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "697a9719050c5fea17cbc98d2366fb3d5191b7c42c328465a48b1923d0f6ca58",
+        "tile_count": 767
+      }
+    },
+    "grid": {
+      "bytes": 438272,
+      "path": "releases/gr92-4-san-pedro-pinatar-aguilas/2.0.0/maps/grid.mbtiles",
+      "sha256": "30893cf1cee34987ef9f6138e3eea5f6c31299c2ad069a57ecf56a5f75ca51ac",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "37d06b015880732db62987102769b2e2620512ebd3db60ab2a67562348b89f0f",
+        "tile_count": 1185
+      }
+    },
+    "hillshade": {
+      "bytes": 1658880,
+      "path": "releases/gr92-4-san-pedro-pinatar-aguilas/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7f2b3ca8a300eb7cb2031a748d1b1bbe85efb9a9ae34b144167a63e0468072a9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ece0b196701ab9b0252ce92770fd2d5c38396de27a201fa34c3e9df9894438f8",
+        "tile_count": 114
+      }
+    },
+    "topography": {
+      "bytes": 6414336,
+      "path": "releases/gr92-4-san-pedro-pinatar-aguilas/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "89276ab9ee6b3d8144f14e050968d10bc75e656464e0b1bb9086e829d15e631e",
+      "validation": {
+        "empty_tile_count": 19780,
+        "logical_tiles_sha256": "15f5480e3861cd73d2f57c2cee302474564ab7731bdd895d16e9e80df70734bb",
+        "tile_count": 21681
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6530048,
+    "path": "regions/gr92-4-san-pedro-pinatar-aguilas/garmin/dist/OpenBareMap-GR92-4-San-Pedro-del-Pinatar-Aguilas.img",
+    "sha256": "16f6a203c47799837bf0ac64c11eea7710f187c8da8bf77c9fc6de33af557140"
+  },
+  "geometryReport": {
+    "path": "build/gr92-4-san-pedro-pinatar-aguilas-geometry/geometry-report.json",
+    "sha256": "fb5a3d52c960e3bd3bf2f22061573741b498c9b17f06a7f737d1a52b0efc1962"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 27370561,
+    "footprintSHA256": "4e3b05ead27fe4c1d0c276725c53b1bdfe448a5a2df41884ea3c0689f1fbfc1b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr92-4-san-pedro-pinatar-aguilas/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "e42668a8d875bb965445f512c142bb40e28d69c06e2532a630720b10ea4766bf",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32602086,
+        "path": "regions/gr92-4-san-pedro-pinatar-aguilas/android/OpenBareMap-Android.zip",
+        "sha256": "6046dd586ff49009f81217f583b07f092cdb0c32332a8365d7083479f1e94b88"
+      },
+      "checksumsSHA256": "4d1c2837d2b585c62b793c884be81532b32a5ad413800fa965c885ff3d4df80d",
+      "manifestSHA256": "75267717d5d81708aaa7c3e791d69298508e1934dbaa009cd078451143fbaacb",
+      "path": "regions/gr92-4-san-pedro-pinatar-aguilas/android",
+      "validationSHA256": "fff77a316820ee3ce7de22475b5d6a58f48e0e7c8714d6a90cca53b14d5f4f91"
+    },
+    "ios": {
+      "checksumsSHA256": "7af83a37bb6990c6e6ac94ac3ba49501d714dccb18845b658009cf8084e299ca",
+      "manifestSHA256": "ac8e9735588ca9ff33411006bbedd4ec18e2917c6419b0d7dd44e96661d9b5ea",
+      "path": "regions/gr92-4-san-pedro-pinatar-aguilas/ios",
+      "validationSHA256": "31efa5e1e31b7dfe2796d12d0f978cd1542a3d3a317837ac0e4e8a5cf6578886"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr92-4-san-pedro-pinatar-aguilas",
+  "styleSHA256": "73969e8674b89c2409e209d27dcf6f57ee76a6f103fbed12c90639c9f026e866",
+  "terrainLockSHA256": "3decc23c9241f46300cbba82a4e666fe9a8029422cd77a5ac989c2293029391f",
+  "validation": "validation.json"
+}

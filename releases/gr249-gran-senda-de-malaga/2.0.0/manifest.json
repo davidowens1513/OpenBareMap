@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete 35-stage GR249 Gran Senda de M\u00e1laga circuit, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 59490304,
+      "path": "releases/gr249-gran-senda-de-malaga/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1344c0709746a10523dfb3dd2a4bc8578c9e5097b5483298a6d5b423eaf31150",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "cfb3e7aac4017188ee0d8aac21f30a6f41c0d51239f28d48771cc1974e1616ac",
+        "tile_count": 2873
+      }
+    },
+    "grid": {
+      "bytes": 1175552,
+      "path": "releases/gr249-gran-senda-de-malaga/2.0.0/maps/grid.mbtiles",
+      "sha256": "ee9190879f2ef0e70969f11a8ddbde0cf2823935b666c958ea1f0eb5907aa917",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "49eaaf6b33903472a2bf30091e9be0451e498cad550903147f60d2d5de6a5995",
+        "tile_count": 3180
+      }
+    },
+    "hillshade": {
+      "bytes": 8454144,
+      "path": "releases/gr249-gran-senda-de-malaga/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2a8c99d1cd0b0c14131414a98a81241862b9f570b78174ea8a4ffd2065b1abef",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "850c9b5599d080c65fa87c95a8f0c6dd7dfe4c699215743b7de5451ed43b5caf",
+        "tile_count": 261
+      }
+    },
+    "topography": {
+      "bytes": 44302336,
+      "path": "releases/gr249-gran-senda-de-malaga/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5fed59390fa004d9a312433ed4cc71584336f8112397717c0ecf78a560ee5972",
+      "validation": {
+        "empty_tile_count": 47182,
+        "logical_tiles_sha256": "90032f79ba27b5949d14906dbfffdd21e149beb513f5a10337c06852b3570b32",
+        "tile_count": 53019
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28948480,
+    "path": "regions/gr249-gran-senda-de-malaga/garmin/dist/OpenBareMap-GR249-Gran-Senda-de-Malaga.img",
+    "sha256": "77adc5688dd2c4b40fdf5e45848ec098ab5571ff9609c6f3c6478e5dafbdc022"
+  },
+  "geometryReport": {
+    "path": "build/gr249-gran-senda-de-malaga-geometry/geometry-report.json",
+    "sha256": "07617db2e000723ca8fc1c66a2a4e994f83acec301e806e989473c7d1907864f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 62831925,
+    "footprintSHA256": "b82e928b1540d5669a4d6f3fd088c16805b1c0db5fd543b415301346a49d763c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr249-gran-senda-de-malaga/spain-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "f73fba238d274a710d19a460b824663501c3d491ab95e54d7de80615032ac1a4",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 120556824,
+        "path": "regions/gr249-gran-senda-de-malaga/android/OpenBareMap-Android.zip",
+        "sha256": "dc8cf987278678421c7c81a83e20a74c99d25ff8602635e2a82585632b5af1cf"
+      },
+      "checksumsSHA256": "5de618e8fdba8f95137ca87e6751e555201e8b8990f307bfc259478fd0a05314",
+      "manifestSHA256": "a9c7eaf8a81f0d0596b5df7321ca8afa68498e4bcc3ab6dc407b53e5ab5457a3",
+      "path": "regions/gr249-gran-senda-de-malaga/android",
+      "validationSHA256": "3a7a7c269bdd123448d19a971ef642d34cfe856e2c6027416cf862a622fb8ca7"
+    },
+    "ios": {
+      "checksumsSHA256": "df5daa61a46d22c485d2b1f177888ada0f725fbeebaa62a259d416a92eea31d1",
+      "manifestSHA256": "593f2585e7b50d988259ba249dee89676452a8485bbbb6da75bf11f6496d57df",
+      "path": "regions/gr249-gran-senda-de-malaga/ios",
+      "validationSHA256": "a71f6d96a4fb2de51ebc99b69c4e4901c97848f764166fd54f38a8dcc1b05537"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr249-gran-senda-de-malaga",
+  "styleSHA256": "067e1ea2c4571c61f37c0efd6fa547d101cb3f29fa0e7e536313d5922817010a",
+  "terrainLockSHA256": "bee530a468cbf9ca495f6956b1fcf36a99b46d5ec6179f3f165934d1e71c0abe",
+  "validation": "validation.json"
+}
