@@ -244,10 +244,10 @@ MAP_SETS = (
     {
         'slug': 'st-olav-ways',
         'title': 'St Olav Ways',
-        'kind': 'Route set',
+        'kind': 'Map collection',
         'flags': '🇳🇴 🇸🇪',
         'country': 'Norway / Sweden',
-        'description': 'Eight land-based St Olav pilgrimage routes presented as thirteen numbered maps. The mixed land-and-sea Kystpilegrimsleia is excluded.',
+        'description': 'Eight land-based St Olav pilgrimage routes. Gudbrandsdalsleden and St. Olavsleden each use three maps, and Østerdalsleden uses two. The mixed land-and-sea Kystpilegrimsleia is excluded.',
         'members': ST_OLAV_WAYS,
         'packageName': 'St-Olav-Ways',
         'packageVersion': '1.0.0',
@@ -338,6 +338,23 @@ MAP_SETS = (
         'packages': package_urls('us-national-parks', 'US-National-Parks', '1.1.0'),
     },
 )
+
+REVISED_PACKAGE_VERSIONS = {
+    'transcaucasian-trail': '1.0.1',
+    'continental-divide-trail': '1.0.1',
+    'via-alpina-red-trail': '1.0.1',
+    'wales-coast-path': '1.0.1',
+    'arizona-trail': '1.0.1',
+    'pacific-northwest-trail': '1.0.1',
+    'new-zealand-great-walks': '1.0.1',
+    'st-olav-ways': '1.0.1',
+    'heysen-trail': '1.0.1',
+}
+for _item in MAP_SETS:
+    if _item['slug'] in REVISED_PACKAGE_VERSIONS:
+        _item['packageVersion'] = REVISED_PACKAGE_VERSIONS[_item['slug']]
+        _item['packages'] = package_urls(
+            _item['slug'], _item['packageName'], _item['packageVersion'])
 
 MAP_SETS_BY_SLUG = {item['slug']: item for item in MAP_SETS}
 MAP_SET_URLS = ('/sets/', *(f'/sets/{item["slug"]}/' for item in MAP_SETS))

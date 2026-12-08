@@ -12,12 +12,16 @@ from stage_map_collection import collection_cli
 from stage_mountain_editions import preview_url
 
 
-def add_rows(text, header, rows):
+def add_rows(text, header, rows, identifiers=()):
     start = text.index(header)
     end = text.index('\n\n', start)
     table = text[start:end].splitlines()
     labels = {row.split('|')[1].strip() for row in rows}
-    table = [line for line in table if line.split('|')[1].strip() not in labels]
+    table = [
+        line for line in table
+        if line.split('|')[1].strip() not in labels
+        and not any(identifier in line for identifier in identifiers)
+    ]
     return text[:start] + '\n'.join([*table, *rows]) + text[end:]
 
 
@@ -45,12 +49,15 @@ def record_editions(output, regions):
         preview = preview_url(region)
         previews.append(f'| {label} | [Open map preview]({preview}) | '
                         f'[Map key]({preview.removesuffix("index.html")}legend.html) |')
-    for header, rows in (
-        ('| Region | iOS Bundle | Android Bundle | Garmin |', downloads),
-        ('| Region | Coverage |', coverage),
-        ('| Region | Map preview | Zoomable key |', previews),
+    for header, rows, identifiers in (
+        ('| Region | iOS Bundle | Android Bundle | Garmin |', downloads,
+         tuple(f'/OpenBareMap/{region}/' for region in regions)),
+        ('| Region | Coverage |', coverage,
+         tuple(f'(regions/{region}/active-map.json)' for region in regions)),
+        ('| Region | Map preview | Zoomable key |', previews,
+         tuple(f'/OpenBareMap/{region}/' for region in regions)),
     ):
-        text = add_rows(text, header, rows)
+        text = add_rows(text, header, rows, identifiers)
     path.write_text(text)
     return ['README.md']
 

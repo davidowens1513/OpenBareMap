@@ -845,6 +845,21 @@ homepage search records, and rebuild the sitemap and download-statistics
 catalogue. A set is not complete if users must download its member maps one by
 one.
 
+Numbering describes consecutive maps of one named route, never a map's position
+inside a broader collection. Use `Route name 1/X From–To` with no square
+brackets, and put the number immediately after the common route name so the
+apps' natural title sort keeps every stage together and in order. A route that
+fits one map stays unnumbered. When a collection contains several different
+routes, number each multi-map route independently: for example,
+Gudbrandsdalsleden uses `1/3`–`3/3`, Østerdalsleden uses `1/2`–`2/2`, and the
+single-map Borgleden is unnumbered. Do not label independent New Zealand Great
+Walks `1/10`–`10/10`; ten is the collection size, not a route-stage count.
+Before publication, validate the visible iOS and Android catalogue titles and
+their natural sort order, then carry the same route identity through app bundle
+display names, Garmin names and filenames, complete set packages, map pages,
+Explore pages, the sitemap and download statistics. `tests/test_map_sets.py`
+enforces these distinctions for registered sets.
+
 Only add an edition to **Long Distance Walks** when the named walk is a dedicated
 route overlay in the map: the profile must declare `routeCorridor` and
 `routeOverlayLabel`, and the corresponding route GeoJSON must be present. A map

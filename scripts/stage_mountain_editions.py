@@ -136,7 +136,10 @@ def stage(output, website, *, regions=REGIONS, render=render_homepage, archive=A
         mobile = json.loads((products / 'kits' / region / 'manifest.json').read_text())
         for platform, entry in mobile.items():
             source = checked(ROOT / entry['localPath'], entry['sha256'])
-            release_dir = release / 'app-bundles-v1' / platform
+            key_parts = entry['r2Key'].split('/')
+            if key_parts[:3] != ['OpenBareMap', region, p['mapVersion']] or key_parts[4] != platform:
+                raise ValueError(f'Unexpected app-bundle key for {region}: {entry["r2Key"]}')
+            release_dir = release / key_parts[3] / platform
             release_dir.mkdir(parents=True, exist_ok=True)
             add_to_archive(release_dir, source)
             path = release_dir / source.name

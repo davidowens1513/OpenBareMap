@@ -10,11 +10,11 @@ from regions import PENDING_POLYLINE_TRAILS, REGIONS
 WORK = ROOT / 'work/pending-polyline-trails'
 
 
-def update_numbered_existing(region, number):
+def restore_independent_name(region):
     path = ROOT / 'regions' / region / 'region.json'
     metadata = json.loads(path.read_text())
     base = metadata['label'].split(' [', 1)[0]
-    metadata['label'] = f'{base} {number}'
+    metadata['label'] = base
     metadata['name'] = f'OpenBareMap {metadata["label"]}'
     if 'island' in metadata.get('destinationLabels', {}):
         metadata['destinationLabels']['island'] = metadata['label']
@@ -68,8 +68,8 @@ def main():
         raise ValueError('Preview selector and registered website maps differ')
     write(previews_path, [previews[region] for region in REGIONS])
 
-    update_numbered_existing('lake-waikaremoana-track', '[1/10]')
-    update_numbered_existing('paparoa-track', '[9/10]')
+    restore_independent_name('lake-waikaremoana-track')
+    restore_independent_name('paparoa-track')
 
     plan['gate'] = 'BareGPS Worldwide 2.0.2 approved; full catalogue publication allowed'
     plan['status'] = ('approved and published for map-file, website and app-catalogue delivery; '

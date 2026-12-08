@@ -46,7 +46,7 @@ def archive_tree(payload,target):
     with zipfile.ZipFile(target) as archive:
         if archive.testzip():raise ValueError('Archive CRC failure')
 
-def build_one(region,output,platforms=('ios','android')):
+def build_one(region,output,platforms=('ios','android'),release_path=VERSION):
     p=profile(region);records={};title={'ireland':'Ireland','england-wales':'England-Wales','scotland':'Scotland','sierra-nevada':'Sierra-Nevada','pyrenees':'Pyrenees','dolomites':'Dolomites','faroe-islands':'Faroe-Islands','norway-south':'Norway-South','norway-central':'Norway-Central','norway-north':'Norway-North'}.get(region,p['label'].replace(' - ','-').replace(' & ','-').replace(' ','-'))
     title=p.get('appBundleName',title)
     directory=output/region;directory.mkdir(parents=True,exist_ok=True)
@@ -90,7 +90,7 @@ def build_one(region,output,platforms=('ios','android')):
         filename=f'OpenBareMap-{title}-'+('iOS' if platform=='ios' else 'Android')+'-Bundle.zip'
         print(region,platform,'assembling integration kit',flush=True)
         archive_tree(payload,dest/filename)
-        prefix=f'OpenBareMap/{region}/{p["mapVersion"]}/{VERSION}/{platform}/'
+        prefix=f'OpenBareMap/{region}/{p["mapVersion"]}/{release_path}/{platform}/'
         item={'url':BASE+prefix+filename,'instructionsURL':BASE+prefix+'instructions.txt','r2Key':prefix+filename,'localPath':str((dest/filename).relative_to(ROOT)),'bytes':(dest/filename).stat().st_size,'sha256':digest(dest/filename),'instructionsSHA256':digest(dest/'instructions.txt'),'mapManifestSHA256':digest(source/folder/'manifest.json'),'datasets':manifest.get('datasets',manifest.get('databases'))}
         records[platform]=item
         (dest/'SHA256SUMS.txt').write_text(item['sha256']+'  '+filename+'\n'+item['instructionsSHA256']+'  instructions.txt\n')
@@ -100,8 +100,8 @@ def build_one(region,output,platforms=('ios','android')):
     return region,records
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'work'/VERSION);parser.add_argument('--platforms',nargs='+',choices=['ios','android'],default=['ios','android']);parser.add_argument('--regions',nargs='+',choices=REGIONS,default=[r for r in REGIONS if region_path(r,'active-map.json').is_file()]);parser.add_argument('--catalog',type=Path,default=ROOT/'distribution'/VERSION/'catalog.json');args=parser.parse_args();args.output=args.output.resolve();args.output.mkdir(parents=True,exist_ok=True)
-    with ThreadPoolExecutor(max_workers=2) as pool:records=dict(pool.map(lambda r:build_one(r,args.output,args.platforms),args.regions))
+    parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'work'/VERSION);parser.add_argument('--platforms',nargs='+',choices=['ios','android'],default=['ios','android']);parser.add_argument('--regions',nargs='+',choices=REGIONS,default=[r for r in REGIONS if region_path(r,'active-map.json').is_file()]);parser.add_argument('--catalog',type=Path,default=ROOT/'distribution'/VERSION/'catalog.json');parser.add_argument('--release-path',default=VERSION,help='Versioned R2 directory used for these integration bundles');args=parser.parse_args();args.output=args.output.resolve();args.output.mkdir(parents=True,exist_ok=True)
+    with ThreadPoolExecutor(max_workers=2) as pool:records=dict(pool.map(lambda r:build_one(r,args.output,args.platforms,args.release_path),args.regions))
     records={region:json.loads((args.output/region/'manifest.json').read_text()) for region in REGIONS if (args.output/region/'manifest.json').exists()}
     args.catalog.parent.mkdir(parents=True,exist_ok=True)
     existing=json.loads(args.catalog.read_text())['regions'] if args.catalog.exists() else {}

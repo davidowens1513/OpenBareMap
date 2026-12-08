@@ -11,6 +11,8 @@ from datetime import datetime, timezone
 import json
 from math import ceil, floor
 from pathlib import Path
+import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
@@ -31,6 +33,13 @@ INPUTS = ROOT / 'data/regions/pending-polyline-trails-inputs'
 WORK = ROOT / 'work/pending-polyline-trails'
 BUFFER_METRES = 10_000
 OSM_CREDIT = 'Route alignment: OpenStreetMap contributors, ODbL.'
+
+
+def bundle_name(label):
+    label = label.translate(str.maketrans({'Ø': 'O', 'ø': 'o', '–': '-'}))
+    ascii_label = unicodedata.normalize('NFKD', label).encode('ascii', 'ignore').decode()
+    ascii_label = ascii_label.replace('/', '-of-').replace('&', 'and')
+    return re.sub(r'[^A-Za-z0-9]+', '-', ascii_label).strip('-')
 
 ROUTE_INPUTS = {
     'gr20': ROOT / 'data/regions/corsica/corse-261117.osm.pbf',
@@ -411,7 +420,7 @@ def emit(spec, route, provenance):
 
 def numbered(project, index, total, start, finish, family, zone, sources, country,
              *, language='en', glyphs=None, ice=False):
-    number = f'[{index}/{total}]'
+    number = f'{index}/{total}'
     label = f'{project} {number} {start[0]}–{finish[0]}'
     slug_project = project.lower().replace('’', '').replace(' ', '-').replace('(', '').replace(')', '')
     slug = f'{slug_project}-{index}-{start[0]}-{finish[0]}'.lower()
@@ -459,17 +468,19 @@ def kml_route(path):
 
 def set_member(set_name, title, index, total, slug, family, zone, sources, country,
                start, finish, coverage, *, language='en', glyphs=None, ice=False,
-               official=None, crs=None, grid_name=None):
-    number = f'[{index}/{total}]'
+               official=None, crs=None, grid_name=None, numbered=True):
+    label = f'{set_name} {index}/{total} {title}' if numbered else title
     spec = {
-        'slug': slug, 'label': f'{title} {number}', 'overlay': title,
-        'bundle': f'{set_name.replace(" ", "-")}-{index}-of-{total}',
+        'slug': slug, 'label': label, 'overlay': title,
+        'bundle': (f'{set_name.replace(" ", "-")}-{index}-of-{total}' if numbered
+                   else title.replace(' ', '-')),
         'family': family, 'zone': zone, 'sources': sources, 'country': country,
         'start': start, 'finish': finish, 'coverage': coverage,
         'official': official or OFFICIAL[set_name.lower().replace(' ', '-')],
         'language': language,
         'glyphs': glyphs or 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',
-        'ice': ice, 'garminName': f'OpenBareMap {title} {index}-{total}'[:50],
+        'ice': ice, 'garminName': (f'OpenBareMap {label}' if not numbered else
+                                  f'OpenBareMap {title} {index}-{total}')[:50],
     }
     if crs:
         spec['crs'] = crs
@@ -768,7 +779,8 @@ def prepare_all():
             ['new-zealand'], 'New Zealand', start, finish,
             f'The complete {title}, with 10 km of offline topographic coverage on each side of the mapped route.',
             glyphs=maori, ice=True, official=OFFICIAL['new-zealand-great-walks'],
-            crs='EPSG:2193', grid_name='New Zealand Transverse Mercator 2000')
+            crs='EPSG:2193', grid_name='New Zealand Transverse Mercator 2000',
+            numbered=False)
         if slug == 'abel-tasman-coast-track':
             # The geometric midpoint falls in a tidal inlet at low overview
             # zooms; use a stable inland context point for land validation.
@@ -853,6 +865,16 @@ def prepare_all():
             f'{title}, with 10 km of offline topographic coverage on each side of the mapped route.',
             glyphs=nordic_glyphs, ice=True, crs='EPSG:25833',
             grid_name='ETRS89 / UTM zone 33N')
+        if offset < 3:
+            spec['label'] = f'Gudbrandsdalsleden {offset + 1}/3 ' + title.removeprefix('Gudbrandsdalsleden ')
+        elif offset < 6:
+            spec['label'] = f'St. Olavsleden {offset - 2}/3 ' + title.removeprefix('St. Olavsleden ')
+        elif offset in (8, 9):
+            spec['label'] = f'Østerdalsleden {offset - 7}/2 ' + title.removeprefix('Østerdalsleden ')
+        else:
+            spec['label'] = title
+        spec['bundle'] = bundle_name(spec['label'])
+        spec['garminName'] = f'OpenBareMap {spec["label"]}'[:50]
         results.append(emit(spec, route, provenance))
 
     # Laugavegur and Fimmvörðuháls are intentionally one continuous edition.
@@ -890,7 +912,7 @@ def prepare_all():
     for index, (south, north) in enumerate(heysen_bands):
         start, finish = heysen_points[index:index + 2]
         spec = set_member(
-            'Heysen Trail', f'Heysen Trail {start[0]}–{finish[0]}', index + 1, 8,
+            'Heysen Trail', f'{start[0]}–{finish[0]}', index + 1, 8,
             f'heysen-trail-{index + 1}-{start[0]}-{finish[0]}'.lower().replace(' ', '-'),
             5144 + index, 54, ['south-australia'], 'Australia', start, finish,
             f'The Heysen Trail from {start[0]} to {finish[0]}, with a 10 km route corridor.',
@@ -981,8 +1003,8 @@ def main():
             {'name': 'New Zealand Great Walks', 'editions': 10, 'pendingEditions': 8,
              'mapSet': True,
              'retainedExistingMembers': [
-                 {'region': 'lake-waikaremoana-track', 'futureLabel': 'Lake Waikaremoana Track [1/10]'},
-                 {'region': 'paparoa-track', 'futureLabel': 'Paparoa Track [9/10]'},
+                 {'region': 'lake-waikaremoana-track', 'futureLabel': 'Lake Waikaremoana Track'},
+                 {'region': 'paparoa-track', 'futureLabel': 'Paparoa Track'},
              ],
              'exclusion': 'Whanganui Journey is a paddle route, not a walking track'},
             {'name': 'St Olav Ways', 'editions': 13, 'mapSet': True,

@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from catalogue_presentation import website_countries
 from map_sets import MAP_SETS, MAP_SETS_BY_SLUG, render_map_set_pages, render_set_page
 from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
+from stage_mediterranean_islands_batch import add_rows
 
 
 class MapSetsTest(unittest.TestCase):
@@ -32,6 +33,22 @@ class MapSetsTest(unittest.TestCase):
         self.assertEqual(len(MAP_SETS_BY_SLUG['ireland-national-parks']['members']), 8)
         self.assertEqual(len(MAP_SETS_BY_SLUG['us-national-parks']['members']), 19)
 
+    def test_readme_rows_replace_renamed_region_by_stable_identifier(self):
+        header = '| Region | iOS Bundle | Android Bundle | Garmin |'
+        text = (
+            header + '\n'
+            '| --- | --- | --- | --- |\n'
+            '| Old display name | [Download](https://downloads.appsbyonzy.dev/'
+            'OpenBareMap/example-region/2.0.0/app-bundles-v1/ios/old.zip) | A | G |\n\n'
+        )
+        replacement = (
+            '| New display name | [Download](https://downloads.appsbyonzy.dev/'
+            'OpenBareMap/example-region/2.0.0/app-bundles-v1-r2/ios/new.zip) | A | G |'
+        )
+        updated = add_rows(text, header, [replacement], ('/OpenBareMap/example-region/',))
+        self.assertNotIn('Old display name', updated)
+        self.assertEqual(updated.count('New display name'), 1)
+
     def test_transcaucasian_set_contains_only_implemented_sections(self):
         self.assertEqual(len(MAP_SETS_BY_SLUG['transcaucasian-trail']['members']), 12)
 
@@ -51,6 +68,43 @@ class MapSetsTest(unittest.TestCase):
                 self.assertTrue(metadata.get('routeOverlayLabel'), region)
                 overlay = region_path(region, route_overlay_id(metadata) + '.geojson')
                 self.assertTrue(overlay.is_file(), region)
+
+    def test_route_stage_names_sort_in_set_order(self):
+        for item in MAP_SETS:
+            if item['kind'] != 'Route set':
+                continue
+            total = len(item['members'])
+            for index, region in enumerate(item['members'], 1):
+                label = profile(region)['label']
+                self.assertTrue(
+                    label.startswith(f'{item["title"]} {index}/{total}'),
+                    f'{region}: {label}',
+                )
+                self.assertNotRegex(label, rf'\[{index}/{total}\]')
+
+    def test_new_zealand_great_walks_are_independent_names(self):
+        item = MAP_SETS_BY_SLUG['new-zealand-great-walks']
+        total = len(item['members'])
+        for index, region in enumerate(item['members'], 1):
+            self.assertNotIn(f'{index}/{total}', profile(region)['label'])
+
+    def test_st_olav_numbering_is_per_route_not_per_collection(self):
+        item = MAP_SETS_BY_SLUG['st-olav-ways']
+        self.assertEqual(item['kind'], 'Map collection')
+        labels = [profile(region)['label'] for region in item['members']]
+        self.assertEqual(
+            [label.split(' ', 2)[:2] for label in labels[:3]],
+            [['Gudbrandsdalsleden', '1/3'], ['Gudbrandsdalsleden', '2/3'],
+             ['Gudbrandsdalsleden', '3/3']],
+        )
+        self.assertTrue(labels[3].startswith('St. Olavsleden 1/3 '))
+        self.assertTrue(labels[4].startswith('St. Olavsleden 2/3 '))
+        self.assertTrue(labels[5].startswith('St. Olavsleden 3/3 '))
+        self.assertEqual(labels[6], 'Borgleden Vassbotten–Oslo')
+        self.assertEqual(labels[7], 'Tunsbergleden Larvik–Oslo')
+        self.assertTrue(labels[8].startswith('Østerdalsleden 1/2 '))
+        self.assertTrue(labels[9].startswith('Østerdalsleden 2/2 '))
+        self.assertFalse(any('/13' in label for label in labels))
 
     def test_set_page_links_every_member_once(self):
         for item in MAP_SETS:
