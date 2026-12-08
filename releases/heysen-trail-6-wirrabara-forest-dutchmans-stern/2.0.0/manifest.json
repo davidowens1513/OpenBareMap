@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Heysen Trail from Wirrabara Forest to Dutchmans Stern, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2068480,
+      "path": "releases/heysen-trail-6-wirrabara-forest-dutchmans-stern/2.0.0/maps/basemap.mbtiles",
+      "sha256": "731d74b211d9cee6020ddca3914afe8cb0f28336ac4a303d6bf20652f7d285da",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "318dd7d129ba423587220ac047c3878a7343e3526c44eec35c9211941735c513",
+        "tile_count": 742
+      }
+    },
+    "grid": {
+      "bytes": 299008,
+      "path": "releases/heysen-trail-6-wirrabara-forest-dutchmans-stern/2.0.0/maps/grid.mbtiles",
+      "sha256": "ca1ca987e5e95d60d896084c12214b0ed702ff219350d4417adfa4e81d301c89",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ba9f85e145742882ade5cc21dcea5027fc0c004e09797204b32e4d93eea233aa",
+        "tile_count": 758
+      }
+    },
+    "hillshade": {
+      "bytes": 1937408,
+      "path": "releases/heysen-trail-6-wirrabara-forest-dutchmans-stern/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cbe87dcc652241aef6f6c7949f173f5f02708ce4e0ed7d90155b9ff51ae323c9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "553562d16d24946996b5bf7d91d2f530f88aff00295844afd2c56839c1f723a6",
+        "tile_count": 69
+      }
+    },
+    "topography": {
+      "bytes": 10362880,
+      "path": "releases/heysen-trail-6-wirrabara-forest-dutchmans-stern/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2a343fb516dd102198a8b7466819e88b3dffb6d504be1d18d77bf13b83d567e9",
+      "validation": {
+        "empty_tile_count": 46955,
+        "logical_tiles_sha256": "9557eb110b063d940abc92930e40b8a11a68cf2ee891701dbfbcbd497f255037",
+        "tile_count": 50739
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3839488,
+    "path": "regions/heysen-trail-6-wirrabara-forest-dutchmans-stern/garmin/dist/OpenBareMap-Heysen-Trail-6-of-8.img",
+    "sha256": "ef14a9491c2f22005f83552d820d54c0dd4b1e1e41b0665295edfb0fe3ecab45"
+  },
+  "geometryReport": {
+    "path": "build/heysen-trail-6-wirrabara-forest-dutchmans-stern-geometry/geometry-report.json",
+    "sha256": "a07652a1db4409e783477828acf1c357c6e40a4f38b3fce469c0046bf5ee6b54"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1435875,
+    "footprintSHA256": "92d6663e14bcb625a4d89a52a23cc3b6bc012985eda4af482c2f5262851f7097",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/heysen-trail-6-wirrabara-forest-dutchmans-stern/south-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "e2ca449e4299c6fdb833bd5c65b3664387f4a68104c80216687bad1a3a3f631f",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/south-australia/south-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 19649239,
+        "path": "regions/heysen-trail-6-wirrabara-forest-dutchmans-stern/android/OpenBareMap-Android.zip",
+        "sha256": "d418ed091fcf69f6acca7536bff27c18f7347d25ca32fea041b69cb9dd9df04e"
+      },
+      "checksumsSHA256": "7bc2a3c73234e2a7d10d2f8e686b795371c069beb7763bc2925d97212b734e1e",
+      "manifestSHA256": "e4d4a790ac25abf13e2eceb76f6cd128e4a2e5ad98cdd13190f4bc9365fcf54b",
+      "path": "regions/heysen-trail-6-wirrabara-forest-dutchmans-stern/android",
+      "validationSHA256": "6c19353b0e38845444ebf9f504733881a689ef2a8ea1078480e1e5c71adee3ea"
+    },
+    "ios": {
+      "checksumsSHA256": "dae51c8b8d7523b5e858d9a1ccfd0fb748b585efffac06fba13e42e053bc7f3d",
+      "manifestSHA256": "ce812b908f835d799a1bbe3d85be0ae43efb5425624536f79ec12b365af744eb",
+      "path": "regions/heysen-trail-6-wirrabara-forest-dutchmans-stern/ios",
+      "validationSHA256": "a15eb4546952f6ce34b5260a0196737a6d5b62a68a6d35440db529c8fd6fe284"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "heysen-trail-6-wirrabara-forest-dutchmans-stern",
+  "styleSHA256": "b4332a6da21b06cf7baed22df6297e32f3a02dd3d79176684cceef0812da134d",
+  "terrainLockSHA256": "cce70147602d507cbbf1e48dab670f0edc642a35396ed354b80e3ea5f439e266",
+  "validation": "validation.json"
+}

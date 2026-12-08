@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Kepler Track, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5779456,
+      "path": "releases/kepler-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0a96e67ef5c2aece1b92d7849d72dcc60b8f4a14142556d58d1ab0abf85de892",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5137068403f64ec91a386fff1a94fe88edd3ad7f57c217fcf4f7b3f807db1461",
+        "tile_count": 490
+      }
+    },
+    "grid": {
+      "bytes": 184320,
+      "path": "releases/kepler-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "2fd53a17df0f98a6774699fa893f182733b6fdd486bc46f2c18d4917bbc50bfd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f6399f62c3438f3ee64bf5decb03e1e45e374f85250ca9a4f7b27131d2159c99",
+        "tile_count": 469
+      }
+    },
+    "hillshade": {
+      "bytes": 1191936,
+      "path": "releases/kepler-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5130f482fba40427120b30ca290846c6c69a154c58f4cdda723704d18efc4785",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8146f45da60e5fd876d2fd54ec3395eda22454023dbd77109ef216501c1354d4",
+        "tile_count": 45
+      }
+    },
+    "topography": {
+      "bytes": 7409664,
+      "path": "releases/kepler-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "96a83f8e56f5d9baacf7900ea32970f7c091e0f8dca599404e8dfa1a78a5a2e6",
+      "validation": {
+        "empty_tile_count": 19698,
+        "logical_tiles_sha256": "f3fbc81cb6d57554a184afc63a43f86245a46a203c24e4a18eec51dd557054d2",
+        "tile_count": 21430
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3557888,
+    "path": "regions/kepler-track/garmin/dist/OpenBareMap-New-Zealand-Great-Walks-7-of-10.img",
+    "sha256": "93dacc140882addb85939988ac354bd28f652cbd00f88906c55c627a77395821"
+  },
+  "geometryReport": {
+    "path": "build/kepler-track-geometry/geometry-report.json",
+    "sha256": "73bc57fc49445f5143a11f482438f03d0fdd898eda164307f7aeebaf1b16fbce"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3779031,
+    "footprintSHA256": "d71f94896ac28d90aad5810d2fba1711838b49d08e2f783e0ee4cb34f3c42b6a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/kepler-track/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "5fe4b007a40258e7d46335d6f0d2a41e46af2aa1fb66d46f18bf19a9b5953be2",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 19711399,
+        "path": "regions/kepler-track/android/OpenBareMap-Android.zip",
+        "sha256": "7e0b74551a66b7d43e50a209ec980daca2a9bb1dff55341ba716e5028e274b98"
+      },
+      "checksumsSHA256": "7adea168b850d1664b54bd94f68114db9fdd31e95d88fee7f907589f9b497ca0",
+      "manifestSHA256": "fbcad8607d951fb57fa02a94218e36551f0b13cb8c10d02dfcf98f9603c91efd",
+      "path": "regions/kepler-track/android",
+      "validationSHA256": "23d1b5459fb7983c2c035e612859c477062d3171c8958288afe42df6b695cca7"
+    },
+    "ios": {
+      "checksumsSHA256": "8c8d2d5b9c6aa5cb2722b1d5e7f5f341be22d5ddcd7af6646da1a46398cb9f34",
+      "manifestSHA256": "1f5a8f7b41df65daf5926b520b8bb00de0ce4d28944950468fd2395cbfb17317",
+      "path": "regions/kepler-track/ios",
+      "validationSHA256": "c5aed5dddb58b8e37d7174c96875b3bb66c15024de38c692b29d397e8e3b5d91"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "kepler-track",
+  "styleSHA256": "2a79003258118a0dc67cbfc2d8584c7377c2874d1b2715874c0b8d8ae7d48a99",
+  "terrainLockSHA256": "682837047a607005ead8c55e4a60a9c7e73e6925b2b27f4d8c5a675ae4d635df",
+  "validation": "validation.json"
+}

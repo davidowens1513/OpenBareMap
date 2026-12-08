@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Wolf Creek Pass to Leadville, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26603520,
+      "path": "releases/continental-divide-trail-4-wolf-creek-pass-leadville/2.0.0/maps/basemap.mbtiles",
+      "sha256": "59148cae35874e34c2b52653865d391c9dd19ef575f8778ed00aa946a08f6fc7",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "01ca403059fcbd666235e6fcfcfd6bdec8be3b5342851a0530f473ee1bc9d093",
+        "tile_count": 3076
+      }
+    },
+    "grid": {
+      "bytes": 1101824,
+      "path": "releases/continental-divide-trail-4-wolf-creek-pass-leadville/2.0.0/maps/grid.mbtiles",
+      "sha256": "bac35fa0486120259c12b4415d0af831c8efea801d99f0ab57afd2794d4b0b6c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ed5d9d30ef140b5a89e1d8ef9c7b652ff71fdfb0fc23da22fc77f5a4177fcdf5",
+        "tile_count": 3035
+      }
+    },
+    "hillshade": {
+      "bytes": 8966144,
+      "path": "releases/continental-divide-trail-4-wolf-creek-pass-leadville/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0d3d9cfe21739aa06f0a561ccca45720b625b21d20f6cd9e557029428e76bd9b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7c8b459644aadcf15d6adef5cc3452aa3bfaef157304deb6e0af05e42d6c0dfd",
+        "tile_count": 277
+      }
+    },
+    "topography": {
+      "bytes": 51707904,
+      "path": "releases/continental-divide-trail-4-wolf-creek-pass-leadville/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d98929d60da5d3cd4bbe32c364d9416f2695e256c271cadb3e53b529dab2cef7",
+      "validation": {
+        "empty_tile_count": 64071,
+        "logical_tiles_sha256": "633cdc1e1b93a765282b84ae90c7d65aa44e3458eff9e829a211b6b39a45fc6a",
+        "tile_count": 71637
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 29976576,
+    "path": "regions/continental-divide-trail-4-wolf-creek-pass-leadville/garmin/dist/OpenBareMap-Continental-Divide-Trail-4-of-10.img",
+    "sha256": "d1bb7e7175c2b9df571a83553d46797f451774efd0e91fc9d30a42ecc959ff6d"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-4-wolf-creek-pass-leadville-geometry/geometry-report.json",
+    "sha256": "c3e6a564b8c417a7a832de6415d2df5ae1022e366566bb755fd3252549b9eaeb"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17508557,
+    "footprintSHA256": "763459c045a1fa6ef0b674d6845567ba95ca5171f22b551d4af76ba5f0f5b420",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/continental-divide-trail-4-wolf-creek-pass-leadville/colorado-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "348be2b684cea39aadb017a00bce03427691bca0bc2f8f4979c46f823f1df35a",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/colorado/colorado-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 94761874,
+        "path": "regions/continental-divide-trail-4-wolf-creek-pass-leadville/android/OpenBareMap-Android.zip",
+        "sha256": "5788fdcd76e39ace355fe5052a5ced7a0a82755ebc2eaa175481bea8c9b648cb"
+      },
+      "checksumsSHA256": "ee847d4257cce8832244c7892eb3db7dac37ddee65b964dc4403026d6939122b",
+      "manifestSHA256": "9da74d61e18119fd9e97ed82ac3d2af4b9a816d1f1c64ea44e644831a0bbfe4f",
+      "path": "regions/continental-divide-trail-4-wolf-creek-pass-leadville/android",
+      "validationSHA256": "8b4e872cb758df10ee61224189a162ed4da26398db561038c72379da0600fd23"
+    },
+    "ios": {
+      "checksumsSHA256": "e6bc98bff5a4fd5a88e4e90396f506e88be21b69162fd231fef416c4c4d87644",
+      "manifestSHA256": "a081916f667c32c499ab003aa38e7b67a8e12c73718b44c4d7b9b0d1e9b1eba4",
+      "path": "regions/continental-divide-trail-4-wolf-creek-pass-leadville/ios",
+      "validationSHA256": "5c6870f5f282c1982db532b65f1067768b3ba91afe25c704aab0f60cdf9690ab"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-4-wolf-creek-pass-leadville",
+  "styleSHA256": "f7f090927b8987de005ab31d6f2a1294e1765b5da5512b5209e2734a905ffaf9",
+  "terrainLockSHA256": "10de89031efa7fa6a52cab84a4ed0714a989b55f76f385b35e6e5ad6750237e3",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "\u00d8sterdalsleden Rena & Trysil\u2013Tynset, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39616512,
+      "path": "releases/st-olav-ways-9-osterdalsleden-south/2.0.0/maps/basemap.mbtiles",
+      "sha256": "72164a85ee8f28fe5d53a49f9b7e1a6257b9717c7d951b687d38829eea7f51a9",
+      "validation": {
+        "empty_tile_count": 19,
+        "logical_tiles_sha256": "0996c2dc26447579ada701c99ce2f0bf4a890105496963676e52300c0c63be4d",
+        "tile_count": 5250
+      }
+    },
+    "grid": {
+      "bytes": 1495040,
+      "path": "releases/st-olav-ways-9-osterdalsleden-south/2.0.0/maps/grid.mbtiles",
+      "sha256": "ef60417cc6d28a682b756dd2a5d984d12a9a3438f99c5c9ff1805d9bfe109928",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c290861a0f819d8343469b3c3ab701af2150ed9811a2c7380d706a37b1428f3a",
+        "tile_count": 5153
+      }
+    },
+    "hillshade": {
+      "bytes": 9584640,
+      "path": "releases/st-olav-ways-9-osterdalsleden-south/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2a2459dbd29e2b9bffc0129693e17ecbe520a7a04ddcdb73655afb6e5c9f25a2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dcf3a49231b82c881f9c919b34a1406ba59935bd1ab73694eb391c8117321ec0",
+        "tile_count": 420
+      }
+    },
+    "topography": {
+      "bytes": 28573696,
+      "path": "releases/st-olav-ways-9-osterdalsleden-south/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "df831d00d6aefadbedeefe912fb9543fbe6df0f70d7ce88ae383083c94e37fac",
+      "validation": {
+        "empty_tile_count": 131491,
+        "logical_tiles_sha256": "0b7244ab299b60c6d842c5103eb5a6669a813062fcd5abf4ea6983f1d9f33a97",
+        "tile_count": 145521
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21313536,
+    "path": "regions/st-olav-ways-9-osterdalsleden-south/garmin/dist/OpenBareMap-St-Olav-Ways-9-of-13.img",
+    "sha256": "de24aded790d0dcc419bd54f3e948cd7389e4a616cf1292b3b18b1521abfa978"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-9-osterdalsleden-south-geometry/geometry-report.json",
+    "sha256": "fa359a18cde6aa7b06dcb77a74025009139a44332335af5448a6e04854a7d098"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16571525,
+    "footprintSHA256": "ac50b7ebbfb859232ee734cd429597c34c5f600096e9f3eb8ce63315435a8ee8",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-9-osterdalsleden-south/norway-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "a48e12cc19d90aea90bfe62d12778b14d8d88f27523df86dc47b8513a29fb868",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/norway/norway-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87994028,
+        "path": "regions/st-olav-ways-9-osterdalsleden-south/android/OpenBareMap-Android.zip",
+        "sha256": "efdfa4420711984c7c3762f52765792524d1696cd3840c1f9d8a6d800505e3a0"
+      },
+      "checksumsSHA256": "51c2eccfc1c62bcb8fbb0fc63c32625bfd02afdc4c68125de110b01349230a31",
+      "manifestSHA256": "21001edf7a1f4b11648e2d3450850a5c71abb9014bd1e0fa08d965a831da2cd1",
+      "path": "regions/st-olav-ways-9-osterdalsleden-south/android",
+      "validationSHA256": "5d171abe1aef7b71b9f0f1b3134bc973f1e96305074f0279f2beb0942ed9f661"
+    },
+    "ios": {
+      "checksumsSHA256": "5d86ce835f7ae511d8b53a5d5218819b5ee213875adc44abbd707a87acd2b88c",
+      "manifestSHA256": "287c8b073e8f03ee8209bb5953ab1a27d1c3fee6f24b58149e944cde914280c2",
+      "path": "regions/st-olav-ways-9-osterdalsleden-south/ios",
+      "validationSHA256": "1cec0d5d29b95e7ce542bfd57b4a388edd2120962713756081ebd8a56f79a00d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-9-osterdalsleden-south",
+  "styleSHA256": "8067575db75adc67a72d7aff8d9e2279881135c7f47eb3fa24465079e59929db",
+  "terrainLockSHA256": "0791f3595913c921690a2ea525e31a389a12eb9e529c5a926b651b567b947139",
+  "validation": "validation.json"
+}

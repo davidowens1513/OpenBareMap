@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Routeburn Track, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1617920,
+      "path": "releases/routeburn-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a2487a36c82e6fe1b03e464ab9c07974c2885348a4797d99e62ed8f7c01f0eb3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ba06e13a0239bd011859c3eec074ffa353443d91e22b497357011680597d1d43",
+        "tile_count": 413
+      }
+    },
+    "grid": {
+      "bytes": 155648,
+      "path": "releases/routeburn-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "e60a9b5e30b23f39858f2217ee55815a747a7ef2e5242d16254bc0e2311914a4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "36248e5a1079a1a32756da886054e19b0c83e287e9fdd6c2cf215d58285a5a27",
+        "tile_count": 400
+      }
+    },
+    "hillshade": {
+      "bytes": 1236992,
+      "path": "releases/routeburn-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "67993a9a7897f70c8e0609b8945ab46b4ac21133934f98683401bb65dbbacf5b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c72c9b6c91255248ebceb4664a753341efc9e64c1078f576ea2fa2cf5c7b06c8",
+        "tile_count": 45
+      }
+    },
+    "topography": {
+      "bytes": 10395648,
+      "path": "releases/routeburn-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8f7ae65bb8c82f61a0ddd50f4d4e2367d2220f242c4f6705feb2353a76aa07cd",
+      "validation": {
+        "empty_tile_count": 24636,
+        "logical_tiles_sha256": "113724f7c892d20ad8340b16a18b9596edf8f7e8c94112f8dcb751d41f28fd7c",
+        "tile_count": 26628
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3052032,
+    "path": "regions/routeburn-track/garmin/dist/OpenBareMap-New-Zealand-Great-Walks-5-of-10.img",
+    "sha256": "396efd1b8ed1d3469604f29f47c54ba200a454434de862e81075f7bfacb18a3c"
+  },
+  "geometryReport": {
+    "path": "build/routeburn-track-geometry/geometry-report.json",
+    "sha256": "a80f722c3423a86a049cb5f5d565abee14217830cce5cd1813db6a7d0f1a9b60"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3220499,
+    "footprintSHA256": "b6d64758cf660cacdb7b352b0f3874a4ee3f0aaeeef9401cd9600bcc72996cd3",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/routeburn-track/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "6299566967ee58314a174226df2895eeecaac0f7049703fce8d79390c0d33194",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 18251752,
+        "path": "regions/routeburn-track/android/OpenBareMap-Android.zip",
+        "sha256": "674253d5119fc8ccf2eb60855c1d3dea5dc4caa5f2b1f2d275c3829083f958e6"
+      },
+      "checksumsSHA256": "e632b6cdf9d6ec90e294d259abf69f73c029deeb97becac6181ef994aa28c669",
+      "manifestSHA256": "91690e970a4b996bae213b8433878c1fa1d1658d4317756746c868daaf272d3b",
+      "path": "regions/routeburn-track/android",
+      "validationSHA256": "db972a8e6250dc7044280890aa5363d7e6fde9e459051fec86c4dde384404676"
+    },
+    "ios": {
+      "checksumsSHA256": "a4a5be2180df94130b6b2bc7a303f2d64fc44ba9061061f6289a6f34e7879966",
+      "manifestSHA256": "31c792aa5fb74bfd05cddbd7edf088a8b636f5d5ce23766415b44cdc4f1fa749",
+      "path": "regions/routeburn-track/ios",
+      "validationSHA256": "38cb5d38e656ed0c5ee2cf288d78c75b27400cf425e7d867ad77b6cff8f3de97"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "routeburn-track",
+  "styleSHA256": "97fd633b53dce06b331721ec91226258fb5efd2b9dee7d01c5c273c8d2a157d9",
+  "terrainLockSHA256": "6316cb3eb60ee4d7a85a4d27c032faacdb3e48ac4b2c95a9cbe3725f840863d3",
+  "validation": "validation.json"
+}

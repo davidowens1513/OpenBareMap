@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Alpina Red Trail from Ceillac to Monaco, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 52011008,
+      "path": "releases/via-alpina-red-trail-8-ceillac-monaco/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0664a6351360710d48fa0670949a82fda68946f4bd4428e365f01c97c99430af",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "229eaa042ab354bd28b58b4b9aa30bb506d36be7448f562695ee99a4f509afdd",
+        "tile_count": 1557
+      }
+    },
+    "grid": {
+      "bytes": 548864,
+      "path": "releases/via-alpina-red-trail-8-ceillac-monaco/2.0.0/maps/grid.mbtiles",
+      "sha256": "dc8bb2226604a61b58965e998d7ea38123123f8ee5cf661acb54d832893498a2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c1aa4b074aa9f87b3df91412118ed001ea8b64722ed02d3b3baca711d1bb3909",
+        "tile_count": 1572
+      }
+    },
+    "hillshade": {
+      "bytes": 5001216,
+      "path": "releases/via-alpina-red-trail-8-ceillac-monaco/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f030ca18c8d51dcee2e9e44a39fad73094bbbebb27d2b667667ad3d3c6864ed8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "744c2a8299395b74111a59966431a38fb4d1f6a2ae675cc296d126dc592acd0a",
+        "tile_count": 146
+      }
+    },
+    "topography": {
+      "bytes": 39444480,
+      "path": "releases/via-alpina-red-trail-8-ceillac-monaco/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7068cc3ea76ce0dc457808c49a90ee1ec3360b759fa5883ef7a2cbc4064b11ec",
+      "validation": {
+        "empty_tile_count": 38521,
+        "logical_tiles_sha256": "e5fc22af23deb857e4b41dc16933748de49334b49f31ede686d2bb6cd9335034",
+        "tile_count": 42541
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23405568,
+    "path": "regions/via-alpina-red-trail-8-ceillac-monaco/garmin/dist/OpenBareMap-Via-Alpina-Red-Trail-8-of-8.img",
+    "sha256": "251f9300d598dd6b254238609d94f9d86f98020e4c0b06a9fbf69a2aeeace01e"
+  },
+  "geometryReport": {
+    "path": "build/via-alpina-red-trail-8-ceillac-monaco-geometry/geometry-report.json",
+    "sha256": "0c74e7fbf08596ed294c99dd7fa9b0fea2f8d8f2c0ef9a04a4e3d0c532d117d6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 42496267,
+    "footprintSHA256": "7c78e54c6c63185145da74006194121a7b3e5bf3fb84ccc0fc7c8f4a09faf8b7",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-alpina-red-trail-8-ceillac-monaco/via-alpina-red-trail-8-ceillac-monaco-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "0c75908eb266e74a3bd8432474dc81e56c9e22fce1689ba660fcc1c233608f4a",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 103458012,
+        "path": "regions/via-alpina-red-trail-8-ceillac-monaco/android/OpenBareMap-Android.zip",
+        "sha256": "468978f36d8e0b0fddc5dca3d23a16f20976ee541dc2bc94ed4c0f67eb59e7f7"
+      },
+      "checksumsSHA256": "a5990e20c975348f284901286e2663753eba51b8d8e5d6be432a6a143e763b8a",
+      "manifestSHA256": "803f786c51e3e6a8f024380110915a9d26855f5e386dbbad3065fd48f9701a38",
+      "path": "regions/via-alpina-red-trail-8-ceillac-monaco/android",
+      "validationSHA256": "2d116ced2c20db3ec2edb16b38bde392bfbda681d612087c94ff4e0c70a935cd"
+    },
+    "ios": {
+      "checksumsSHA256": "27fe419b145805235b504e9cc2744fd01a252ab7a1851794f2fe64805b726f90",
+      "manifestSHA256": "7b01b1158fb3df1af04adec30b61277dafde5b1894a28cd4150c8b939e896bf0",
+      "path": "regions/via-alpina-red-trail-8-ceillac-monaco/ios",
+      "validationSHA256": "d7510960ec07fdf71262d0c01f7ca85a8d78b2b5402cf30b60cbb386aa46222a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-alpina-red-trail-8-ceillac-monaco",
+  "styleSHA256": "d513f223b266a94ed68d61a72015879d7ecb352960ec161a5ecffa84675333a4",
+  "terrainLockSHA256": "66ecf2d81f3afeb83e885abd62bd2a46534e78ef313a65c2276ae02a92ca340d",
+  "validation": "validation.json"
+}

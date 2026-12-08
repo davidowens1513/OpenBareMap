@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    175.42606254090938,
+    -39.30237133180458,
+    175.80483677736194,
+    -39.042239360470745
+  ],
+  "contextEnvelope": [
+    175.42606254090938,
+    -39.30237133180458,
+    175.80483677736194,
+    -39.042239360470745
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17959,
+    "path": "regions/tongariro-northern-circuit/garmin/render-coverage.geojson",
+    "sha256": "f54e391bbef3110bec3612edc22d5c84f712937e0ca052efce171c5ad2e12259"
+  },
+  "inputs": [
+    {
+      "path": "regions/tongariro-northern-circuit/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "4cfb2f0cc7894962a18e8da10c8a4bd63a5dd562cd2e81cb62d4e96f1aa3262a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      175.5417815,
+      -39.19984060000001
+    ],
+    "middle": [
+      175.68481569086353,
+      -39.168384396759876
+    ],
+    "start": [
+      175.5417815,
+      -39.19984060000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "tongariro-northern-circuit",
+  "transparentNativeMap": true
+}

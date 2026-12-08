@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "St. Olavsleden Sel\u00e5nger\u2013\u00d6stersund, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 42233856,
+      "path": "releases/st-olav-ways-4-selanger-ostersund/2.0.0/maps/basemap.mbtiles",
+      "sha256": "720222f44a6caea4ac9181a3ddc42ebda7d76268657317cca4ceea0e3dc3adc1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "576a9d2c46e6d64a3610defcd7ed22ba0f9d8d90e948e7eb6236c333682cb624",
+        "tile_count": 4821
+      }
+    },
+    "grid": {
+      "bytes": 1265664,
+      "path": "releases/st-olav-ways-4-selanger-ostersund/2.0.0/maps/grid.mbtiles",
+      "sha256": "44f90a3c73afae7da2b19f6b82d59f970eccb06ddab0e7fe0d8729f55246907c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b7b61f691711b5f9d24d68a7c872ba120bc76bf978c6f4104a58aebf462b2f4c",
+        "tile_count": 4704
+      }
+    },
+    "hillshade": {
+      "bytes": 7872512,
+      "path": "releases/st-olav-ways-4-selanger-ostersund/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3eda4db5c6f189a31bda3cc9823133eab3047583f369f7c6ff83f64b2ebd2ea2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "471f49b027dd3d1f70f9c5538ae78129572883c0877d46e0c55d8486dd970146",
+        "tile_count": 392
+      }
+    },
+    "topography": {
+      "bytes": 22646784,
+      "path": "releases/st-olav-ways-4-selanger-ostersund/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d752afb85d9b9fb522e4abc7413e095311f2008d99cba618b3ae74413b81ee48",
+      "validation": {
+        "empty_tile_count": 121442,
+        "logical_tiles_sha256": "245cd1e0f4370ff5c2d4fb628241986f0a518d78f189a9c95f27737591631026",
+        "tile_count": 134362
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21164032,
+    "path": "regions/st-olav-ways-4-selanger-ostersund/garmin/dist/OpenBareMap-St-Olav-Ways-4-of-13.img",
+    "sha256": "e5fe29e8ad718b1fa6ce965bb462e1b0736578e693c93a07692a60d1e784ed77"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-4-selanger-ostersund-geometry/geometry-report.json",
+    "sha256": "0d3b1a163408a752a5e396f7acf547e2cace0440aedbe0bcb97e1f47fc9c7adb"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28275814,
+    "footprintSHA256": "1b4a572c39bd94ae3ad1060390e8802538d3fb4198fbaa494a9addcf515dea36",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-4-selanger-ostersund/sweden-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "4ae3985fa534beb5aeefe035654f5908bc48e3abbe43a9be976d22ee3e4326e6",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/sweden/sweden-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 80739364,
+        "path": "regions/st-olav-ways-4-selanger-ostersund/android/OpenBareMap-Android.zip",
+        "sha256": "8ac937ba2fd4e43e0cf3633ee4cd7b1933a79c1b852815eed8023689ed3ddeef"
+      },
+      "checksumsSHA256": "8f4670a639e318c1a9a70c0b24060ee1a0d5a50ebea9432abdacf969bf43e930",
+      "manifestSHA256": "9e02f1dbc1ec38da65d7f0fd1bb5dba820c5a557acb20e6b7f4bd3aa6720b4b0",
+      "path": "regions/st-olav-ways-4-selanger-ostersund/android",
+      "validationSHA256": "9dcba82394d401c9e944967f13f06b3ae9f33d20541658f945e9c8f5835b8c7c"
+    },
+    "ios": {
+      "checksumsSHA256": "93e16f0317e2b1e019a822549b7f5d9d62af49d9764cfc8a9627470db409fe6b",
+      "manifestSHA256": "41e03c65f18071bde6982ae758fbe3ebe67934243a37dbbfab66fbf6d871ff1e",
+      "path": "regions/st-olav-ways-4-selanger-ostersund/ios",
+      "validationSHA256": "4615598474f8308ad73c73a4dcdf4053da7fa908ce75341e567ce63a3e68853d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-4-selanger-ostersund",
+  "styleSHA256": "a021f89a339d85c7af08407c2d8ec6c9aa29120b49a95ce29f96db641eb873c3",
+  "terrainLockSHA256": "e6e5078f5978d15516dc35585313eb57822ecf21665646ce1dbc1b0a364c820b",
+  "validation": "validation.json"
+}

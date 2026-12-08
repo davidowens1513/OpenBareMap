@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Borgleden Vassbotten\u2013Oslo, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 85831680,
+      "path": "releases/st-olav-ways-7-borgleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "51187d1fa0c523f4a333510c9acc95828b65847164d871f94f912eee5f4d054f",
+      "validation": {
+        "empty_tile_count": 14,
+        "logical_tiles_sha256": "42757c8dda61b926d2581b2b0a689ae7b8d6504c9986d022a0e1ef3c7d6920b5",
+        "tile_count": 3086
+      }
+    },
+    "grid": {
+      "bytes": 925696,
+      "path": "releases/st-olav-ways-7-borgleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "1bbf81a56b48e90287fa5f6add61d446998e8074c7f138ef55f35d99a6387951",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ca216e844cfe0f3a7d94b2ed6c297ec80a3f7ba22ada7a1052ad8c6f8006b933",
+        "tile_count": 3052
+      }
+    },
+    "hillshade": {
+      "bytes": 6238208,
+      "path": "releases/st-olav-ways-7-borgleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "734df920b555a1dca405e8efdfd19845fbec32f92ce00ea5a43c32ee22e6a5cb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3961888cfaea3cae22f8b57c7cf92332c2e2aca9c5cca20a3e512ace05e8a422",
+        "tile_count": 264
+      }
+    },
+    "topography": {
+      "bytes": 19673088,
+      "path": "releases/st-olav-ways-7-borgleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e92835f573776aac672189c847fa34f2f1c1a35aaa029d47691eb48ad9663945",
+      "validation": {
+        "empty_tile_count": 62652,
+        "logical_tiles_sha256": "3b3516af668d5903c8924497a8cde44f972df3963e4a6fbd6dc43230522bf21c",
+        "tile_count": 69596
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 26941440,
+    "path": "regions/st-olav-ways-7-borgleden/garmin/dist/OpenBareMap-St-Olav-Ways-7-of-13.img",
+    "sha256": "0732df3cead860da4fd01100b93bbcfd33c930e3b2e53f0a589a3de7eb77a342"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-7-borgleden-geometry/geometry-report.json",
+    "sha256": "a33e812e3791709664dc16e0abd146e2171ab6e2af75448086066e33c98a43bb"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 71149905,
+    "footprintSHA256": "c18571f35d213b6743ae0285696ad4294b80aea98a0c010e21eaa59fb1d6ffbd",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/st-olav-ways-7-borgleden/st-olav-ways-7-borgleden-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "d45f6f22df978c234919727652e954627de80d5a7d43174adb08a8e93957b00e",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 123086510,
+        "path": "regions/st-olav-ways-7-borgleden/android/OpenBareMap-Android.zip",
+        "sha256": "84c3e6f75925d500a77852ad14db5b7860224b0f47f1af2e3ebf4a71fc14b045"
+      },
+      "checksumsSHA256": "7ee0a66d5d9e03bb1054f1dd4b84c3b793a3729b59c35af3b9cc902eee740d89",
+      "manifestSHA256": "951b0eac4c25ed9cd893f657eb6f386583addb6debdf06ef80de0c3e4b7a77e0",
+      "path": "regions/st-olav-ways-7-borgleden/android",
+      "validationSHA256": "92cdbf63282226d5a1b2028a1caea538d9643cd384d2abab035a25e7fa9ae3c0"
+    },
+    "ios": {
+      "checksumsSHA256": "6e440d36af1d0a3a22b6e9ea82e5b4ed31b7b1165777d98a7bf064daec3bee9c",
+      "manifestSHA256": "2c24da256f9953bb34614bd30314f593a613cbe632d8d2d1a4891ade3da879ff",
+      "path": "regions/st-olav-ways-7-borgleden/ios",
+      "validationSHA256": "920c781755341fbc59a0e5c4f2aa6ced7a9476e48484a43adc65bc0ef6f39f9e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-7-borgleden",
+  "styleSHA256": "5e52fb2fb779f38d6b9737214bb2a46bbdc0ec8cf7b792fe75c46a7d55615b89",
+  "terrainLockSHA256": "5b391b13fd52b2801aa2027dd8efc709cf15356e973d4526354406254940d496",
+  "validation": "validation.json"
+}

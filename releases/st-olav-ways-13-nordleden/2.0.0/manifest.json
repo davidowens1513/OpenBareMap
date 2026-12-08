@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Nordleden Swedish border\u2013Stiklestad, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39624704,
+      "path": "releases/st-olav-ways-13-nordleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "24611ac190b0c306884429d64a295f9b2bd4ad2b2c4680b009e6eadf0ae4ed5b",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "419374cc83327dc90e0ae287237fcf190d16cb77655c75ed0cfe8debab981a65",
+        "tile_count": 3676
+      }
+    },
+    "grid": {
+      "bytes": 995328,
+      "path": "releases/st-olav-ways-13-nordleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "7f1782aeb6348c5701a61290ff9b0ac33f62bd4170bb1aaf89031c4a527e4785",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e8ee90c43680164a15a91b0b73f3a0430ba9cc779ae240b7279df65633a29a30",
+        "tile_count": 3613
+      }
+    },
+    "hillshade": {
+      "bytes": 6701056,
+      "path": "releases/st-olav-ways-13-nordleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a6d0c967f42dd0b6354e100383ef12a1afde82928d3bfcfb0f5c073781a21022",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7fe851b9f7f0790b60fc8afa4d576c72651a778c1c109d8bc1c873d372d6de09",
+        "tile_count": 294
+      }
+    },
+    "topography": {
+      "bytes": 24244224,
+      "path": "releases/st-olav-ways-13-nordleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b90ecf0184a9b34587e8841d95a11dba2abd6a5272ef528ea4b84b3042ea3b7c",
+      "validation": {
+        "empty_tile_count": 79871,
+        "logical_tiles_sha256": "16ccd92f9d3f778c88d623e45c6518cb9424dbdca87b26e9328632a883158b9e",
+        "tile_count": 89003
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17623040,
+    "path": "regions/st-olav-ways-13-nordleden/garmin/dist/OpenBareMap-St-Olav-Ways-13-of-13.img",
+    "sha256": "34035924516b6e2a25755ae57dbfec368605a91366167d860f8b8f8a1d62edc3"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-13-nordleden-geometry/geometry-report.json",
+    "sha256": "4a0162bc7f36b6f088c288dd3bf6540eee1fb3b40ba2f50b9e7982bc89417a8e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17662037,
+    "footprintSHA256": "0b4cc931bcf5b6b595296ba9ed729b97bd3f7328c791e196f43f789cec600c67",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/st-olav-ways-13-nordleden/st-olav-ways-13-nordleden-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "4c14959aaca6c39df4b76debb11025526421a0809b5c002cc2a22e1595a9aedb",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 82300796,
+        "path": "regions/st-olav-ways-13-nordleden/android/OpenBareMap-Android.zip",
+        "sha256": "d9a84f05cff4827bdbc88c8ec8d52650a95c3d31e8643024df50abe8b6cb2863"
+      },
+      "checksumsSHA256": "7ff6aed09d760f44518d9fe329fcdb4e112882d1d695d32b3e044ab2a01de82a",
+      "manifestSHA256": "f3049e76437ee874a0c4a3354b9881058554ee7a4132c51fca5a1079cebd6110",
+      "path": "regions/st-olav-ways-13-nordleden/android",
+      "validationSHA256": "e8d6092289ca61543ce6cb5c8a318750be171f1497170b787e6041a3686df4b0"
+    },
+    "ios": {
+      "checksumsSHA256": "dfd3291bb8cd38cb802bd74c77df435452ba75867da9ce8475927e551e3b694a",
+      "manifestSHA256": "a5f124cc15c2f8ef2086cecef51ed61c691ca5c4d491b85a5e50cd951e198273",
+      "path": "regions/st-olav-ways-13-nordleden/ios",
+      "validationSHA256": "8a5482a6a2c764aaa4b90a0f88ea3fbf371d399378e913be0499fec201319dcf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-13-nordleden",
+  "styleSHA256": "b1df980d0098f50d558cf868e7090db60299b3e76be910e8791b43061a746d62",
+  "terrainLockSHA256": "f78f070aef3c2271acab650139620583e6a7234018f4c569ae1df61b4b561ba4",
+  "validation": "validation.json"
+}

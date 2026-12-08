@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -110.93656476776775,
+    31.24377699878171,
+    -110.1727407179462,
+    32.700156804423074
+  ],
+  "contextEnvelope": [
+    -110.93656476776775,
+    31.24377699878171,
+    -110.1727407179462,
+    32.700156804423074
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 110769,
+    "path": "regions/arizona-trail-1-mexico-border-oracle/garmin/render-coverage.geojson",
+    "sha256": "c93df459d82362340d43abf312f653deb9c0f968874fe0294796c372723ef68a"
+  },
+  "inputs": [
+    {
+      "path": "regions/arizona-trail-1-mexico-border-oracle/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "013276b8cd783c371098818247e944236b46c35ec07e4139be1ec57afbfad45b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -110.75094373600001,
+      32.57518439700004
+    ],
+    "middle": [
+      -110.62815403964395,
+      32.103842732667154
+    ],
+    "start": [
+      -110.28234401233712,
+      31.333999999999993
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "arizona-trail-1-mexico-border-oracle",
+  "transparentNativeMap": true
+}

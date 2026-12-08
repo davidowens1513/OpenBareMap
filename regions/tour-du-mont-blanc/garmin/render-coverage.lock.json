@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.578145980920766,
+    45.606529538203596,
+    7.25739857123501,
+    46.148434415627044
+  ],
+  "contextEnvelope": [
+    6.578145980920766,
+    45.606529538203596,
+    7.25739857123501,
+    46.148434415627044
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 35076,
+    "path": "regions/tour-du-mont-blanc/garmin/render-coverage.geojson",
+    "sha256": "6554aac723662818d0051fc13e338b540c9b8ccbdb7f2f0584884911c09a2b2f"
+  },
+  "inputs": [
+    {
+      "path": "regions/tour-du-mont-blanc/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6f2656d211a207fdf01ee4c0ab2fb452e457be25b79f7ba9a0fc2913d67ef82d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      6.8113932,
+      45.9069484
+    ],
+    "middle": [
+      6.787861644627641,
+      45.73928557221414
+    ],
+    "start": [
+      6.8113932,
+      45.9069484
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "tour-du-mont-blanc",
+  "transparentNativeMap": true
+}

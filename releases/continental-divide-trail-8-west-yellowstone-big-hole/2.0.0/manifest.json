@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from West Yellowstone to Big Hole, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4997120,
+      "path": "releases/continental-divide-trail-8-west-yellowstone-big-hole/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a9a95161fd4b782a23716e81dc3807254f4b81b750ce0afb19ce6df62dee31f6",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "9f50f3a9ec3fe91bf530c8f5502f30ff16e45e7e5445e6e832a6c54e1a261110",
+        "tile_count": 3198
+      }
+    },
+    "grid": {
+      "bytes": 1261568,
+      "path": "releases/continental-divide-trail-8-west-yellowstone-big-hole/2.0.0/maps/grid.mbtiles",
+      "sha256": "50521b7c9a0211c7690275a1abbd19b43748727dde20c061d6e62bc9c411e160",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4d2fbd7e099d7989dac0ea0f6dbed89061455ec88ca9025869440adab58a3292",
+        "tile_count": 3688
+      }
+    },
+    "hillshade": {
+      "bytes": 10153984,
+      "path": "releases/continental-divide-trail-8-west-yellowstone-big-hole/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "db0770f673a60d6d53ea08ee44adc057156870da44cc76478541ddab97d61ff6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f9fdb5cde1e9f6e6f12f6fde8c9ea1bccd67e0e9f823124215d5dce08a46cdd9",
+        "tile_count": 330
+      }
+    },
+    "topography": {
+      "bytes": 50020352,
+      "path": "releases/continental-divide-trail-8-west-yellowstone-big-hole/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5c0b90004a401a6507fce1317dbc87828747ead6862935d871d16e8418564c20",
+      "validation": {
+        "empty_tile_count": 85403,
+        "logical_tiles_sha256": "9748545793b265fad467321b0e72640ad727b720145d848c88f094083d4c238f",
+        "tile_count": 94914
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 26873856,
+    "path": "regions/continental-divide-trail-8-west-yellowstone-big-hole/garmin/dist/OpenBareMap-Continental-Divide-Trail-8-of-10.img",
+    "sha256": "aff41d6b93ba4b33b42f994a58a8554f1ecbfe26fbee258339a1e751833412b3"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-8-west-yellowstone-big-hole-geometry/geometry-report.json",
+    "sha256": "72da66b91d246e0a1d127d9d4343d9c4bbdc112c70ac4139c284a7800ff4f9bf"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3277689,
+    "footprintSHA256": "77c02213a2a01626d08c3be98206c404e56b9286d1d62be5ede15344d20abe7c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/continental-divide-trail-8-west-yellowstone-big-hole/continental-divide-trail-8-west-yellowstone-big-hole-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "f0f186c41f9086039568290fac4a1a0fc73483ec09f42fec2cb7b6e4b090f9aa",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 72424778,
+        "path": "regions/continental-divide-trail-8-west-yellowstone-big-hole/android/OpenBareMap-Android.zip",
+        "sha256": "191153bb8bd7aff87674fc493a912030b3dae853609f4688aff84be7042f5e05"
+      },
+      "checksumsSHA256": "c3cf484508994426823f2d20b26183d2e186cea77be9803e5b04b7f1eb595a7c",
+      "manifestSHA256": "3e0a4b7c637886b3d6ff71bee63cf866720097877f83b5a40bd63cdaf7133e61",
+      "path": "regions/continental-divide-trail-8-west-yellowstone-big-hole/android",
+      "validationSHA256": "fe2749a129666d8d333158a5583db806867498b4459544ac1db23b7897dcb3b6"
+    },
+    "ios": {
+      "checksumsSHA256": "581b3e7b6c10935bd77984b98b4a6f127ff8ebcf02c93bee8b239a2f5d275db1",
+      "manifestSHA256": "0461d53f72587e171d74a035d6a5b4ebdb890f3f92f6bd34df87a88043ae6c58",
+      "path": "regions/continental-divide-trail-8-west-yellowstone-big-hole/ios",
+      "validationSHA256": "86b4115dca06296b9c6c41e5ecfc04612d2fc78085c0eedb691b13d12997d65c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-8-west-yellowstone-big-hole",
+  "styleSHA256": "87c48d64b8543ad28ba2b237433f688d83f728abf49add5b9e89f0b65419b5a5",
+  "terrainLockSHA256": "bddde405142a6233d7be8ba1dc405a3266b1161947fec16663f62e8da024e9e9",
+  "validation": "validation.json"
+}

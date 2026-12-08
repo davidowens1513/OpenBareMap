@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    167.1559221230905,
+    -46.339565213565585,
+    167.6036695877661,
+    -46.05676756853685
+  ],
+  "contextEnvelope": [
+    167.1559221230905,
+    -46.339565213565585,
+    167.6036695877661,
+    -46.05676756853685
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17781,
+    "path": "regions/hump-ridge-track/garmin/render-coverage.geojson",
+    "sha256": "654fc05ffec023eec36d6489a4189b31d5610c039b9c260a73445c5869561648"
+  },
+  "inputs": [
+    {
+      "path": "regions/hump-ridge-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "ff917d36c9d450dce19d87f5aa62e1c12e0a36855ec77dc260270c4286a961bb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      167.47445090000002,
+      -46.1484829
+    ],
+    "middle": [
+      167.33039210119372,
+      -46.24647531687871
+    ],
+    "start": [
+      167.47445090000002,
+      -46.1484829
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "hump-ridge-track",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    171.98350060930866,
+    -41.199435291731014,
+    172.5747275593109,
+    -40.757718135932215
+  ],
+  "contextEnvelope": [
+    171.98350060930866,
+    -41.199435291731014,
+    172.5747275593109,
+    -40.757718135932215
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 27421,
+    "path": "regions/heaphy-track/garmin/render-coverage.geojson",
+    "sha256": "8af531fa284d21587caaf22c13dcedd5b815eb044c4b774957e532912cb8c07a"
+  },
+  "inputs": [
+    {
+      "path": "regions/heaphy-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "828ad6b43cc57ca8766c28a90f6a3d1774ee4a3b25564ec4f8f30ba227469ac8"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      172.1054323,
+      -41.1067538
+    ],
+    "middle": [
+      172.24147623380355,
+      -40.875963091727264
+    ],
+    "start": [
+      172.4559863,
+      -40.87424390000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "heaphy-track",
+  "transparentNativeMap": true
+}

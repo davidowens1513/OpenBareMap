@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Gudbrandsdalsleden Dovrefjell\u2013Trondheim, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 44937216,
+      "path": "releases/st-olav-ways-3-dovrefjell-trondheim/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ee6209fd63e76a6089f04a77c47fc5f41dc5847fb118cd41721b575f0cf67a06",
+      "validation": {
+        "empty_tile_count": 33,
+        "logical_tiles_sha256": "9af9599acbf5cb2c2e5f4a12b66db7c5382486799a476cad759e4ad96e1b7d1b",
+        "tile_count": 3866
+      }
+    },
+    "grid": {
+      "bytes": 1130496,
+      "path": "releases/st-olav-ways-3-dovrefjell-trondheim/2.0.0/maps/grid.mbtiles",
+      "sha256": "7c3b7357c03f3fcc5ba8d78ee4272e52304a9f93f8c26cdd029c30a119f0624d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c641cf3aab1e1deba1327d9d7cf3faadf456ba44793e26a21a5ee9873106c259",
+        "tile_count": 3898
+      }
+    },
+    "hillshade": {
+      "bytes": 7659520,
+      "path": "releases/st-olav-ways-3-dovrefjell-trondheim/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ef75df46a8b91e4ae4a7ae8faa6f95ed3d80137ee843f9200e6f1139c60366d3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "454f8cedecf3a4697ff70db4a78562de8a5ab9ab3a5249d10bb0b194dec8bebf",
+        "tile_count": 322
+      }
+    },
+    "topography": {
+      "bytes": 27709440,
+      "path": "releases/st-olav-ways-3-dovrefjell-trondheim/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "be12d08bb2e2ec70b09cbed9116d0e9ba7e76ceb4ac1ac1e18fdeffb05dd2ed6",
+      "validation": {
+        "empty_tile_count": 73093,
+        "logical_tiles_sha256": "7754866c795af95b842135f9d061980912006f1739c704ea459ed5c57554aadb",
+        "tile_count": 81899
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19326976,
+    "path": "regions/st-olav-ways-3-dovrefjell-trondheim/garmin/dist/OpenBareMap-St-Olav-Ways-3-of-13.img",
+    "sha256": "80f231c1c029e9d2eb212293f9610b49c000f51b17d95ac112b7c8f9521176c0"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-3-dovrefjell-trondheim-geometry/geometry-report.json",
+    "sha256": "b1f722acea8261b893856d2612b5371c2e2d2af1a0b5ea736ffb320177f9a88a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26304911,
+    "footprintSHA256": "8ded8c461a4158455d7cad971246b5f7a65862e641ca5bdd721e0386931ffeb3",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-3-dovrefjell-trondheim/norway-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "18a63179b0dd1f9e74c6c97b57334d1d2fd02fc26777096529ebd32ff11c4e67",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/norway/norway-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 93295855,
+        "path": "regions/st-olav-ways-3-dovrefjell-trondheim/android/OpenBareMap-Android.zip",
+        "sha256": "571419306380755b2e9f6bf7008a1188c0bbb2a243638a8e22008342520455f4"
+      },
+      "checksumsSHA256": "391d891443a713a60509d8cce2f9103eee12a684398347f4bf5afab168eb22d0",
+      "manifestSHA256": "c49df789c17b434ea458a99f9d44f54578c037cada1a8c77090a4b4786de17ee",
+      "path": "regions/st-olav-ways-3-dovrefjell-trondheim/android",
+      "validationSHA256": "63b99cc517ad13e0e2d9e5386116a723d5a93526c65f12ee3d23fe94cfe401a0"
+    },
+    "ios": {
+      "checksumsSHA256": "0784701b5f140d3ece57130955b3e4e6efd3f98f0dc2c4eb549910fd61b86833",
+      "manifestSHA256": "bf44ba056239d6531ff1c64e65e97d57f6ff019c684f47a86b77fce59fac496d",
+      "path": "regions/st-olav-ways-3-dovrefjell-trondheim/ios",
+      "validationSHA256": "efd0078e8d500599887ab50063548a971eaf4a482034fb212f0001cceca46d03"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-3-dovrefjell-trondheim",
+  "styleSHA256": "231e3d04473cb0e487c396a32fa8a4ee6e57c04d51f60914718d2e9bb4a8a159",
+  "terrainLockSHA256": "6e452b88f6dc78e68b0f9d8d07c82eccbde6437d5c532d79999bd66a9cb98b4f",
+  "validation": "validation.json"
+}

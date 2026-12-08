@@ -14,7 +14,7 @@ from catalogue_presentation import (
     website_countries,
 )
 from catalogue_limits import MAXIMUM_CATALOGUE_BYTES
-from regions import REGIONS
+from regions import DEFERRED_APP_CATALOGUE_REGIONS, REGIONS
 
 
 class CataloguePresentationTest(unittest.TestCase):
@@ -69,7 +69,11 @@ class CataloguePresentationTest(unittest.TestCase):
             target = Path(temporary) / source.name
             target.write_bytes(source.read_bytes())
             document = apply_catalogue_presentation(target, countries, require_all=True)
-            self.assertEqual(len(document['regions']), len(REGIONS))
+            self.assertEqual(len(document['regions']), 256)
+            self.assertEqual(
+                {entry['id'] for entry in document['regions']},
+                set(REGIONS) - set(DEFERRED_APP_CATALOGUE_REGIONS),
+            )
             self.assertTrue(all(entry['title'].count('\n') == 1 for entry in document['regions']))
             self.assertTrue(all(entry['country'] for entry in document['regions']))
             self.assertTrue(all(entry['countryCodes'] for entry in document['regions']))

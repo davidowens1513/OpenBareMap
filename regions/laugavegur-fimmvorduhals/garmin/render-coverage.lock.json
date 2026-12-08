@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -19.71900091789802,
+    63.44038697133239,
+    -18.857296313430584,
+    64.0807317805178
+  ],
+  "contextEnvelope": [
+    -19.71900091789802,
+    63.44038697133239,
+    -18.857296313430584,
+    64.0807317805178
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 34961,
+    "path": "regions/laugavegur-fimmvorduhals/garmin/render-coverage.geojson",
+    "sha256": "383ef0626c7155f3e3c64b36f5d5329956814d9b6d3a74671a084ff89e1407b9"
+  },
+  "inputs": [
+    {
+      "path": "regions/laugavegur-fimmvorduhals/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "29d696fc0abc95428a7d95dc9f12f7e66caab81467a852ba57fbbdbd284830cd"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -19.5116991,
+      63.53012129999999
+    ],
+    "middle": [
+      -19.447336059195184,
+      63.57874391015284
+    ],
+    "start": [
+      -19.0615841,
+      63.99060480000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "laugavegur-fimmvorduhals",
+  "transparentNativeMap": true
+}

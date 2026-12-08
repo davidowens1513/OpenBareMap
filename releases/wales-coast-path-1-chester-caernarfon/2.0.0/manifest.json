@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Wales Coast Path from Chester to Caernarfon, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 41459712,
+      "path": "releases/wales-coast-path-1-chester-caernarfon/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7c89caa69c039cf6d0ee86783c2cd3f4f7a64229315e9ba1bc537ec76229c6dd",
+      "validation": {
+        "empty_tile_count": 645,
+        "logical_tiles_sha256": "124bf0f7ef009dfc919f41b9668fe01bcec521aaba2b7d4f4b9fc4d95d69fe6a",
+        "tile_count": 2396
+      }
+    },
+    "grid": {
+      "bytes": 876544,
+      "path": "releases/wales-coast-path-1-chester-caernarfon/2.0.0/maps/grid.mbtiles",
+      "sha256": "9353a5d9629fa0373f3cc768c308433e44babb9c47a800cc31bbfc4cfddd7600",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bcea41e192149ec256a97a1a5f6817ff22ba30d3f88ddb34d0059990f266012f",
+        "tile_count": 2811
+      }
+    },
+    "hillshade": {
+      "bytes": 3248128,
+      "path": "releases/wales-coast-path-1-chester-caernarfon/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b69c6ccd666b27d91b32d67016ae2f47237feef79ce7f0ec086f3b688ddd9e61",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "92a95fe2317b70ea54c53c36af89ed78332e48cd4fc0c549815ccb5d5c3212c0",
+        "tile_count": 239
+      }
+    },
+    "topography": {
+      "bytes": 8581120,
+      "path": "releases/wales-coast-path-1-chester-caernarfon/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "39151706751ac7d2631566605aa7be38b6f18c5615991a60c166dea1a86e0a6f",
+      "validation": {
+        "empty_tile_count": 44687,
+        "logical_tiles_sha256": "70594ff1443eedc90e5430c0a413b9e773cb292e6fe584ae1a7f9478b42105ac",
+        "tile_count": 49117
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14666752,
+    "path": "regions/wales-coast-path-1-chester-caernarfon/garmin/dist/OpenBareMap-Wales-Coast-Path-1-of-4.img",
+    "sha256": "0e7d96c50563dc8f84c0aa813f325d30775892c305e36d35eaf15706cb07bd15"
+  },
+  "geometryReport": {
+    "path": "build/wales-coast-path-1-chester-caernarfon-geometry/geometry-report.json",
+    "sha256": "7f9e58de7bc6f050f3fc13e1931cf9651841fa0c18d887d1b7fecef43aefcb29"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 32880589,
+    "footprintSHA256": "6d658fa7836618d5a001ad65c3491b7b4dd4dec22f382d1e616a79f759fc07b3",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/wales-coast-path-1-chester-caernarfon/wales-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "ee5e9ae7c82a5dae0b16f40b7869cb87cb345623dba3a7c2c82555b36b6cf291",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/wales-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 60601917,
+        "path": "regions/wales-coast-path-1-chester-caernarfon/android/OpenBareMap-Android.zip",
+        "sha256": "ae239d1a58521fd068c41d3eb5b2522b8419d4936c8ac3dc64451c2089861144"
+      },
+      "checksumsSHA256": "90484fd895f8684fd313505de81c01e3120db415eb43156fcea3711cf74f95ed",
+      "manifestSHA256": "532952cb3f9de18edce38ddb00021d2d5f3c7a4f6d204b37fc8c77be0cf57796",
+      "path": "regions/wales-coast-path-1-chester-caernarfon/android",
+      "validationSHA256": "135f479946a8f10fa30854e05c59b5ce1b354c2826429188af0b6af433558d51"
+    },
+    "ios": {
+      "checksumsSHA256": "5601ca38a29a0ec28b3e10c13dc040436134f1fc8d48b474e3271212b799d1be",
+      "manifestSHA256": "19badb18305929f292d534256f21639eb0073ea717737e75798445da92c76b72",
+      "path": "regions/wales-coast-path-1-chester-caernarfon/ios",
+      "validationSHA256": "d1d4f74a04cb2ea36e42705d6eec750461f00bc5a244c0e900e39ced78c064e2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "wales-coast-path-1-chester-caernarfon",
+  "styleSHA256": "087f4a32c4caa726165f618a1967b18edb6e3e995d4d3e6299b65e88b9cada29",
+  "terrainLockSHA256": "346b2cf95e9a8ec99f5c71bd22596adf9eca9ccf3d0ee5e6205d35f2a186fd91",
+  "validation": "validation.json"
+}

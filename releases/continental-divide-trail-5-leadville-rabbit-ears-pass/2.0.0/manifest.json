@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Leadville to Rabbit Ears Pass, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 25419776,
+      "path": "releases/continental-divide-trail-5-leadville-rabbit-ears-pass/2.0.0/maps/basemap.mbtiles",
+      "sha256": "42a3bb82a6c5122c9dd3717044887e96380c35a84fa73b7ff48c598a35da7de5",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "b9843fc6c7acb24aa175dae18f9872863dfef527486a8e95c6a63c37b3d6ee13",
+        "tile_count": 2896
+      }
+    },
+    "grid": {
+      "bytes": 1011712,
+      "path": "releases/continental-divide-trail-5-leadville-rabbit-ears-pass/2.0.0/maps/grid.mbtiles",
+      "sha256": "b6dd3467586d3ddf8e4302630c18bed3008a92e25a85f543b208a947ef21dadd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6b9419372488ace70a0c64e448d791f1c6b8f9a3bb4e1f40cd5d0a68919af91e",
+        "tile_count": 2860
+      }
+    },
+    "hillshade": {
+      "bytes": 8368128,
+      "path": "releases/continental-divide-trail-5-leadville-rabbit-ears-pass/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0b0b32771ee8b880ec61a248f0e453c0ff7f9e1954f8af4903d5241744922055",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "de7c7de69484d065462f635077db9a356cd727039c03fd24fee16dd7e348ced0",
+        "tile_count": 248
+      }
+    },
+    "topography": {
+      "bytes": 43909120,
+      "path": "releases/continental-divide-trail-5-leadville-rabbit-ears-pass/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "91e8b233ef5db41333afd98e246dfca725e1fe649dd076f34fa2547b50be1dc5",
+      "validation": {
+        "empty_tile_count": 51861,
+        "logical_tiles_sha256": "9797ef0f8c3d693940d865e56488c032b824e3fbceccd057386db515105413e6",
+        "tile_count": 58266
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25966592,
+    "path": "regions/continental-divide-trail-5-leadville-rabbit-ears-pass/garmin/dist/OpenBareMap-Continental-Divide-Trail-5-of-10.img",
+    "sha256": "455e8e6f3560bdb5847230b3f328dcb7a824526efe6e4f525951f84413e37f12"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-5-leadville-rabbit-ears-pass-geometry/geometry-report.json",
+    "sha256": "e27ec979243bf728ba85616445b729fd542039d435a751254d7e679c4848a63e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16846612,
+    "footprintSHA256": "7646349898a766ae0553bb7053761fe22906799496c2201cae6b02b4cf252443",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/continental-divide-trail-5-leadville-rabbit-ears-pass/colorado-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "2ff96a745ad30aa766db7f70d608492043ddad8d2989fe122e46d71a992a8682",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/colorado/colorado-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 84887935,
+        "path": "regions/continental-divide-trail-5-leadville-rabbit-ears-pass/android/OpenBareMap-Android.zip",
+        "sha256": "2147675e2d2d51fcc37f54db03c71a6a152d01cc83176f523a22a9281828dc06"
+      },
+      "checksumsSHA256": "3887cc7cdc2f9394f04f6913b18d667eb89646daea26ebe562302fc2bc5f257f",
+      "manifestSHA256": "ef2c53417cb95620d8adfe8b38a15e756a525a81a8b609a9994c0e10fdec02e0",
+      "path": "regions/continental-divide-trail-5-leadville-rabbit-ears-pass/android",
+      "validationSHA256": "d2d47c03d4a9d26b27c2e6fb3185b68bc7db84aa7b29060eea645094251b59bc"
+    },
+    "ios": {
+      "checksumsSHA256": "2dea1384218cdeed50de5f52ad8194293a80e4f2c453d3a4b8d63bb26b14c08a",
+      "manifestSHA256": "bdb0baf03b43c83998ba2553856f731b6cc253417cad60bb8e4bdb5715e23c6c",
+      "path": "regions/continental-divide-trail-5-leadville-rabbit-ears-pass/ios",
+      "validationSHA256": "65908d3d9498a4d71b0ea96bb6530a84a1916b771badd2453422af8d5d3aaa13"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-5-leadville-rabbit-ears-pass",
+  "styleSHA256": "a685490e65a67517ca40fb1b950b227c080d7f1d69d6f3042d3932205cca2458",
+  "terrainLockSHA256": "2131ebf8901a895e87c84c3178f0771eec32ff070ce5fc23b356f5b5fa9a49c5",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Alpina Red Trail from Garmisch-Partenkirchen to Weisstannen, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 75538432,
+      "path": "releases/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1c40485588802ef43667cc73f8f9a0446dc553adb15c4c2024d97abdd9b808c8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b759b5fff8060fafd4a4dd72775f8a7a688e1674a9ab200722ec44ed0a0e27f0",
+        "tile_count": 1969
+      }
+    },
+    "grid": {
+      "bytes": 643072,
+      "path": "releases/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/2.0.0/maps/grid.mbtiles",
+      "sha256": "782177bd3dc0df86e64bec7deb1748d166a77017509bbe521d921a5ba83adee2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aec9b3a37a7d84a7a0e83cc8310df8c0df50d52aba0ee44020b835eab0868794",
+        "tile_count": 1930
+      }
+    },
+    "hillshade": {
+      "bytes": 5836800,
+      "path": "releases/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2f6bfb4721d13b8580a8b8265b221bee98dff5528f8fd1981759898208cd20ae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4a4bda0c780c6b579b2af472342f03a453b7617028a85dc61cc6277d1ee74c78",
+        "tile_count": 181
+      }
+    },
+    "topography": {
+      "bytes": 42229760,
+      "path": "releases/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "205d7d11c5d4bf00f23beb1f2c3b4bc187484af8662b4a6c662e8cecb93c2bbe",
+      "validation": {
+        "empty_tile_count": 74669,
+        "logical_tiles_sha256": "6d005c2d1f98906835a02cc05efae1680f7f798a792e43da15e29db8d5b55c80",
+        "tile_count": 81645
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 30640128,
+    "path": "regions/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/garmin/dist/OpenBareMap-Via-Alpina-Red-Trail-4-of-8.img",
+    "sha256": "b203ce4c47e6e628cff824089bf21981dcd4c385f5ad12f20e5478f750ef7725"
+  },
+  "geometryReport": {
+    "path": "build/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen-geometry/geometry-report.json",
+    "sha256": "76c759703212a2dc9ad7363818d46389d081e55f14b0b55563940a01233ec9ce"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 94533934,
+    "footprintSHA256": "527718b62f9382bffbdc845d6037e7616701edf70dd3afd06469da67263f11b6",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "521551d04b58075e1c6c2b115905a9e41db2e8009cf6f3230d6c36cef79cce57",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 130402392,
+        "path": "regions/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/android/OpenBareMap-Android.zip",
+        "sha256": "ce3fd4eb02cae1741cc964b22607b923732b3e2d2c6e7138758ce04a521bffa7"
+      },
+      "checksumsSHA256": "3c5e8a6210ef9c20f57d15db6f79655b8ee66e464ff8a399cf527d51df9f327a",
+      "manifestSHA256": "b8d325929eedad6273660fb3ab3b1ab5488d6fbeab42601c78cb352a2d0d8b78",
+      "path": "regions/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/android",
+      "validationSHA256": "508f6722cc97e23c4246abae929ef55d1e769ba5e30fd1ddf3130a762b723f63"
+    },
+    "ios": {
+      "checksumsSHA256": "b218fa44e6c928d21f545f5eca34e35efcbccfbdf592485b4f33818e208a44f4",
+      "manifestSHA256": "2ae8ffabcbf6e3badae169052afc7d159917dde53acc691d5478264c45ffad63",
+      "path": "regions/via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen/ios",
+      "validationSHA256": "34a093189bea6cdc9f7b5e59a3b6de62b1fb1d9ff2556525caf168844122becb"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-alpina-red-trail-4-garmisch-partenkirchen-weisstannen",
+  "styleSHA256": "5b9bce9bb665ed4a6f74949b729aa7caecf746598a2d0610b61ac794c1a97adf",
+  "terrainLockSHA256": "7994505b8062d933a10dba399099b97ec8f2950f2af83d8833e4c03594dab508",
+  "validation": "validation.json"
+}

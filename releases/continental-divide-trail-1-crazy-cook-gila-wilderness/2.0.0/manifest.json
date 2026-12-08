@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Crazy Cook to Gila Wilderness, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7811072,
+      "path": "releases/continental-divide-trail-1-crazy-cook-gila-wilderness/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c8eb8375d6f275662859129e51959887aa1bd907149a60341859f8ff520cd1ed",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "90dcf9dfb175fed9952e52ba7a26f4ca0ebe547237213bbdf014311b0c1224d5",
+        "tile_count": 2716
+      }
+    },
+    "grid": {
+      "bytes": 1073152,
+      "path": "releases/continental-divide-trail-1-crazy-cook-gila-wilderness/2.0.0/maps/grid.mbtiles",
+      "sha256": "19fb2050ae914ea24d27d632eb3b36682c99e2b2cb42205d018c6ce80f129571",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5d4bf1eb7691e35571b0a536ebaf01889cc133180216ffacd065a6f6c4333bea",
+        "tile_count": 2829
+      }
+    },
+    "hillshade": {
+      "bytes": 7196672,
+      "path": "releases/continental-divide-trail-1-crazy-cook-gila-wilderness/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "30c6b919861ad41d0946047c0e2a37c9818fcab065b1803d764c4d02cc23969e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "33bab1559152d1db65a24b801db3432188e60fc4c424c397e8e317efcfc31e88",
+        "tile_count": 267
+      }
+    },
+    "topography": {
+      "bytes": 31657984,
+      "path": "releases/continental-divide-trail-1-crazy-cook-gila-wilderness/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7f39398dae3b878c35a32e3bd4c6a5e605b64b9ade6b74cb28adca5d66ed0b5b",
+      "validation": {
+        "empty_tile_count": 59587,
+        "logical_tiles_sha256": "feacc867f31f7643318858b786fe51d40eb37567c9027f483b3226c5698f8b8e",
+        "tile_count": 66337
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19644416,
+    "path": "regions/continental-divide-trail-1-crazy-cook-gila-wilderness/garmin/dist/OpenBareMap-Continental-Divide-Trail-1-of-10.img",
+    "sha256": "8f1c847ac32d162005e5dff424c9b150a37d7363198bed2895969d2765aee1eb"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-1-crazy-cook-gila-wilderness-geometry/geometry-report.json",
+    "sha256": "a9c04bb104d62c628d9ea7942edd3017931bf0cf4d0360c81a74df372decff37"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3889433,
+    "footprintSHA256": "5040e55797bc8776d84b0f28c5f1ac24c56cd0134a67f6fda8972f5885038eee",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/continental-divide-trail-1-crazy-cook-gila-wilderness/new-mexico-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "b6cfc080b2fd8f7508814a3b21b68b4c4e8b97d5dcad0da58028494b259a455d",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/new-mexico/new-mexico-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 53864579,
+        "path": "regions/continental-divide-trail-1-crazy-cook-gila-wilderness/android/OpenBareMap-Android.zip",
+        "sha256": "8f31df26c117a52b592b29d3287e2e0335035d5a1f94ff5ca46a072e1b24e5e9"
+      },
+      "checksumsSHA256": "03ce43a90cba8c123f5f023943e14ac0057f6c1f0c27517870d6476620d2ebbe",
+      "manifestSHA256": "1ec42cbfb0d1e22df6b23ea19a1b965db1c124e2ba3c6b931d3f243ca76f0b02",
+      "path": "regions/continental-divide-trail-1-crazy-cook-gila-wilderness/android",
+      "validationSHA256": "2c0a2196da99f60bc9f51c9343578fa0a3c1aa376dcc0238ae6e3474c38758e1"
+    },
+    "ios": {
+      "checksumsSHA256": "14c97466de286f0ab95b19b97b5ad62131b778a9eb769069d237a78782a35ca2",
+      "manifestSHA256": "ab53eda749ed2e63748caf73a9174893a1eb9ac08ee875344cd749e45c224586",
+      "path": "regions/continental-divide-trail-1-crazy-cook-gila-wilderness/ios",
+      "validationSHA256": "57b1999c9d5cd8c2fd412815875a1a2b248d009fffd4af6078eb603cef4c88be"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-1-crazy-cook-gila-wilderness",
+  "styleSHA256": "7f38b6ac96312db79c26473bf0e2fb147da823e706b0af74e144f4ea917ef3cf",
+  "terrainLockSHA256": "e66034189c343094b636f3608c45f23ecb98553598de37dd8053253104401d61",
+  "validation": "validation.json"
+}

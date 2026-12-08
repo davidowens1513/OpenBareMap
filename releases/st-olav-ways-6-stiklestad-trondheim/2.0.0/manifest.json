@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "St. Olavsleden Stiklestad\u2013Trondheim, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 43196416,
+      "path": "releases/st-olav-ways-6-stiklestad-trondheim/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f00d917f8002d34d4a0f0c4f1871a16ad1b6292bf500e600b0c45b5064b859af",
+      "validation": {
+        "empty_tile_count": 84,
+        "logical_tiles_sha256": "29c15b03f75bfe616da51de156e6b8173df76297f7a37eb99c6f548d5056f0d5",
+        "tile_count": 3191
+      }
+    },
+    "grid": {
+      "bytes": 966656,
+      "path": "releases/st-olav-ways-6-stiklestad-trondheim/2.0.0/maps/grid.mbtiles",
+      "sha256": "322dd8ddc51b34dbe0d881af7f92466566a8e5ad8762a906efd9d0c54c7e8dcb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a23e557bb1b5aa4e1a9adda840d82735cb546d1f25348e77d2cf799a2124abb7",
+        "tile_count": 3403
+      }
+    },
+    "hillshade": {
+      "bytes": 5410816,
+      "path": "releases/st-olav-ways-6-stiklestad-trondheim/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "69e39aa5114754481fc40e95695668c95dc99fa80e0e206d26cff6fbe724bcc0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fdb0a035b6f17a428db8b386c8229fff574bb17a6a492c7dd02e6aa2c6922bfb",
+        "tile_count": 265
+      }
+    },
+    "topography": {
+      "bytes": 18812928,
+      "path": "releases/st-olav-ways-6-stiklestad-trondheim/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b2108094d65e989caf0f076454dd2e3aa0c5ef857c0f504c8fb251588a557298",
+      "validation": {
+        "empty_tile_count": 59643,
+        "logical_tiles_sha256": "bbf49a83a8dfed0b8574e9cf8cccb420af9828db62eb35c3c5d311425b740efe",
+        "tile_count": 66421
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15351808,
+    "path": "regions/st-olav-ways-6-stiklestad-trondheim/garmin/dist/OpenBareMap-St-Olav-Ways-6-of-13.img",
+    "sha256": "f9715b3d1781621965c9d91e4b2210de86d0b292f4c0fa6f1fd09e38f0c90196"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-6-stiklestad-trondheim-geometry/geometry-report.json",
+    "sha256": "1532c5f91ebef3389f20bd83c3177a5cf2af3926f8d5551d0a6b862b2eae794a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 25485407,
+    "footprintSHA256": "bd8e25cfcd9c150db1074b7173fb6071b91113908f35dd5a270f9d9a42bb5bf0",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-6-stiklestad-trondheim/norway-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "c912df98a5c6167432505ca5f0819e8db6fe5f130a81e4f5b32f7fb96793635d",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/norway/norway-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 77479578,
+        "path": "regions/st-olav-ways-6-stiklestad-trondheim/android/OpenBareMap-Android.zip",
+        "sha256": "a92ebb54f4d12e641776283c9cd6138b3250bc99aa224c0bfcda6c01ee224b40"
+      },
+      "checksumsSHA256": "2fa87ff6218b37d00f6f34c91922c80aefaf9e24b7605beb256fab5b20eec601",
+      "manifestSHA256": "f2f05e448527ce439cc4b955edf1e51b75e115fdfccfb9631ec0f9f43be4fc90",
+      "path": "regions/st-olav-ways-6-stiklestad-trondheim/android",
+      "validationSHA256": "4c968f3956ccedcf158d980ad35b828ad6c82ff695e0d8ed86ed7b5c67124c24"
+    },
+    "ios": {
+      "checksumsSHA256": "e5f3c966da6c06835b53eac76ab2ae82e2ba3c43fc9d2263d361a5bdcc46b26c",
+      "manifestSHA256": "8e23bad8a8d81e1f79ed5bff2ae23ae53cdb70cf913f9ee6236db4fd08ceb237",
+      "path": "regions/st-olav-ways-6-stiklestad-trondheim/ios",
+      "validationSHA256": "ecf4d8dcd04a8fb0e410b7f54528c2d983213f8949dd443f0c548e29664c8ea7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-6-stiklestad-trondheim",
+  "styleSHA256": "ac10f5c136c4a6cec048a5105858273f58b962739ecc988431320a711be41d57",
+  "terrainLockSHA256": "51efc5b3e82bcb7ce13b0e7d40631946ae8517c53c5ba0c5959bf7cfa549b952",
+  "validation": "validation.json"
+}

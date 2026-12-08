@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Gila Wilderness to Cuba, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5980160,
+      "path": "releases/continental-divide-trail-2-gila-wilderness-cuba/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c480da0479efbc809029632dd5fcb12821a80bb9c26ae5c5fe9bafbc81ee44fe",
+      "validation": {
+        "empty_tile_count": 43,
+        "logical_tiles_sha256": "070a0e035822800c0df41f452269e400c190a89e36b51cab11ba0a21ae91723a",
+        "tile_count": 2985
+      }
+    },
+    "grid": {
+      "bytes": 1183744,
+      "path": "releases/continental-divide-trail-2-gila-wilderness-cuba/2.0.0/maps/grid.mbtiles",
+      "sha256": "2035e48673e53fe7403a6a76f88995e94f1e61ce7698bc3ac4fac54f1bdd0c4b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "248c235478f9f374d8fd4e65b93e9013b86e78013531a87ae87e5202f1a640d6",
+        "tile_count": 3137
+      }
+    },
+    "hillshade": {
+      "bytes": 7581696,
+      "path": "releases/continental-divide-trail-2-gila-wilderness-cuba/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "18d9c8cf43d5b02a0d2a4f8ee5099138302c6088fd1e10428a423df594d58813",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "efc0530755ec82fd67fa40fe4ba6c8c69232e66560c65f075cf0a0c1668df801",
+        "tile_count": 284
+      }
+    },
+    "topography": {
+      "bytes": 24375296,
+      "path": "releases/continental-divide-trail-2-gila-wilderness-cuba/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "11a07e9075abe20a97f1bb9aaeb0146a5b03f750893aea82c5041f29a13be508",
+      "validation": {
+        "empty_tile_count": 60629,
+        "logical_tiles_sha256": "4c7ec8fb67c671ae204020646fbb833aef9454ccbea9f17706c434cd8e17872e",
+        "tile_count": 67817
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17104896,
+    "path": "regions/continental-divide-trail-2-gila-wilderness-cuba/garmin/dist/OpenBareMap-Continental-Divide-Trail-2-of-10.img",
+    "sha256": "40998c04eb20b7f198e2e87a7a003972c1898072af47dc73eaf57c0a6dc21e0d"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-2-gila-wilderness-cuba-geometry/geometry-report.json",
+    "sha256": "0f2e75e727ab4a8e0289bca96a03d56fbf6d6e892034afb81dc339b3e2be1066"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3206111,
+    "footprintSHA256": "1115a63e97d60fc92cb4dc298381bbe3d8fd844f2bc0e1088a09adc6bb43a932",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/continental-divide-trail-2-gila-wilderness-cuba/new-mexico-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "ffd39f1b694ef99e27e12a6610efa99956f47215981a24de032400ca4eee4801",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/new-mexico/new-mexico-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 44957392,
+        "path": "regions/continental-divide-trail-2-gila-wilderness-cuba/android/OpenBareMap-Android.zip",
+        "sha256": "097a4e92d673ad155756cae6dedb3d86978a984d5443db95a5f3855c0dd5c75f"
+      },
+      "checksumsSHA256": "49f05446e3a0ad6cedce1c48d56b27848bda653c68f99c1a3bd34cf98aa7fd7f",
+      "manifestSHA256": "12890ad448c1405390dea3a76189ff76d230a23e4fb6efd40ce58c533a12d9f0",
+      "path": "regions/continental-divide-trail-2-gila-wilderness-cuba/android",
+      "validationSHA256": "e58ca3abe50616b1313734d01055d4d7a71541824cb64ec7010a1977b7367742"
+    },
+    "ios": {
+      "checksumsSHA256": "ab4de29b338bd4f47e8f0b982fba5575d0efbab39eb9624a40a717461f98f485",
+      "manifestSHA256": "ec1b83ed80d8e2a08bd682071be017e38c665a92f0bc73bde9f121152148a1f3",
+      "path": "regions/continental-divide-trail-2-gila-wilderness-cuba/ios",
+      "validationSHA256": "5860fafbdd35d7a693a3169bec1b5581438d32d87fc7c9f221a74db7cb5fc25d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-2-gila-wilderness-cuba",
+  "styleSHA256": "674def9a7792f43cfa798ad4c424f17fc826c2b40b8b3847c83a2f58287cccf1",
+  "terrainLockSHA256": "b6e20169c956c2769c00ffd42dd8380dfa5409149056050e45992a0742089496",
+  "validation": "validation.json"
+}

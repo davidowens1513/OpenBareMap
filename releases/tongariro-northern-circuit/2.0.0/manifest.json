@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Tongariro Northern Circuit, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2838528,
+      "path": "releases/tongariro-northern-circuit/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b56d3c6aa7faf09853c3b6cd2b4264c867d0ea05bb7b6ed0ce1c46d84062bcb4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d4e12682c108f9aa05dc07ee83073f218519468022fa081451c477e59e5413ff",
+        "tile_count": 356
+      }
+    },
+    "grid": {
+      "bytes": 139264,
+      "path": "releases/tongariro-northern-circuit/2.0.0/maps/grid.mbtiles",
+      "sha256": "455e638bde1350c629adebfe52303d021afedd0c55ef39cf12b8d80106f2ee01",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aa1c3f514ec17ee5b85a10c7d0932f8ea76a19d9dbbad86861ef3d127f7281aa",
+        "tile_count": 339
+      }
+    },
+    "hillshade": {
+      "bytes": 925696,
+      "path": "releases/tongariro-northern-circuit/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1a8352205b24d7b28fd820dc987056ed8da1027bf88418ba4c325b1183a2e715",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8bbf59ba057e27cb9b63e51c67e16a49acd6d776041928e25c8d4b07d56f24eb",
+        "tile_count": 37
+      }
+    },
+    "topography": {
+      "bytes": 5009408,
+      "path": "releases/tongariro-northern-circuit/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3d9b98b3e43bd34a1cf723b39df19f4621e39d32370478c675e767e72c5663d2",
+      "validation": {
+        "empty_tile_count": 26310,
+        "logical_tiles_sha256": "2ff4895e5b08337ea16fe0020acba7044f4fec728a33e0cc42d98c6825b746e9",
+        "tile_count": 28254
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 1972736,
+    "path": "regions/tongariro-northern-circuit/garmin/dist/OpenBareMap-New-Zealand-Great-Walks-2-of-10.img",
+    "sha256": "12d5b0b9ed255bf9738f5838b67596a1e2b972be53d4c426ee42dc1e5f515725"
+  },
+  "geometryReport": {
+    "path": "build/tongariro-northern-circuit-geometry/geometry-report.json",
+    "sha256": "63094048f45dc2d75bdc19bc3e1ca9cf6ad5b0b00937cf7b56d95f5522ba5655"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4151330,
+    "footprintSHA256": "4cfb2f0cc7894962a18e8da10c8a4bd63a5dd562cd2e81cb62d4e96f1aa3262a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/tongariro-northern-circuit/new-zealand-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "60d219aa57e618cee6d81258e33b7cef96e32f34aaaaa650238716cb70f2940a",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 13512872,
+        "path": "regions/tongariro-northern-circuit/android/OpenBareMap-Android.zip",
+        "sha256": "0324fb826596814b77e9e21f2b0e0b5e47b686b3dd2b89280741bd90581c9152"
+      },
+      "checksumsSHA256": "ab972acf4394c49e108994d8edc88becb1d46f7291614368f8be8ddd748f27b0",
+      "manifestSHA256": "0f794fd232753798893e780a3349cbf7c617535f4d6126877d1431bd23f1967e",
+      "path": "regions/tongariro-northern-circuit/android",
+      "validationSHA256": "4ba5659dd7602397d408fd4cd12d6c69ac1ae43bfda3c6ac543d06e0f0da04f0"
+    },
+    "ios": {
+      "checksumsSHA256": "6ad2068a540c6fc240f50d981817482cc6a41d18952fcb7c530fe783a2d4ba70",
+      "manifestSHA256": "77d17a7cb2030b48b8b933a30e599b162a8b76abbf84271d65f4037ff0e2e2fb",
+      "path": "regions/tongariro-northern-circuit/ios",
+      "validationSHA256": "0426dd6bd6772bee94ab96f555323cc1ea618ca81d95a424f5ac8467482a54f3"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tongariro-northern-circuit",
+  "styleSHA256": "9918b9175cf2bcb3a88327acc3af564acfbb8eb3b4d30ed823e2616e160a3f65",
+  "terrainLockSHA256": "5cecebbbb7db58db1edc76a2fa5356177075e87c273e0565c8060cb358ab2ccb",
+  "validation": "validation.json"
+}

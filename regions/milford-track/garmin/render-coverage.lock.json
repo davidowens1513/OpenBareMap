@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    167.62651205319742,
+    -45.02189163896445,
+    168.05725172468698,
+    -44.593792918260846
+  ],
+  "contextEnvelope": [
+    167.62651205319742,
+    -45.02189163896445,
+    168.05725172468698,
+    -44.593792918260846
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 21978,
+    "path": "regions/milford-track/garmin/render-coverage.geojson",
+    "sha256": "bf416049faf672c497e348453593806283528f183e2ac04dcfc5426f8f0d27b4"
+  },
+  "inputs": [
+    {
+      "path": "regions/milford-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "370d9f0ea7f7a9e4f12210168c8963946510b08fd1be5ffc179d55b3df494a73"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      167.9025093,
+      -44.68357919999999
+    ],
+    "middle": [
+      167.77680815983976,
+      -44.80022127455724
+    ],
+    "start": [
+      167.8207762,
+      -44.8590186
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "milford-track",
+  "transparentNativeMap": true
+}

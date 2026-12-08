@@ -1,55 +1,42 @@
 {
   "bounds": [
-    172.77,
-    -41.15,
-    173.25,
-    -40.68
+    172.83548834431244,
+    -41.08613268087218,
+    173.1755172234398,
+    -40.69207027627423
   ],
   "contextEnvelope": [
-    172.77,
-    -41.15,
-    173.25,
-    -40.68
+    172.83548834431244,
+    -41.08613268087218,
+    173.1755172234398,
+    -40.69207027627423
   ],
   "drawPriority": 25,
   "format": "openbaremap-garmin-render-footprint-v1",
   "geometry": {
-    "bytes": 766,
+    "bytes": 20463,
     "path": "regions/abel-tasman-coast-track/garmin/render-coverage.geojson",
-    "sha256": "7a717fa85a64d84694a39ac9530c5576e8e4e7fd4ec07ff3b6619fc71fa5b1bb"
+    "sha256": "2bae61cf816e3883e6cf5558115cdcd0400f960f4707967ba9229418c83fa9ec"
   },
   "inputs": [
     {
-      "bytes": 379,
-      "path": "data/regions/abel-tasman-coast-track/new-zealand.poly",
-      "sha256": "5d483934d8f56574d642d57d36e9157d9de089de5012485cba5aa3c77b046b9b",
-      "url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand.poly"
+      "path": "regions/abel-tasman-coast-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5f1e7508cdabe5aca51a733e0bf84a530436e38adb334d338bf7334d9e2944d5"
     }
   ],
   "knownDestinationsCovered": {
-    "anchorage": [
-      173.058,
-      -40.957
+    "finish": [
+      172.95627300000004,
+      -40.80954320000001
     ],
-    "awaroa": [
-      173.019,
-      -40.865
+    "middle": [
+      173.0487058374024,
+      -40.88418155865776
     ],
-    "kaiteriteri": [
-      173.018,
-      -41.037
-    ],
-    "marahau": [
-      173.01,
-      -41.005
-    ],
-    "totaranui": [
-      173.004,
-      -40.822
-    ],
-    "wainui": [
-      172.956,
-      -40.81
+    "start": [
+      173.0050483,
+      -40.996134799999986
     ]
   },
   "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    167.88760775059112,
+    -46.99210498074399,
+    168.26600434454838,
+    -46.75528339453943
+  ],
+  "contextEnvelope": [
+    167.88760775059112,
+    -46.99210498074399,
+    168.26600434454838,
+    -46.75528339453943
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 14601,
+    "path": "regions/rakiura-track/garmin/render-coverage.geojson",
+    "sha256": "b670dd48117caec215efc8d4a50a9772d7de91666a1d023aae118d8a5ed078c4"
+  },
+  "inputs": [
+    {
+      "path": "regions/rakiura-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "b0d0a8dc02fee0380db3598007e31a70b1ad7ea3dde5f48777d3b3894a78e12d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      168.1231368,
+      -46.8633785
+    ],
+    "middle": [
+      168.0613054710082,
+      -46.87382110689351
+    ],
+    "start": [
+      168.1231368,
+      -46.8633785
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "rakiura-track",
+  "transparentNativeMap": true
+}

@@ -9,7 +9,8 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import (BRITISH_LONG_ROUTES, NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
+from regions import (BRITISH_LONG_ROUTES, NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
+                     PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING, profile)
 
 
@@ -827,6 +828,28 @@ SPECS.update({
         'road_refs': (), 'scale': 20,
     },
 })
+
+# Pending route-corridor editions all carry the same reviewed structural
+# metadata.  Their coverage cards show the actual route and the three pinned
+# route positions without requiring a bespoke road-label layout for every
+# numbered section.
+for _region in PENDING_POLYLINE_TRAILS:
+    _metadata = profile(_region)
+    _west, _south, _east, _north = _metadata['bounds']
+    _width_km = (_east - _west) * 111.32 * math.cos(math.radians((_south + _north) / 2))
+    _scale = 10 if _width_km < 80 else 20 if _width_km < 170 else 50
+    _spec = SPECS.setdefault(_region, {
+        'labels': [('start', 12, -12), ('middle', 12, 24), ('finish', -12, -12)],
+        'road_refs': (),
+        'scale': _scale,
+    })
+    # A promoted edition may already have an area-map diagram. Retain its
+    # contextual roads, but replace stale place keys with the route positions
+    # carried by the final trail profile and always draw the reviewed route.
+    if any(key not in _metadata['destinations'] for key, _, _ in _spec['labels']):
+        _spec['labels'] = [('start', 12, -12), ('middle', 12, 24), ('finish', -12, -12)]
+    _spec['route'] = f'regions/{_region}/camino-route.geojson'
+    _spec['route_label'] = _metadata['routeOverlayLabel']
 
 for _region in UK_IRELAND_NATIONAL_PARKS:
     _edition = profile(_region)

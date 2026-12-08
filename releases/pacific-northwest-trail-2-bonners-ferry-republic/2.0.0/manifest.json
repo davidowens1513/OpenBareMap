@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pacific Northwest Trail from Bonners Ferry to Republic, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11694080,
+      "path": "releases/pacific-northwest-trail-2-bonners-ferry-republic/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a83b5ea8cfdbc154d48316e82784da3102ef13412cb3b32dbf5b162fc9f5e28b",
+      "validation": {
+        "empty_tile_count": 18,
+        "logical_tiles_sha256": "9eeb0fddd93ed8fd4700cc14b836b8b4f1725908ae347769694dda2aada63cf6",
+        "tile_count": 3238
+      }
+    },
+    "grid": {
+      "bytes": 1056768,
+      "path": "releases/pacific-northwest-trail-2-bonners-ferry-republic/2.0.0/maps/grid.mbtiles",
+      "sha256": "c3ef0e7263404542b7379fc3a3026f5e29dde1e4077055513b219cd20f99083a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f45d6c1b15e874ee7fed224523964db1019ff7fd3e6aff5855c7f5d313b091d6",
+        "tile_count": 3247
+      }
+    },
+    "hillshade": {
+      "bytes": 8798208,
+      "path": "releases/pacific-northwest-trail-2-bonners-ferry-republic/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f1942faf951f8e1c6b79ce503ad980135aee45238489192707b070b22d78eb69",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b875390ffeab6ff7338fedd565a9aa3fe9db2957685d6370d75b29fe931d8dc3",
+        "tile_count": 285
+      }
+    },
+    "topography": {
+      "bytes": 44347392,
+      "path": "releases/pacific-northwest-trail-2-bonners-ferry-republic/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1a5b5041d1bd2368d06299c5b69c0d6d40f58ebf4b00b3ba2c36f11d958a9f3b",
+      "validation": {
+        "empty_tile_count": 76980,
+        "logical_tiles_sha256": "e1557722ac73d1498cba531200f83be2a6f5cd933d6ac87cb5a9ad5197df38d5",
+        "tile_count": 85509
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21893120,
+    "path": "regions/pacific-northwest-trail-2-bonners-ferry-republic/garmin/dist/OpenBareMap-Pacific-Northwest-Trail-2-of-5.img",
+    "sha256": "33da1d0bf10ebb004293849ee49288773b8a26d814d614d580972949fb06b395"
+  },
+  "geometryReport": {
+    "path": "build/pacific-northwest-trail-2-bonners-ferry-republic-geometry/geometry-report.json",
+    "sha256": "ee55acdc7371b549a19dfc397c57eada08c2fd2adf91fffbf6ce5e10c42d57b3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5134666,
+    "footprintSHA256": "eee8c417b21a2f526ceb6823c203fcbb2eb6d48cf2ef9d9350f3925beaae18b8",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/pacific-northwest-trail-2-bonners-ferry-republic/pacific-northwest-trail-2-bonners-ferry-republic-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "d2a6aab5dc15023b2a954ae35a3ab4c2246043327541f7715406dc0aa665a6df",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 71906431,
+        "path": "regions/pacific-northwest-trail-2-bonners-ferry-republic/android/OpenBareMap-Android.zip",
+        "sha256": "6536bc0b4c67304ad71a3516e00975584dbaf926613745a6374e5120fa6013ee"
+      },
+      "checksumsSHA256": "8db86801f98d99c338d319ca69aec4ca964bc57c3dfa87e6a008dcdcbab03124",
+      "manifestSHA256": "e606faf67db46ec1f7f1704cd331c127214d1eb809642a7befda9753a28dfe12",
+      "path": "regions/pacific-northwest-trail-2-bonners-ferry-republic/android",
+      "validationSHA256": "fd26c325030f2712507a79fb29276e4c08f5fbca68a2ab8048bf2d45a0350842"
+    },
+    "ios": {
+      "checksumsSHA256": "8297e9a635e96f992a23dd8f5f10e95277bc38e858eef3fc2780558bd0d81cef",
+      "manifestSHA256": "cb458a4116836f2d5bc279afd36a59553311a2bdc02d33182205668a439aca10",
+      "path": "regions/pacific-northwest-trail-2-bonners-ferry-republic/ios",
+      "validationSHA256": "88439186ee161bc3f76e6c9171cb8d60b09425079361d3930af6e280a35b718f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pacific-northwest-trail-2-bonners-ferry-republic",
+  "styleSHA256": "83ffc1146682d62bb6f424bb5f5c28abf62fd5ffe25b95e0845df805eddce5f0",
+  "terrainLockSHA256": "f889318c8b73ef3144ff71621ee67cb7fb40659dfa21ed2029b8cc3191366473",
+  "validation": "validation.json"
+}

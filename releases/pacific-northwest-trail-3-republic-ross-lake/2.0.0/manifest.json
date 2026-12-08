@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pacific Northwest Trail from Republic to Ross Lake, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8880128,
+      "path": "releases/pacific-northwest-trail-3-republic-ross-lake/2.0.0/maps/basemap.mbtiles",
+      "sha256": "71ec4db882ff101fd172ea092c65d5c37e37cf67968450070bb3c6258b12af0d",
+      "validation": {
+        "empty_tile_count": 22,
+        "logical_tiles_sha256": "bb99d080de3ccd16532df580a4591efed6cc549550008dde81205fbe958f1090",
+        "tile_count": 3047
+      }
+    },
+    "grid": {
+      "bytes": 1064960,
+      "path": "releases/pacific-northwest-trail-3-republic-ross-lake/2.0.0/maps/grid.mbtiles",
+      "sha256": "f725c9f81de43027c0c6c10ae87ba8011fa65c6775fd9b0e6d789bf4f3d18fea",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a3ea581c066736620914568eca3a1b8667e025409763012bb7025d7723f9b55c",
+        "tile_count": 3127
+      }
+    },
+    "hillshade": {
+      "bytes": 8859648,
+      "path": "releases/pacific-northwest-trail-3-republic-ross-lake/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cfc1b2d2d6f9bc1a5bf02fa6e7bc08a028d919a5e65afdf3f055e15174f25d16",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aa91463b38cb06c114dbe35d7777f31c199f0ee29f708d9c2b14974b0e015c36",
+        "tile_count": 277
+      }
+    },
+    "topography": {
+      "bytes": 47300608,
+      "path": "releases/pacific-northwest-trail-3-republic-ross-lake/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d87c267bbdded19658e7e393ae7960299134a8f547c3cd366a396dc0005733d1",
+      "validation": {
+        "empty_tile_count": 92354,
+        "logical_tiles_sha256": "b75ef6d02a8be44f250d42d57a42e902b7d8d584fe363bde5ad7a23a652b71b1",
+        "tile_count": 101814
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20815872,
+    "path": "regions/pacific-northwest-trail-3-republic-ross-lake/garmin/dist/OpenBareMap-Pacific-Northwest-Trail-3-of-5.img",
+    "sha256": "0ca6af2ed0c07c4111c9a1add8c03d3241059c1d91a61330984997aa4501bfc0"
+  },
+  "geometryReport": {
+    "path": "build/pacific-northwest-trail-3-republic-ross-lake-geometry/geometry-report.json",
+    "sha256": "523aec9cc7d6a70f18b6ddf65c287883167fcaabe917f993456b69528002c0d3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3822561,
+    "footprintSHA256": "522e756cbcf14be26a2c9f26f06d6ec0e191a6f0f3bad77a03bf57312916cc47",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-northwest-trail-3-republic-ross-lake/washington-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "cce8a5a521a6fbce954f54bdba7dec21fcf3ef1196f4ddd0a99f83066506370b",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/washington/washington-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 72757819,
+        "path": "regions/pacific-northwest-trail-3-republic-ross-lake/android/OpenBareMap-Android.zip",
+        "sha256": "43c57a654a1cbe7091c6855a2b993885b787d9c0489b383aea365293873cd0de"
+      },
+      "checksumsSHA256": "92eb064204ccd5a7dba55e4821fa9b7b096228d0e73d31aa1e8c2105505eb7fe",
+      "manifestSHA256": "a58e8bc9375ee4c0707dd9fe7f12df6021d1762f301131a7aa6b7b54ea6e3c03",
+      "path": "regions/pacific-northwest-trail-3-republic-ross-lake/android",
+      "validationSHA256": "09059978be6f6a00fd0afd1c5330f6db35c2b4dfc60791eca360ebc1d6537b63"
+    },
+    "ios": {
+      "checksumsSHA256": "bd33d360799ee709d24f17b040901295427a7c9f8b30cdcc96946563dbd99d25",
+      "manifestSHA256": "9603afc3cb3aa168b3b14ae5840f00bda7c7ae20d3c4b3e80a9baa8ff64aa917",
+      "path": "regions/pacific-northwest-trail-3-republic-ross-lake/ios",
+      "validationSHA256": "3ae537a5ef8ab1c529597dbed51c5506c2cfdef20870b55869d65ba4ff8ebe33"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pacific-northwest-trail-3-republic-ross-lake",
+  "styleSHA256": "df3a33d221a0c747191d2f84b628aa853ed8453f7c7e5b02d200d89e930329b3",
+  "terrainLockSHA256": "90fa6aa8dd987c6b1197d18380122d31207612beea7356337406ac45b29b40a1",
+  "validation": "validation.json"
+}

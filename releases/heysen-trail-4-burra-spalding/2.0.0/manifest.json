@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Heysen Trail from Burra to Spalding, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1372160,
+      "path": "releases/heysen-trail-4-burra-spalding/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e5b21420968960a25b9da16152b5683c43524dd0a56157c70858df4df17ffc1d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "07ed32c80f3f3d092c96209fb93b6cef0b903bdf0b0f91ff36a06cedd1c253a7",
+        "tile_count": 612
+      }
+    },
+    "grid": {
+      "bytes": 233472,
+      "path": "releases/heysen-trail-4-burra-spalding/2.0.0/maps/grid.mbtiles",
+      "sha256": "d6ec5588658040d57490cf222377ba7a8bb7551cb8a27eaf9205c00091368438",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cc3da1de9d3f0e925ee9050a177475e2bc0c1f07a2adacd7ad1cf033da9b5de9",
+        "tile_count": 604
+      }
+    },
+    "hillshade": {
+      "bytes": 1306624,
+      "path": "releases/heysen-trail-4-burra-spalding/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "06865d40f06777c30f771b0d7880cccd2c6721257a7f27e648ccb87d3709a3ab",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7bcaf16d3ae93269b923dee8f7452f9356f4f8541490336664c4aeb3f20972a4",
+        "tile_count": 66
+      }
+    },
+    "topography": {
+      "bytes": 5554176,
+      "path": "releases/heysen-trail-4-burra-spalding/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e17eac77acbd745b257a063a03eedb95734a456c6f8edd2e0006a25d0663650f",
+      "validation": {
+        "empty_tile_count": 36973,
+        "logical_tiles_sha256": "e66af4961d61d8d6fc58361ac822d714975c44deb3b68ffe00c342309de0c649",
+        "tile_count": 39979
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2225664,
+    "path": "regions/heysen-trail-4-burra-spalding/garmin/dist/OpenBareMap-Heysen-Trail-4-of-8.img",
+    "sha256": "8b89d3b5bbf28abb5e82177d14fa1d141852b25b5c2f1a59c7df0cd80604c038"
+  },
+  "geometryReport": {
+    "path": "build/heysen-trail-4-burra-spalding-geometry/geometry-report.json",
+    "sha256": "97addd635a97e6d732b7879143529c24aa7c45bc86dfc988b50b30747ce29209"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 822089,
+    "footprintSHA256": "9ffe3fe63461aae87b87b3782cfa2310757beafff32d72b13a59a23e6344c8f5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/heysen-trail-4-burra-spalding/south-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "0d14ae97b069ea07c87298f0b6f7733114cc5f01460500d3df07acb525d1375b",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/south-australia/south-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 13113208,
+        "path": "regions/heysen-trail-4-burra-spalding/android/OpenBareMap-Android.zip",
+        "sha256": "5be8b0f647c8c21b6319f85bff0e078c275c86d61cfb1f962f16cf4703f8767f"
+      },
+      "checksumsSHA256": "72c487b6dacdea2a9ab5b1794672d53f25db915dbfab2b13924acfa1facae64b",
+      "manifestSHA256": "dcf5393217a69079040e2a975df88162ac06594f48abfcad32051dc04248fe7b",
+      "path": "regions/heysen-trail-4-burra-spalding/android",
+      "validationSHA256": "080e663003ba1e49916ebc818597a0f98940ce932e07dd89ad308f67b4435af5"
+    },
+    "ios": {
+      "checksumsSHA256": "16fff6f86daacc068661f033bad7e13a0a6573c6eeeaf09a6384d2de7d843f5e",
+      "manifestSHA256": "4b2e48aa852478e17136d34edaa63bdd56f8f2e193e60510967731c762909f98",
+      "path": "regions/heysen-trail-4-burra-spalding/ios",
+      "validationSHA256": "0fea81e2dce473f800a25af6fb78a3c0bee5d45613f868f20884f5f8222630fd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "heysen-trail-4-burra-spalding",
+  "styleSHA256": "4208bf7f3b237047a1dd7313d8297877aa296abd1253e6b1ccb9c5ffebb43728",
+  "terrainLockSHA256": "e886b245347634790f35ccf2d0b96682e524da42c1074362261a29290fe2dd24",
+  "validation": "validation.json"
+}

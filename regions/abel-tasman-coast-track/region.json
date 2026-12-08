@@ -1,10 +1,11 @@
 {
-  "appBundleName": "Abel-Tasman-Coast-Track",
+  "appBundleName": "New-Zealand-Great-Walks-3-of-10",
+  "boundaryAttribution": "Route alignment: OpenStreetMap contributors, ODbL.",
   "bounds": [
-    172.77,
-    -41.15,
-    173.25,
-    -40.68
+    172.83548834431244,
+    -41.08613268087218,
+    173.1755172234398,
+    -40.69207027627423
   ],
   "clipBasemap": true,
   "clipSource": true,
@@ -16,118 +17,105 @@
     -39
   ],
   "contourIntervalMetres": 20,
-  "coverage": "The full Coast Track from M\u0101rahau to Wainui, including Anchorage, Bark Bay, Awaroa, T\u014dtaranui, and the Kaiteriteri and Golden Bay approaches.",
+  "country": "New Zealand",
+  "coverage": "The complete Abel Tasman Coast Track, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "coverageBoundary": true,
+  "coverageBoundaryLabel": "10 km map coverage limit",
   "destinationLabels": {
-    "anchorage": "Anchorage",
-    "awaroa": "Awaroa",
-    "island": "Abel Tasman Coast Track",
-    "kaiteriteri": "Kaiteriteri",
-    "marahau": "M\u0101rahau",
-    "totaranui": "T\u014dtaranui",
-    "wainui": "Wainui trailhead"
+    "finish": "Wainui",
+    "island": "Abel Tasman Coast Track [3/10]",
+    "middle": "Route midpoint",
+    "start": "Marahau"
   },
   "destinations": {
-    "anchorage": [
-      173.058,
-      -40.957,
-      13
-    ],
-    "awaroa": [
-      173.019,
-      -40.865,
+    "finish": [
+      172.95627300000004,
+      -40.80954320000001,
       13
     ],
     "island": [
-      173.01,
-      -40.915,
-      9
+      173.0487058374024,
+      -40.88418155865776,
+      8
     ],
-    "kaiteriteri": [
-      173.018,
-      -41.037,
+    "middle": [
+      173.0487058374024,
+      -40.88418155865776,
       13
     ],
-    "marahau": [
-      173.01,
-      -41.005,
-      13
-    ],
-    "totaranui": [
-      173.004,
-      -40.822,
-      13
-    ],
-    "wainui": [
-      172.956,
-      -40.81,
+    "start": [
+      173.0050483,
+      -40.996134799999986,
       13
     ]
   },
   "garminContextBounds": [
-    172.77,
-    -41.15,
-    173.25,
-    -40.68
+    172.83548834431244,
+    -41.08613268087218,
+    173.1755172234398,
+    -40.69207027627423
   ],
-  "garminFamilyId": 4916,
-  "garminFilename": "OpenBareMap-Abel-Tasman-Coast-Track.img",
-  "garminPackageRevision": "2.0.0-r1",
-  "garminTileStartId": 49160001,
+  "garminFamilyId": 5123,
+  "garminFilename": "OpenBareMap-New-Zealand-Great-Walks-3-of-10.img",
+  "garminName": "OpenBareMap Abel Tasman Coast Track 3-10",
+  "garminPackageRevision": "2.0.1-r1",
+  "garminTileStartId": 51230001,
   "garminUseSourceOutline": true,
   "garminVersionedDelivery": true,
-  "gridCRS": "EPSG:32759",
+  "gridCRS": "EPSG:2193",
   "gridExtent": [
-    640000,
-    700000,
-    5440000,
+    1580000,
+    1620000,
+    5450000,
     5500000
   ],
-  "gridName": "WGS 84 / UTM zone 59S",
+  "gridName": "New Zealand Transverse Mercator 2000",
   "gridSource": "utm-grid",
   "id": "abel-tasman-coast-track",
   "ignoreSourceHeaderBounds": true,
-  "inspectionNames": [
-    "Marahau",
-    "Totaranui"
-  ],
-  "label": "Abel Tasman Coast Track",
+  "inspectionNames": [],
+  "label": "Abel Tasman Coast Track [3/10]",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u0100\u0112\u012a\u014c\u016a\u0101\u0113\u012b\u014d\u016b",
-  "mapVersion": "2.0.0",
+  "mapVersion": "2.0.1",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
-  "name": "OpenBareMap Abel Tasman Coast Track",
+  "name": "OpenBareMap Abel Tasman Coast Track [3/10]",
   "nativeLanguage": "en",
   "optionalBasemapLayers": [
-    "ferry",
-    "island_name",
-    "cycling_route",
-    "railway",
+    "water_name",
     "station",
+    "railway",
+    "ferry",
+    "cycling_route",
+    "island_name",
+    "boundary",
     "hiking_route",
-    "boundary"
+    "natural_line"
   ],
   "overviewLandAnchors": {
-    "north-coast": [
-      172.948,
-      -40.847
-    ],
-    "south-coast": [
-      172.984,
-      -41.025
+    "Abel Tasman inland context": [
+      172.9,
+      -41.02
     ]
   },
   "permanentIce": true,
-  "projectedCRS": "EPSG:32759",
+  "projectedCRS": "EPSG:2193",
   "repairClippedCoastline": true,
   "requireBogFeatures": false,
-  "sourceBaseURL": "https://download.geofabrik.de/australia-oceania/new-zealand/",
-  "sourceCacheRegion": "fiordland",
-  "sourceDate": "2026-11-19",
+  "routeBufferMetres": 10000,
+  "routeCorridor": true,
+  "routeOverlayLabel": "Abel Tasman Coast Track",
+  "sourceBaseOverrides": {
+    "new-zealand": "https://download.geofabrik.de/australia-oceania/new-zealand/"
+  },
+  "sourceBaseURL": "https://download.geofabrik.de/australia-oceania/",
+  "sourceCacheRegion": "pending-polyline-trails-inputs",
+  "sourceDate": "2026-12-06",
   "sourceSlugs": [
     "new-zealand"
   ],
-  "styleRevision": "2.0.0-abel-tasman-coast-track-r1",
+  "styleRevision": "2.0.1-abel-tasman-coast-track-r1",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     172,
@@ -135,34 +123,22 @@
     174,
     -40
   ],
-  "terrainCacheRegion": "new-zealand",
-  "terrainNotice": "Abel Tasman Coast Track elevation: Copernicus DEM GLO-30 Public (AWS 2021 release).\n\nproduced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\n\nThe organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.\n\nLicense: https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf\nSource: https://registry.opendata.aws/copernicus-dem/\nVertical datum: EGM2008 orthometric metres. Native approximately 30 m cells are bilinearly resampled to point-aligned Int16 HGT for the shared terrain pipeline. Ocean-only cells absent from the official public inventory are zero.\n",
+  "terrainCacheRegion": "pending-polyline-trails-inputs",
+  "terrainNotice": "Abel Tasman Coast Track [3/10] elevation: Copernicus DEM GLO-30 Public (AWS 2021 release).\n\nproduced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\n\nThe organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.\n\nLicense: https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf\nSource: https://registry.opendata.aws/copernicus-dem/\nVertical datum: EGM2008 orthometric metres. Native approximately 30 m cells are bilinearly resampled to point-aligned Int16 HGT for the shared terrain pipeline. Ocean-only cells absent from the official public inventory are zero.\n",
   "terrainProvider": "copernicus-glo30",
   "townlands": false,
   "validationAnchors": {
-    "anchorage": [
-      173.058,
-      -40.957
+    "finish": [
+      172.95627300000004,
+      -40.80954320000001
     ],
-    "awaroa": [
-      173.019,
-      -40.865
+    "middle": [
+      173.0487058374024,
+      -40.88418155865776
     ],
-    "kaiteriteri": [
-      173.018,
-      -41.037
-    ],
-    "marahau": [
-      173.01,
-      -41.005
-    ],
-    "totaranui": [
-      173.004,
-      -40.822
-    ],
-    "wainui": [
-      172.956,
-      -40.81
+    "start": [
+      173.0050483,
+      -40.996134799999986
     ]
   }
 }

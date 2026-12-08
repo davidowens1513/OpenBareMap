@@ -163,11 +163,89 @@ OCEANIA_TRAILS = BIBBULMUN_TRACK + AUSTRALIAN_ALPS_WALKING_TRACK + TE_ARAROA + (
     'great-ocean-walk', 'cape-to-cape-track', 'paparoa-track',
     'lake-waikaremoana-track', 'rakiura-stewart-island', 'queen-charlotte-track',
 )
+CONTINENTAL_DIVIDE_TRAIL = (
+    'continental-divide-trail-1-crazy-cook-gila-wilderness',
+    'continental-divide-trail-2-gila-wilderness-cuba',
+    'continental-divide-trail-3-cuba-wolf-creek-pass',
+    'continental-divide-trail-4-wolf-creek-pass-leadville',
+    'continental-divide-trail-5-leadville-rabbit-ears-pass',
+    'continental-divide-trail-6-rabbit-ears-pass-wind-river-range',
+    'continental-divide-trail-7-wind-river-range-west-yellowstone',
+    'continental-divide-trail-8-west-yellowstone-big-hole',
+    'continental-divide-trail-9-big-hole-helena',
+    'continental-divide-trail-10-helena-canada-border',
+)
+VIA_ALPINA_RED_TRAIL = tuple(
+    f'via-alpina-red-trail-{index}-{endpoints}'
+    for index, endpoints in enumerate((
+        'muggia-tarvisio', 'tarvisio-antholz',
+        'antholz-garmisch-partenkirchen',
+        'garmisch-partenkirchen-weisstannen', 'weisstannen-kandersteg',
+        'kandersteg-sainte-foy-tarentaise',
+        'sainte-foy-tarentaise-ceillac', 'ceillac-monaco',
+    ), 1)
+)
+WALES_COAST_PATH = (
+    'wales-coast-path-1-chester-caernarfon',
+    'wales-coast-path-2-caernarfon-aberystwyth',
+    'wales-coast-path-3-aberystwyth-tenby',
+    'wales-coast-path-4-tenby-chepstow',
+)
+ARIZONA_TRAIL = (
+    'arizona-trail-1-mexico-border-oracle',
+    'arizona-trail-2-oracle-flagstaff',
+    'arizona-trail-3-flagstaff-utah-border',
+)
+PACIFIC_NORTHWEST_TRAIL = (
+    'pacific-northwest-trail-1-chief-mountain-bonners-ferry',
+    'pacific-northwest-trail-2-bonners-ferry-republic',
+    'pacific-northwest-trail-3-republic-ross-lake',
+    'pacific-northwest-trail-4-ross-lake-deception-pass',
+    'pacific-northwest-trail-5-deception-pass-cape-alava',
+)
+NEW_ZEALAND_GREAT_WALKS = (
+    'lake-waikaremoana-track', 'tongariro-northern-circuit',
+    'abel-tasman-coast-track', 'heaphy-track', 'routeburn-track',
+    'milford-track', 'kepler-track', 'rakiura-track', 'paparoa-track',
+    'hump-ridge-track',
+)
+ST_OLAV_WAYS = tuple(
+    f'st-olav-ways-{index}-{section}'
+    for index, section in enumerate((
+        'oslo-lillehammer', 'lillehammer-dovrefjell',
+        'dovrefjell-trondheim', 'selanger-ostersund',
+        'ostersund-stiklestad', 'stiklestad-trondheim', 'borgleden',
+        'tunsbergleden', 'osterdalsleden-south', 'osterdalsleden-north',
+        'valldalsleden', 'romboleden', 'nordleden',
+    ), 1)
+)
+HEYSEN_TRAIL = (
+    'heysen-trail-1-cape-jervis-kuitpo-forest',
+    'heysen-trail-2-kuitpo-forest-tanunda',
+    'heysen-trail-3-tanunda-burra', 'heysen-trail-4-burra-spalding',
+    'heysen-trail-5-spalding-wirrabara-forest',
+    'heysen-trail-6-wirrabara-forest-dutchmans-stern',
+    'heysen-trail-7-dutchmans-stern-mernmerna-creek',
+    'heysen-trail-8-mernmerna-creek-parachilna-gorge',
+)
+PENDING_POLYLINE_TRAILS = (
+    *CONTINENTAL_DIVIDE_TRAIL, 'gr20', *VIA_ALPINA_RED_TRAIL,
+    *WALES_COAST_PATH, *ARIZONA_TRAIL, *PACIFIC_NORTHWEST_TRAIL,
+    'tour-du-mont-blanc',
+    *(region for region in NEW_ZEALAND_GREAT_WALKS
+      if region not in {'lake-waikaremoana-track', 'paparoa-track'}),
+    *ST_OLAV_WAYS, 'laugavegur-fimmvorduhals', *HEYSEN_TRAIL,
+    'maclehose-trail',
+)
+DEFERRED_APP_CATALOGUE_REGIONS = tuple(
+    region for region in PENDING_POLYLINE_TRAILS
+    if region != 'abel-tasman-coast-track'
+)
 PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track')
 
 
 def clips_to_coverage(edition):

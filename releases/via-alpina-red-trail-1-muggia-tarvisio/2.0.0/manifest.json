@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Alpina Red Trail from Muggia to Tarvisio, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 95547392,
+      "path": "releases/via-alpina-red-trail-1-muggia-tarvisio/2.0.0/maps/basemap.mbtiles",
+      "sha256": "441f3406749afd9c2e8143cec1d60abc7f752a44cbc0b6befdb3464d026e0d92",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "5621a344c91d542823eeedb2966b6c47f963aa58fdb2a98c77ee9fbdb58a2181",
+        "tile_count": 1748
+      }
+    },
+    "grid": {
+      "bytes": 589824,
+      "path": "releases/via-alpina-red-trail-1-muggia-tarvisio/2.0.0/maps/grid.mbtiles",
+      "sha256": "1a128b3a40a276d14a87a9335594a7a5f52e62d11aaf450c04dae64982212b2e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "07b6339372e0a3267cb173cc0afa21e88404643cbaeca23d1baaff7e60e41235",
+        "tile_count": 1752
+      }
+    },
+    "hillshade": {
+      "bytes": 5230592,
+      "path": "releases/via-alpina-red-trail-1-muggia-tarvisio/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a053ab3d29a0612656fa594d760e2968d7e65fc1a986663ee294334261df2930",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c98aa5b9b3fe3296357c14a0b748652df4cbfbe0275fe575d2ee81db5dcc1430",
+        "tile_count": 164
+      }
+    },
+    "topography": {
+      "bytes": 32514048,
+      "path": "releases/via-alpina-red-trail-1-muggia-tarvisio/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b1dde776623bc85784438726912744e8238aa7935bb6fc9a2b27f41b7b95bf6f",
+      "validation": {
+        "empty_tile_count": 52266,
+        "logical_tiles_sha256": "7a26d4cf0f84f41333993a79e00034826f7e7d2d267124939ea6fa9ea9644416",
+        "tile_count": 57503
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 35755008,
+    "path": "regions/via-alpina-red-trail-1-muggia-tarvisio/garmin/dist/OpenBareMap-Via-Alpina-Red-Trail-1-of-8.img",
+    "sha256": "ac999e8c983589644c95d5f72f887fc36c4c6180be4c270c7032eb4d6942f03d"
+  },
+  "geometryReport": {
+    "path": "build/via-alpina-red-trail-1-muggia-tarvisio-geometry/geometry-report.json",
+    "sha256": "642ed2d42ca2f6cf53987be64ce8b0d7eb156feaca87e71f3f6e41bb8c746fed"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 66662346,
+    "footprintSHA256": "765670dccc7652a046f2fc09c4900ef8023b1b067f36bc944d807f8b57240045",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-alpina-red-trail-1-muggia-tarvisio/via-alpina-red-trail-1-muggia-tarvisio-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "cc21e71ea20d2ffea4fcab667897b02436a0bf279fe1df9c49a9e8fec76732f4",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 140659243,
+        "path": "regions/via-alpina-red-trail-1-muggia-tarvisio/android/OpenBareMap-Android.zip",
+        "sha256": "015391279c1344d832df958683db545c427fdbe9b5c56216fba78a7e7c4935d7"
+      },
+      "checksumsSHA256": "0bb9699ee87ddebc625ab16003ddcacc5e2bdbdad954b492a98cd15bf009a0f6",
+      "manifestSHA256": "50c7304f5b7c063a790b4b2716cf1d34c86dddbcd60ceab4ef3149bbf3d96ccb",
+      "path": "regions/via-alpina-red-trail-1-muggia-tarvisio/android",
+      "validationSHA256": "dc5ce5fc6318cbc3789780a98a06d87a804225df946ebb9740d9818b383f06b5"
+    },
+    "ios": {
+      "checksumsSHA256": "acbaf7aef1159f9f956a646bf5b90aac1dc8cfe0be0804faed1f22c160c99ba6",
+      "manifestSHA256": "bf40e20a4fb407429c83c5f98e8c12a16c55e0f966af2ec1ce73da1a570575e2",
+      "path": "regions/via-alpina-red-trail-1-muggia-tarvisio/ios",
+      "validationSHA256": "3e9e3d99b327722850088269b964812decb41e3a27adf68941e93fe24be0fed8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-alpina-red-trail-1-muggia-tarvisio",
+  "styleSHA256": "f9290f53c10926e5c0b0596a107b7cc0df044a8532aa9a1da1a1e52da601616c",
+  "terrainLockSHA256": "fc72cd49e2fe0bb3fd32216fe735d686a652167baa716686ce67ea77194358b6",
+  "validation": "validation.json"
+}

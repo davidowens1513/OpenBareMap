@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The combined Laugavegur and Fimmv\u00f6r\u00f0uh\u00e1ls route from Landmannalaugar to Sk\u00f3gar, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3653632,
+      "path": "releases/laugavegur-fimmvorduhals/2.0.0/maps/basemap.mbtiles",
+      "sha256": "96788e2cfd38a8eadb868342980d97fe63c0035334ef35d648d67ccdb5633609",
+      "validation": {
+        "empty_tile_count": 125,
+        "logical_tiles_sha256": "efb25508b26da32b8fd0100ecdc87015cadd0cf2f769fece91ed9d07459ab910",
+        "tile_count": 2032
+      }
+    },
+    "grid": {
+      "bytes": 536576,
+      "path": "releases/laugavegur-fimmvorduhals/2.0.0/maps/grid.mbtiles",
+      "sha256": "257a5ed4857312baadbca66741a9499ddeec8392d37b64edcb0e28679acc0b8f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b61b09f8ce193207c342e06bdccdde3694525af042233dcd7e5883bf89bdff1e",
+        "tile_count": 1970
+      }
+    },
+    "hillshade": {
+      "bytes": 3481600,
+      "path": "releases/laugavegur-fimmvorduhals/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d62450d8f8f62a16f9aefd7c3fa65743552205e3b46818d2d40086b2ff27213c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "90091bc6564edacdb5fb18012a51ec85fa5205824fb1349a62ba30d92a85c5d1",
+        "tile_count": 175
+      }
+    },
+    "topography": {
+      "bytes": 13828096,
+      "path": "releases/laugavegur-fimmvorduhals/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ef403039692ce6a9df6e32998a18b66fb3f5e3d2544db3370b462a57c243e00f",
+      "validation": {
+        "empty_tile_count": 60965,
+        "logical_tiles_sha256": "76007e97e29f870394ec63e0e85f3cdb12249a41c92604d2e0d49e7f9d84b062",
+        "tile_count": 66726
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4491264,
+    "path": "regions/laugavegur-fimmvorduhals/garmin/dist/OpenBareMap-Laugavegur-Fimmvorduhals.img",
+    "sha256": "ed884109cb0d56f2092c85e2466b61170fe63bb32516f38f86be679b62417131"
+  },
+  "geometryReport": {
+    "path": "build/laugavegur-fimmvorduhals-geometry/geometry-report.json",
+    "sha256": "f0a5cbbbd2b2e73791f505d3ac48715bb2046b9a5174a11f502610bc607707d9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3156550,
+    "footprintSHA256": "29d696fc0abc95428a7d95dc9f12f7e66caab81467a852ba57fbbdbd284830cd",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/laugavegur-fimmvorduhals/iceland-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "edf52b55779255736f2e647ca231894494c9427fbc7f2f298120af5ccbe954e9",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/iceland/iceland-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 26446551,
+        "path": "regions/laugavegur-fimmvorduhals/android/OpenBareMap-Android.zip",
+        "sha256": "095e12d76cacea405ae858f1f8b67c29d8418a160dbe772ff8a0e12d9bc07934"
+      },
+      "checksumsSHA256": "463df819dd7732face3aac5c8075970638054feb547ad0e4c00ad3ae171f73fc",
+      "manifestSHA256": "9853460c08e8220cbe94dbd41a149ff71bbff1111045f2061d8046f7b6a5cca9",
+      "path": "regions/laugavegur-fimmvorduhals/android",
+      "validationSHA256": "44c80cd793b56b06b48d4415e8383aacbd75cb935b42edc63d687308b412be05"
+    },
+    "ios": {
+      "checksumsSHA256": "12b8f6b87caf1c988efc84c125d82f2579881bbd460bbef94f2ef35042784341",
+      "manifestSHA256": "f1156ac4508d2a39e43c0d358dbaf5e1212885f86055039bdc9d151dfa1a930f",
+      "path": "regions/laugavegur-fimmvorduhals/ios",
+      "validationSHA256": "9f92c2f307ceea3f7d8c5918ede5bfbe565885da3a1f7a56910b0640678f681f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "laugavegur-fimmvorduhals",
+  "styleSHA256": "352c5ba4eb55dd28ec2c466529da781ad7ab36b7bcd842dbcdd1f4dfa5fe135a",
+  "terrainLockSHA256": "f7af8df99e7f99c43e1e132e4c5d8185af0a1a48693f8ccbdc339f390d0188ac",
+  "validation": "validation.json"
+}

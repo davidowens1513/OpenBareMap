@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Gudbrandsdalsleden Lillehammer\u2013Dovrefjell, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39215104,
+      "path": "releases/st-olav-ways-2-lillehammer-dovrefjell/2.0.0/maps/basemap.mbtiles",
+      "sha256": "35c788dac762a7a0ea436d34eb646828facedbb18c39fe88603f3a57d67d6986",
+      "validation": {
+        "empty_tile_count": 12,
+        "logical_tiles_sha256": "36a55d4368330cbdeb3eacf3cd507ddd10a6f6c86c46019d96c1838366376b71",
+        "tile_count": 4407
+      }
+    },
+    "grid": {
+      "bytes": 1290240,
+      "path": "releases/st-olav-ways-2-lillehammer-dovrefjell/2.0.0/maps/grid.mbtiles",
+      "sha256": "18385ea9917450b8c99a8dc8de2d2d1cb15d510758a6c83d7865489b4e30acb9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ef5661fa3c78fc032b17869714105d984dd75a5b58e6d8d1fe8fc5c1a7d8f61a",
+        "tile_count": 4351
+      }
+    },
+    "hillshade": {
+      "bytes": 8740864,
+      "path": "releases/st-olav-ways-2-lillehammer-dovrefjell/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ecd6000e46d77e12857a1fe0de98f9ba45b5af2832b79acf0d2ba5c506cc0335",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4398f9ebd7e3cc7befb8826dc997706de481e416a4ce9cfcf37344e9961af7a3",
+        "tile_count": 367
+      }
+    },
+    "topography": {
+      "bytes": 28798976,
+      "path": "releases/st-olav-ways-2-lillehammer-dovrefjell/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3870dc98c3509c51a6fe30fea5280b43199d128d931ba9bc859c0c99643680e2",
+      "validation": {
+        "empty_tile_count": 82651,
+        "logical_tiles_sha256": "fa52c56adb401ea1d8066d5125904a09730d34bb416267dded5ebe4d686e2e02",
+        "tile_count": 92724
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20094976,
+    "path": "regions/st-olav-ways-2-lillehammer-dovrefjell/garmin/dist/OpenBareMap-St-Olav-Ways-2-of-13.img",
+    "sha256": "31407d66d889ef57067ab173d003de4db9984584a03f9837ecae43cd5255b9b1"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-2-lillehammer-dovrefjell-geometry/geometry-report.json",
+    "sha256": "9f44b34481f4885b97e58dcef011a888c9dffc763916014a7abd184abc4e724e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 19836257,
+    "footprintSHA256": "9ad4f65f8c89c2fb3cad8f128ad7c30e77571cd12a49c067b87945a3946838ba",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-2-lillehammer-dovrefjell/norway-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "dac7b615e46ded8006466494e8accc60cf219ff2f64f5dbd599085d2ca0b0256",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/norway/norway-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87527116,
+        "path": "regions/st-olav-ways-2-lillehammer-dovrefjell/android/OpenBareMap-Android.zip",
+        "sha256": "7f84ca4035653dff0212769b36fde0a038d2707ea986d80b76760be36e528f04"
+      },
+      "checksumsSHA256": "b019342bf667de24cdc95dfbe7d07d53ed4a41970a86aa4ffcd089a64da00315",
+      "manifestSHA256": "6eeaca5760db5f93447f5a5a19047008b79be136fc82d403a74430d095b64fe2",
+      "path": "regions/st-olav-ways-2-lillehammer-dovrefjell/android",
+      "validationSHA256": "3cb5b122170a09e67d5694c5f886adeed3feda84dd6917a15fe022a1c080257f"
+    },
+    "ios": {
+      "checksumsSHA256": "e7d8830977ce17a0c9e95a087a5bc461141b61529f3388c70e9d5804e7b4ef34",
+      "manifestSHA256": "095e589139469a44f28d1489b9341f3ad1262300bf68775685266e1b1a3fc3bb",
+      "path": "regions/st-olav-ways-2-lillehammer-dovrefjell/ios",
+      "validationSHA256": "1c06d3b0f120e76411251b84db70bccea5347546cff5caa2f80647228995a536"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-2-lillehammer-dovrefjell",
+  "styleSHA256": "048523f477d5082b014168ad8689155206bf34a9cecc099bfaf61ce41e0a3eb2",
+  "terrainLockSHA256": "409fcd36c56d61928a0799d329b5c75443ceb3195dbd4450481153c2f265a82c",
+  "validation": "validation.json"
+}

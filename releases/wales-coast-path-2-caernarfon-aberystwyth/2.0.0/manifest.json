@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Wales Coast Path from Caernarfon to Aberystwyth, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 28622848,
+      "path": "releases/wales-coast-path-2-caernarfon-aberystwyth/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1c4f0202333f15ee0ebe1f2d974709ddee21c544a4be79d09a2fa8b57a3febed",
+      "validation": {
+        "empty_tile_count": 968,
+        "logical_tiles_sha256": "0f227358a30c6ad290e14447e85a2047cbf912ea480ed8d806e6323f19411580",
+        "tile_count": 2605
+      }
+    },
+    "grid": {
+      "bytes": 811008,
+      "path": "releases/wales-coast-path-2-caernarfon-aberystwyth/2.0.0/maps/grid.mbtiles",
+      "sha256": "9af7f9aad415b7a49d450ea05dd2d6db7802719794b03086846b4f748ecb9600",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1daf70e96f8b023c893b2fbfa70bb741a3a0995c39fbb48c6d127c97f33082cc",
+        "tile_count": 2549
+      }
+    },
+    "hillshade": {
+      "bytes": 3334144,
+      "path": "releases/wales-coast-path-2-caernarfon-aberystwyth/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "634752dd9a760243008efa3ace1ad088b33494d7467be7f6c1cdc379ffb2da74",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "907da44f7e57739fe5869be61c53cf13ce37a28d3b9f20caac92c1e4edae661d",
+        "tile_count": 217
+      }
+    },
+    "topography": {
+      "bytes": 11898880,
+      "path": "releases/wales-coast-path-2-caernarfon-aberystwyth/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e91b07b083d843ec0c4666f4a8405f905ff95c67ad59fec330dd7211de8666d8",
+      "validation": {
+        "empty_tile_count": 42217,
+        "logical_tiles_sha256": "bdc2cc4b3d7bf10b73e84460873717a2094e2c7b05bd00fb5274be1799964362",
+        "tile_count": 46496
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10463232,
+    "path": "regions/wales-coast-path-2-caernarfon-aberystwyth/garmin/dist/OpenBareMap-Wales-Coast-Path-2-of-4.img",
+    "sha256": "813d5283ccfbd61d6d477bf1999cbdbdf325cb55ed8b71be92f7889466a6ccf6"
+  },
+  "geometryReport": {
+    "path": "build/wales-coast-path-2-caernarfon-aberystwyth-geometry/geometry-report.json",
+    "sha256": "814243027c4282ffd3e6b2e34d35c83e7c4a21c347c3e2e5de40eda6079b8767"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 22279817,
+    "footprintSHA256": "b31df960ef340fd4eaf40483747415600e878c1c397abc96506149420952f79d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/wales-coast-path-2-caernarfon-aberystwyth/wales-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "60b0520315eb92bcf00ce9fb12d0eae1c7630707a16a8811c46f127c4fecf5ff",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/wales-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 51303563,
+        "path": "regions/wales-coast-path-2-caernarfon-aberystwyth/android/OpenBareMap-Android.zip",
+        "sha256": "7bc2849da474ee4d4b760dcd9b95dba41ea2b1a88491ed40d3b0a5c3266c6307"
+      },
+      "checksumsSHA256": "e6e67ed503abbcf003b10b6b3b97fc8794832557bcd80cd97f589daf0b48b104",
+      "manifestSHA256": "bbed2629063d3b3e38f6869b51501ac495e5b79b0b4ca05628ed82b6ed4c99c3",
+      "path": "regions/wales-coast-path-2-caernarfon-aberystwyth/android",
+      "validationSHA256": "1c23702d07467faadfe51003343a4eb204a62453435bc218d7908fa663841c77"
+    },
+    "ios": {
+      "checksumsSHA256": "a10033cb085fc9720ea05d3fa49de856aee9fac7c5319122b879fe3a541c5125",
+      "manifestSHA256": "e3a58e9f21a8b4f6845aab51251207b23ad659d782d86bbe2e5b26ef37ec5ac5",
+      "path": "regions/wales-coast-path-2-caernarfon-aberystwyth/ios",
+      "validationSHA256": "1b774712c00cdf82d7ef687f2414a4762bb037a6dabf8f4f7cdac8b793f48352"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "wales-coast-path-2-caernarfon-aberystwyth",
+  "styleSHA256": "36416de19193d0a5e4571f627993eccc976cbe1cae36a24a756682db48cd2c67",
+  "terrainLockSHA256": "71f79580e38e0227a287007b7835cb2e84fabfd7513718b832f1a71e2a34e9b6",
+  "validation": "validation.json"
+}

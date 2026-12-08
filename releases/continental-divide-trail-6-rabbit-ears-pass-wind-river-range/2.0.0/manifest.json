@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Rabbit Ears Pass to Wind River Range, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6606848,
+      "path": "releases/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/2.0.0/maps/basemap.mbtiles",
+      "sha256": "702a1000420336a8edc32a7b412424dc9e0a9755e4ffb4d68f8ccd8765c234a2",
+      "validation": {
+        "empty_tile_count": 12,
+        "logical_tiles_sha256": "29b0260766bd1181a078d1b848b437761e8bf7d653bd4450fc49bd970424bcf6",
+        "tile_count": 3844
+      }
+    },
+    "grid": {
+      "bytes": 1409024,
+      "path": "releases/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/2.0.0/maps/grid.mbtiles",
+      "sha256": "ef53f0f2e1f26334015f6605c967b0c4f073182e293354d163afaeed60f503c6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "45aca4c0c5c213c3faec2a58c0f07977ac1c7d234b50f3eaf965044bd3a0341a",
+        "tile_count": 3882
+      }
+    },
+    "hillshade": {
+      "bytes": 9752576,
+      "path": "releases/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9d1f678a289412adf8a3ecf0ec3527c85f492c539155ee127cc4178b6aeb7a54",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "87f661b5f0cecf5b2e5b045e6741db8d5a2a658e6d14d27e7e95afb776a3d778",
+        "tile_count": 363
+      }
+    },
+    "topography": {
+      "bytes": 34545664,
+      "path": "releases/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ab66d0de358b5aa69c0937536c2380d5f97cf312a7378eedb5d3c50b5dd00127",
+      "validation": {
+        "empty_tile_count": 101001,
+        "logical_tiles_sha256": "5a5a07758edff814c98dc4a49685cec49be966e1bc68a5d0550f7368b886a479",
+        "tile_count": 111699
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21278720,
+    "path": "regions/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/garmin/dist/OpenBareMap-Continental-Divide-Trail-6-of-10.img",
+    "sha256": "87e0a7d972d8aaeec1cb3063cc9919da38c3b09bfc55383b1b78426246273819"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-6-rabbit-ears-pass-wind-river-range-geometry/geometry-report.json",
+    "sha256": "b1b90ae70c5a10622cc89a55f20ee3a87ce0e743c3286b585924e7438919246f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3577793,
+    "footprintSHA256": "378405a44d55af6d2991326d24d6f1fb2bdf9a65f917d18469387f6ded85ec37",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/continental-divide-trail-6-rabbit-ears-pass-wind-river-range-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "947b658922ee4cef98093b456563063baf34e2658d4ce8620d1c9e93ddb942d8",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 58585657,
+        "path": "regions/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/android/OpenBareMap-Android.zip",
+        "sha256": "55ffb9cdff89913d38142ee95172a173e6ad6d65314e5efbdbc50c9f3302eb90"
+      },
+      "checksumsSHA256": "0b559eb737864720e6535d7a4763c83b2a9e49cf19767045b08e17a72f22ac37",
+      "manifestSHA256": "68018e5ce2c510611f003873b404e20571213d66a41c4606417e2395405ec14c",
+      "path": "regions/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/android",
+      "validationSHA256": "481e113fc71543d5f6305734e8da24fdf61b93b4dff09c050144303550cdf24b"
+    },
+    "ios": {
+      "checksumsSHA256": "5c6bb1f4cbb881c74cc551c3566ee4124a3061ca936ffea3dee13d2cf4f642fd",
+      "manifestSHA256": "207685d1d3b87a9e8e28bc3d1a17524ef7725d48b92c96bc4c2544ce30ef4419",
+      "path": "regions/continental-divide-trail-6-rabbit-ears-pass-wind-river-range/ios",
+      "validationSHA256": "d0448d00a229fcf6d646c4913c4bcf2247bb47586089db48efda56dfe33134dc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-6-rabbit-ears-pass-wind-river-range",
+  "styleSHA256": "58f56d722bd656ec1a296120821f5f74682da79105f018d4a193d4e22d433c83",
+  "terrainLockSHA256": "8178a921c9da5e4eedaf501252a7bf72abf4080e1feea70ce337fa6ded1c122f",
+  "validation": "validation.json"
+}

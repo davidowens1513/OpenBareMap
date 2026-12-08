@@ -114,7 +114,7 @@ def format_megabytes(value):
     return f'{value / 1_000_000:,.0f} MB'
 
 
-def area_page(region, entries, countries, attribution):
+def area_page(region, entries, countries, attribution, *, catalogue_deferred=False):
     metadata = profile(region)
     label = escape(metadata['label'])
     country = escape(countries[region])
@@ -123,6 +123,23 @@ def area_page(region, entries, countries, attribution):
     garmin = entries['garmin']
     ios = entries['ios']
     android = entries['android']
+    app_download = (
+        '<article class="card"><h3>BareGPS Worldwide catalogue</h3>'
+        '<p><strong>In-app listing pending.</strong> This new map is available for Garmin and as '
+        'developer bundles now, but it is not yet present in the live BareGPS Worldwide catalogue. '
+        'It will appear after the compatible iPhone, iPad and Android releases are live.</p>'
+        '<p><a href="https://baregps.com/apps/worldwide/">Find BareGPS Worldwide</a> · '
+        '<a href="/install/#iphone">iPhone setup guide</a> · '
+        '<a href="/install/#android">Android setup guide</a></p></article>'
+        if catalogue_deferred else
+        f'<article class="card"><h3>BareGPS Worldwide for iPhone and Android.</h3><ol>'
+        f'<li>Open <strong>Settings</strong> in BareGPS Worldwide.</li>'
+        f'<li>Open <strong>OpenBareMap Downloads</strong> and select <strong>{label}</strong> · '
+        f'{format_megabytes(ios["bytes"])}.</li><li>Download the region in the app over Wi-Fi.</li>'
+        f'</ol><p><a href="https://baregps.com/apps/worldwide/">Find BareGPS Worldwide</a> · '
+        f'<a href="/install/#iphone">iPhone setup guide</a> · '
+        f'<a href="/install/#android">Android setup guide</a></p></article>'
+    )
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -155,7 +172,7 @@ def area_page(region, entries, countries, attribution):
       <h2 id="download-title">Get the offline map</h2>
       <div class="platforms">
         <article class="card"><h3>Garmin</h3><p><a href="{escape(garmin['url'], quote=True)}">Download Garmin map</a> · {format_megabytes(garmin['bytes'])} (.img)</p><ol><li>Check that your Garmin accepts custom <code>.img</code> maps.</li><li>Copy the downloaded file to the Garmin map folder specified for your device.</li><li>Safely disconnect the device, then enable the region in its map settings.</li></ol><p><a href="{escape(garmin['instructionsURL'], quote=True)}">Full Garmin installation instructions</a> · <a href="/install/#garmin">Garmin setup guide</a></p></article>
-        <article class="card"><h3>BareGPS Worldwide for iPhone and Android.</h3><ol><li>Open <strong>Settings</strong> in BareGPS Worldwide.</li><li>Open <strong>OpenBareMap Downloads</strong> and select <strong>{label}</strong> · {format_megabytes(ios['bytes'])}.</li><li>Download the region in the app over Wi-Fi.</li></ol><p><a href="https://baregps.com/apps/worldwide/">Find BareGPS Worldwide</a> · <a href="/install/#iphone">iPhone setup guide</a> · <a href="/install/#android">Android setup guide</a></p></article>
+        {app_download}
       </div>
       <details class="card developers"><summary>iOS and Android bundles for app developers</summary><ul><li><a href="{escape(ios['url'], quote=True)}">Download iOS bundle</a> · {format_megabytes(ios['bytes'])} · <a href="{escape(ios['instructionsURL'], quote=True)}">iOS bundle instructions</a></li><li><a href="{escape(android['url'], quote=True)}">Download Android bundle</a> · {format_megabytes(android['bytes'])} · <a href="{escape(android['instructionsURL'], quote=True)}">Android bundle instructions</a></li></ul></details>
     </section>
@@ -379,7 +396,8 @@ def validate_release(output, website):
     return len(expected)
 
 
-def stage_websites(output, website, entries, countries, groups, count, *, refresh_coverage=()):
+def stage_websites(output, website, entries, countries, groups, count, *, refresh_coverage=(),
+                   defer_app_catalogues=False):
     countries = {**website_countries(website / 'openbaremap/maps'), **countries}
     with TemporaryDirectory(prefix='website-', dir=output) as directory:
         prepared = Path(directory)
@@ -406,7 +424,10 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
             destination = maps / region
             destination.mkdir(parents=True, exist_ok=True)
             page = destination / 'index.html'
-            page.write_text(area_page(region, downloads, countries, source_note(region)))
+            page.write_text(area_page(
+                region, downloads, countries, source_note(region),
+                catalogue_deferred=defer_app_catalogues,
+            ))
             coverage = destination / 'coverage.svg'
             if region in refresh_coverage:
                 coverage.write_text(coverage_svg(region))
@@ -468,13 +489,17 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
     mode.add_argument('--preflight', action='store_true', help='Check network and credentials before acquiring inputs')
     mode.add_argument('--publish-assets', action='store_true', help='Publish downloads and catalogues only')
     mode.add_argument('--publish-release', action='store_true', help='Publish the reviewed collection, deploy Pages and push Git')
+    mode.add_argument('--publish-web-only', action='store_true',
+                      help='Publish downloads and Pages while leaving both live app catalogues unchanged')
+    parser.add_argument('--defer-app-catalogues', action='store_true',
+                        help='Mark staged area pages as unavailable in the live BareGPS catalogue')
     args = parser.parse_args()
     if args.git_with_desktop and not args.publish_release:
         parser.error('--git-with-desktop requires --publish-release')
     website = args.website_repo.resolve()
     worldwide_repo = args.worldwide_repo.resolve() if args.worldwide_repo else None
-    if (args.preflight or args.publish_release) and not worldwide_repo:
-        parser.error('--preflight and --publish-release require --worldwide-repo')
+    if (args.preflight or args.publish_release or args.publish_web_only) and not worldwide_repo:
+        parser.error('--preflight and publication modes require --worldwide-repo')
     worldwide_catalogue = args.worldwide
     if worldwide_catalogue is None and worldwide_repo:
         worldwide_catalogue = worldwide_repo / 'Distribution/worldwide-catalog-v1.json'
@@ -486,19 +511,22 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
     def prepare(plan, count):
         apply_catalogue_presentation(output / 'worldwide-catalog-v1.json', countries)
         stage_websites(output, website, plan['regions'], countries, groups, count,
-                       refresh_coverage=refresh_coverage)
+                       refresh_coverage=refresh_coverage,
+                       defer_app_catalogues=args.defer_app_catalogues or args.publish_web_only)
 
-    def publish_assets():
+    def publish_assets(*, publish_catalogues=True):
         manifests = {f'../{region}-release/preview/manifest.json': f'{region}-manifest.json'
                      for region in regions}
         publish(output, None, regions=regions, render_homepage=None, prepare_release=prepare,
-                preview_manifests=manifests, upload_workers=6)
+                preview_manifests=manifests, upload_workers=6,
+                publish_catalogues=publish_catalogues)
 
-    if args.preflight or args.publish_release:
+    if args.preflight or args.publish_release or args.publish_web_only:
         from collection_delivery import (assets_already_published, deploy_sites, phase, preflight,
-                                         publish_download_stats, record_and_push, record_worldwide,
-                                         verify_catalogues)
-        if args.publish_release:
+                                         publish_download_stats, record_and_push, record_and_push_web_only,
+                                         record_worldwide, verify_catalogues, verify_catalogues_unchanged,
+                                         web_assets_already_published)
+        if args.publish_release or args.publish_web_only:
             plan = json.loads((output / 'release-plan.json').read_text())
             require_ids('Staged collection', plan['regions'].keys(), set(regions))
             validate_release(output, website)
@@ -506,13 +534,23 @@ def collection_cli(description, output, regions, countries, groups, *, refresh_c
         wrangler, projects = preflight(website, worldwide_repo, sources=args.preflight)
         if args.preflight:
             return
-        if not assets_already_published(output):
-            phase('Publish Cloudflare R2 assets and catalogues', publish_assets)
-        phase('Verify live download catalogues', verify_catalogues, output)
+        if args.publish_web_only:
+            if not web_assets_already_published(output):
+                phase('Publish Cloudflare R2 map assets with app catalogues deferred',
+                      lambda: publish_assets(publish_catalogues=False))
+            phase('Verify live app catalogues remained unchanged',
+                  verify_catalogues_unchanged, output)
+        else:
+            if not assets_already_published(output):
+                phase('Publish Cloudflare R2 assets and catalogues', publish_assets)
+            phase('Verify live download catalogues', verify_catalogues, output)
         phase('Refresh download statistics and website snapshots', publish_download_stats, website)
         phase('Deploy and verify production Pages', deploy_sites, output, website, wrangler, projects)
         project_paths = phase('Update the OpenBareMap README and release records', record_project, output) if record_project else []
-        if args.git_with_desktop:
+        if args.publish_web_only:
+            phase('Record and push the website-only map release', record_and_push_web_only,
+                  output, website, regions, project_paths)
+        elif args.git_with_desktop:
             phase('Prepare the published Worldwide catalogue for GitHub Desktop', record_worldwide, output, worldwide_repo)
             print('Commit and push the release changes in the three checkouts using GitHub Desktop.')
         else:

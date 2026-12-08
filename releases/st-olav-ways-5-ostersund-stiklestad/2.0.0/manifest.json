@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "St. Olavsleden \u00d6stersund\u2013Stiklestad, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 45481984,
+      "path": "releases/st-olav-ways-5-ostersund-stiklestad/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6af44617a9a4f0a6f71be5d3515bfcc285aa524394a4735ed1becb64f4e7fe61",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "e96b39c39e745006d09cc6d511545a47af93336decff3b72d48081a03bf02ffe",
+        "tile_count": 5144
+      }
+    },
+    "grid": {
+      "bytes": 1368064,
+      "path": "releases/st-olav-ways-5-ostersund-stiklestad/2.0.0/maps/grid.mbtiles",
+      "sha256": "91635dff1d489bd9e9edd197afb9d44173a7ba0594aa7aa487160010a845bafc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2b9ea7b074853869901b2839324187c75defab839ceaef7c7362e93085ff3b0c",
+        "tile_count": 5035
+      }
+    },
+    "hillshade": {
+      "bytes": 8110080,
+      "path": "releases/st-olav-ways-5-ostersund-stiklestad/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ab006a6e49a75091b195487e0ade1594f0268188f14bb0e22843783bf023516d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "01f4f618d00ddc894a1281c8df95daa4b5a3b33aae6ebc01441e214fb184a064",
+        "tile_count": 426
+      }
+    },
+    "topography": {
+      "bytes": 22929408,
+      "path": "releases/st-olav-ways-5-ostersund-stiklestad/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "307e28d9186672f06f81cb383271bca0f24a140dba2e2ccb633152439a1628d7",
+      "validation": {
+        "empty_tile_count": 99720,
+        "logical_tiles_sha256": "d78406ae7e3c0325bac3ecedbf1e47ea3d65cda5e9f8623213c27fec10ecb23b",
+        "tile_count": 111366
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20645888,
+    "path": "regions/st-olav-ways-5-ostersund-stiklestad/garmin/dist/OpenBareMap-St-Olav-Ways-5-of-13.img",
+    "sha256": "3c2bd9fa45559ed978ea87af00674539ffac756a45d003640f6d7af9e4caea41"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-5-ostersund-stiklestad-geometry/geometry-report.json",
+    "sha256": "be629b48eb89b549d2f179f5ffe055a00b9e51a772504aa977a2405c2665bda4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28690890,
+    "footprintSHA256": "a362d91292a27a56acf0bd84a53cdbc3fe715b5ee8bbaabaf263ec7975c3ac5f",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/st-olav-ways-5-ostersund-stiklestad/st-olav-ways-5-ostersund-stiklestad-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "8d1ee4f5f53270c6ae0a162fbbb2e9d8f552afc159f47b0138ce109295420cc3",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 86119258,
+        "path": "regions/st-olav-ways-5-ostersund-stiklestad/android/OpenBareMap-Android.zip",
+        "sha256": "1db4f40cbc456f5971e7cc05b814532115c221e8155d92b95c6edab66cfa473f"
+      },
+      "checksumsSHA256": "b420f788df8859dcbc8545fdea49ee9e8d05261271fef5c26b172182625de5b3",
+      "manifestSHA256": "5c6dd7b2989137a9e37e59d41089c5d7853e5a8d3414b4df83f141e346afc0fe",
+      "path": "regions/st-olav-ways-5-ostersund-stiklestad/android",
+      "validationSHA256": "7f321e026e14ca5a1247ed176ae93f0ec5534552eb602e0d1f1ab55929fe31eb"
+    },
+    "ios": {
+      "checksumsSHA256": "566fa8274a627b0f2500978c1f4f6ceea3077c2cce420833c22bbb08eb57afe2",
+      "manifestSHA256": "c6b0fd3ac870e8a78f91fc37c4eef66d55f495c4da936f69dc02ba009583e8dd",
+      "path": "regions/st-olav-ways-5-ostersund-stiklestad/ios",
+      "validationSHA256": "d74ae9b46c7ad6c88dd0b24d8e08f3d1ecbd3a6b3de0c8b8c703003dc21392ac"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-5-ostersund-stiklestad",
+  "styleSHA256": "5fc8edbbb74c2e5b702726b0ec3f767a4b5312553cf77652c397497b1caba324",
+  "terrainLockSHA256": "66431c6a41adb029f9f50361697a88d046e32ae5b62ad5a22b0799a8b038e41f",
+  "validation": "validation.json"
+}

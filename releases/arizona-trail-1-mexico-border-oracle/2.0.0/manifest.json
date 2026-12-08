@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Arizona Trail from Mexico Border to Oracle, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 21463040,
+      "path": "releases/arizona-trail-1-mexico-border-oracle/2.0.0/maps/basemap.mbtiles",
+      "sha256": "66f0a5605267ca6b55e604140c6435fc3afb24ad67850be3c2da610c983308cd",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "62ead0c69245a8866858c9c6d778ea6c66f7d4b55aa18c8a11d1f301c52cb567",
+        "tile_count": 1633
+      }
+    },
+    "grid": {
+      "bytes": 610304,
+      "path": "releases/arizona-trail-1-mexico-border-oracle/2.0.0/maps/grid.mbtiles",
+      "sha256": "13f10a9ce3341b9511a939d8e06c9226f31455c470310ec53423734641ff0043",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f44ae061d358596b928f636dd0b28f8bf41eba90b39e1eed823e589f02b8d423",
+        "tile_count": 1633
+      }
+    },
+    "hillshade": {
+      "bytes": 4878336,
+      "path": "releases/arizona-trail-1-mexico-border-oracle/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6b87d2c5db6970f6f1da5b65760b1bb4bb636fbecc8e39fe5bd75c77c44fb504",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0e469d2252104355a50c0605854e67a40b19aca3d2da0cc58f1b0b72e84a7471",
+        "tile_count": 160
+      }
+    },
+    "topography": {
+      "bytes": 26132480,
+      "path": "releases/arizona-trail-1-mexico-border-oracle/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b4f25c7fda1df357e85d9bbe8203c61973ae5c6e2d51a4fd203fbfc1070789a0",
+      "validation": {
+        "empty_tile_count": 35765,
+        "logical_tiles_sha256": "e5825d58aadd9ad3825c37e752fc9548943caff52b2bb8119f7f5368df6c6f54",
+        "tile_count": 39823
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16408576,
+    "path": "regions/arizona-trail-1-mexico-border-oracle/garmin/dist/OpenBareMap-Arizona-Trail-1-of-3.img",
+    "sha256": "0e817c6351fc362d92bbce22b1e233e18812ed062ac4aa46683a2e90e43d78db"
+  },
+  "geometryReport": {
+    "path": "build/arizona-trail-1-mexico-border-oracle-geometry/geometry-report.json",
+    "sha256": "9ecf3eab1896d65f61c487ef3382f9e969479487f420b69e4be15e6c36b1cbee"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10938324,
+    "footprintSHA256": "013276b8cd783c371098818247e944236b46c35ec07e4139be1ec57afbfad45b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/arizona-trail-1-mexico-border-oracle/arizona-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "ab55cdc986280f6d62fa777b67d62fe844b7567c086e6d8fe02a57a570031385",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/arizona/arizona-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 59407820,
+        "path": "regions/arizona-trail-1-mexico-border-oracle/android/OpenBareMap-Android.zip",
+        "sha256": "7beefaacbb6de2e389315c701291d27dcad1f6faa4636bad0635d69b9000efd1"
+      },
+      "checksumsSHA256": "736ce9d02aa79b54d51161ef740f71b3b69a14ec7459e4d83896f20701e1cbb3",
+      "manifestSHA256": "7753976ec084da26aec3ccedc15f03018c5ec1f477b28e6490f295fc761b0ef5",
+      "path": "regions/arizona-trail-1-mexico-border-oracle/android",
+      "validationSHA256": "3fee6a80021c0668c329428c845249500f588a4ca0293a08acb7b6aa631ade24"
+    },
+    "ios": {
+      "checksumsSHA256": "1e575d41036a4de602990fcb3da3c51d9e86236d4479e6ffec94ec84d41ea8ea",
+      "manifestSHA256": "a3eca0cc1d6240fe0007b1cd29c9906270a1da94df50cee2b9510060d25f2c19",
+      "path": "regions/arizona-trail-1-mexico-border-oracle/ios",
+      "validationSHA256": "a76e5edc5d6f1bb1d7cae024595744fe657e77472ecd2568424ad4ad5efe464a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "arizona-trail-1-mexico-border-oracle",
+  "styleSHA256": "ae91b4e4f895b6edad29f18f110cf1dfba7e35b28f2c85e766f9e12039259858",
+  "terrainLockSHA256": "fb5d50d2d2c52fa5b160da31d8b40b2029590612e0cd56a78a517f1a666bbf58",
+  "validation": "validation.json"
+}

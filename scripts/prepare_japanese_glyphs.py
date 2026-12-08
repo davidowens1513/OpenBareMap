@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract the pinned Noto Sans CJK JP glyph ranges used by a Japanese edition."""
+"""Extract pinned Noto Sans CJK JP glyph ranges used by an edition."""
 
 import argparse
 from pathlib import Path, PurePosixPath
@@ -42,8 +42,9 @@ def cjk_ranges(codes):
             if 0x3000 <= base <= 0x9f00 or 0xf900 <= base <= 0xff00}
 
 
-def prepare(archive, license_path, region=REGION, all_japanese=False):
-    if profile(region).get('nativeLanguage') != 'ja':
+def prepare(archive, license_path, region=REGION, all_japanese=False,
+            allow_non_japanese=False):
+    if profile(region).get('nativeLanguage') != 'ja' and not allow_non_japanese:
         raise ValueError(f'{region} does not use Japanese labels')
     destination = region_path(region, 'fonts')
     codes = set(map(ord, profile(region)['labelGlyphs']))
@@ -84,5 +85,8 @@ if __name__ == '__main__':
     parser.add_argument('--region', default=REGION)
     parser.add_argument('--all-japanese', action='store_true',
                         help='Package the available Japanese glyph ranges before basemap construction')
+    parser.add_argument('--allow-non-japanese', action='store_true',
+                        help='Use the pinned CJK fallback for explicitly listed non-Japanese glyphs')
     args = parser.parse_args()
-    prepare(args.archive, args.license, region=args.region, all_japanese=args.all_japanese)
+    prepare(args.archive, args.license, region=args.region, all_japanese=args.all_japanese,
+            allow_non_japanese=args.allow_non_japanese)

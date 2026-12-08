@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Heysen Trail from Cape Jervis to Kuitpo Forest, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4825088,
+      "path": "releases/heysen-trail-1-cape-jervis-kuitpo-forest/2.0.0/maps/basemap.mbtiles",
+      "sha256": "69e0f99fe62bc5fc6e8b4d2004ce8d1e595da97dcfdbc891b5ce370bbe9b3790",
+      "validation": {
+        "empty_tile_count": 6,
+        "logical_tiles_sha256": "22d24f8108269af5b23c8274a7d2d0d9e4fc394e0da1a26e8ee25fd09faa981e",
+        "tile_count": 803
+      }
+    },
+    "grid": {
+      "bytes": 389120,
+      "path": "releases/heysen-trail-1-cape-jervis-kuitpo-forest/2.0.0/maps/grid.mbtiles",
+      "sha256": "2601fc12721488aded4f5ee082549f2920be56480e201bcfe632fbec75aeb275",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dda58e8e831a056969554bafd4f88deb366ee15000516767f11d8bad07269fa7",
+        "tile_count": 1013
+      }
+    },
+    "hillshade": {
+      "bytes": 1970176,
+      "path": "releases/heysen-trail-1-cape-jervis-kuitpo-forest/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5dd9123df0e4fda5f9ae6c80d453cfec2b93009b067e90c6da1a1ca1bcaa1653",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c93eb9a66d12300ae313aa7292ee041cdf1dd89bbbc68f516bae75c1cbc9bd79",
+        "tile_count": 100
+      }
+    },
+    "topography": {
+      "bytes": 7966720,
+      "path": "releases/heysen-trail-1-cape-jervis-kuitpo-forest/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d9efe51c0c373c6cee795b170705d9d0d9f86f285e47c05f255b38e6f1773803",
+      "validation": {
+        "empty_tile_count": 20405,
+        "logical_tiles_sha256": "9a3b9d694ad40b28023c8e0e4ae4c04575a60ef7ea82109fa9fb0cded0e2bedf",
+        "tile_count": 22386
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4258816,
+    "path": "regions/heysen-trail-1-cape-jervis-kuitpo-forest/garmin/dist/OpenBareMap-Heysen-Trail-1-of-8.img",
+    "sha256": "b34d20c039e24f496c95060c1e389847ff12bd186d9db9d035d8eec42bb83eab"
+  },
+  "geometryReport": {
+    "path": "build/heysen-trail-1-cape-jervis-kuitpo-forest-geometry/geometry-report.json",
+    "sha256": "0baed3f26305684420b66399753502fe8d3faae1834c17d5e78b866ad60b92d0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 2960174,
+    "footprintSHA256": "66e81fe985475d8c0890fb82d3b722d8d2939a55b34bc153348a03f8fcedda04",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/heysen-trail-1-cape-jervis-kuitpo-forest/south-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "8304aa1ad05d4de338582477ae2277d8d41842642368869cf02c1ccc7ef17770",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/south-australia/south-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20180461,
+        "path": "regions/heysen-trail-1-cape-jervis-kuitpo-forest/android/OpenBareMap-Android.zip",
+        "sha256": "bfaeb1f1dda5dad984b1911cb3fb69d7a0138db2296a562720fc245618e7081f"
+      },
+      "checksumsSHA256": "2a1da582f435e0a03a47d3757f5b44c6e351e07548fc7f02d1b553a9a9d1b215",
+      "manifestSHA256": "e7c5678f3d8d64d96b7e1c723cc129ce48ecbaf5cb9dc12f46abb7991a5da203",
+      "path": "regions/heysen-trail-1-cape-jervis-kuitpo-forest/android",
+      "validationSHA256": "67730c2da32cbfd4ab701575ce1fdbe3f3d97a38e24e3ff5f4d4bb8f444ecbd2"
+    },
+    "ios": {
+      "checksumsSHA256": "56b7275799c230f0053fde55a645d034f8155c340a23100f9920a6e7118e3be5",
+      "manifestSHA256": "8635a179ed7e009bdbc27d14373ad10d229ac94667183b1fb68ceed4562950de",
+      "path": "regions/heysen-trail-1-cape-jervis-kuitpo-forest/ios",
+      "validationSHA256": "c78d1a0bd28cd99addf12d41b788ba201ad023a3c2e11a2a033a4cb6007a5c42"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "heysen-trail-1-cape-jervis-kuitpo-forest",
+  "styleSHA256": "1421121d0f11d47b6c38771020ffd91f5ff12b27d88065f66807f62691d7fc10",
+  "terrainLockSHA256": "ee7b39f6ea5cb450d3dac82a661a038d727e6b1758b44b4beb2d175f2c491510",
+  "validation": "validation.json"
+}

@@ -14,8 +14,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 def build_name(value):
-    if not re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,63}',value):
-        raise argparse.ArgumentTypeError('Use a short build name containing lowercase letters, digits, underscores or hyphens')
+    if not re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,127}',value):
+        raise argparse.ArgumentTypeError(
+            'Use a build name of up to 128 lowercase letters, digits, underscores or hyphens')
     return value
 
 def digest(path):

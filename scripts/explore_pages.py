@@ -99,6 +99,7 @@ ISLANDS = canonical_topic_groups(ISLANDS)
 LONG_DISTANCE_WALKS = (
     ('United Kingdom & Ireland', (
         *(item(region) for region in UK_IRELAND_TRAILS),
+        set_entry('wales-coast-path'),
         item('hadrians-wall-path'),
         item('coast-to-coast-path'),
         set_entry('pennine-way'),
@@ -109,20 +110,31 @@ LONG_DISTANCE_WALKS = (
     ('North American long trails', (
         set_entry('appalachian-trail'),
         set_entry('pacific-crest-trail'),
+        set_entry('continental-divide-trail'),
+        set_entry('arizona-trail'),
+        set_entry('pacific-northwest-trail'),
         item('john-muir-trail'),
     )),
     ('European routes', (
+        item('gr20'),
+        set_entry('via-alpina-red-trail'),
+        item('tour-du-mont-blanc'),
+        set_entry('st-olav-ways'),
+        item('laugavegur-fimmvorduhals'),
         item('lycian-way'),
         item('via-transilvanica-terra-saxonum'),
     )),
     ('Asia', (
         item('jordan-trail-dana-petra-wadi-rum'),
+        item('maclehose-trail'),
         set_entry('transcaucasian-trail'),
     )),
     ('Oceania', (
         set_entry('bibbulmun-track'),
         set_entry('australian-alps-walking-track'),
         set_entry('te-araroa'),
+        set_entry('new-zealand-great-walks'),
+        set_entry('heysen-trail'),
         item('great-ocean-walk'),
         item('cape-to-cape-track'),
         item('paparoa-track'),

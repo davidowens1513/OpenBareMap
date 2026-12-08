@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Arizona Trail from Oracle to Flagstaff, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22315008,
+      "path": "releases/arizona-trail-2-oracle-flagstaff/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c9f95f05b4a289221c131997508b8b7c4fa2dca5e41ff9cc55f36e5668df3ac5",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "ec7e9410a0c06c6a865c317a34d01cce02db3bb2598e2a5b46d99a2f1e797f58",
+        "tile_count": 3176
+      }
+    },
+    "grid": {
+      "bytes": 1130496,
+      "path": "releases/arizona-trail-2-oracle-flagstaff/2.0.0/maps/grid.mbtiles",
+      "sha256": "84bd2d420251ebdf1d211a59753cec72c939be4ca7873eea34e52dfc7a8809f4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "40f701752107778cd6cac6c07b6ff24a9b18749db2e1a3fb20b19b10f8a1f8a1",
+        "tile_count": 3137
+      }
+    },
+    "hillshade": {
+      "bytes": 9195520,
+      "path": "releases/arizona-trail-2-oracle-flagstaff/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "bc83e9af53c1a1ec88ca116791a0ab6947a17abe4179c2cb5e930371215ef20e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1fefcd36e2f7d52268bcfef826426e2adb5517f529d0816daca4b5ff7ce12409",
+        "tile_count": 294
+      }
+    },
+    "topography": {
+      "bytes": 46112768,
+      "path": "releases/arizona-trail-2-oracle-flagstaff/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b745963123e3ae97f0f9dd4ccda6bc648c0ec2bfcfe881047bfb9c424342710c",
+      "validation": {
+        "empty_tile_count": 72778,
+        "logical_tiles_sha256": "5d458e66d16cce36a629ec03dde180d72a62152adb338acc928e651d0b52a6aa",
+        "tile_count": 80824
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27918336,
+    "path": "regions/arizona-trail-2-oracle-flagstaff/garmin/dist/OpenBareMap-Arizona-Trail-2-of-3.img",
+    "sha256": "54fc56a3c115f4b2302a84ea8815d03d3c03497aa4ba82b1e235f992df674ec6"
+  },
+  "geometryReport": {
+    "path": "build/arizona-trail-2-oracle-flagstaff-geometry/geometry-report.json",
+    "sha256": "15c868bfd030fa23cdec26fa8713065760c2a19fab94a2496069badc08775f90"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11675622,
+    "footprintSHA256": "6a99604f7aea2c79e6baa9cdf13d8aeb71edab70bc534e4bdbc8018edb8df2f7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/arizona-trail-2-oracle-flagstaff/arizona-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "f77e3e6c0a6f332abf318c96c96a76a6ee45fec3a0fb8ba2ac0ad1d53f13a322",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/arizona/arizona-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 86685211,
+        "path": "regions/arizona-trail-2-oracle-flagstaff/android/OpenBareMap-Android.zip",
+        "sha256": "68cc34cd55b934a7a1cd246a3e949604920c4a873629df0753e01751b44c0289"
+      },
+      "checksumsSHA256": "64a53746f8ab6ec0e2d87cfa83c5dce2f4688a2dbf2e845c139f01f9117ff07f",
+      "manifestSHA256": "9261ad5b7c3430024c613fd791eec3e9fe6187363c51922717f61dbedf2e4c0c",
+      "path": "regions/arizona-trail-2-oracle-flagstaff/android",
+      "validationSHA256": "8335b3c72d89a721ca4ee6fa688c32a6b6e2f74cee8d276c3e7a82695c51beb1"
+    },
+    "ios": {
+      "checksumsSHA256": "fa1aa10465c9cf5a9c1e7086101b28fee7e840b5d5d5c22aa0b793228dbc8a92",
+      "manifestSHA256": "58dad855aacaef867106bed977c4c9f64a7bf65a830588d3f34466cd9a2f1718",
+      "path": "regions/arizona-trail-2-oracle-flagstaff/ios",
+      "validationSHA256": "87b09fe763257d7719994aac13dea9f3d4d7f0ac4316a93313b2a7fef7e18e21"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "arizona-trail-2-oracle-flagstaff",
+  "styleSHA256": "8cebfb50e71c6e865f1b8509e4f4d0e46b3072ebbae171baa0ad5cf84a9c2d15",
+  "terrainLockSHA256": "b5ed0e18f86d35068479566cdef2359684e54daa81d9783a4832a2271ded58c0",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Wind River Range to West Yellowstone, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19922944,
+      "path": "releases/continental-divide-trail-7-wind-river-range-west-yellowstone/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5563556d891d68891127b99d18040dee592932b57e7b40cc5eb583f68c946954",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "bd37450d5d935f78a19ad9b80908e2469705bf0f07ca5e530e7a595117cd6ef3",
+        "tile_count": 3671
+      }
+    },
+    "grid": {
+      "bytes": 1241088,
+      "path": "releases/continental-divide-trail-7-wind-river-range-west-yellowstone/2.0.0/maps/grid.mbtiles",
+      "sha256": "6b1f99ac26465f957695a61a29ef7d012c901525f3e53fd33a9a2bb5e83c7ae9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6b27a4cb138172f1c68f99e22b072ecb119280157e082aada0591e4b75bdb997",
+        "tile_count": 3667
+      }
+    },
+    "hillshade": {
+      "bytes": 10194944,
+      "path": "releases/continental-divide-trail-7-wind-river-range-west-yellowstone/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "723cfa33a84877a96840ac60d078682196137eeca7701d07ea277dc9d95f0827",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "69c45c8cd8bb28fadc84e0eff0ac8e89f4cf40f5aac5710d6a0f1d515f50e6d3",
+        "tile_count": 333
+      }
+    },
+    "topography": {
+      "bytes": 44777472,
+      "path": "releases/continental-divide-trail-7-wind-river-range-west-yellowstone/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a2b747a433d7c79fa9d478ac1fbd7ad35844365e792e59c286ed91e5415ce507",
+      "validation": {
+        "empty_tile_count": 86612,
+        "logical_tiles_sha256": "41d3387cb2d75e8dd352d12e65fe64e213e333d438243f295602debaa983e62d",
+        "tile_count": 96153
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27592704,
+    "path": "regions/continental-divide-trail-7-wind-river-range-west-yellowstone/garmin/dist/OpenBareMap-Continental-Divide-Trail-7-of-10.img",
+    "sha256": "b33a1b4ef55c520ad964e8507527ceadd120b56b867c286c51bbec6fc626df3e"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-7-wind-river-range-west-yellowstone-geometry/geometry-report.json",
+    "sha256": "adb7862dfb225cd67a87b5e355a1ff03a969461458b4317cb7cf14f1310ff316"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8756142,
+    "footprintSHA256": "8bbf898273ccc4f182e680f8a5799775f009d82a56c2b266f0b7c61acf08cdbd",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/continental-divide-trail-7-wind-river-range-west-yellowstone/continental-divide-trail-7-wind-river-range-west-yellowstone-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "364fb9a928e5bb4d1074a4ed2a47a88eef35a3661af16b73028370176fbe4b2b",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 82778125,
+        "path": "regions/continental-divide-trail-7-wind-river-range-west-yellowstone/android/OpenBareMap-Android.zip",
+        "sha256": "04a3b230cde69e8f4e05313a24b29c3f7894e656d4dfbb22ee006504280d204c"
+      },
+      "checksumsSHA256": "3ead1b9c397b1ed4c743b0a33087f91d76ad4c9f97b3450856fff8e3eb0784d3",
+      "manifestSHA256": "51f591199c109d5552489cb612ce5511c27892f72d438a7fd17e4f4b469f8b91",
+      "path": "regions/continental-divide-trail-7-wind-river-range-west-yellowstone/android",
+      "validationSHA256": "72f23f5350e1502f46cf65f4903f9e60d9fe613bc5473036c7a7334e67600373"
+    },
+    "ios": {
+      "checksumsSHA256": "c14a8aac194c795cae2105e97a09d7d41c96ad29844656131e0f090e09c781b3",
+      "manifestSHA256": "5cd87e9709899ca3358dbd31164f93910c769deb81e2a7e5629e8b0a1ccd9cca",
+      "path": "regions/continental-divide-trail-7-wind-river-range-west-yellowstone/ios",
+      "validationSHA256": "bb2252848c78f1b86c19c83f5548f36e247717d0fb6a9ed416f20cf49565dfd7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "continental-divide-trail-7-wind-river-range-west-yellowstone",
+  "styleSHA256": "c8762dafa6323a9d1b88b8b9f02b214e18d1e0b9a9fabbb9918fce2f4569c159",
+  "terrainLockSHA256": "ac4ce297a5c88290ad3afeb59212d2780b84fe329c3f96a79c3d6780ebcb8bd4",
+  "validation": "validation.json"
+}

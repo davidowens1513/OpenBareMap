@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Big Hole to Helena, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7278592,
+      "path": "releases/continental-divide-trail-9-big-hole-helena/2.0.0/maps/basemap.mbtiles",
+      "sha256": "333e926ffd28e1e1814eedb8d22ee6a7c148df1c255fa8879ed24c11bc414c8b",
+      "validation": {
+        "empty_tile_count": 16,
+        "logical_tiles_sha256": "24eb7e40ce86ac0b8409f26952b81bd0c01518ab6f2709960ff53818936e01cc",
+        "tile_count": 3079
+      }
+    },
+    "grid": {
+      "bytes": 1171456,
+      "path": "releases/continental-divide-trail-9-big-hole-helena/2.0.0/maps/grid.mbtiles",
+      "sha256": "dc14dbd99ec546f0ad33143cc4ecce1c93af909f2221e7f16d30528b59dd6211",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c9d100c15a144d7ad094932e094ce9da6820f95450844d026386186d5f2acd7f",
+        "tile_count": 3468
+      }
+    },
+    "hillshade": {
+      "bytes": 9584640,
+      "path": "releases/continental-divide-trail-9-big-hole-helena/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1a8409c765596b765fc08afe9cba47f38e70ce842dff9bc7430a39e979a98698",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9e006bd3cd3d1c91437b0200e0c924143a00cfcb10ce5dc6e0f9063015597484",
+        "tile_count": 296
+      }
+    },
+    "topography": {
+      "bytes": 43696128,
+      "path": "releases/continental-divide-trail-9-big-hole-helena/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6d63ca0f5d7c10ce9bf1927bd9b813f5b02482577da0f863db67f25a53007386",
+      "validation": {
+        "empty_tile_count": 72809,
+        "logical_tiles_sha256": "1d5f2e37e9e992ed29ae402b9f02ef9e4b1ee4f8cd5d09c331747eded85fda33",
+        "tile_count": 81402
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21446656,
+    "path": "regions/continental-divide-trail-9-big-hole-helena/garmin/dist/OpenBareMap-Continental-Divide-Trail-9-of-10.img",
+    "sha256": "7f4bac9a5a52dfd4eb615ff67ddc1434f6c5f5a373dcf4d5dc071f36dce68e9a"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-9-big-hole-helena-geometry/geometry-report.json",
+    "sha256": "8ffa90fccb8340c6a0c404ea54f355abf1ef69738bb402f0b7fa099b7984f1b2"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4247226,
+    "footprintSHA256": "cc84504d5862c5372ee51987489b1fc0537e8418467ca871ca86e1d41bb66a83",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/continental-divide-trail-9-big-hole-helena/montana-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "ce2bab2a52431ab2baef650d677d03ddf9e71bfd3deffa12721dc3ddf7517cba",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/montana/montana-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 67840262,
+        "path": "regions/continental-divide-trail-9-big-hole-helena/android/OpenBareMap-Android.zip",
+        "sha256": "e6ac89e7bffc632a89518e7d7412f5185befc96b9c1437dbfaa8cf84bae09aa6"
+      },
+      "checksumsSHA256": "c6a8ad64adcdb3099ebc15b4e0d169267ef471b7e48ca9d527c8169fd9058b80",
+      "manifestSHA256": "5e580a6ba41cdd933153a2fc8b9c2b289596d1cf9e141ddf42626a1a31615f9b",
+      "path": "regions/continental-divide-trail-9-big-hole-helena/android",
+      "validationSHA256": "95b9569e6ce160d8070030a0e94d370894a916aa21093146d11b5ada3e167ad1"
+    },
+    "ios": {
+      "checksumsSHA256": "0a55ad4853ab09175e667d174cdb0c8860ad56d6dc671303f2ab02afc7203d3b",
+      "manifestSHA256": "51249f8017d222674e7709c680a6029d56f7abee011601d5532a6658b7d9ac3b",
+      "path": "regions/continental-divide-trail-9-big-hole-helena/ios",
+      "validationSHA256": "820fe512bce377344798f00ecdfcf254961972eeddeb8cfe5b7503c62c9e24cd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "continental-divide-trail-9-big-hole-helena",
+  "styleSHA256": "60b121250741b159d3c1e63030178e5c9cd54df33353914f838652488cae9d81",
+  "terrainLockSHA256": "68a0be68b461b20c555ca3c3606f33b70f551f0385bfaa325e1d405c69899577",
+  "validation": "validation.json"
+}

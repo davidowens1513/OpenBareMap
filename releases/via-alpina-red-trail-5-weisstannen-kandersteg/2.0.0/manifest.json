@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Alpina Red Trail from Weisstannen to Kandersteg, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 55377920,
+      "path": "releases/via-alpina-red-trail-5-weisstannen-kandersteg/2.0.0/maps/basemap.mbtiles",
+      "sha256": "08a7017dc14d56b5d7ec62877282eeeca4a0cac975d36cd169d70f326e95f90e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f56ccf0d2cd2136a6d87c02a70a198ffbbe96573e358444231ed2f45e63296bc",
+        "tile_count": 1965
+      }
+    },
+    "grid": {
+      "bytes": 638976,
+      "path": "releases/via-alpina-red-trail-5-weisstannen-kandersteg/2.0.0/maps/grid.mbtiles",
+      "sha256": "b01608404cb51779363af3c3fe66d3c9d0300658cd60e8c921dc2db036aa4047",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9b2497f7ba92fa2a83688f3c989e64ba6c77eccd3744ef6d2c5ffe9610d4825a",
+        "tile_count": 1926
+      }
+    },
+    "hillshade": {
+      "bytes": 5758976,
+      "path": "releases/via-alpina-red-trail-5-weisstannen-kandersteg/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "97d88277e31887ee525696d52ab00755ff423259ba325473ac787061211be38a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "eeffbf2b41809b7de39691acb191ef27826afcdf147f3acc60cf21c7659a5f73",
+        "tile_count": 176
+      }
+    },
+    "topography": {
+      "bytes": 46862336,
+      "path": "releases/via-alpina-red-trail-5-weisstannen-kandersteg/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "359c82385aad22c26a2083ab9b0a27ffc8d754e2be98710c32bb03f895cf83ef",
+      "validation": {
+        "empty_tile_count": 74731,
+        "logical_tiles_sha256": "07a9bbda5f529422a53c2cdac6b4f656e1eebc33346d718a9c0ba85dc9675963",
+        "tile_count": 81832
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25458688,
+    "path": "regions/via-alpina-red-trail-5-weisstannen-kandersteg/garmin/dist/OpenBareMap-Via-Alpina-Red-Trail-5-of-8.img",
+    "sha256": "6af85a239c50933c095c8d7b799fe5f9a5d5e2f62953d2443cbbca40d2014cfc"
+  },
+  "geometryReport": {
+    "path": "build/via-alpina-red-trail-5-weisstannen-kandersteg-geometry/geometry-report.json",
+    "sha256": "48dcd5529ca3d65171c314ccba494ad338246de1de97e8dee4c3e6e0ce17b48b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 45394083,
+    "footprintSHA256": "ae3e9e1da6888b77d9c90661e2dafdf3c4578f887543a50e2d9c54b5d43bef19",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-alpina-red-trail-5-weisstannen-kandersteg/switzerland-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "3b3012375c1d3111f96fa630dbb0213ef69125c69c80f20b4ff3dbd67f8cab21",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/switzerland-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 114816640,
+        "path": "regions/via-alpina-red-trail-5-weisstannen-kandersteg/android/OpenBareMap-Android.zip",
+        "sha256": "d552887dad9a3acf6de78f86571d6fc6838b07df0f6f46ac3ebfbf4a05e6e7a5"
+      },
+      "checksumsSHA256": "6f9d442b649944f5f9bd96fa7ea83adf7e97619cc9af1e9d5e439368722544dd",
+      "manifestSHA256": "496de41988dbd3f19eb4cca34d7f569594188ac54a8cf3c2a130ba153eff482d",
+      "path": "regions/via-alpina-red-trail-5-weisstannen-kandersteg/android",
+      "validationSHA256": "642624a75ac899f9a660904e26a8313c8fb38541b9b440351a20a89adb0cceaa"
+    },
+    "ios": {
+      "checksumsSHA256": "aa83ce026968487cf554c188c25b6cae64d8da0e2c7e093c720a0a76e2691a5e",
+      "manifestSHA256": "df014a97a3cca494c5447b1f9ee3cad161643004d9cb8e73c9cb378016fadc90",
+      "path": "regions/via-alpina-red-trail-5-weisstannen-kandersteg/ios",
+      "validationSHA256": "63be179fe8ed2f8fa2637fff01b43b975951f1cbadd7b48d077198526a943ee8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-alpina-red-trail-5-weisstannen-kandersteg",
+  "styleSHA256": "92783bd1c0f78a52afc008290ffa670cec799d85ae22a16be3144bd1844a4758",
+  "terrainLockSHA256": "54d7b1730517bff82b5f2425fab7308562725983321767311f9559f3356d5633",
+  "validation": "validation.json"
+}

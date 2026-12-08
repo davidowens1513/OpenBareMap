@@ -103,6 +103,18 @@ def verify_catalogues(output):
             raise ValueError(f'Public catalogue differs from the staged file: {url}')
 
 
+def verify_catalogues_unchanged(output):
+    backups = sorted((output / 'previous-catalogues').glob('*'))
+    if not backups:
+        raise ValueError('No pre-publication catalogue snapshot is available')
+    latest = backups[-1]
+    for filename, key in CATALOGUES:
+        expected = (latest / filename).read_bytes()
+        actual = public_bytes(PUBLIC + key + '?deferred=' + digest(latest / filename))
+        if actual != expected:
+            raise ValueError(f'Live app catalogue changed during deferred publication: {key}')
+
+
 def publish_download_stats(website):
     stats = website / 'cloudflare/download-stats'
     subprocess.run([
@@ -136,6 +148,16 @@ def assets_already_published(output):
         ])
     return all(local.is_file() and staged.is_file() and digest(local) == digest(staged)
                for local, staged in records)
+
+
+def web_assets_already_published(output):
+    receipt_path = output / 'public-verification.json'
+    if not receipt_path.is_file():
+        return False
+    receipts = json.loads(receipt_path.read_text())
+    plan = json.loads((output / 'release-plan.json').read_text())
+    return all(receipts.get(item['key'], {}).get('sha256') == item['sha256']
+               for item in plan['assets'])
 
 
 def verify_site(site, website, output, count, revision):
@@ -234,6 +256,37 @@ def record_and_push(output, website, worldwide, regions, project_paths=()):
         ]),
         (worldwide, 'Sync published OpenBareMap catalogue', [
             'Distribution/worldwide-catalog-v1.json', 'MapHills/Core/OfflineMaps/WorldwideMapCatalog.json',
+        ]),
+    )
+    for repository, message, paths in jobs:
+        git(repository, 'add', '--', *paths)
+        if git(repository, 'diff', '--cached', '--name-only', '--', *paths):
+            git(repository, 'commit', '--only', '-m', message, '--', *paths)
+        git(repository, 'push', 'origin', 'HEAD:refs/heads/main')
+        head = git(repository, 'rev-parse', 'HEAD')
+        if remote_main(repository) != head:
+            raise ValueError(f'{repository}: GitHub main does not match {head}')
+        print(f'Verified GitHub main for {repository} at {head}', flush=True)
+
+
+def record_and_push_web_only(output, website, regions, project_paths=()):
+    """Record public downloads and pages without changing either app catalogue."""
+    jobs = (
+        (ROOT, 'Publish maps with app catalogue deferred', [
+            'distribution/r2-assets.json', 'config/preview-regions.json',
+            *(f'distribution/app-bundles-v1/garmin/{region}/manifest.json' for region in regions),
+            *(f'web-preview/{region}-manifest.json' for region in regions),
+            *project_paths,
+        ]),
+        (website, 'Publish OpenBareMap maps with app catalogue deferred', [
+            'cloudflare/download-stats/catalog.json',
+            'openbaremap/index.html', 'openbaremap/home.css', 'openbaremap/catalogue.js',
+            'openbaremap/explore.css', 'openbaremap/maps/index.html',
+            'openbaremap/sitemap.xml', 'site/index.html',
+            *(f'openbaremap/explore/{route}/index.html' for route in EXPLORE_ROUTES),
+            *(f'openbaremap/{route.lstrip("/")}index.html' for route in MAP_SET_URLS),
+            *(f'openbaremap/maps/{region}/{filename}' for region in regions
+              for filename in ('index.html', 'coverage.svg')),
         ]),
     )
     for repository, message, paths in jobs:

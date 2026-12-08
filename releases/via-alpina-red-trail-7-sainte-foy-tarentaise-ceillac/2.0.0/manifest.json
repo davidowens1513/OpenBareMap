@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Alpina Red Trail from Sainte-Foy-Tarentaise to Ceillac, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 45678592,
+      "path": "releases/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5b161bbd4945a27ff68b0a7d8c446d9151436ea5ee0d94e94c9daa21a2a2d9d5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a56a82ed88a1f5d87b679d21956c39619809321bdb7f61ae20d7ad660f96a365",
+        "tile_count": 1775
+      }
+    },
+    "grid": {
+      "bytes": 606208,
+      "path": "releases/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/2.0.0/maps/grid.mbtiles",
+      "sha256": "116a6dd0757da17a432d9e5a0250fbb39c72cc509d881e7a0391e9633f9985c9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8e4b7c1c24c37f01523f739c1a21d6a4a64bafc89ee0ec1dc3b97f11f7969949",
+        "tile_count": 1731
+      }
+    },
+    "hillshade": {
+      "bytes": 5648384,
+      "path": "releases/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "aa89e1d968eb3c8d8329156352f315a78d3a0f83efe84c3c604c6bb7a1bb72c6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1a0085be6fd294404a4bc452a87a73104906c864a5d1719cce0b39d4f4c7dce4",
+        "tile_count": 158
+      }
+    },
+    "topography": {
+      "bytes": 40734720,
+      "path": "releases/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "079bcdd478103419e065049110a5145efd97f9c1671f109e8a2260b5d319c769",
+      "validation": {
+        "empty_tile_count": 52251,
+        "logical_tiles_sha256": "472a8dca1ecafc4b72873afc46b22bd1ae39d64da5869bde807ceefba21f98ea",
+        "tile_count": 57469
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22163456,
+    "path": "regions/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/garmin/dist/OpenBareMap-Via-Alpina-Red-Trail-7-of-8.img",
+    "sha256": "05fb2274fc242d0ff7961be3e7b80c79e50b7f63fa0d5f2c1b0263eefb3cb5bb"
+  },
+  "geometryReport": {
+    "path": "build/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac-geometry/geometry-report.json",
+    "sha256": "25931b602626896ef4adfb727b4764d952d62d4fac5a92c23a21eb804230dba5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 48271352,
+    "footprintSHA256": "f2fd98b19c5977f7643a54bd277ea534f8a92e8702715bcfd85a91ab427d14f4",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "94625cc596b858e9797419e983ac906407c36b71dd01ca3fc73326dcbf1eda0a",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 98910597,
+        "path": "regions/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/android/OpenBareMap-Android.zip",
+        "sha256": "c733be1259aa96a129593ef7cbb9621c11a7d64bbd47759245d74f75f209229a"
+      },
+      "checksumsSHA256": "278045d71130921c2bb9faafa452ec57b39fa1cacd2de6ed2b92db090f07a5bf",
+      "manifestSHA256": "d88d90eb9e4eb2cb46fc09f9c37f630fb6043e9505e5fa8bbe5f49bb16046c05",
+      "path": "regions/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/android",
+      "validationSHA256": "5fa53d6a30f446981dc4cd8b47f0323369228dbec533bd9bfd7aecf62672ffda"
+    },
+    "ios": {
+      "checksumsSHA256": "aa095884d4b2c60d6f3445f4c467714278c8cbe471ec36c1f9ee0f4ddebd38f1",
+      "manifestSHA256": "16a43ccd4b454fd6b175c1bfa3d8292235c61ed4a21232b138fcfc71dab514b0",
+      "path": "regions/via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac/ios",
+      "validationSHA256": "70e5159775ba021f0b3307840ada9dbf2634c10eee223991fd6614a8b2a7426a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac",
+  "styleSHA256": "7fca8ee0c509bd08e7b0fa241cf3acf5de7960a4842361d05edf15f17357807d",
+  "terrainLockSHA256": "a51273b62cffc2812c9010221679b3882e01b15e2dc81efbdab4c4067941a5a8",
+  "validation": "validation.json"
+}

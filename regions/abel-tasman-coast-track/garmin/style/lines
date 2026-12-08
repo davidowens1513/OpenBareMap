@@ -1,8 +1,12 @@
+obm:camino_route=yes [0x1000d resolution 18]
+obm:park_boundary=yes [0x10009 resolution 16]
+obm:coverage_boundary=yes [0x1000a resolution 16]
 # Display-only rules: intentionally no road_class / road_speed definitions.
 contour=elevation & obm:interval=100 [0x10008 resolution 20-21 continue]
 contour=elevation & obm:interval=100 { name '${ele|conv:m=>ft}' } [0x22 resolution 22]
 contour=elevation { name '${ele|conv:m=>ft}' } [0x20 resolution 23]
 # Preserve cycling membership, then give hiking routes a clear visual priority.
+obm:national_trail=yes [0x1000c resolution 20]
 obm:cycling=yes [0x10002 resolution 24 continue]
 # A single route stroke on off-road ways avoids competing path/track casings.
 obm:walking=yes & (highway=path | highway=footway | highway=track | highway=bridleway | highway=steps | highway=cycleway) [0x10001 resolution 24]

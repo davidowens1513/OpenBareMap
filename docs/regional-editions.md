@@ -1883,3 +1883,51 @@ the 258-map count, the canonical Oceania grouping, the OpenBareMap sitemap and
 the download-statistics catalogue. The shared collection publisher performs
 the catalogue merge, coverage pages, sitemap and statistics updates; these are
 required release outputs rather than optional website follow-up.
+
+## Polyline trails with deferred app catalogues
+
+The December 2026 polyline batch adds 62 new public map IDs and converts the
+existing Abel Tasman edition to a route corridor, bringing the website to 318
+maps while the live BareGPS Worldwide catalogues deliberately remain at 256.
+The batch contains the Continental Divide Trail, GR20, Via Alpina, Wales Coast
+Path, Arizona Trail, Pacific Northwest Trail, Tour du Mont Blanc, the ten
+walking New Zealand Great Walks, St Olav Ways, Laugavegur & Fimmvörðuháls,
+Heysen Trail and MacLehose Trail. Jeju Olle remains held because the available
+ODbL geometry does not yet contain the complete official course network.
+
+Via Alpina and St Olav overlays use pinned OpenStreetMap relation families.
+The earlier Via Alpina GPX and St Olav KML references are not redistributed.
+Every public route edition has a formal polyline and 10 km route corridor.
+
+```sh
+export PYTHONPATH=scripts
+.venv/bin/python scripts/prepare_pending_polyline_trails.py
+.venv/bin/python scripts/promote_pending_polyline_trails.py
+.venv/bin/python scripts/build_pending_polyline_trails.py --jobs 2
+.venv/bin/python scripts/stage_pending_polyline_trails.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide \
+  --defer-app-catalogues
+.venv/bin/python scripts/build_map_set_packages.py \
+  --sets continental-divide-trail via-alpina-red-trail wales-coast-path \
+    arizona-trail pacific-northwest-trail new-zealand-great-walks \
+    st-olav-ways heysen-trail \
+  --catalog work/pending-polyline-trails-publication/app-bundles-catalog.json \
+  --garmin-manifests work/pending-polyline-trails-publication/garmin-manifests \
+  --upload
+.venv/bin/python scripts/stage_pending_polyline_trails.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide \
+  --publish-web-only
+```
+
+`--defer-app-catalogues` makes each new area page state that its in-app listing
+is pending while retaining the direct Garmin and developer bundle downloads.
+`--publish-web-only` uploads and verifies the individual downloads and previews;
+regenerates the Explore pages, map directory, statistics and sitemap; deploys
+both Pages sites; and commits the OpenBareMap and website repositories. Build
+and upload the complete map-set packages with the preceding command before
+publication. The web-only publisher snapshots both live app catalogues and
+verifies that they remain byte-for-byte unchanged. Do not copy the expanded
+staged catalogues into either app repository until the compatible iOS release
+is live.

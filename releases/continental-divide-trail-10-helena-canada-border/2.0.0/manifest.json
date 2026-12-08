@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Continental Divide Trail from Helena to Canada Border, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9052160,
+      "path": "releases/continental-divide-trail-10-helena-canada-border/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f86ab2d4aa98ac399da22ddb2f1470d334fcb4999636785bf155723dc3f29373",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "a6249627693c42706d35538d347c3fcd51fb3829cc291445237b819382f8ca98",
+        "tile_count": 3333
+      }
+    },
+    "grid": {
+      "bytes": 1298432,
+      "path": "releases/continental-divide-trail-10-helena-canada-border/2.0.0/maps/grid.mbtiles",
+      "sha256": "061b646a28fb8176fccce6dfe4b9d0863a890be576fe3efbcc7a281c489fd98e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d1695207b3af384d5e3c420e0a3351c2a616ea8afdd63c46f2294aece9931694",
+        "tile_count": 3878
+      }
+    },
+    "hillshade": {
+      "bytes": 11198464,
+      "path": "releases/continental-divide-trail-10-helena-canada-border/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e9afe91ed21e242672f372251e4bc8103e25100d5f31df0d18291e76f80b55d3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a88077501aeb319c7ba0395274fa8d69f71ebf4aae621c5a302ecbec3ac19205",
+        "tile_count": 354
+      }
+    },
+    "topography": {
+      "bytes": 64516096,
+      "path": "releases/continental-divide-trail-10-helena-canada-border/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a12646da81b3729aaaf5b3bf7d6a648ef5dbf53cffc6fe75cd4780c0b7428f87",
+      "validation": {
+        "empty_tile_count": 113871,
+        "logical_tiles_sha256": "0ed0ff40a754ca9e530d73a2856609f550583adf8b462171d75b0ef2944c9f2d",
+        "tile_count": 125531
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25001984,
+    "path": "regions/continental-divide-trail-10-helena-canada-border/garmin/dist/OpenBareMap-Continental-Divide-Trail-10-of-10.img",
+    "sha256": "fca4e797456d994c2abe9c4f602bcebea47ea54e62a2853fe43790bc9f942b4f"
+  },
+  "geometryReport": {
+    "path": "build/continental-divide-trail-10-helena-canada-border-geometry/geometry-report.json",
+    "sha256": "e88a6f18c2437baec561ceabde8bb42f6d2d074495d2d85a7ebee06c35dc40e4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4765709,
+    "footprintSHA256": "25a8a29bdd6b7c78621d8021f47f7fcac6b109acc75fa2e217de982720b4f659",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/continental-divide-trail-10-helena-canada-border/montana-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "914cee46232722e6779378283d2c51b746538f201a5e7c2790c83796f03dfc7a",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/montana/montana-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 92787979,
+        "path": "regions/continental-divide-trail-10-helena-canada-border/android/OpenBareMap-Android.zip",
+        "sha256": "d3894c82398c02b43cbaa47d1361782db020c8bbd263e7ce47abe8e5013fac99"
+      },
+      "checksumsSHA256": "26ed3fdc2a555006d39249eaab92fe56f8778d813361b2323c7f7d7cb7193c2c",
+      "manifestSHA256": "90e89aa2689e3bda197ce7f0d4d448bb6b760ad3701c9c758ccaa45d819888b8",
+      "path": "regions/continental-divide-trail-10-helena-canada-border/android",
+      "validationSHA256": "e6ca2e5bd9689853d96be8662803bf788197dad1bc16819c4ece9a50e8fe389a"
+    },
+    "ios": {
+      "checksumsSHA256": "885bf23bbe6a5bb507aa7a3cceaac0640b59ac9794cff883f38fcbfa67ea6437",
+      "manifestSHA256": "ce091c83a969f38b77d834ed90f07853197b555c0d512341593246c8745af73b",
+      "path": "regions/continental-divide-trail-10-helena-canada-border/ios",
+      "validationSHA256": "ae1b9eef33bcae606f99ac143b20cc08c2db54d6d891180ed4abc27156544b05"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "continental-divide-trail-10-helena-canada-border",
+  "styleSHA256": "c5cc227da8abcff5aeab3c98ee82f106ce15eb791c0fb02f0cfdf6c83fb58263",
+  "terrainLockSHA256": "e4224c6adcb5f08507e3a462b9e1be1b6d1817f864196407c57cff158f819915",
+  "validation": "validation.json"
+}

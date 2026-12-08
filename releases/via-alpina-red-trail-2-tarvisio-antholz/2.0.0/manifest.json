@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Alpina Red Trail from Tarvisio to Antholz, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 49573888,
+      "path": "releases/via-alpina-red-trail-2-tarvisio-antholz/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ab53c62e3561ad8c263624ec6bea2606b9aa4c503aa226ec89129a453d34d43b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e876b7979fe3c0ef83c83e638ce017297fb9fc25f0f4b2c9ba131de4a2a34da0",
+        "tile_count": 1941
+      }
+    },
+    "grid": {
+      "bytes": 651264,
+      "path": "releases/via-alpina-red-trail-2-tarvisio-antholz/2.0.0/maps/grid.mbtiles",
+      "sha256": "8e6754e8bc7cb45d8183910719393627c9c8937e17d61620bd912209ac3a8770",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "01bbc2b46b174d591e072abb556aa596d729d972a029da1a139585926c4ff4c7",
+        "tile_count": 1909
+      }
+    },
+    "hillshade": {
+      "bytes": 6127616,
+      "path": "releases/via-alpina-red-trail-2-tarvisio-antholz/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0cfd1a108c0e12474f11a5d903fe6b9bb30b9380dc540cc17594db5f98c6c0e9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b44084730667b04930219203f027216d5c5f6bcf78c98df372d781463e4a24b2",
+        "tile_count": 174
+      }
+    },
+    "topography": {
+      "bytes": 44298240,
+      "path": "releases/via-alpina-red-trail-2-tarvisio-antholz/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3bd0140dff07ddf6f3f2f94be0ed13a705ef2818e99c7ab9ba48dea37a371e29",
+      "validation": {
+        "empty_tile_count": 55255,
+        "logical_tiles_sha256": "46d2e2ae6d715f0dac9304f8ec13da37e8d0e5d5b986e9034dbebf26ff1e8a21",
+        "tile_count": 60920
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23738368,
+    "path": "regions/via-alpina-red-trail-2-tarvisio-antholz/garmin/dist/OpenBareMap-Via-Alpina-Red-Trail-2-of-8.img",
+    "sha256": "34ddfe28f6e8b99048feca75492f82b47d7353a2068d7f07ba36d6d708ef7463"
+  },
+  "geometryReport": {
+    "path": "build/via-alpina-red-trail-2-tarvisio-antholz-geometry/geometry-report.json",
+    "sha256": "e2702240983a000cc2abade931acc38b4f94a09f2e6aef6c24a88d9519bfa96a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 59838120,
+    "footprintSHA256": "45f19497f747b25d2cc74c8bd378fe718fe9f8654fcad06dee3f5a205ad02c4a",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-alpina-red-trail-2-tarvisio-antholz/via-alpina-red-trail-2-tarvisio-antholz-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "6bf2b624f1e44fb41cfcde91813a6a71a8dcb5fc0bd8e7edba5b8050215845db",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 106798942,
+        "path": "regions/via-alpina-red-trail-2-tarvisio-antholz/android/OpenBareMap-Android.zip",
+        "sha256": "7649a05ca7b8d87c87797eff0df248f27664f1a8d52cdede634256637cc9e02a"
+      },
+      "checksumsSHA256": "9a48ccc218434b0476b9fa14083c6526cc4d987e84b3914ac72937b0d96f6f8f",
+      "manifestSHA256": "0cefa86516631ab0e5520dd20a42881db60f229758cde56b510f10eaeafa5d1e",
+      "path": "regions/via-alpina-red-trail-2-tarvisio-antholz/android",
+      "validationSHA256": "5921b3c09b4e7dcad10adab1614d71b8e55dc092f2b20209e6460fff5fa05dcb"
+    },
+    "ios": {
+      "checksumsSHA256": "75fe2e170dfb5d246e98de03c17d3540278cecdf4f9f8ad72691afa8cb272124",
+      "manifestSHA256": "b6fcd221285b3e7c4eb0bc2a2a1c379e0758e58584c6d85c322cd55616f37060",
+      "path": "regions/via-alpina-red-trail-2-tarvisio-antholz/ios",
+      "validationSHA256": "90728c3669c145f33ea697effdeb728521df1be84fd700199007f0bf87bded4c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-alpina-red-trail-2-tarvisio-antholz",
+  "styleSHA256": "689d4b0bc444583dad01fc9a91f77de0f5f6d88c8aa8e7767271cf7336adee1c",
+  "terrainLockSHA256": "090f3e986bccd20a578fd00f861d92872d5d40039d05c67cf564241c5c5e551d",
+  "validation": "validation.json"
+}

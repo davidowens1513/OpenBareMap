@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Heysen Trail from Spalding to Wirrabara Forest, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2834432,
+      "path": "releases/heysen-trail-5-spalding-wirrabara-forest/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d376a9d05125073c3729f00fc26cd1693337343c24d7f0924aaff2d17ea469cd",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "49b0d5743eb2fee70457b6846a69b2f505d77f32f1e0fee470f74150c82afa51",
+        "tile_count": 1312
+      }
+    },
+    "grid": {
+      "bytes": 503808,
+      "path": "releases/heysen-trail-5-spalding-wirrabara-forest/2.0.0/maps/grid.mbtiles",
+      "sha256": "fdac398304b0a7597da8ad9f6f42c6862dad765793aedcd8a338dc80acb599c1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c35a577ba859bb76797ec8583f1bda49405e2627e68a2af6ada11f6c5e15b9bf",
+        "tile_count": 1312
+      }
+    },
+    "hillshade": {
+      "bytes": 2863104,
+      "path": "releases/heysen-trail-5-spalding-wirrabara-forest/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3bd01c12ce0ffe7c5c9f38b924f495d051993e5d0413c681218bf159cf538bab",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6e00a4d90e5e3232230e348a2557d638bb23c7279faa158b5e51770561865905",
+        "tile_count": 128
+      }
+    },
+    "topography": {
+      "bytes": 10657792,
+      "path": "releases/heysen-trail-5-spalding-wirrabara-forest/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0ec9176e9ba8643553b359bdda01c98acad1f4b9d733fb91a018ecc91dff246a",
+      "validation": {
+        "empty_tile_count": 48521,
+        "logical_tiles_sha256": "778961b95ed08f54da74b62014532424d8a8d8ce3be7f231741f1184e5827a3e",
+        "tile_count": 53017
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5376000,
+    "path": "regions/heysen-trail-5-spalding-wirrabara-forest/garmin/dist/OpenBareMap-Heysen-Trail-5-of-8.img",
+    "sha256": "70b2d012b50a889b3b827c8244fcf68f48acbb6c029de865b36458451f6a8ba1"
+  },
+  "geometryReport": {
+    "path": "build/heysen-trail-5-spalding-wirrabara-forest-geometry/geometry-report.json",
+    "sha256": "ee82be311b5f92ff9b47551a0d6f13c8ffde9406327d87a290adc7454c1241e4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1569963,
+    "footprintSHA256": "388c3bc22aba1e4cef49027744eb77ca9d5f8264b62ba518932a1c6088e62403",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/heysen-trail-5-spalding-wirrabara-forest/south-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "fb4571f17cfdb30b7fa063bb8fea3c4ca8308135ce17ea041adc52d3146c54b1",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/south-australia/south-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 21943261,
+        "path": "regions/heysen-trail-5-spalding-wirrabara-forest/android/OpenBareMap-Android.zip",
+        "sha256": "15b1a4bd3caa48d8f46b5069b814b2aa99842c7546b7c419ccdfd4aaf987e9d3"
+      },
+      "checksumsSHA256": "2fdc54b9a64cf5dee8e8859564f1d0a13200da16b3e4cf9a7dc87f5e7e624591",
+      "manifestSHA256": "aef380e45ba0fcc0ccaff650d61bb624dcce65a9c09edb9aedf0b5a53e571052",
+      "path": "regions/heysen-trail-5-spalding-wirrabara-forest/android",
+      "validationSHA256": "8acba587b690823db8f9692fcd67d06d060db7bfc09bacf9f824b6aaec571f8a"
+    },
+    "ios": {
+      "checksumsSHA256": "ef877ca7117109d762e184ba4ee2bdd16432157aa1c8f31ac1dfd9fccf79b788",
+      "manifestSHA256": "ddc15ab2b3bb2a169fa88000dca596a49c3ef7dd32f67e5ad4a629c936d25b08",
+      "path": "regions/heysen-trail-5-spalding-wirrabara-forest/ios",
+      "validationSHA256": "0d8656917dcd76fcab366b28785b5214303d7657bdee2caa14ee75fc4f6253a0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "heysen-trail-5-spalding-wirrabara-forest",
+  "styleSHA256": "6891718cdffa969f32600ddd655cd210c7e594e9fa5b89c4b5c458d30503d991",
+  "terrainLockSHA256": "b4ff43e87f44ac70c216fc40a940623332d9ab9bd347bf9fcc3cf0eb983f8b43",
+  "validation": "validation.json"
+}

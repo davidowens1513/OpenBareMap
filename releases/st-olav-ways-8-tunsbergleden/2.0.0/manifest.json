@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Tunsbergleden Larvik\u2013Oslo, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 70651904,
+      "path": "releases/st-olav-ways-8-tunsbergleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b23a2edf5b2b22df9b118f79d14b958caba8f3b899ed47dfebc738ed1ccfc311",
+      "validation": {
+        "empty_tile_count": 19,
+        "logical_tiles_sha256": "4eb7c5621edc94e8417815aa41675d5189f84855753f3361029031b93886ca67",
+        "tile_count": 2878
+      }
+    },
+    "grid": {
+      "bytes": 905216,
+      "path": "releases/st-olav-ways-8-tunsbergleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "76b54c4b82da3f468a1099ab3fed08abcc55c14b2765984ff32c4e7f47519b91",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e73095ca1456c721f6eb321f551ac7fe237e68569129e091d21f773176f13552",
+        "tile_count": 2951
+      }
+    },
+    "hillshade": {
+      "bytes": 5513216,
+      "path": "releases/st-olav-ways-8-tunsbergleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cf3441fb7f6cbe6e3e4d286dac4c37af7c6b5d2512487e08a4cdb750aa5182ae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3cc3ddba7f242412ccd425dd383598d30d023d5e4eafe5f06c1caa40ec72dd59",
+        "tile_count": 251
+      }
+    },
+    "topography": {
+      "bytes": 21352448,
+      "path": "releases/st-olav-ways-8-tunsbergleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "914c5e7dfb0f37db8f278b165d236ffbdddda7d5b1bdbee070f26b6b8bed522c",
+      "validation": {
+        "empty_tile_count": 79984,
+        "logical_tiles_sha256": "6a389be1e2488629ee38a2a1118ec690ce6fbf53eec7e1af52a4780c1df4d38f",
+        "tile_count": 87815
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22503424,
+    "path": "regions/st-olav-ways-8-tunsbergleden/garmin/dist/OpenBareMap-St-Olav-Ways-8-of-13.img",
+    "sha256": "08db6b9f9642039188a8299c104cebaff9e50888cd5aaa0cd3fb862a00140f49"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-8-tunsbergleden-geometry/geometry-report.json",
+    "sha256": "d84596fad23742333ee7c09852027e0b4afa72d8f42332dae4cc090147e24390"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 52247796,
+    "footprintSHA256": "e910b61fec1578f249237c4fd4ff4c121ca5e95f9bbf63990dbb09527576e315",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-8-tunsbergleden/norway-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "a62779ed94432ea8a9fc0d74352096b24cc6e4fb16e4d50154c560c3d564c536",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/norway/norway-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 109388533,
+        "path": "regions/st-olav-ways-8-tunsbergleden/android/OpenBareMap-Android.zip",
+        "sha256": "77c74588c988222a5f195875f3a3b15615537dd07a792160b334a6d81146e848"
+      },
+      "checksumsSHA256": "49a767cf1745549a2dc879ec95a9535388066b2d0401745e2c653bac1014e90b",
+      "manifestSHA256": "bddfb52479acc3b19a39fb304709103f0068c8250caa20daadc1c3a8f65969d3",
+      "path": "regions/st-olav-ways-8-tunsbergleden/android",
+      "validationSHA256": "b18062265657c56eedc654f706f99b67ab6e71a3c08a04fa78373076cd68b588"
+    },
+    "ios": {
+      "checksumsSHA256": "203fa20949c11472e456303715c0a0a9858cf6bfa27f8cbf4770dbe96e1e44dd",
+      "manifestSHA256": "2dfaf219626f3ed0da67b10d88e927aaca942cfc0c62da050a4d51da1c2a86b6",
+      "path": "regions/st-olav-ways-8-tunsbergleden/ios",
+      "validationSHA256": "324140c49aaa631329cc44a8424187d42ead6f9174dae1342a148708ed7276d3"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-8-tunsbergleden",
+  "styleSHA256": "fdd550095cb986f87c8db4823090a5ce79fba0df225d654bb98c6af4fb51976e",
+  "terrainLockSHA256": "34f798246d9f82581fc63febdb8fd16fcee407ae53aec73f76ddbde9d7f30f93",
+  "validation": "validation.json"
+}

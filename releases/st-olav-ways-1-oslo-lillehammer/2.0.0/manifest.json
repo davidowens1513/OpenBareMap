@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Gudbrandsdalsleden Oslo\u2013Lillehammer, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 100220928,
+      "path": "releases/st-olav-ways-1-oslo-lillehammer/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6d8006f95393eee5bb14958f550592c6bfa3b3995f667ca1b1f550fc72174a19",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "1624171a61a11d47d2d4ab9702a6c2ad68384cf627c1460306775a93af5b4479",
+        "tile_count": 4252
+      }
+    },
+    "grid": {
+      "bytes": 1253376,
+      "path": "releases/st-olav-ways-1-oslo-lillehammer/2.0.0/maps/grid.mbtiles",
+      "sha256": "831b0c34f4a4c6b90436169b86a17a6ad2209ac4214ef8675ae7c8464fe1b5ee",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "24650ef3e6e81b1fbca8bc1726545b8c4b79a68f3a24ad243c6af894d9aac64c",
+        "tile_count": 4182
+      }
+    },
+    "hillshade": {
+      "bytes": 8409088,
+      "path": "releases/st-olav-ways-1-oslo-lillehammer/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "fe13d7feba7f783308e4a7d7cab704a354b4a375acadda3f88e84b7a3d3e66c6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4d42744b2e183fe5585d6e264c51e7ea6bef9812d907f9847107644ada0a3fea",
+        "tile_count": 345
+      }
+    },
+    "topography": {
+      "bytes": 26693632,
+      "path": "releases/st-olav-ways-1-oslo-lillehammer/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3d70f96c7011c4d1611922bcb965c68471452c6dd5229a6943bb64a07695c95b",
+      "validation": {
+        "empty_tile_count": 93993,
+        "logical_tiles_sha256": "a4f7d6a07c0ed713f6068daeea4ae3536544f337f2ae382ad5a4f49c3c374581",
+        "tile_count": 104337
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 34271232,
+    "path": "regions/st-olav-ways-1-oslo-lillehammer/garmin/dist/OpenBareMap-St-Olav-Ways-1-of-13.img",
+    "sha256": "64b387f0a0dd44c91de2c9f621b08c701d9943db0660b27f1bf928361ff508f8"
+  },
+  "geometryReport": {
+    "path": "build/st-olav-ways-1-oslo-lillehammer-geometry/geometry-report.json",
+    "sha256": "39d2a84e8de5e21fc9685e26bf8ceb85da0e8295038bb795e96dbf2c420eeda9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 65712729,
+    "footprintSHA256": "1b5eb062eb32707ef5c62fc29b82a997b944b47fec5cbb34404dd64d9586e407",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-olav-ways-1-oslo-lillehammer/norway-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "a5c20119aee506b3766701c3434ffb81424d3b3eaef0d4105d8c5bc3e2aed0d4",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/norway/norway-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 146054058,
+        "path": "regions/st-olav-ways-1-oslo-lillehammer/android/OpenBareMap-Android.zip",
+        "sha256": "c05e957c5e63e51bb113538d7071b50bece9ca036b96f075b67ae4e28e1eacc6"
+      },
+      "checksumsSHA256": "c220b077b8a7084f444c70bd071495917398c33d811f5735c4c4fe6618d23c47",
+      "manifestSHA256": "1e34d638cea08a9025138634392fd040a4f464a0a6e7bfb4ba569d1eb476f6a3",
+      "path": "regions/st-olav-ways-1-oslo-lillehammer/android",
+      "validationSHA256": "2ec1344d6480538e5590feb3f534dda6cd80eedde752ba4430257b89b8ea97d3"
+    },
+    "ios": {
+      "checksumsSHA256": "16559c462962d57e3b12f967f316b3b9597ee574b60899d7687d92a02ff588f4",
+      "manifestSHA256": "947e4fb8ab0b40c74b8f72e89685c211ce09a7dfb3d010ccdc6e8403729ef898",
+      "path": "regions/st-olav-ways-1-oslo-lillehammer/ios",
+      "validationSHA256": "3245ae0dd026a60346e46a925be2aa836a58c4cb4ad7ff5c311fc760592cee3a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-olav-ways-1-oslo-lillehammer",
+  "styleSHA256": "9625f8327cd9c47d858458b636251635d37dd12a7050bfa23569b059b60dff59",
+  "terrainLockSHA256": "574392d72f9c1f752225db70084ce4dc2e5f86a0c8807d79277b6e2a3130af42",
+  "validation": "validation.json"
+}

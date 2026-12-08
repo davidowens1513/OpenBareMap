@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Heysen Trail from Mernmerna Creek to Parachilna Gorge, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1835008,
+      "path": "releases/heysen-trail-8-mernmerna-creek-parachilna-gorge/2.0.0/maps/basemap.mbtiles",
+      "sha256": "71e77b916470be8b4bd315e7bae5991cf08de0427f71d78fa0d72e2a665a5cfe",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "210c6fca5a76d7235c4418759e70828a3f95b7469f0c297585d4e8e2910d4a35",
+        "tile_count": 903
+      }
+    },
+    "grid": {
+      "bytes": 364544,
+      "path": "releases/heysen-trail-8-mernmerna-creek-parachilna-gorge/2.0.0/maps/grid.mbtiles",
+      "sha256": "9721189c1195195fc76fefcbe9f0da82fd7a09403e4da7c5cf49cfcc6f15a431",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ff6d553357b767a4927aba020fe4305d2931da046bbfe91b0eca350a4d916820",
+        "tile_count": 936
+      }
+    },
+    "hillshade": {
+      "bytes": 2433024,
+      "path": "releases/heysen-trail-8-mernmerna-creek-parachilna-gorge/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "55d8ee3321237fc43871077860b23c4e9ea34e96c3cca2575d663198b2fa90d0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1697d37432e9ed17f4a32de1734e7113265a525fff4fb521b80ce75022da4c72",
+        "tile_count": 94
+      }
+    },
+    "topography": {
+      "bytes": 11067392,
+      "path": "releases/heysen-trail-8-mernmerna-creek-parachilna-gorge/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3b66d259d30adb38f818d2534228b03e4773a10c716edc1a5dbc482941c1b32d",
+      "validation": {
+        "empty_tile_count": 35714,
+        "logical_tiles_sha256": "9fcd1fab22b1956ae1a51b8139cb8fb0bb469e6188b59fae2673dc3c50c4ff7c",
+        "tile_count": 39047
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4654080,
+    "path": "regions/heysen-trail-8-mernmerna-creek-parachilna-gorge/garmin/dist/OpenBareMap-Heysen-Trail-8-of-8.img",
+    "sha256": "0f0a76174f6c207538e1fe93bbbddf9115582b9ce6bf159871d5fe8fa479eb69"
+  },
+  "geometryReport": {
+    "path": "build/heysen-trail-8-mernmerna-creek-parachilna-gorge-geometry/geometry-report.json",
+    "sha256": "17356107f6e68cd1ac6197291f91b7af6814ae73ad1f8686779d1b8fbd936cca"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1042557,
+    "footprintSHA256": "988d6853aced1753faf6f9aff92b585939fe48c7594be623e88e6cc392c84db2",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/heysen-trail-8-mernmerna-creek-parachilna-gorge/south-australia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "d83c870eaef304a735c2c0055819f2e416bef33d8203910f5680faca282d7b3c",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/south-australia/south-australia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20661559,
+        "path": "regions/heysen-trail-8-mernmerna-creek-parachilna-gorge/android/OpenBareMap-Android.zip",
+        "sha256": "fd98536392c7fd6daaef007b44c450bacd9592bb46e3b80b96a50bf2cc479f95"
+      },
+      "checksumsSHA256": "384793afd756028171a6bb26a07d402b491c1b5cd5ea65ec6c016b7553eee6d9",
+      "manifestSHA256": "cdba19067a0f111b5bb878483650fb2c9e125265d0689b8923dad0080993ba95",
+      "path": "regions/heysen-trail-8-mernmerna-creek-parachilna-gorge/android",
+      "validationSHA256": "8452a7d7256d6c86affb43410a010db0423ff07ce8924ddd2358e577e2a79e90"
+    },
+    "ios": {
+      "checksumsSHA256": "ed7ff712f906df2da82c7a56a2f3fbe09ac635a00c3edf64ffc93655b2174b61",
+      "manifestSHA256": "ff927141f3344f14d9099a862a009536e35bf5b75cb3f9b2de0ec92c24c81439",
+      "path": "regions/heysen-trail-8-mernmerna-creek-parachilna-gorge/ios",
+      "validationSHA256": "53de9e61bc1871af2eab68cc79c073a905c95cca2da25495ae1d967037b3e5ed"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "heysen-trail-8-mernmerna-creek-parachilna-gorge",
+  "styleSHA256": "3a9182d41a6fc8fcb9c0badf3bffd525015bb430fa6ab0bb548eca5b4de5af26",
+  "terrainLockSHA256": "d2f844cd9f94def08330e75f5a3025af5d8a07547205d73f2f7e6e497649967e",
+  "validation": "validation.json"
+}

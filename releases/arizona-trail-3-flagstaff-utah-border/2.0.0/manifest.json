@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Arizona Trail from Flagstaff to Utah Border, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 23150592,
+      "path": "releases/arizona-trail-3-flagstaff-utah-border/2.0.0/maps/basemap.mbtiles",
+      "sha256": "11cc65860ea6eb6557992f0729a27ad17c7cb27bc0e62884dc34a857ee274c83",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d372402baf46456069e4502b1e152480094dbc0682ec1980b4080554203ac645",
+        "tile_count": 2200
+      }
+    },
+    "grid": {
+      "bytes": 794624,
+      "path": "releases/arizona-trail-3-flagstaff-utah-border/2.0.0/maps/grid.mbtiles",
+      "sha256": "9f0e2dc672f691591c6eed23da444be7de16ae9457ef8bbf480904207c0624d8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "06d151d045d65967815c4eef1e804e7db9a86d2826b199972e0109ed1081d8c4",
+        "tile_count": 2198
+      }
+    },
+    "hillshade": {
+      "bytes": 5976064,
+      "path": "releases/arizona-trail-3-flagstaff-utah-border/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7f4b71d5ea85fdffe4d0a56e1af3e7c0ceb95a83aa1f816cca1624541643f767",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0a71de557dce310cac96066fa93fb36b47cf27b1c099b528fa991737e4a455a2",
+        "tile_count": 204
+      }
+    },
+    "topography": {
+      "bytes": 26558464,
+      "path": "releases/arizona-trail-3-flagstaff-utah-border/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e243ed6de60fb35adc46d2161e726ec58d559f03cc5e62da8819a85126804159",
+      "validation": {
+        "empty_tile_count": 63116,
+        "logical_tiles_sha256": "a9cf85d0e9c33a268f657cfd5b6abdf788f6e7c8533934bdd15aea4ed553605d",
+        "tile_count": 69757
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19415040,
+    "path": "regions/arizona-trail-3-flagstaff-utah-border/garmin/dist/OpenBareMap-Arizona-Trail-3-of-3.img",
+    "sha256": "bd2b102c9a2c356b4c39ce1c08779b815f9157bdc3d08e72a59f2a2bbeb26f05"
+  },
+  "geometryReport": {
+    "path": "build/arizona-trail-3-flagstaff-utah-border-geometry/geometry-report.json",
+    "sha256": "6911f230b458754d412377a251518aef8e4de2f35bb6a2e53dccbb6a18cc0004"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10718065,
+    "footprintSHA256": "ff3647be21e05fb460b282c56f399267a14f26b5f328ef6cdd2b24e22a4ce129",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/arizona-trail-3-flagstaff-utah-border/arizona-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "c6bb92a23d82334733b2ee7b80e814655d7aee5174a6437ada427407eb95f0ed",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/arizona/arizona-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 62947372,
+        "path": "regions/arizona-trail-3-flagstaff-utah-border/android/OpenBareMap-Android.zip",
+        "sha256": "612c2c31325e578e57c0b2559f20a7fc37738854a1a0ffb25fe61e65461bf9f5"
+      },
+      "checksumsSHA256": "3c13960988dad37cfc532142b15c46d283fa7b8023faec6f9dbf31e30dc8b6de",
+      "manifestSHA256": "82fd99067d5617379a2d938eafb7f466aaf6ea3476c39dd9732fcd67609ca49e",
+      "path": "regions/arizona-trail-3-flagstaff-utah-border/android",
+      "validationSHA256": "871142fac8e6b4b37f4680bd487c5165ae285d7cedbdca439204f02d20fb39a7"
+    },
+    "ios": {
+      "checksumsSHA256": "c73ea55c1eed19765521d1d24c71a3bde683d7acc3530bdc4d16cd400257cd23",
+      "manifestSHA256": "0489110f2d0f43329d41c69f818afc549592b8740dbddb7aa763aff120984814",
+      "path": "regions/arizona-trail-3-flagstaff-utah-border/ios",
+      "validationSHA256": "e849d9cb93693510848f224de6f8d94b2a571c048026f648a4c55a9d7ca9d595"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "arizona-trail-3-flagstaff-utah-border",
+  "styleSHA256": "740861770520b3a4840811c184b58addb5e146c2a088235f1fc0cff4eb13dc5c",
+  "terrainLockSHA256": "85df06005fbfc90847cc73211d9127e8479e3bf4c751b14372652662d8f2c98d",
+  "validation": "validation.json"
+}

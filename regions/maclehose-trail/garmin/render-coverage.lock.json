@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    113.88090061003437,
+    22.25763440348206,
+    114.47704765193494,
+    22.51890838222816
+  ],
+  "contextEnvelope": [
+    113.88090061003437,
+    22.25763440348206,
+    114.47704765193494,
+    22.51890838222816
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 36743,
+    "path": "regions/maclehose-trail/garmin/render-coverage.geojson",
+    "sha256": "c67e5218a3a40e79579b76210093f6033e3e5fbedc0350dd9d2c66e8ce24b042"
+  },
+  "inputs": [
+    {
+      "path": "regions/maclehose-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "1144f4a7c0010462375874f6f21df4cbcb9a8f8e74191563f52b47894a7ed001"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      113.9791087,
+      22.3954186
+    ],
+    "middle": [
+      114.2808701483558,
+      22.405994698407614
+    ],
+    "start": [
+      114.3238147,
+      22.400008699999994
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "maclehose-trail",
+  "transparentNativeMap": true
+}

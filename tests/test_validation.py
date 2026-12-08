@@ -47,3 +47,7 @@ class TileValidationTests(unittest.TestCase):
             with self.subTest(name=name):
                 with self.assertRaises(argparse.ArgumentTypeError):obm.build_name(name)
         self.assertEqual(obm.build_name('ireland-outdoors-2026-a'),'ireland-outdoors-2026-a')
+        long_route_build = 'continental-divide-trail-6-rabbit-ears-pass-wind-river-range-topography'
+        self.assertEqual(obm.build_name(long_route_build), long_route_build)
+        with self.assertRaises(argparse.ArgumentTypeError):
+            obm.build_name('a' * 129)

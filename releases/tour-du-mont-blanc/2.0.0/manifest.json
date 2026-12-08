@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Tour du Mont Blanc circuit, with a 10 km route corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39784448,
+      "path": "releases/tour-du-mont-blanc/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3e639224d24c98985238e443511ad2f46bf749a0620cde01ece618febb2d23f1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "50e4c403eb4febf6c57768c51f8841239069ad58261ccc66fcdc291ecd5e5532",
+        "tile_count": 1116
+      }
+    },
+    "grid": {
+      "bytes": 389120,
+      "path": "releases/tour-du-mont-blanc/2.0.0/maps/grid.mbtiles",
+      "sha256": "2dc7846f9d4a735a22c5a8e46b35900de299b46a450fce6d64d22c6ac6d7a737",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a4c929b1a5cccd029fe28140c38347bb1dacd8dd08d2e05e6165821577e202dc",
+        "tile_count": 1091
+      }
+    },
+    "hillshade": {
+      "bytes": 3497984,
+      "path": "releases/tour-du-mont-blanc/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f783a52f2903f694eb080db4b60393cb3caa8ebef658cb9cf408c53851418844",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "85a6695799e9e60396bb14bd10258ccdaedfb476660c000f669820d11660a363",
+        "tile_count": 102
+      }
+    },
+    "topography": {
+      "bytes": 28262400,
+      "path": "releases/tour-du-mont-blanc/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ad25e63ee9a5aff544fb14901049c0a5e45f2ecf5bdc4a2ce79f31455b03d270",
+      "validation": {
+        "empty_tile_count": 59327,
+        "logical_tiles_sha256": "344fba4e58f7f5371989394559d81ebf9aab8734d41184063a355bd8a105dacf",
+        "tile_count": 64553
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15079424,
+    "path": "regions/tour-du-mont-blanc/garmin/dist/OpenBareMap-Tour-du-Mont-Blanc.img",
+    "sha256": "5841b32de6e4cba48c796e68d06ac0c8b9fdf2bc76846b006443c9c046b7dc3f"
+  },
+  "geometryReport": {
+    "path": "build/tour-du-mont-blanc-geometry/geometry-report.json",
+    "sha256": "2ed9e738607cb3cf4c3cc109dcc81c98f623a8482d86e4a235df45be7e162c05"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 59841154,
+    "footprintSHA256": "6f2656d211a207fdf01ee4c0ab2fb452e457be25b79f7ba9a0fc2913d67ef82d",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/tour-du-mont-blanc/tour-du-mont-blanc-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "7f9e476e4094306ad6ac3ea9a9a1926360cd40a9d5571436826d91d66a404292",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 77153905,
+        "path": "regions/tour-du-mont-blanc/android/OpenBareMap-Android.zip",
+        "sha256": "5bca533a3f9ac94af445ad5e285aa33ff79f31c7cc48c2c5ff39c674efa87cfe"
+      },
+      "checksumsSHA256": "8de8ccf3c2b39e2269121d8bedd0da02e62c5958099ee026cf245a1564195884",
+      "manifestSHA256": "4099d39fd092c39344678b2b63e6f0c004e9672c5dd5ae7f6d22ea6cb0ff7ef7",
+      "path": "regions/tour-du-mont-blanc/android",
+      "validationSHA256": "5c1d8e9731cdf8939957b319ff3e334e6ea900b21f165b4d69a0c2ddf388263f"
+    },
+    "ios": {
+      "checksumsSHA256": "1b23485bf3e43f16005af3657aa23d7b7d99faeeef23bbc80c5100153ce661bd",
+      "manifestSHA256": "896be16a7c31a0295fb5948a6fefc0ec4d40bc30f9c5c1397d597cea69f676e3",
+      "path": "regions/tour-du-mont-blanc/ios",
+      "validationSHA256": "aded5089f9ff18d4dbef9e7c8c243f77171259198f237a439aadea0a65f14b56"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tour-du-mont-blanc",
+  "styleSHA256": "988779d011c6b1668fbf9dd6dd8818db5029ba962143efaf6eef1881c6ebc8c1",
+  "terrainLockSHA256": "7bde95ddf194141a09114286d41155356e41c84fda16c3ae18a28ae9da8ade98",
+  "validation": "validation.json"
+}
