@@ -860,6 +860,13 @@ display names, Garmin names and filenames, complete set packages, map pages,
 Explore pages, the sitemap and download statistics. `tests/test_map_sets.py`
 enforces these distinctions for registered sets.
 
+Distinguish a missing route relation from a genuine gap before drawing coverage
+or selecting map boundaries. Preserve genuine discontinuities exactly as mapped:
+never invent connecting geometry merely to make a named route continuous. When
+the available formal route consists of separated implemented sections, describe
+the gaps honestly and use an ordered numbered map set when that is the clearest
+way to package those sections.
+
 Only add an edition to **Long Distance Walks** when the named walk is a dedicated
 route overlay in the map: the profile must declare `routeCorridor` and
 `routeOverlayLabel`, and the corresponding route GeoJSON must be present. A map
