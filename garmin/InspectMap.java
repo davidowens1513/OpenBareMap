@@ -79,7 +79,8 @@ public class InspectMap {
         if(Boolean.parseBoolean(System.getProperty("openbaremap.requireIndexContours","true"))&&!lines.containsKey("0x22"))
             throw new IllegalStateException("Missing contour type 0x22");
         if(lines.containsKey("0x21")||lines.containsKey("0x1d"))throw new IllegalStateException("Unexpected 50 m contour or local boundary");
-        if(!points.containsKey("0x6616"))throw new IllegalStateException("Missing summit features");
+        if(Boolean.parseBoolean(System.getProperty("openbaremap.requireSummits","true"))&&!points.containsKey("0x6616"))
+            throw new IllegalStateException("Missing summit features");
         if(Boolean.parseBoolean(System.getProperty("openbaremap.requireBog","true"))&&!polygons.containsKey("0x10107"))throw new IllegalStateException("Missing bog features");
         for(String name:targets)if(!anchors.containsKey(name))throw new IllegalStateException("Missing anchor label: "+name);
         StringJoiner anchorsJson=new StringJoiner(",","{","}");anchors.forEach((k,v)->anchorsJson.add(quote(k)+":"+quote(v)));

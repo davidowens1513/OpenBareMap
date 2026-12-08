@@ -9,7 +9,7 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import (BRITISH_LONG_ROUTES, GERMAN_PYRENEES_TRAILS,
+from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING, profile)
@@ -912,6 +912,27 @@ for _region in GERMAN_PYRENEES_TRAILS:
 SPECS['gr10-gr11-pyrenees']['labels'] = [
     ('gr10-atlantic', 12, -24), ('gr11-atlantic', 12, 34),
     ('gr10-mediterranean', -205, -18), ('gr11-mediterranean', -205, 30),
+]
+
+for _region in FRENCH_GRS:
+    _edition = profile(_region)
+    _west, _south, _east, _north = _edition['bounds']
+    _width_km = (_east - _west) * 111.32 * math.cos(math.radians((_south + _north) / 2))
+    _scale = min((5, 10, 20, 30, 50, 100), key=lambda value: abs(value - _width_km / 5))
+    SPECS[_region] = {
+        'labels': [('start', 10, -18), ('middle', 10, 28), ('finish', -12, -18)],
+        'road_refs': (), 'coast_only': True, 'scale': _scale,
+        'route': f'regions/{_region}/trail-route.geojson',
+        'route_label': _edition['routeOverlayLabel'],
+    }
+
+# GR367 includes a formal alternative and GR400 is a five-loop network. Use
+# their meaningful endpoints/extremes instead of inventing one linear midpoint.
+SPECS['gr367-sentier-cathare']['labels'] = [
+    ('start', -12, -12), ('finish', 10, -12),
+]
+SPECS['gr400-volcan-cantalien']['labels'] = [
+    ('start', 10, -12), ('finish', 10, 28),
 ]
 
 SPECS['south-west-coast-path']['labels'] = [

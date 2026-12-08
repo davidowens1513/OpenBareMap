@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The GR34 Sentier des Douaniers section shown on this map, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 46682112,
+      "path": "releases/gr34-4-portsall-pointe-du-raz/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9d8aeccd3411ab13b4484a0306951c245852e93760255345b620ff4d19cdcc3b",
+      "validation": {
+        "empty_tile_count": 15,
+        "logical_tiles_sha256": "e8314d5abfe43c83e71154f89d720d8fb62a85450db18bf50de4036172bdf12b",
+        "tile_count": 1421
+      }
+    },
+    "grid": {
+      "bytes": 622592,
+      "path": "releases/gr34-4-portsall-pointe-du-raz/2.0.0/maps/grid.mbtiles",
+      "sha256": "54e31d32efdf59919edfbffce83402b2cd8b5b7310298eedff46232e35382852",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "666d91db96ba9a9695eb2d3b450dd0de2a41ea1a973c92f0a463120b280c4e32",
+        "tile_count": 1838
+      }
+    },
+    "hillshade": {
+      "bytes": 2445312,
+      "path": "releases/gr34-4-portsall-pointe-du-raz/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "138d30e095f4b452383e4dcea48d2bf076a43dea45afd489cad54eb6b87d3952",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "829da029e44d1d9fab1dd2d9ea915730b9a45482ec13d6ae8fcaf64fb4e7abbf",
+        "tile_count": 153
+      }
+    },
+    "topography": {
+      "bytes": 5627904,
+      "path": "releases/gr34-4-portsall-pointe-du-raz/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "01514e87c7e7737fd81c1562187bfeaa98513d06bdc76e95c2d544d1e6d737bf",
+      "validation": {
+        "empty_tile_count": 7814,
+        "logical_tiles_sha256": "6979e2c4d19d3adadedf087c2892f8dc682eafe152e43b4f8955a7bc486187d1",
+        "tile_count": 9402
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13468672,
+    "path": "regions/gr34-4-portsall-pointe-du-raz/garmin/dist/OpenBareMap-GR34-4-Portsall-Pointe-du-Raz.img",
+    "sha256": "df0eec469487dca95443eb85231d2276bc87402d530d87144f4c4d8c674ab9ae"
+  },
+  "geometryReport": {
+    "path": "build/gr34-4-portsall-pointe-du-raz-geometry/geometry-report.json",
+    "sha256": "714a9091d206838f1bcbf9de232e71b8eed1b55ded6fa65edeb2cc05f5ff1572"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 40579260,
+    "footprintSHA256": "e232029229e6f66b165537a62f883d63f433b7c64bc5bae4ddded193ee3dfbda",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr34-4-portsall-pointe-du-raz/gr34-4-portsall-pointe-du-raz-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "fd6c94ad90d872a0062b42bf687f87ce4333db1116693a87528ab9b7d1061390",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 61689096,
+        "path": "regions/gr34-4-portsall-pointe-du-raz/android/OpenBareMap-Android.zip",
+        "sha256": "2b50f8d556a9a463d07a8e35cce0b5718454967160e68808164ca1a0a886bd2a"
+      },
+      "checksumsSHA256": "fcb4f43576aaa3628e8a474464f65ecc2949320990b9f2f4a330ba191d182d97",
+      "manifestSHA256": "29e2a0f89340a5235e18005ff8878e84a3fdbd7f90b6493f07a1ce8c7012cd43",
+      "path": "regions/gr34-4-portsall-pointe-du-raz/android",
+      "validationSHA256": "6fdc7f605601ca6a80f418d792a66fceef4210de47a5ab7cde9e57316b76039b"
+    },
+    "ios": {
+      "checksumsSHA256": "30ffeda381a7ba25530dd128425982e21a9540e4082712cba366941d122d82d3",
+      "manifestSHA256": "8614c2d9ea4821038ee1ac5e9626511431d2404805596a0f7224c833450480aa",
+      "path": "regions/gr34-4-portsall-pointe-du-raz/ios",
+      "validationSHA256": "cb276107d73c8012f22431eef6b48ef63654c8a8beb22371ced279b22779d432"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr34-4-portsall-pointe-du-raz",
+  "styleSHA256": "d1f9a7193115c25f0439565f5b574abedab8b725afdaed7b19b8b2cc2cb73680",
+  "terrainLockSHA256": "0e50432abf13e9150eb6e72b94c133b6f52a66e02f7d6257b080b7f838d388e8",
+  "validation": "validation.json"
+}

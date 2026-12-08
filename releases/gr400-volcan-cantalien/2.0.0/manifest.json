@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "All five formal GR400 Tour du Volcan Cantalien loops, with 10 km of offline topographic coverage on each side of the mapped routes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10498048,
+      "path": "releases/gr400-volcan-cantalien/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e240ed5da7da635df8a48a0767fcb620d772cb066ffc8fb48ce6c149d5f46cbf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "983fa1ce63e5c41a13011b2edb7f1419d1ad9d67a8e8dd5b1507da4582748991",
+        "tile_count": 648
+      }
+    },
+    "grid": {
+      "bytes": 217088,
+      "path": "releases/gr400-volcan-cantalien/2.0.0/maps/grid.mbtiles",
+      "sha256": "12e4ee36c7b2df2fc85a25d0742bee4496b512f4479c8e4d6e2c66283944ef4a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4131723e4d6e82e1398d147e9051ec44947cc0193aa2d96305bc2c14fd5ee8ee",
+        "tile_count": 619
+      }
+    },
+    "hillshade": {
+      "bytes": 1593344,
+      "path": "releases/gr400-volcan-cantalien/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "578263ca0cd0e7534220cbc484e9fbb216ff8caa8e13914b7cdc3410cabf5607",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a5aca289a2e1d24e1a21f52fe060f435a7f8559ce57d1bb9f7da0f76d28a6c39",
+        "tile_count": 64
+      }
+    },
+    "topography": {
+      "bytes": 9875456,
+      "path": "releases/gr400-volcan-cantalien/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2e7ebc535483b478b960c519245f28730410ddadd91826f4dc2297273fb9d289",
+      "validation": {
+        "empty_tile_count": 57689,
+        "logical_tiles_sha256": "618d070de763d8182ceea38e74f7dc32efe71c44bd0d4efcd64a626e949f502a",
+        "tile_count": 62219
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4598272,
+    "path": "regions/gr400-volcan-cantalien/garmin/dist/OpenBareMap-GR400-Tour-du-Volcan-Cantalien.img",
+    "sha256": "77e6594052b5caf5557017d535d2651c8439619a1f45bd9dd3d66a3625e19bd7"
+  },
+  "geometryReport": {
+    "path": "build/gr400-volcan-cantalien-geometry/geometry-report.json",
+    "sha256": "5a6886d94f28ec9c491f66388e4832a80b7dc061a4dcf9224e62bd762129f7d0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8126270,
+    "footprintSHA256": "7ebc0af17789b6cafbabeb11879e72c7a0b390bc993f74506d8c80259118d9b1",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr400-volcan-cantalien/auvergne-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "eedd67a98aedc98ac01ba7607e2eb744cb25f4ab7c16548dfd38d22ae65efe9f",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/france/auvergne-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 27235241,
+        "path": "regions/gr400-volcan-cantalien/android/OpenBareMap-Android.zip",
+        "sha256": "f1b7dfaef24c9dd7f8feb7457e33547d6e9518ced7aa34276d25d216b3ad200d"
+      },
+      "checksumsSHA256": "736cb61f4332d17be1f6e7fc7b1412920bbe26a65e51ac3249a50076b0c24c38",
+      "manifestSHA256": "9439a83549b7220533c47b937ed65d93af5df9db7812acd51995bf0c18c9410c",
+      "path": "regions/gr400-volcan-cantalien/android",
+      "validationSHA256": "03d33a4716084386274c7d9845ba72527803307a0d60dbd595d76048ac013116"
+    },
+    "ios": {
+      "checksumsSHA256": "e0bcafec883c7f2695ca73e16ab8790359aa08d2ddc341b78c0cc08188c350db",
+      "manifestSHA256": "6de005717fead22522d1943cfdb075ea574bfde57046ef08bb76e41350131aae",
+      "path": "regions/gr400-volcan-cantalien/ios",
+      "validationSHA256": "205851b0ef1483f04fe72c8a8fd7b901faecc54880bc630978b8a87f46c543f4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr400-volcan-cantalien",
+  "styleSHA256": "4246aee9d1e5b72b11a41445a81db686a00190eeba42dc002e94ab5bdff52b94",
+  "terrainLockSHA256": "30631db47f906c997ad7140abdd0046cf93c1c98c6a6560b9f3e1e366d4a7ae9",
+  "validation": "validation.json"
+}

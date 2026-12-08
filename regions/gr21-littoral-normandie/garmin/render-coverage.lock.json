@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -0.051544994158557844,
+    49.402318525053936,
+    1.5171209573198727,
+    50.152301051769584
+  ],
+  "contextEnvelope": [
+    -0.051544994158557844,
+    49.402318525053936,
+    1.5171209573198727,
+    50.152301051769584
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 61451,
+    "path": "regions/gr21-littoral-normandie/garmin/render-coverage.geojson",
+    "sha256": "74488df42d295a135eaa79e5d05799808f1f055dbf67b497001de92552f07734"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr21-littoral-normandie/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "8f861e8d891415ab183c40096ec01249a22a0b907bbdda0398c85eca711e691c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      0.5964976000000003,
+      49.85260629999999
+    ],
+    "middle": [
+      0.9088046103445988,
+      49.898319368692306
+    ],
+    "start": [
+      1.2329715000000006,
+      49.96893059999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr21-littoral-normandie",
+  "transparentNativeMap": true
+}

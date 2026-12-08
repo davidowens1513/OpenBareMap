@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR367 Sentier Cathare and its formal alternative, with 10 km of offline topographic coverage on each side of the mapped routes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 32579584,
+      "path": "releases/gr367-sentier-cathare/2.0.0/maps/basemap.mbtiles",
+      "sha256": "93316fb32ca79a248b992ce360b3de11c0b1c6ec8ecbc985a8f9a02a75e958af",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aacbaa7c26e8422de56f8487bd4c69ebeddc86e3cbdecb08ef349ab008c6c17c",
+        "tile_count": 1619
+      }
+    },
+    "grid": {
+      "bytes": 569344,
+      "path": "releases/gr367-sentier-cathare/2.0.0/maps/grid.mbtiles",
+      "sha256": "e9875cf427bde5a8c678336d3d5da21135e9a1583d82f94cae3cf244841a400a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b4e91c931ba14fbf5a195844d1194f29e354c05d2660fd24277de54e2f3ba246",
+        "tile_count": 1641
+      }
+    },
+    "hillshade": {
+      "bytes": 4587520,
+      "path": "releases/gr367-sentier-cathare/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "02dc15c5ec7060bcb25415a5ad6f923ea40c3135c22ed4deb63d344b24ffb810",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e9077b3bc510640d73d90b3862938a972d9dc59fccf48fee6d67d5601cf718ef",
+        "tile_count": 153
+      }
+    },
+    "topography": {
+      "bytes": 24621056,
+      "path": "releases/gr367-sentier-cathare/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ef730057bcd238d59cd98d8df3bcef8cad54729264ccf7e5db7f990e02e3435b",
+      "validation": {
+        "empty_tile_count": 55425,
+        "logical_tiles_sha256": "9980bef8d888e05a582dd79a007c8f2845e69d11df942c6887ffc072df617740",
+        "tile_count": 60528
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15581184,
+    "path": "regions/gr367-sentier-cathare/garmin/dist/OpenBareMap-GR367-Sentier-Cathare.img",
+    "sha256": "3737bba421a04815093c242df0f860d4678d6d62a66197c474cff3eb72af401f"
+  },
+  "geometryReport": {
+    "path": "build/gr367-sentier-cathare-geometry/geometry-report.json",
+    "sha256": "0e4757742e97706d1c0528a3307fa6b67ccb554929aad42f2aaf0b18f3a69cc9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26339155,
+    "footprintSHA256": "6852d8fb5649463ef037fca4cb8aaadecf8ca78960fc5bceb83c57a1f9feddf4",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr367-sentier-cathare/gr367-sentier-cathare-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "39fca4a9fdfe63dc7939c41532984e53b956c221b6749e69f1dff6b5c3bedd17",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 68312105,
+        "path": "regions/gr367-sentier-cathare/android/OpenBareMap-Android.zip",
+        "sha256": "08c795c8a99a4dd742d6e13e5a71eae0686982053f18828569087f700e94da0b"
+      },
+      "checksumsSHA256": "4292882d72e4f8d34d0e9ef7df547dcd8980c131dc5ce667f8fe45c3200fec77",
+      "manifestSHA256": "8c71e4fae443a07b546de1644d0ac99be1e5dcce3613008cea7d1e801f151509",
+      "path": "regions/gr367-sentier-cathare/android",
+      "validationSHA256": "6c6952de25316230315d92a7dd91e16d573e42f47e699941623257d4b9e55302"
+    },
+    "ios": {
+      "checksumsSHA256": "4ac03b3cd31ab795d62101702379bf4cb14e313d6bd6d18f19330dc80e3954fe",
+      "manifestSHA256": "199d70af2c8c47e68d2478093677a95710c1b30cee7a43d2e3c7d3b4fe14d510",
+      "path": "regions/gr367-sentier-cathare/ios",
+      "validationSHA256": "c62dfb0f6bf8819ef3f02e89fe1822e885d2b7a7caabec00da1805414658e5b1"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr367-sentier-cathare",
+  "styleSHA256": "085c63e543b85138751fb8f76cf33946d9b63c476b45b951c3502ad4a0dcc8cc",
+  "terrainLockSHA256": "5855f8eb1d772057884d61c7cfc2207c8828d26779e36559cb8198a731ed7f26",
+  "validation": "validation.json"
+}

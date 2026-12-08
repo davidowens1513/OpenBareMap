@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR70 Chemin de Stevenson, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 34344960,
+      "path": "releases/gr70-stevenson/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3ed5cb49922d0c16111e6a7bab3619ff3b1b7aff3101da85e16a8fb3bd1ea61f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2dafb4eb47622300ab5706a2430f356a7b98e05d3f0b15ca27918a252cb660ae",
+        "tile_count": 1582
+      }
+    },
+    "grid": {
+      "bytes": 532480,
+      "path": "releases/gr70-stevenson/2.0.0/maps/grid.mbtiles",
+      "sha256": "8178d23ff12ab2cbae48ec428de28732c14cc8d4ec652f8c6d1b764190d0687f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1902ce9349d71198a9aa51ee2a1def378df0bae59ca9b07be6fcde8deec32317",
+        "tile_count": 1553
+      }
+    },
+    "hillshade": {
+      "bytes": 4378624,
+      "path": "releases/gr70-stevenson/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a0290675198cc59bdf7989793243096f82b35ecd4472a94fa4e3e4ea6e860376",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "534c27c9c597ee6df14e7ee53fa2b5bcefc036b92fbb228adf73be7c25c5f7e5",
+        "tile_count": 141
+      }
+    },
+    "topography": {
+      "bytes": 22605824,
+      "path": "releases/gr70-stevenson/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6401095ec33624078fa031d5fc923cffd7b82e3d663276e3913b5670f8941a40",
+      "validation": {
+        "empty_tile_count": 56709,
+        "logical_tiles_sha256": "a04119126036025aef29cb3c9abb0246ea89ca92361e6a114ee9efd1794d91e4",
+        "tile_count": 62133
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15520768,
+    "path": "regions/gr70-stevenson/garmin/dist/OpenBareMap-GR70-Stevenson.img",
+    "sha256": "7a610de305afc5152894b2d06e2a35db3f0a24c3fc0a97787764a2c42e264194"
+  },
+  "geometryReport": {
+    "path": "build/gr70-stevenson-geometry/geometry-report.json",
+    "sha256": "a8a2ef1c935580cddcdab1cea4565d5a614ef5087231d7af9633523fb4c58bc6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 29674004,
+    "footprintSHA256": "b9733cd5086750702e905553f6b2ed9472bda4fcaa84e240570bf8e1f9521ffb",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr70-stevenson/gr70-stevenson-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "401aa1a49d5e5a832aa22e8db109c551fd296490762f6fd92f7073311e34b620",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 67310990,
+        "path": "regions/gr70-stevenson/android/OpenBareMap-Android.zip",
+        "sha256": "9d89fdc5dcaf53779c91115b175e19bf61ca964bcbbbc41f60313c33797c0b7c"
+      },
+      "checksumsSHA256": "c334cd7bb6349f39c9e41d374562887991091f89f515a1735bdbe13f1e43eddd",
+      "manifestSHA256": "db7f8b27b669866ff74197e0db2192bfd6a29b176c9adb54ac3b3ad603f0029f",
+      "path": "regions/gr70-stevenson/android",
+      "validationSHA256": "712c98f5b08bf5544edab10be30f73591ed29abb8fcfeca00ca455a4216fb924"
+    },
+    "ios": {
+      "checksumsSHA256": "0a8dcd92a896506baee608d647d10326dfd565f0ce40eba2357de197e05a2496",
+      "manifestSHA256": "f7a3420c837938de69bb683797d1771bfda1104fe079de0886a2aa40b35f4d40",
+      "path": "regions/gr70-stevenson/ios",
+      "validationSHA256": "f220a71f77a71b1d2b47e42ba44543448f8993ad1f804bf5dca223ac3c66823e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr70-stevenson",
+  "styleSHA256": "6790ed96a9b788e0bba6a841692478ae27b8f33303c87409c223637293241db2",
+  "terrainLockSHA256": "a1f8ccc0301226dfd3fe4b1f519ff53f99aee2bbf1834bb1caedaefb9eb82f6a",
+  "validation": "validation.json"
+}

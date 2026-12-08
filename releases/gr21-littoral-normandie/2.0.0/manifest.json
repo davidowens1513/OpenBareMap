@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR21 Littoral de la Normandie, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 30326784,
+      "path": "releases/gr21-littoral-normandie/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5d3e99e94f264533cf8a1df3503997f9704ff1a6530beab5c6c7c2a1029729f3",
+      "validation": {
+        "empty_tile_count": 129,
+        "logical_tiles_sha256": "2852ec4cf495e533f83073f02493fd555f66febc78ac60f927c5d86b680353b3",
+        "tile_count": 1226
+      }
+    },
+    "grid": {
+      "bytes": 593920,
+      "path": "releases/gr21-littoral-normandie/2.0.0/maps/grid.mbtiles",
+      "sha256": "e7ba9e300b43add0bfbae01e5bab20ea27735096881a8357f6130d9a92322b31",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "817350a0500a8f96b035e6073539fc0459aa4159a4e9c7222f917718737ec911",
+        "tile_count": 1778
+      }
+    },
+    "hillshade": {
+      "bytes": 2105344,
+      "path": "releases/gr21-littoral-normandie/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1f6abb63024eb591f420c8c265349ec353a94fc20228a710cdfb94ac8d9e351e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "120ca7ddc29aaeeca02bf4f0b82cb400a0ca271b82d990f8c3c4af97301288ee",
+        "tile_count": 165
+      }
+    },
+    "topography": {
+      "bytes": 8114176,
+      "path": "releases/gr21-littoral-normandie/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c8be58556b6d8643a3c9192d2fd6ce3035f7db372e3e3e02463aa7626ff57cd0",
+      "validation": {
+        "empty_tile_count": 61679,
+        "logical_tiles_sha256": "631f2ec37ec1872aaf8b6e9522d5593a629d1b6dbc4f9d68a0f3b05deb409181",
+        "tile_count": 66710
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9627648,
+    "path": "regions/gr21-littoral-normandie/garmin/dist/OpenBareMap-GR21-Littoral-de-la-Normandie.img",
+    "sha256": "ff61ecdc309226295d916ac8c74fd299363bf22bfe6e94e4b87699b998f8d24a"
+  },
+  "geometryReport": {
+    "path": "build/gr21-littoral-normandie-geometry/geometry-report.json",
+    "sha256": "798f6fe8d8bfac063d5e8e21cd2b000ca238f8de75573aef9b7c2f02eb9b9f18"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 25320081,
+    "footprintSHA256": "8f861e8d891415ab183c40096ec01249a22a0b907bbdda0398c85eca711e691c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr21-littoral-normandie/haute-normandie-261207.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "2c66290714ec1cda959bf5dbb911f50603b958918db3d3b9079b72bdca716096",
+    "snapshot_date": "2026-12-07",
+    "url": "https://download.geofabrik.de/europe/france/haute-normandie-261207.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47566254,
+        "path": "regions/gr21-littoral-normandie/android/OpenBareMap-Android.zip",
+        "sha256": "d314c5110e1f38467c1b77661862369e2fc7e308349cd7f43b3c9fbb85bc064f"
+      },
+      "checksumsSHA256": "676dffedebae118e159e153d8e11c9c4e7e1e663228cffce3565d3f1bff0ff2b",
+      "manifestSHA256": "988ee0aba33310d634ffc89c4690b607cbb9f85d909a62853a6216135b876c23",
+      "path": "regions/gr21-littoral-normandie/android",
+      "validationSHA256": "f8e086ab89eae54adb25e4932f4ebca2ee5196f96403b31212c360ab6d4d444e"
+    },
+    "ios": {
+      "checksumsSHA256": "8f66e162d2eb069d5c143e9dfc158e7005faaf4f0db2eb974bba9d3ea739beb0",
+      "manifestSHA256": "8ea26c420fd3204cac6bf1e749420fc5c6f6047ea5b64cdbf23f63563f65461c",
+      "path": "regions/gr21-littoral-normandie/ios",
+      "validationSHA256": "ac1ce8e0a172be72f6cecf7dcb15b44b55dea471ca00c6951d79da9392a3c6f9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr21-littoral-normandie",
+  "styleSHA256": "f9fe1d2c056b575095461dbfcacc743192af0a4a079f9983462682b2a6c7f253",
+  "terrainLockSHA256": "84a0fbe41c6d906adc19ac5e3aa4a5e66ffa8b2fb4e4c2d934fc60ed462f2e3d",
+  "validation": "validation.json"
+}

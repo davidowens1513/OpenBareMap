@@ -140,6 +140,8 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
         f'<a href="/install/#iphone">iPhone setup guide</a> · '
         f'<a href="/install/#android">Android setup guide</a></p></article>'
     )
+    memberships = member_set_links(region)
+    memberships_line = f'\n        {memberships}' if memberships else ''
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -160,8 +162,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
         <h1 id="page-title">{label} offline hiking map</h1>
         <p class="lede">Free offline topographic mapping for compatible Garmin devices and BareGPS Worldwide.</p>
         <p class="version">Version {metadata['mapVersion']} · mobile build r3 / Garmin build {metadata['garminPackageRevision']}</p>
-        <div class="hero-actions"><a class="button" href="#download">Get the offline map</a><a href="{preview}">Open interactive map</a></div>
-        {member_set_links(region)}
+        <div class="hero-actions"><a class="button" href="#download">Get the offline map</a><a href="{preview}">Open interactive map</a></div>{memberships_line}
       </section>
       <section class="hero-coverage" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Map coverage and detail</h2>

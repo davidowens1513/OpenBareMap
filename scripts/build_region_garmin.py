@@ -162,6 +162,7 @@ def main(region, geometry=None):
     with (dest/'background-validation.txt').open('w') as out:subprocess.run([str(java),'-Xmx2g','-cp',str(work)+':'+str(jar),'CheckRegionalBackgrounds',region,str(image)],stdout=out,check=True)
     properties=[]
     if not p.get('requireBogFeatures',True):properties.append('-Dopenbaremap.requireBog=false')
+    if not p.get('requireSummitFeatures',True):properties.append('-Dopenbaremap.requireSummits=false')
     if not p.get('requireIndexContours',True):properties.append('-Dopenbaremap.requireIndexContours=false')
     if p.get('inspectionNames') == []:properties.append('-Dopenbaremap.allowNoAnchors=true')
     command=[str(java),*properties,'-Xmx2g','-cp',str(work)+':'+str(jar),'InspectMap',str(compile_dir),*p.get('inspectionNames',['London','Cardiff','Newcastle upon Tyne','Plymouth','Carlisle'])]

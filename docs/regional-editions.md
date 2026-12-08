@@ -1982,3 +1982,36 @@ these backlinks for new pages and updates every existing set-member page. A new
 map workflow must still decide explicitly whether the map is independent or a
 member of an existing or new set; German trail geography alone does not imply a
 set.
+
+## French GR routes
+
+GR34 is a seven-map route set because its formal 2,000 km-plus Sentier des
+Douaniers alignment is too large for one practical offline map. Its member
+labels must remain in this exact sortable form: `GR34 1/7 Mont
+Saint-Michel–Erquy` through `GR34 7/7 Le Tour-du-Parc–Saint-Nazaire`. The split
+uses the ordered child relations of OSM superroute 7790332; do not make
+distance-only cuts or include approach and alternative roles as extra stages.
+The set page supplies complete iOS, Android and Garmin packages, and every
+member page links back to `GR34 Main Page`.
+
+GR70 Stevenson, GR367 Sentier Cathare, GR21 Littoral de la Normandie and GR400
+Tour du Volcan Cantalien each fit one standalone map. GR70 excludes approach
+members, GR367 retains its formal alternative, and GR400 retains all five
+formal loops. A multi-branch or loop network must use meaningful named
+endpoints or loop-group labels in its coverage graphic; do not describe it with
+an invented linear start, midpoint and finish. Low coastal corridors may set
+`requireSummitFeatures` to false, but mountain routes retain the Garmin summit
+feature check.
+
+The batch uses the dated 7 December 2026 Geofabrik extracts, a 10 km route
+corridor and reserved Garmin family IDs 5162–5172:
+
+```sh
+export PYTHONPATH=scripts:work/python
+.venv/bin/python scripts/prepare_french_grs.py
+.venv/bin/python scripts/build_french_grs.py --sources-only
+.venv/bin/python scripts/build_french_grs.py
+.venv/bin/python scripts/stage_french_grs.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+```

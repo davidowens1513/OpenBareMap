@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The GR34 Sentier des Douaniers section shown on this map, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 33542144,
+      "path": "releases/gr34-6-le-magouero-le-tour-du-parc/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c75162adb7b06def47b1d82aeda4bcbba0c055e69f1396f3e0caf525beef852c",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "3f1e5816d5008d94f4a86ac1f3ac2c9825358b0f1ce5233864085ba805bb05f3",
+        "tile_count": 938
+      }
+    },
+    "grid": {
+      "bytes": 401408,
+      "path": "releases/gr34-6-le-magouero-le-tour-du-parc/2.0.0/maps/grid.mbtiles",
+      "sha256": "764e626387ebd3456fd2265d68fbe995e757f67f14f7a5dfd59faebc167e3cd7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "05532d00d9e7f32de27896f2d31fa521d58cf9200889b537a9ef9684bfcb034c",
+        "tile_count": 1208
+      }
+    },
+    "hillshade": {
+      "bytes": 1540096,
+      "path": "releases/gr34-6-le-magouero-le-tour-du-parc/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ae45a1301fb4a89414f4ecd4442a0ccac44d7a5efcfd089c353c3e40fc71b448",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "103ace08fc1a446bcdd5a2964d3f2fd9f8bb566a4237d5e034cf26550a089bd5",
+        "tile_count": 110
+      }
+    },
+    "topography": {
+      "bytes": 4820992,
+      "path": "releases/gr34-6-le-magouero-le-tour-du-parc/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b9af854ee41871cbfe005d9ab57943106d3901389ae97ae1e38456010567682e",
+      "validation": {
+        "empty_tile_count": 27173,
+        "logical_tiles_sha256": "230e444f625fa73d2db2f9b9c1f91b53e1f28ecec1247f6a06a966cf5a9549ad",
+        "tile_count": 29481
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9354240,
+    "path": "regions/gr34-6-le-magouero-le-tour-du-parc/garmin/dist/OpenBareMap-GR34-6-Le-Magouero-Le-Tour-du-Parc.img",
+    "sha256": "e062dd518755870e7776bbe3ff7e369a24fbc39bc34d6a0fe1c9fc41e7eabb72"
+  },
+  "geometryReport": {
+    "path": "build/gr34-6-le-magouero-le-tour-du-parc-geometry/geometry-report.json",
+    "sha256": "86ae421f76cfb647684a6eb43b4cd769fd272713798f3baf4ec3789177433f92"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 34450951,
+    "footprintSHA256": "c58b6d38f1b421ab9dab27676806db3fdabdc75a516a9072a70aa6f65d72cf70",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr34-6-le-magouero-le-tour-du-parc/gr34-6-le-magouero-le-tour-du-parc-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "ba5199e5acc419d5e87337440e9420250c42d8c114e66cf793fb55782105bf1c",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47057423,
+        "path": "regions/gr34-6-le-magouero-le-tour-du-parc/android/OpenBareMap-Android.zip",
+        "sha256": "875ca70ef20cdfa94631b2796e08e0012cc67a54ae955f11ebfe65dba5fb3267"
+      },
+      "checksumsSHA256": "9c91e04b43182bd7ddfb8b613241cf41e4ce0ca9d3afed0a6acfb2dd3c24ffb8",
+      "manifestSHA256": "ca6e9ca1aadd4506d12b4238eaab4abcf8ac00016724b2ca42d673cdc096cc5c",
+      "path": "regions/gr34-6-le-magouero-le-tour-du-parc/android",
+      "validationSHA256": "ec5d26b2f8f56437b20a104b57d8991f2721f4efe434a584fafab762818acad1"
+    },
+    "ios": {
+      "checksumsSHA256": "81a12c3d4af58ee3ff069de55db0bd84b17e74e537101e7da23a249ed1cfcf49",
+      "manifestSHA256": "f00cb8319060122e7db41b6dca9d93aa618dc986caeea91c490701b3887223e9",
+      "path": "regions/gr34-6-le-magouero-le-tour-du-parc/ios",
+      "validationSHA256": "ab38b75bdbc8218d76ad9090a791f183b842beaf6241421a1253feba13e0c96b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr34-6-le-magouero-le-tour-du-parc",
+  "styleSHA256": "27b4cef9159e1730517addc26de79d6da4f5059154af0860e2c88a45a826ba97",
+  "terrainLockSHA256": "e4ef3b07f5aed1b44800de2e247dd00895cbfb8daf423dd90b7f5dbc83dccb5d",
+  "validation": "validation.json"
+}

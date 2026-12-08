@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The GR34 Sentier des Douaniers section shown on this map, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 34074624,
+      "path": "releases/gr34-7-le-tour-du-parc-saint-nazaire/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4a295a9af62f81ab75a95d1a655f9a994b3c1240378fefee7bff64dbee65e253",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "15203e2440e859cc55da0df58bad318368b2de7c4eeea86c988df726dc020b7b",
+        "tile_count": 957
+      }
+    },
+    "grid": {
+      "bytes": 380928,
+      "path": "releases/gr34-7-le-tour-du-parc-saint-nazaire/2.0.0/maps/grid.mbtiles",
+      "sha256": "42597187191b3b72de28bb1a533c3d8cd0f42dc1aa6bc9067e7c4b0a30efb58f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9154e262bb503f88c7c3cff077d3ff01b711b5e5064b57b990ba14109ffc0f23",
+        "tile_count": 1115
+      }
+    },
+    "hillshade": {
+      "bytes": 1507328,
+      "path": "releases/gr34-7-le-tour-du-parc-saint-nazaire/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "06ed86d2a5ac3674b9f2cbf6b9a2c450fde47e63d1721b1e4e888a626202171d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0200a650e56bdc408df8394a1ee9f4572a1d4e722ebcac2023c66addb01c6959",
+        "tile_count": 99
+      }
+    },
+    "topography": {
+      "bytes": 3866624,
+      "path": "releases/gr34-7-le-tour-du-parc-saint-nazaire/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e09ad602d2a4b963918ebc178d66085f7e4c9cbfa7e1122e4062e5e2ee1aaa1c",
+      "validation": {
+        "empty_tile_count": 24448,
+        "logical_tiles_sha256": "09e5002ef045d4b491abdee5243e757d1bf925002b3e3c97cac56ce3d77cde4f",
+        "tile_count": 26512
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9185280,
+    "path": "regions/gr34-7-le-tour-du-parc-saint-nazaire/garmin/dist/OpenBareMap-GR34-7-Le-Tour-du-Parc-Saint-Nazaire.img",
+    "sha256": "d98d34d3d0311ece947a81a93e059ee1e5ed5b64a777daa7715725027bf7afb6"
+  },
+  "geometryReport": {
+    "path": "build/gr34-7-le-tour-du-parc-saint-nazaire-geometry/geometry-report.json",
+    "sha256": "cedc11dd8f0f095b30ffc83ed5aa7fe63f2e86026f5cd2f0c9139fe433082ad7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 47701518,
+    "footprintSHA256": "e8a071535dc8f327361228a144478811e3d2033363eb80fe606afd305f0610b6",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr34-7-le-tour-du-parc-saint-nazaire/gr34-7-le-tour-du-parc-saint-nazaire-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "e0550d3ef2d43ec076bf15fcb6dfff71c52d854fb309b8711d65bb425c2b3222",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 45790339,
+        "path": "regions/gr34-7-le-tour-du-parc-saint-nazaire/android/OpenBareMap-Android.zip",
+        "sha256": "becc3a45221aec6a84535abda25441153094d912a1319f771fb7317eb2ef5439"
+      },
+      "checksumsSHA256": "bd679610ce64c4e8d5e514eb37eabc4ad90201a98b5cbf9f72cef98b0861fbdf",
+      "manifestSHA256": "456e97ce64d4ffb825ed05655b09fe2152c982fbf5cd546cf9f47e6d25a4cffa",
+      "path": "regions/gr34-7-le-tour-du-parc-saint-nazaire/android",
+      "validationSHA256": "77a8860d712926fd8a8d159d334b4fcdf1068736f7d1ac0999666dc1f65bc52e"
+    },
+    "ios": {
+      "checksumsSHA256": "8cf8de5f0b4721c1d72a39dd2f3d6696c40378af789f7378fe7744ad38326b18",
+      "manifestSHA256": "2d3c1c2ee690aa522814274caff36e07f44e95009bbf8ef8d2c3edd6ef642e89",
+      "path": "regions/gr34-7-le-tour-du-parc-saint-nazaire/ios",
+      "validationSHA256": "54de9bfb00ad116844969a96036e33d82b035ce5936a2ae13844d7f509627df5"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr34-7-le-tour-du-parc-saint-nazaire",
+  "styleSHA256": "e836a1cbaad26c5e97ca8edfb9dd217ab52b554fa1714ef3f39b87bf40fc2906",
+  "terrainLockSHA256": "336eea887bbbabed3982422e72f9ab8a100f4b1670ad0e5bd3ab7a7dbe215611",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    2.450216298065711,
+    44.91081971792043,
+    3.0006741864897535,
+    45.25555851832745
+  ],
+  "contextEnvelope": [
+    2.450216298065711,
+    44.91081971792043,
+    3.0006741864897535,
+    45.25555851832745
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 19922,
+    "path": "regions/gr400-volcan-cantalien/garmin/render-coverage.geojson",
+    "sha256": "5d10183a4dfaa1461ef17a953f8e28fc7e1706bcd419f80ef3dda64c526c3533"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr400-volcan-cantalien/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "7ebc0af17789b6cafbabeb11879e72c7a0b390bc993f74506d8c80259118d9b1"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      2.6754169999999995,
+      45.0597643
+    ],
+    "middle": [
+      2.6022992188075165,
+      45.10793715922153
+    ],
+    "start": [
+      2.6675247,
+      45.1458296
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr400-volcan-cantalien",
+  "transparentNativeMap": true
+}

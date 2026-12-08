@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    1.5180328795815252,
+    42.69800369807742,
+    3.1699504613904197,
+    43.110489511255096
+  ],
+  "contextEnvelope": [
+    1.5180328795815252,
+    42.69800369807742,
+    3.1699504613904197,
+    43.110489511255096
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 64225,
+    "path": "regions/gr367-sentier-cathare/garmin/render-coverage.geojson",
+    "sha256": "90919c534844dbbf8cd7126e89e625b75efe49d03e35dfa670f0a2e0f3c5e143"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr367-sentier-cathare/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6852d8fb5649463ef037fca4cb8aaadecf8ca78960fc5bceb83c57a1f9feddf4"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      1.6404601,
+      42.9383077
+    ],
+    "middle": [
+      1.8931636905073428,
+      42.829136938321916
+    ],
+    "start": [
+      2.1276207000000005,
+      42.8645526
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr367-sentier-cathare",
+  "transparentNativeMap": true
+}
