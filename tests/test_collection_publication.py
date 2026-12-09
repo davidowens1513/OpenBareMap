@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 import collection_delivery as delivery
 from map_sets import MAP_SETS, MAP_SET_URLS
-from stage_map_collection import (APP_COUNT_PATTERNS, PageLinks, area_page, update_counts,
+from stage_map_collection import (APP_COUNT_PATTERNS, PUBLIC_MAP_TOTAL, PageLinks, area_page, update_counts,
                                   update_sitemap, validate_coverage_graphic)
 import stage_us_national_parks as publisher
 
@@ -64,10 +64,10 @@ class CollectionPublicationTests(unittest.TestCase):
         self.assertIn('href="/install/#android">Android setup guide</a>', page)
         self.assertIn('Download Android bundle', page)
 
-    def test_apps_homepage_current_map_count_wording(self):
+    def test_apps_homepage_uses_non_exact_map_count_wording(self):
         page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'
-        self.assertEqual(update_counts(page, 137, *APP_COUNT_PATTERNS),
-                         '<p>Explore 137 offline hiking maps with contours and hillshade.</p>')
+        self.assertEqual(update_counts(page, PUBLIC_MAP_TOTAL, *APP_COUNT_PATTERNS),
+                         '<p>Explore over 350 offline hiking maps with contours and hillshade.</p>')
 
     def test_pages_project_lookup_does_not_require_a_production_branch_column(self):
         rows = [
@@ -124,7 +124,7 @@ class CollectionPublicationTests(unittest.TestCase):
             website = Path(temp)
             (website / 'site').mkdir()
             (website / 'site/index.html').write_text(
-                '<p>Explore 137 offline hiking maps with contours and hillshade.</p>')
+                '<p>Explore over 350 offline hiking maps with contours and hillshade.</p>')
             with patch.object(delivery, 'public_bytes', return_value=(website / 'site/index.html').read_bytes()):
                 delivery.verify_site('appsbyonzy', website, website, 137, 'release')
 
@@ -155,7 +155,7 @@ class CollectionPublicationTests(unittest.TestCase):
                     return (website / 'openbaremap' / route.lstrip('/') / 'index.html').read_bytes()
                 if '/sitemap.xml' in url:
                     return sitemap.read_bytes()
-                return b'Explore 137 maps with'
+                return b'Explore over 350 maps with'
 
             with patch.object(delivery, 'public_bytes', side_effect=public):
                 with self.assertRaisesRegex(ValueError, 'Public page differs'):

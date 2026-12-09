@@ -10,7 +10,7 @@ from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
 from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
-                     SPANISH_GRS,
+                     GR_PRIORITY_ROUTES, SPANISH_GRS,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING, profile)
@@ -935,6 +935,21 @@ for _region in SPANISH_GRS:
     SPECS[_region] = {
         'labels': [('start', 10, -18), ('middle', 10, 28), ('finish', -12, -18)],
         'road_refs': (), 'coast_only': True, 'scale': _scale,
+        'route': f'regions/{_region}/trail-route.geojson',
+        'route_label': _edition['routeOverlayLabel'],
+    }
+
+for _region in GR_PRIORITY_ROUTES:
+    _edition = profile(_region)
+    _west, _south, _east, _north = _edition['bounds']
+    _width_km = (_east - _west) * 111.32 * math.cos(math.radians((_south + _north) / 2))
+    _scale = min((5, 10, 20, 30, 50, 100), key=lambda value: abs(value - _width_km / 5))
+    _labels = [(key, 10 if index % 2 == 0 else -150,
+                -18 if index % 2 == 0 else 28)
+               for index, key in enumerate(
+                   key for key in _edition['destinations'] if key != 'island')]
+    SPECS[_region] = {
+        'labels': _labels, 'road_refs': (), 'coast_only': True, 'scale': _scale,
         'route': f'regions/{_region}/trail-route.geojson',
         'route_label': _edition['routeOverlayLabel'],
     }

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.583923097567391,
+    44.578459791025075,
+    7.118434362290145,
+    44.93292854106419
+  ],
+  "contextEnvelope": [
+    6.583923097567391,
+    44.578459791025075,
+    7.118434362290145,
+    44.93292854106419
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 24889,
+    "path": "regions/gr58-tour-du-queyras/garmin/render-coverage.geojson",
+    "sha256": "6efe996018cf6147276fdd595891533c63aff1ca770ffd8deaeb2b16f6199aa5"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr58-tour-du-queyras/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "2dffe5fdab3f395716e2e0c66454eaecc93f1dfd164a8dfcbacaaba2fa15dfc4"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "abries": [
+      6.9272,
+      44.7954
+    ],
+    "ceillac": [
+      6.7766,
+      44.6682
+    ],
+    "saint-veran": [
+      6.8692,
+      44.7006
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr58-tour-du-queyras",
+  "transparentNativeMap": true
+}

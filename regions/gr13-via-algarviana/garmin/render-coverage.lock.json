@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -9.108296309533461,
+    36.93302104603948,
+    -7.353196696068149,
+    37.592633922452116
+  ],
+  "contextEnvelope": [
+    -9.108296309533461,
+    36.93302104603948,
+    -7.353196696068149,
+    37.592633922452116
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 70204,
+    "path": "regions/gr13-via-algarviana/garmin/render-coverage.geojson",
+    "sha256": "5a4cba8933b7ab9558da8897ea1fb259279337f0d123764d81228ca45aac59fa"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr13-via-algarviana/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "9fb0b3fd35d41971b112609edd59b8ba4bfdc8552222df55b9f9770e91e5a63e"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "alcoutim": [
+      -7.4708,
+      37.4713
+    ],
+    "cabo-vicente": [
+      -8.9941,
+      37.0238
+    ],
+    "monchique": [
+      -8.5553,
+      37.3178
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr13-via-algarviana",
+  "transparentNativeMap": true
+}

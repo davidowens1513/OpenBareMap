@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR30 Tour des Volcans et Lacs d\u2019Auvergne circuit, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 23961600,
+      "path": "releases/gr30-lacs-auvergne/2.0.0/maps/basemap.mbtiles",
+      "sha256": "522c02dc3821c6d7f08252a1f60b18cbd58b01de95097352ddf6dee51032d87a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8f71a5b8335bd4bd6224a64a999d07aa28dfcd1d388152a4130ce10d233dfe08",
+        "tile_count": 1023
+      }
+    },
+    "grid": {
+      "bytes": 339968,
+      "path": "releases/gr30-lacs-auvergne/2.0.0/maps/grid.mbtiles",
+      "sha256": "a52267df009c8856bb57d78204015cda49f1dd7ec0a64c8e4400c0d7d80b9534",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ae4f30e408defc73bad8a46f97e0b054439eefa5fe6e9e5691786ff1a9a01c9",
+        "tile_count": 998
+      }
+    },
+    "hillshade": {
+      "bytes": 2637824,
+      "path": "releases/gr30-lacs-auvergne/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3fa3bc7345757bbab7f08ba445bbfc8a502daf7ce1b8488bfc2db0565adf5a99",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f6b07e5e1b21c55a29baf28dfecee12c9bc519dbba6ce30002b9f25a654f0fa6",
+        "tile_count": 93
+      }
+    },
+    "topography": {
+      "bytes": 11571200,
+      "path": "releases/gr30-lacs-auvergne/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "454ee1a46729c1a8898ac14fcd12be02a99b2be1d000acca37d4339cd1eb55ab",
+      "validation": {
+        "empty_tile_count": 43961,
+        "logical_tiles_sha256": "24e5c9eeab05b3cc9aa3d55335f8fdc2ebc9e8ef77aa4d0bb81390b0152a8042",
+        "tile_count": 48026
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8814592,
+    "path": "regions/gr30-lacs-auvergne/garmin/dist/OpenBareMap-GR30-Tour-des-Volcans-et-Lacs-d-Auvergne.img",
+    "sha256": "7ca65200816ce6405c370bf31d2f5959f929b9ced576d61cf65394b3bd27ca58"
+  },
+  "geometryReport": {
+    "path": "build/gr30-lacs-auvergne-geometry/geometry-report.json",
+    "sha256": "0a8d4371c74912fc33b7a5b8daa0b6bc80c2cb7f22a055e3ae90d05219eacb94"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16606856,
+    "footprintSHA256": "ed1fe28862ec191f11d9830a3c3ec09d7f62b30e591ac306260584da1979b4ca",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr30-lacs-auvergne/auvergne-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "271fa2398be15360974fb191d2ae70d21bbebd88530c59ea448ff67547b2b17a",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/europe/france/auvergne-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 43506707,
+        "path": "regions/gr30-lacs-auvergne/android/OpenBareMap-Android.zip",
+        "sha256": "a6b74dcacecc5222a27173e685808505271e85629f8c3f5d0dea42c5b78e9ddb"
+      },
+      "checksumsSHA256": "ee74d1f43352bf596f61afdd392ff724ebf4c4e8cc07a097eb4b7e947cd39237",
+      "manifestSHA256": "df7e7da67bbe2697d33f4329ddc8ccd938d93a75f1de3645cc5235ab6dd1608e",
+      "path": "regions/gr30-lacs-auvergne/android",
+      "validationSHA256": "3e75f74f897841e2a2c00d79800ebaa777eeda29311e62045d1a7624ed4d3699"
+    },
+    "ios": {
+      "checksumsSHA256": "b1f72a27f6184f0a9f51888731366ddf6f15683e3831826280f6ebc7fa8f1960",
+      "manifestSHA256": "9cda3f7679b84cc4ff3abffdec558bdb1a1f8873d3ce10f507e4868b9c265969",
+      "path": "regions/gr30-lacs-auvergne/ios",
+      "validationSHA256": "eb9bf04792010019bf9f53dce4f3189e0abdcebe8646bd24efba0b7727d47de6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr30-lacs-auvergne",
+  "styleSHA256": "5903bc7c6237ccb30d9100b33547ebecf1ccc99d1adf964bef94ec0c05843411",
+  "terrainLockSHA256": "c1c8c845a36cd66a6c5145cb21775ded8127c9f38104ab2457c9e50cd9c24f5e",
+  "validation": "validation.json"
+}

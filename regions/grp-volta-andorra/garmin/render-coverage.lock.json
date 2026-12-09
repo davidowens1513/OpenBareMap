@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    1.3135970478599406,
+    42.34305791583426,
+    1.834812656603769,
+    42.71420792048019
+  ],
+  "contextEnvelope": [
+    1.3135970478599406,
+    42.34305791583426,
+    1.834812656603769,
+    42.71420792048019
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 25278,
+    "path": "regions/grp-volta-andorra/garmin/render-coverage.geojson",
+    "sha256": "6a669f42b0a9a4ffdf5a9dd34aa77e83bd4dc464b66e981df5b12127480758e1"
+  },
+  "inputs": [
+    {
+      "path": "regions/grp-volta-andorra/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "048d41e2c2a066211a5bb1912be29783e739b934d7532905900f0f03dd7ff6bb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "aixovall": [
+      1.4824,
+      42.4764
+    ],
+    "comapedrosa": [
+      1.4428,
+      42.5914
+    ],
+    "juclar": [
+      1.716,
+      42.611
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "grp-volta-andorra",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    1.5180328795815252,
+    42.01704423374262,
+    2.0206309165200302,
+    43.04757097130674
+  ],
+  "contextEnvelope": [
+    1.5180328795815252,
+    42.01704423374262,
+    2.0206309165200302,
+    43.04757097130674
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 54245,
+    "path": "regions/gr107-cami-dels-bons-homes/garmin/render-coverage.geojson",
+    "sha256": "8c8e26593f29856fdb4c243ffa74ed3f6c26a1acae5eeb3f3e7ff239e1ce88fe"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr107-cami-dels-bons-homes/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "8d8b4583c0aff0baa77fb4fdc19333ae109ecb6e4ca77d0389ed53a43d8be6b5"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bellver": [
+      1.7744,
+      42.3708
+    ],
+    "foix": [
+      1.6051,
+      42.9653
+    ],
+    "queralt": [
+      1.8271,
+      42.1057
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr107-cami-dels-bons-homes",
+  "transparentNativeMap": true
+}

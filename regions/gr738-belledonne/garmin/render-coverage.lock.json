@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    5.646696416625936,
+    44.97826800065164,
+    6.434257356484003,
+    45.640024365473664
+  ],
+  "contextEnvelope": [
+    5.646696416625936,
+    44.97826800065164,
+    6.434257356484003,
+    45.640024365473664
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 36306,
+    "path": "regions/gr738-belledonne/garmin/render-coverage.geojson",
+    "sha256": "da751cd8c57e4ab6478c85598e6501fa142941d18ac011ad25c8876904916d52"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr738-belledonne/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "18fa145756d2335fa74afcd31605bb65e4ac67dbbae66ccb671d77285bc51bfc"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "aiguebelle": [
+      6.3063,
+      45.543
+    ],
+    "allevard": [
+      6.0747,
+      45.3933
+    ],
+    "vizille": [
+      5.7722,
+      45.0783
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr738-belledonne",
+  "transparentNativeMap": true
+}

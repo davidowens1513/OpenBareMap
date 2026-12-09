@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR54 Tour de l\u2019Oisans et des \u00c9crins and its formal alternatives, with 10 km of offline topographic coverage on each side of the mapped routes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 29585408,
+      "path": "releases/gr54-oisans-ecrins/2.0.0/maps/basemap.mbtiles",
+      "sha256": "aa9643c05dcd776cfbcd80c40ee180f5964f6906ec716d9641d7749dba914c95",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "545dfe929ebb3d4ce84d30c70a82c687e428b3cd45b2209305796fdede3ba345",
+        "tile_count": 1267
+      }
+    },
+    "grid": {
+      "bytes": 454656,
+      "path": "releases/gr54-oisans-ecrins/2.0.0/maps/grid.mbtiles",
+      "sha256": "44a2f687ef0dc8bff3abb3861937908c3feb2cd42e8fd4bc920a373619faeb3c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0ad919e01b22611fbdd45d8dc24c7e47585e45a43931369fd7520d0fdfb894da",
+        "tile_count": 1246
+      }
+    },
+    "hillshade": {
+      "bytes": 4136960,
+      "path": "releases/gr54-oisans-ecrins/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ca4d9bf2b5ad80ee33fd5e563583d5f50aa385d73d7745b8ed1909d9bd992eb2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6aa1ef1606fd01d94b02947a166811886b03a4ce23d958a7510bd1ff7f76d222",
+        "tile_count": 106
+      }
+    },
+    "topography": {
+      "bytes": 35049472,
+      "path": "releases/gr54-oisans-ecrins/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d3b1ec46416efb1c9f14c7bf5b89451b610fa21475a9e0336892f039b1b688bd",
+      "validation": {
+        "empty_tile_count": 54929,
+        "logical_tiles_sha256": "24fcbf3aba4b8d3aeac7a4d0503fb606a8a942f8175248ea51d64eee611616e1",
+        "tile_count": 59889
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14972928,
+    "path": "regions/gr54-oisans-ecrins/garmin/dist/OpenBareMap-GR54-Tour-de-l-Oisans-et-des-Ecrins.img",
+    "sha256": "92c517ff33040825757537751daeb55d27cc313606e07a22aa9337cc3f27b6bc"
+  },
+  "geometryReport": {
+    "path": "build/gr54-oisans-ecrins-geometry/geometry-report.json",
+    "sha256": "e536f7ae5947aeb54a92b70fe97b2bdd5b541c14eab4786c4f40ce83b8c4cd96"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28555089,
+    "footprintSHA256": "4e93cb1135fb8ce0c48fba060d22d90a4010d7942113c3868e44f418b50cacb7",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr54-oisans-ecrins/gr54-oisans-ecrins-261206.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "c6243506fe35b04e93a5425474eed88f787ba8d4fef91a9c2ea5eadfc7358c10",
+    "snapshot_date": "2026-12-06",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 75366892,
+        "path": "regions/gr54-oisans-ecrins/android/OpenBareMap-Android.zip",
+        "sha256": "e4f28485d5b60dd5e05526a0d3ca1b2efc4801334a1c5c2597519f912c8231b9"
+      },
+      "checksumsSHA256": "6c197250d76fc6545a3ac9f24562b425a9d08c5bde63ae4a361f09bfbcb0a228",
+      "manifestSHA256": "decadaf9db0e25f0696cfe1f9f1ec0c0e7c7ecd1b5a56a61343c3d2a750f5360",
+      "path": "regions/gr54-oisans-ecrins/android",
+      "validationSHA256": "cbd40c0739567d257e200e839e999b687977026411d32170a767f55834e20fd6"
+    },
+    "ios": {
+      "checksumsSHA256": "5c54b1d98f37b55dc2c026a991961d63eee007e4907aa5ff03abb62ec58c5e37",
+      "manifestSHA256": "9e1ccc2555529a6ac2be89db31b9c240cc57795931e11967c6ba801f142ee0e9",
+      "path": "regions/gr54-oisans-ecrins/ios",
+      "validationSHA256": "dd7cd6b2c074e3a8849823047cdf95ac64da0a76bf3fcb6067589e3918912d05"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr54-oisans-ecrins",
+  "styleSHA256": "ae5f7b94f316f28930ebb67550f37393ae09f20a445c147103e7d40d58c2d0b5",
+  "terrainLockSHA256": "d260d569f48cf20eb4e244339f103d32486baaabc20c2bce6adca88c350c628d",
+  "validation": "validation.json"
+}

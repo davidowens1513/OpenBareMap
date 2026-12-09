@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -1.024822797008546,
+    42.31742873602954,
+    0.8604412761973407,
+    42.8528511036526
+  ],
+  "contextEnvelope": [
+    -1.024822797008546,
+    42.31742873602954,
+    0.8604412761973407,
+    42.8528511036526
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 59008,
+    "path": "regions/gr15-sendero-prepirenaico/garmin/render-coverage.geojson",
+    "sha256": "c3a289ebbc41be91e25b11c568abbb3d993580bc74f01aaa7678e6eff7473eae"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr15-sendero-prepirenaico/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d7458ca0590d68d74b5f25e579e1d8645bd649eb75b9462334e10fdb071ea4c0"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "anso": [
+      -0.9053,
+      42.757
+    ],
+    "broto": [
+      -0.1239,
+      42.6045
+    ],
+    "pont-suert": [
+      0.7411,
+      42.407
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr15-sendero-prepirenaico",
+  "transparentNativeMap": true
+}

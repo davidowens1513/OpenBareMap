@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -8.42798461565538,
+    41.61113339518967,
+    -7.776694257043457,
+    42.136609808879825
+  ],
+  "contextEnvelope": [
+    -8.42798461565538,
+    41.61113339518967,
+    -7.776694257043457,
+    42.136609808879825
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 40028,
+    "path": "regions/gr50-peneda-geres/garmin/render-coverage.geojson",
+    "sha256": "1735d96be0c4f253969a363f9be4d0339f8892cfb1caedcf0484ad12cb07113c"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr50-peneda-geres/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "cef61218d77cad90fe368e73e15cf30982a3bbbc9bc3f5e1bee9624af9816a51"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "ameijoeira": [
+      -8.1833,
+      42.0442
+    ],
+    "geres": [
+      -8.1667,
+      41.7285
+    ],
+    "tourem": [
+      -7.8975,
+      41.92
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr50-peneda-geres",
+  "transparentNativeMap": true
+}

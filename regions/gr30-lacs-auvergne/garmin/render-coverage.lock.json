@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    2.546616468495364,
+    45.29799597382145,
+    3.1801687184729572,
+    45.800420994218975
+  ],
+  "contextEnvelope": [
+    2.546616468495364,
+    45.29799597382145,
+    3.1801687184729572,
+    45.800420994218975
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 28841,
+    "path": "regions/gr30-lacs-auvergne/garmin/render-coverage.geojson",
+    "sha256": "01e2d03f7d26e77852edd78354059083190917990155f3c0010188664b74e7c8"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr30-lacs-auvergne/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "ed1fe28862ec191f11d9830a3c3ec09d7f62b30e591ac306260584da1979b4ca"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bourboule": [
+      2.739,
+      45.5882
+    ],
+    "pavin": [
+      2.8875,
+      45.4961
+    ],
+    "sancy": [
+      2.8144,
+      45.5285
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr30-lacs-auvergne",
+  "transparentNativeMap": true
+}

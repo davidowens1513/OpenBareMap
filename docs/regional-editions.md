@@ -1456,7 +1456,7 @@ with Cloudflare Pages access.
 
 OpenBareMap uses one repository and shared cartography for Ireland, England/Wales, Scotland and Sierra Nevada. Each edition selects its own source snapshots, coordinate grid, map databases and platform packages. A regional release does not replace another edition's resources or require it to be released at the same time.
 
-Ireland remains the default for existing build, viewer and packaging commands. Its selected map stays in the root `active-map.json`. The accepted Ireland inputs and outputs are recorded in `regions/ireland/preservation-baseline.json`; regional validation verifies their checksums.
+Ireland remains the default for existing build, viewer and packaging commands. Its selected map stays in the root `active-map.json`. The accepted Ireland inputs and outputs are recorded in `regions/ireland/preservation-baseline.json`; regional validation verifies every retained file. Large `build/` intermediates deliberately removed during storage cleanup remain recorded by checksum but are reported as archived rather than being required for unrelated regional releases.
 
 ## England/Wales scope
 
@@ -2021,4 +2021,25 @@ export PYTHONPATH=scripts:work/python
 .venv/bin/python scripts/stage_french_grs.py \
   --website-repo work/AppsByOnzy-Website \
   --worldwide-repo /path/to/BareGPS-Worldwide
+```
+
+## Priority GR routes in France, Spain, Portugal and Andorra
+
+The next ten formal route-corridor maps are GR54 Tour de l’Oisans et des
+Écrins, GR58 Tour du Queyras, GR52 Traversée du Mercantour, GR738 Haute
+Traversée de Belledonne, GR30 Tour des Volcans et Lacs d’Auvergne, GR15
+Sendero Prepirenaico, GR107 Camí dels Bons Homes, GR13 Via Algarviana, GR50
+Peneda-Gerês and GRP Volta a Andorra. Each currently fits one practical map,
+so all ten are standalone editions rather than map sets.
+
+Every route uses pinned OpenStreetMap relation geometry and a 10 km corridor.
+
+```sh
+export PYTHONPATH=scripts:work/python
+.venv/bin/python scripts/prepare_gr_priority_routes.py
+.venv/bin/python scripts/build_gr_priority_routes.py --sources-only
+.venv/bin/python scripts/build_gr_priority_routes.py
+.venv/bin/python scripts/stage_gr_priority_routes.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
 ```

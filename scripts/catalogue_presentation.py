@@ -75,6 +75,7 @@ COUNTRY_FALLBACKS = {
 COUNTRY_PRESENTATION = {
     'Albania': ('🇦🇱', 'Albania'),
     'Albania, Montenegro & Kosovo': ('🇦🇱 🇲🇪 🇽🇰', 'Albania / Montenegro / Kosovo'),
+    'Andorra': ('🇦🇩', 'Andorra'),
     'Argentina': ('🇦🇷', 'Argentina'),
     'Argentina & Chile': ('🇦🇷 🇨🇱', 'Argentina / Chile'),
     'Armenia': ('🇦🇲', 'Armenia'),
@@ -139,6 +140,7 @@ COUNTRY_PRESENTATION = {
     'South Africa': ('🇿🇦', 'South Africa'),
     'South Africa & Lesotho': ('🇿🇦 🇱🇸', 'South Africa / Lesotho'),
     'Spain': ('🇪🇸', 'Spain'),
+    'Spain & France': ('🇪🇸 🇫🇷', 'Spain / France'),
     'Sweden': ('🇸🇪', 'Sweden'),
     'Switzerland & Italy': ('🇨🇭 🇮🇹', 'Switzerland / Italy'),
     'Switzerland, France & Italy': ('🇨🇭 🇫🇷 🇮🇹', 'Switzerland / France / Italy'),

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete cross-border GR107 Cam\u00ed dels Bons Homes from the Santuari de Queralt to Foix, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 36245504,
+      "path": "releases/gr107-cami-dels-bons-homes/2.0.0/maps/basemap.mbtiles",
+      "sha256": "346ec43561718c71d3eea6ea75fb1ae5b30f1eef5ebdd489ea843bc494863e37",
+      "validation": {
+        "empty_tile_count": 6,
+        "logical_tiles_sha256": "efa285db2e84917cf85ed6749661b113a065f0f565c8902cf0210c120b707c7f",
+        "tile_count": 1474
+      }
+    },
+    "grid": {
+      "bytes": 512000,
+      "path": "releases/gr107-cami-dels-bons-homes/2.0.0/maps/grid.mbtiles",
+      "sha256": "697084d341272f57d3270584004bfd38fb859c21a700391ab244b07ff7735063",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "075e898dc0f93091a1a52be208784538fb483aa024a2b96aeef8c65a1242daaf",
+        "tile_count": 1446
+      }
+    },
+    "hillshade": {
+      "bytes": 4575232,
+      "path": "releases/gr107-cami-dels-bons-homes/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1a2abb3dd3b7cdebb0923a2d9d2f2856b8779a815fb44a937013d4d715c46268",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e21a15df7cb73c8f635327f8cb41b6f64a2b6db8cc1ad6eefc4c7b5f048c6a17",
+        "tile_count": 134
+      }
+    },
+    "topography": {
+      "bytes": 29618176,
+      "path": "releases/gr107-cami-dels-bons-homes/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "061dee26bfc4c7dac5041994e4b785801200f0ba50917db4a9ac37818398d0b4",
+      "validation": {
+        "empty_tile_count": 49501,
+        "logical_tiles_sha256": "a44cc53dc5585b2c3ae32f54b1c41b6d0b9f4f6b7300ca100cf9129bd356afdc",
+        "tile_count": 54113
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16784384,
+    "path": "regions/gr107-cami-dels-bons-homes/garmin/dist/OpenBareMap-GR107-Cami-dels-Bons-Homes.img",
+    "sha256": "b59bf32a20309e02af0801e235630befd98286a5bb3bcc878d1b46da0078d557"
+  },
+  "geometryReport": {
+    "path": "build/gr107-cami-dels-bons-homes-geometry/geometry-report.json",
+    "sha256": "bf846aa384a6212aa645f9f70c0eb26f1dffd7520c60729b8a421ab6ff592a65"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 37168656,
+    "footprintSHA256": "8d8b4583c0aff0baa77fb4fdc19333ae109ecb6e4ca77d0389ed53a43d8be6b5",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr107-cami-dels-bons-homes/gr107-cami-dels-bons-homes-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "50a5fe493e338160d3f61295280a1bb8e04c9d3490b8d91c12f2dfa6456bd898",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 76736708,
+        "path": "regions/gr107-cami-dels-bons-homes/android/OpenBareMap-Android.zip",
+        "sha256": "b2c4cbc78a9edc4a233b6364281800cae641f7d70fce80dbe84d110f392635f8"
+      },
+      "checksumsSHA256": "5f4f52e6ea0eeac43ab47c23d972a0e023be9bce77c43e999a1b31ca12d4bd56",
+      "manifestSHA256": "fc8866ef94c339fe1223305ac801868bb5c1fac4e6ea3212941c235e86587fc2",
+      "path": "regions/gr107-cami-dels-bons-homes/android",
+      "validationSHA256": "209f97b1524051bb689f5eb9f52ff68520378667ca9f5d5542549b5d30281e19"
+    },
+    "ios": {
+      "checksumsSHA256": "1d02c353f9e11a93bc4837d5d6ab84e6b85c688eb6e90b1235dd744f5ecd1642",
+      "manifestSHA256": "2cbc01d4aa53109012a06cb32da1aef0a2886c645076359fd454882da1ed367a",
+      "path": "regions/gr107-cami-dels-bons-homes/ios",
+      "validationSHA256": "268a60bc25e74cf33096102d0e39325e708f1a811f1804e0255baee6d0532b86"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr107-cami-dels-bons-homes",
+  "styleSHA256": "f4fedd945f61a654647681aee33f267be025b8279076df5e9d757a103826d371",
+  "terrainLockSHA256": "148148ae9ade9e9d074233a07e202d9524d6b26e220426d5a4c21f2c11845856",
+  "validation": "validation.json"
+}

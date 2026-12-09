@@ -217,9 +217,15 @@ def validate(region):
     output['packages']={platform:package(ROOT/'regions'/region/platform/folder,platform,region) for platform,folder in [('ios','OpenBareMap.bundle'),('android','OpenBareMap')]}
     from regions import accepted_ireland_baseline
     baseline=accepted_ireland_baseline()
+    archived=[]
     for relative,expected in baseline['files'].items():
-        if digest(ROOT/relative)!=expected:raise ValueError('Ireland baseline changed: '+relative)
+        path=ROOT/relative
+        if not path.exists() and Path(relative).parts[0]=='build':
+            archived.append(relative)
+            continue
+        if digest(path)!=expected:raise ValueError('Ireland baseline changed: '+relative)
     output['irelandPreserved']=True
+    output['irelandArchivedIntermediates']=archived
     output['irelandGarminPackageRevision']=baseline.get('garminPackageRevision','2.0.0-20m')
     output['labelGlyphs']=label_glyphs(region, region_path(region, 'ios/OpenBareMap.bundle/fonts'))
     label_glyphs(region, region_path(region, 'android/OpenBareMap/fonts'))

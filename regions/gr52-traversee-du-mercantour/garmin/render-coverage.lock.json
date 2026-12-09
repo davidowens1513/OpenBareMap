@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.616446079052988,
+    43.69525492822804,
+    7.646767646238026,
+    44.45031127544165
+  ],
+  "contextEnvelope": [
+    6.616446079052988,
+    43.69525492822804,
+    7.646767646238026,
+    44.45031127544165
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 49623,
+    "path": "regions/gr52-traversee-du-mercantour/garmin/render-coverage.geojson",
+    "sha256": "57b1b073b284444bf00a4db13186f26e35572d5c71e4027cd981bdd1dd5bcd08"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr52-traversee-du-mercantour/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "56caf11b3acf9682c3ab2d4a3e31cb16f3d08c980a320d4e23c46c3f3f52dbe5"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "entraunes": [
+      6.7422,
+      44.1874
+    ],
+    "menton": [
+      7.504,
+      43.7745
+    ],
+    "merveilles": [
+      7.45,
+      44.075
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr52-traversee-du-mercantour",
+  "transparentNativeMap": true
+}

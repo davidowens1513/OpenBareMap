@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    5.899525655159484,
+    44.67021256599104,
+    6.643481280973466,
+    45.18285909224946
+  ],
+  "contextEnvelope": [
+    5.899525655159484,
+    44.67021256599104,
+    6.643481280973466,
+    45.18285909224946
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 40264,
+    "path": "regions/gr54-oisans-ecrins/garmin/render-coverage.geojson",
+    "sha256": "b8e1829fa93900faab4a9139d0fe965004cab33b6e2bb07d4277a391d4663af6"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr54-oisans-ecrins/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "4e93cb1135fb8ce0c48fba060d22d90a4010d7942113c3868e44f418b50cacb7"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bourg-oisans": [
+      6.0317,
+      45.0543
+    ],
+    "la-grave": [
+      6.3067,
+      45.0454
+    ],
+    "valgaudemar": [
+      6.195,
+      44.8167
+    ],
+    "vallouise": [
+      6.4892,
+      44.845
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr54-oisans-ecrins",
+  "transparentNativeMap": true
+}

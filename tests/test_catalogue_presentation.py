@@ -47,6 +47,14 @@ class CataloguePresentationTest(unittest.TestCase):
             'Camino Francés\n🇫🇷 🇪🇸 France / Spain · Long-distance trail',
         )
         self.assertEqual(
+            catalogue_title('gr107-cami-dels-bons-homes', 'Spain & France'),
+            'GR107 Camí dels Bons Homes\n🇪🇸 🇫🇷 Spain / France · Long-distance trail',
+        )
+        self.assertEqual(
+            catalogue_title('grp-volta-andorra', 'Andorra'),
+            'GRP Volta a Andorra\n🇦🇩 Andorra · Long-distance trail',
+        )
+        self.assertEqual(
             catalogue_title('amalfi-bay-of-naples', 'Italy'),
             'Sorrento, Amalfi & Bay of Naples\n🇮🇹 Italy · Walking area',
         )
@@ -64,12 +72,13 @@ class CataloguePresentationTest(unittest.TestCase):
         pages = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/maps'
         if not source.is_file() or not pages.is_dir():
             self.skipTest('Release checkouts are not available')
+        expected_regions = len(json.loads(source.read_text())['regions'])
         countries = website_countries(pages)
         with tempfile.TemporaryDirectory() as temporary:
             target = Path(temporary) / source.name
             target.write_bytes(source.read_bytes())
             document = apply_catalogue_presentation(target, countries, require_all=True)
-            self.assertEqual(len(document['regions']), 318)
+            self.assertEqual(len(document['regions']), expected_regions)
             self.assertLessEqual(
                 {entry['id'] for entry in document['regions']},
                 set(REGIONS) - set(DEFERRED_APP_CATALOGUE_REGIONS),

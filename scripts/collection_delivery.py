@@ -171,10 +171,10 @@ def verify_site(site, website, output, count, revision):
         return public_bytes(f'{origin}{path}?release={revision}')
 
     home = read('/')
-    markers = ([f'Explore {count} maps with'] if site == 'openbaremap' else
-               [f'Explore {count} offline hiking maps with'])
+    markers = (['Explore over 350 maps with'] if site == 'openbaremap' else
+               ['Explore over 350 offline hiking maps with'])
     if any(marker.encode() not in home for marker in markers):
-        raise ValueError(f'Expected {count} maps in the homepage at {origin}/')
+        raise ValueError(f'Expected the over 350 maps wording in the homepage at {origin}/')
     if site == 'appsbyonzy':
         from stage_map_collection import PageLinks
         for link in PageLinks(website / 'site/index.html').links:
