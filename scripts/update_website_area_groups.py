@@ -131,6 +131,7 @@ def update_website(site):
     namespace = root.tag.removesuffix('urlset')
     changed = {
         'https://openbaremap.com/',
+        'https://openbaremap.com/garmin-compatibility/',
         'https://openbaremap.com/maps/',
         *(f'https://openbaremap.com/explore/{route}/' for route in (
             'caminos', 'islands', 'long-distance-walks', 'national-parks')),

@@ -175,7 +175,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
     <section class="section" id="download" aria-labelledby="download-title">
       <h2 id="download-title">Get the offline map</h2>
       <div class="platforms">
-        <article class="card"><h3>Garmin</h3><p><a href="{escape(garmin['url'], quote=True)}">Download Garmin map</a> · {format_megabytes(garmin['bytes'])} (.img)</p><ol><li>Check that your Garmin accepts custom <code>.img</code> maps.</li><li>Copy the downloaded file to the Garmin map folder specified for your device.</li><li>Safely disconnect the device, then enable the region in its map settings.</li></ol><p><a href="{escape(garmin['instructionsURL'], quote=True)}">Full Garmin installation instructions</a> · <a href="/install/#garmin">Garmin setup guide</a></p></article>
+        <article class="card"><h3>Garmin</h3><p class="garmin-compatibility-link"><a href="/garmin-compatibility/">Garmin device compatibility</a></p><p><a href="{escape(garmin['url'], quote=True)}">Download Garmin map</a> · {format_megabytes(garmin['bytes'])} (.img)</p><ol><li>Check that your Garmin accepts custom <code>.img</code> maps.</li><li>Copy the downloaded file to the Garmin map folder specified for your device.</li><li>Safely disconnect the device, then enable the region in its map settings.</li></ol><p><a href="{escape(garmin['instructionsURL'], quote=True)}">Full Garmin installation instructions</a> · <a href="/install/#garmin">Garmin setup guide</a></p></article>
         {app_download}
       </div>
       <details class="card developers"><summary>iOS and Android bundles for app developers</summary><ul><li><a href="{escape(ios['url'], quote=True)}">Download iOS bundle</a> · {format_megabytes(ios['bytes'])} · <a href="{escape(ios['instructionsURL'], quote=True)}">iOS bundle instructions</a></li><li><a href="{escape(android['url'], quote=True)}">Download Android bundle</a> · {format_megabytes(android['bytes'])} · <a href="{escape(android['instructionsURL'], quote=True)}">Android bundle instructions</a></li></ul></details>
@@ -352,6 +352,7 @@ def validate_release(output, website):
     sitemap = [item.text for item in ET.parse(site / 'sitemap.xml').findall('.//{*}loc')]
     require_ids('OpenBareMap sitemap', sitemap, {
         f'{SITE_URL}/', f'{SITE_URL}/maps/', f'{SITE_URL}/install/',
+        f'{SITE_URL}/garmin-compatibility/',
         *(f'{SITE_URL}/explore/{route}/' for route in EXPLORE_ROUTES),
         *(SITE_URL + route for route in MAP_SET_URLS),
         *(f'{SITE_URL}/maps/{region}/' for region in expected),
