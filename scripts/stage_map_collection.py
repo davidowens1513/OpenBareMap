@@ -162,7 +162,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
       <section aria-labelledby="page-title">
         <p class="eyebrow">OpenBareMap · {country}</p>
         <h1 id="page-title">{label} offline hiking map</h1>
-        <p class="lede">Free offline topographic mapping for compatible Garmin devices and BareGPS Worldwide.</p>
+        <p class="lede">Free offline topographic mapping for BareGPS Worldwide and compatible <strong>Garmin</strong> devices. <a class="garmin-compatibility-link" href="/garmin-compatibility/">Garmin device compatibility</a></p>
         <p class="version">Version {metadata['mapVersion']} · mobile build r3 / Garmin build {metadata['garminPackageRevision']}</p>
         <div class="hero-actions"><a class="button" href="#download">Get the offline map</a><a href="{preview}">Explore this map online</a></div>{memberships_line}
       </section>
@@ -175,7 +175,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
     <section class="section" id="download" aria-labelledby="download-title">
       <h2 id="download-title">Get the offline map</h2>
       <div class="platforms">
-        <article class="card"><h3>Garmin</h3><p class="garmin-compatibility-link"><a href="/garmin-compatibility/">Garmin device compatibility</a></p><p><a href="{escape(garmin['url'], quote=True)}">Download Garmin map</a> · {format_megabytes(garmin['bytes'])} (.img)</p><ol><li>Check that your Garmin accepts custom <code>.img</code> maps.</li><li>Copy the downloaded file to the Garmin map folder specified for your device.</li><li>Safely disconnect the device, then enable the region in its map settings.</li></ol><p><a href="{escape(garmin['instructionsURL'], quote=True)}">Full Garmin installation instructions</a> · <a href="/install/#garmin">Garmin setup guide</a></p></article>
+        <article class="card"><h3>Garmin</h3><p><a href="{escape(garmin['url'], quote=True)}">Download Garmin map</a> · {format_megabytes(garmin['bytes'])} (.img)</p><ol><li>Check that your Garmin accepts custom <code>.img</code> maps.</li><li>Copy the downloaded file to the Garmin map folder specified for your device.</li><li>Safely disconnect the device, then enable the region in its map settings.</li></ol><p><a href="{escape(garmin['instructionsURL'], quote=True)}">Full Garmin installation instructions</a> · <a href="/install/#garmin">Garmin setup guide</a></p></article>
         {app_download}
       </div>
       <details class="card developers"><summary>iOS and Android bundles for app developers</summary><ul><li><a href="{escape(ios['url'], quote=True)}">Download iOS bundle</a> · {format_megabytes(ios['bytes'])} · <a href="{escape(ios['instructionsURL'], quote=True)}">iOS bundle instructions</a></li><li><a href="{escape(android['url'], quote=True)}">Download Android bundle</a> · {format_megabytes(android['bytes'])} · <a href="{escape(android['instructionsURL'], quote=True)}">Android bundle instructions</a></li></ul></details>
