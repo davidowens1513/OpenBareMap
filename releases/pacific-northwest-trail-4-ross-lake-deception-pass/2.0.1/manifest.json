@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pacific Northwest Trail from Ross Lake to Deception Pass, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26689536,
+      "path": "releases/pacific-northwest-trail-4-ross-lake-deception-pass/2.0.1/maps/basemap.mbtiles",
+      "sha256": "d322d9848d2a62701e49ceacfa783ff8ceceaed79a04cdbe1a4afa9fe239c66e",
+      "validation": {
+        "empty_tile_count": 85,
+        "logical_tiles_sha256": "d5cff4f496334ff83fd418cf41a396949c0593deb4336af008732f95a3732f70",
+        "tile_count": 2995
+      }
+    },
+    "grid": {
+      "bytes": 987136,
+      "path": "releases/pacific-northwest-trail-4-ross-lake-deception-pass/2.0.0/maps/grid.mbtiles",
+      "sha256": "8906ef48cf5837da860385e8d79999e02edf43768e2831b5c30b548902d459a7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "88edde4cd615826a19a9bf11ef2762eef900e2c33b5b1badb1db4f2206753489",
+        "tile_count": 3003
+      }
+    },
+    "hillshade": {
+      "bytes": 7229440,
+      "path": "releases/pacific-northwest-trail-4-ross-lake-deception-pass/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cad2035495c90445e0a967ef60099ade2490f9faee44ff3a1f12b1085b43435a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2055bc20ffcd7100710c9f7dc2550304bf2507a3c772cb0b59768de95b71a975",
+        "tile_count": 258
+      }
+    },
+    "topography": {
+      "bytes": 45150208,
+      "path": "releases/pacific-northwest-trail-4-ross-lake-deception-pass/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6dda3e7ac8127c54358d22d28b11f8c21fa44efbea87500f2889321899fb41c9",
+      "validation": {
+        "empty_tile_count": 76068,
+        "logical_tiles_sha256": "6bdf76e1a92ffa7e3483ac66bdbe35518e109fe90dd308c3d1cf8506dabc3855",
+        "tile_count": 83920
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22872064,
+    "path": "regions/pacific-northwest-trail-4-ross-lake-deception-pass/garmin/dist/OpenBareMap-Pacific-Northwest-Trail-4-of-5-Glaciers.img",
+    "sha256": "ed88c25bb21324e06427dac6687ce6723a2fdf3bc1aa1edd5c3e7441e716559c"
+  },
+  "geometryReport": {
+    "path": "releases/pacific-northwest-trail-4-ross-lake-deception-pass/2.0.1/build-records/pacific-northwest-trail-4-ross-lake-deception-pass-geometry/geometry-report.json",
+    "sha256": "4ffce391d9e1d83d5501b53d4967b05b5ec6c393717a99203bd4c31a0928281f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 15301427,
+    "footprintSHA256": "c02ef6bf6eb79d85dbbff8e7de6d570cbedc551261e8856bb169d29b804425ec",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-northwest-trail-4-ross-lake-deception-pass/washington-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "5ef5ccc35f07708774a23a594df9ea0b68c36a2c2a1fab6b8d894eebb3f8de86",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/washington/washington-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87469235,
+        "path": "regions/pacific-northwest-trail-4-ross-lake-deception-pass/android/OpenBareMap-Android.zip",
+        "sha256": "8c6a4f18aac4304e15b60df9167fa3baf50f3185c1577cdd3e530b57aaf00ee2"
+      },
+      "checksumsSHA256": "0b3b586af5bc69ab1f89344e91feef6d8310d3cac414df84dd344f861d94139a",
+      "manifestSHA256": "2720460ac2adf1f60b1e602de8c1857f4b61f9a0355d10b6d61a77585d1fb6c8",
+      "path": "regions/pacific-northwest-trail-4-ross-lake-deception-pass/android",
+      "validationSHA256": "7fb6bbb83204af6bbf88569adc3fae30a20de247087abf3edc1cf876a7ea87af"
+    },
+    "ios": {
+      "checksumsSHA256": "7b6f06ced5c2494ec6b204397a42af5a3cb89188699520e8e30afbd3b81f56ce",
+      "manifestSHA256": "f905174a5a1e6b24565696e6abafc3f4520ed9c2b77f6420dbec47d27d9d9b50",
+      "path": "regions/pacific-northwest-trail-4-ross-lake-deception-pass/ios",
+      "validationSHA256": "e9e1277f0ce99c3fbb4e71c1a42c5367f02ee6d02294a670a8fa56fd74ee63f4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pacific-northwest-trail-4-ross-lake-deception-pass",
+  "styleSHA256": "7ec0abd47ebbc623c3439bfdb8a0b0e9b6c550abbbd3e82082bd891b00a36bfe",
+  "terrainLockSHA256": "95fa927773bdf1cc81ef0c75c39bbe713eb958236933be4cb19c8ea35d4f4fba",
+  "validation": "validation.json"
+}

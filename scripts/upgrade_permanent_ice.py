@@ -16,7 +16,7 @@ from build_region import record_output
 from build_region_garmin import compress
 from build_region_geometry import landcover
 from openbaremap import ROOT, digest, write
-from regions import profile, region_path, region_style
+from regions import PERMANENT_ICE_POLICIES, profile, region_path, region_style
 
 VERSION = '2.0.1'
 REVISION = VERSION + '-glacier-r1'
@@ -24,7 +24,7 @@ LAYER = 'permanent_ice'
 PYRENEES_SOURCE_NOTE = ('Glacier outlines are from OpenStreetMap. The 2025 Aneto survey mapped a smaller active glacier.')
 TATRAS_SOURCE_NOTE = ('OpenStreetMap outlines show mapped perennial snow and firn ice patches. '
                       'Their extent and persistence can vary.')
-WORK = ROOT / 'work/glacier-updates'
+WORK = ROOT / 'work/catalogue-permanent-ice-updates'
 WAVES = (
     ('us-glacier', 'us-olympic'),
     ('us-yosemite', 'us-yellowstone-grand-teton', 'us-rocky-mountain'),
@@ -33,12 +33,18 @@ WAVES = (
     ('pyrenees',),
 )
 REGIONS = tuple(region for wave in WAVES for region in wave)
-BUILD_REGIONS = (*REGIONS, 'high-tatras')
+CATALOGUE_REPAIR_REGIONS = tuple(sorted(
+    region for region, policy in PERMANENT_ICE_POLICIES.items()
+    if policy.get('permanentIce')
+))
+BUILD_REGIONS = tuple(dict.fromkeys((*REGIONS, 'high-tatras', *CATALOGUE_REPAIR_REGIONS)))
 
 
 def run(*args, env=None):
     print('Running:', *args, flush=True)
-    subprocess.run([sys.executable, *map(str, args)], cwd=ROOT, env=env, check=True)
+    runtime = dict(os.environ if env is None else env)
+    runtime['PYTHONPATH'] = str(ROOT / 'work/python') + os.pathsep + runtime.get('PYTHONPATH', '')
+    subprocess.run([sys.executable, *map(str, args)], cwd=ROOT, env=runtime, check=True)
 
 
 def extract(region):
@@ -61,8 +67,12 @@ def extract(region):
         coverage = json.loads(region_path(region, 'coverage.geojson').read_text())
         footprint = prep(unary_union([shape(feature['geometry']) for feature in coverage['features']]))
     pending = output / 'ice.geojson.part'
-    counts = landcover(source, pending, settings['bounds'], permanent_ice=True, ice_footprint=footprint,
-                       ice_only=True, glaciers_as_snowfields=region == 'high-tatras')
+    counts = landcover(
+        source, pending, settings['bounds'], permanent_ice=True,
+        ice_footprint=footprint, ice_only=True,
+        glaciers_as_snowfields=settings.get('glaciersAsSnowfields', False),
+        excluded_ice_ids=settings.get('permanentIceExcludedOSMIds', ()),
+    )
     result = output / 'ice.geojson'
     pending.replace(result)
     write(checkpoint, {'region': region, 'sourceSHA256': locked['sha256'],
@@ -105,7 +115,8 @@ def add_ice_layer(ice, bounds, original, target, directory, version=VERSION):
 def preserve_inputs(region, prior, geometry):
     garmin = region_path(region, 'garmin')
     garmin.mkdir(exist_ok=True)
-    for name in ('style', 'coverage.poly', 'dem-padding.lock.json', 'coastal-context', 'inputs', 'device-installations.json'):
+    for name in ('style', 'coverage.poly', 'coverage.json', 'dem-padding.lock.json',
+                 'coastal-context', 'inputs', 'device-installations.json'):
         old, new = prior / name, garmin / name
         if not old.exists() or new.exists():
             continue
@@ -132,6 +143,25 @@ def preserve_inputs(region, prior, geometry):
             os.link(old_image, target)
 
 
+def accepted_dataset_path(region, name, record):
+    """Find an accepted map layer even when its archived release directory was cleaned."""
+    primary = ROOT / record['path']
+    candidates = [primary]
+    app_name = 'topography.mbtiles' if name == 'topography' else Path(record['path']).name
+    candidates.extend((
+        region_path(region, f'ios/OpenBareMap.bundle/maps/{app_name}'),
+        region_path(region, f'android/OpenBareMap/maps/{app_name}'),
+        ROOT / 'work/catalogue-permanent-ice-updates/previous-products' /
+        f'{region}-release/kits/{region}/ios/payload/OpenBareMap.bundle/maps/{app_name}',
+    ))
+    for candidate in candidates:
+        if candidate.is_file() and digest(candidate) == record['sha256']:
+            return candidate
+    raise FileNotFoundError(
+        f'No accepted {name} dataset remains for {region}; expected SHA-256 {record["sha256"]}'
+    )
+
+
 def prepare(region, *, version=VERSION, reviewed_pyrenees=False):
     edition = region_path(region, '')
     pending = WORK / 'geometry' / region
@@ -149,29 +179,42 @@ def prepare(region, *, version=VERSION, reviewed_pyrenees=False):
             shutil.copy2(source, saved)
     old = json.loads((backup / 'active-map.json').read_text())
     settings = json.loads((backup / 'region.json').read_text())
-    prior_version = VERSION if reviewed_pyrenees else '2.0.0'
+    prior_version = old['mapVersion']
     if old['mapVersion'] != prior_version or settings['mapVersion'] != old['mapVersion']:
         raise ValueError(f'Expected the accepted {prior_version} inputs')
     locked = json.loads((edition / 'sources.lock.json').read_text())['osm']
     extract(region)
     ice = json.loads((pending / 'ice.json').read_text())
-    expected_class = 'permanent_snow' if region == 'high-tatras' else 'glacier'
+    required = settings.get('requiredPermanentIce', ['glacier'])
+    expected_class = required[0]
     if ice['sourceSHA256'] != locked['sha256'] or not ice['permanentIce'][expected_class]:
         raise ValueError(f'Expected {expected_class} geometry from the accepted source')
-    if region == 'high-tatras' and ice['permanentIce']['glacier']:
+    if settings.get('glaciersAsSnowfields') and ice['permanentIce']['glacier']:
         raise ValueError('High Tatras must have zero active glacier outlines')
     if digest(pending / 'ice.geojson') != ice['geometrySHA256']:
         raise ValueError('Ice geometry differs from its extraction checkpoint')
-    for dataset in old['datasets'].values():
-        if digest(ROOT / dataset['path']) != dataset['sha256']:
-            raise ValueError('A selected input differs from its accepted checksum')
+    accepted_datasets = {
+        name: accepted_dataset_path(region, name, dataset)
+        for name, dataset in old['datasets'].items()
+    }
     maps = release / 'maps'
     maps.mkdir(parents=True, exist_ok=True)
+    preserved = {}
+    for name in ('topography', 'hillshade', 'grid'):
+        dataset = old['datasets'][name]
+        if (ROOT / dataset['path']).is_file():
+            preserved[name] = dataset
+            continue
+        filename = 'topography-context.mbtiles' if name == 'topography' else Path(dataset['path']).name
+        target_dataset = maps / filename
+        if not target_dataset.exists():
+            os.link(accepted_datasets[name], target_dataset)
+        preserved[name] = record_output(target_dataset)
     target = maps / 'basemap.mbtiles'
     dataset_record = pending / 'basemap-record.json'
     if not dataset_record.exists():
         new = pending / 'basemap-building.mbtiles'
-        old_base = ROOT / old['datasets']['basemap']['path']
+        old_base = accepted_datasets['basemap']
         checksum = add_ice_layer(pending / 'ice.geojson', settings['bounds'], old_base, new, pending, version)
         new.replace(target)
         write(dataset_record, {'basemap': record_output(target), 'unchangedBaseLayersSHA256': checksum})
@@ -189,8 +232,12 @@ def prepare(region, *, version=VERSION, reviewed_pyrenees=False):
             original.rename(prior)
     preserve_inputs(region, backup / 'garmin', geometry)
     old_name = Path(json.loads((backup / 'garmin/build-report.json').read_text())['output']['path']).stem
-    settings.update(mapVersion=version, permanentIce=True, permanentIceLayer=LAYER, styleRevision=REVISION,
-                    garminPackageRevision=REVISION, garminFilename=old_name + '-Glaciers.img')
+    snowfields = settings.get('glaciersAsSnowfields', False)
+    revision = version + ('-snowfields-r1' if snowfields else '-glacier-r1')
+    suffix = '-Snowfields' if snowfields else '-Glaciers'
+    settings.update(mapVersion=version, permanentIce=True, permanentIceLayer=LAYER,
+                    styleRevision=revision, garminPackageRevision=revision,
+                    garminFilename=old_name.removesuffix('-Glaciers').removesuffix('-Snowfields') + suffix + '.img')
     if region == 'pyrenees':
         settings['permanentIceSourceNote'] = PYRENEES_SOURCE_NOTE
     if reviewed_pyrenees:
@@ -205,7 +252,7 @@ def prepare(region, *, version=VERSION, reviewed_pyrenees=False):
                         garminPackageRevision=VERSION + '-snowfields-r1')
     write(profile_path, settings)
     selected = dict(old, mapVersion=version, storageRevision=settings['styleRevision'], styleRevision=settings['styleRevision'],
-                    datasets=dict(old['datasets'], basemap=record['basemap']))
+                    datasets=dict(old['datasets'], **preserved, basemap=record['basemap']))
     write(active_path, selected)
     write(edition / 'style.json', region_style(region))
     write(report_path, {'previousMapVersion': old['mapVersion'], 'mapVersion': version,
@@ -229,7 +276,25 @@ def build(region, *, version=VERSION, reviewed_pyrenees=False):
             release / 'build-records' / (region + '-geometry'), env=env)
     if not (release / 'validation.json').exists():
         run('scripts/validate_region.py', '--region', region)
-    products = WORK / region
+    products = ROOT / 'work' / (region + '-release')
+    kit_manifest = products / 'kits' / region / 'manifest.json'
+    preview_manifest = products / 'preview/manifest.json'
+    current_products = False
+    if kit_manifest.is_file() and preview_manifest.is_file():
+        kits = json.loads(kit_manifest.read_text())
+        preview = json.loads(preview_manifest.read_text())
+        current_products = (
+            all(f'OpenBareMap/{region}/{version}/' in item.get('r2Key', '')
+                for item in kits.values()) and
+            preview.get('dataOrigin') ==
+            f'https://downloads.appsbyonzy.dev/OpenBareMap/{region}/{version}/preview'
+        )
+    if products.exists() and not current_products:
+        archived = WORK / 'previous-products' / f'{region}-release-stale'
+        if archived.exists():
+            raise FileExistsError(f'Stale product backup already exists: {archived}')
+        archived.parent.mkdir(parents=True, exist_ok=True)
+        products.rename(archived)
     if not (products / 'kits' / region / 'manifest.json').exists():
         run('scripts/build_app_distribution.py', '--regions', region, '--output', products / 'kits',
             '--catalog', products / 'catalog.json')
@@ -264,4 +329,12 @@ if __name__ == '__main__':
         build('pyrenees', version='2.0.2', reviewed_pyrenees=True)
         sys.exit()
     for region in arguments.regions:
-        (extract if arguments.extract_only else build)(region)
+        if region in CATALOGUE_REPAIR_REGIONS:
+            prior_record = WORK / 'previous' / region / 'active-map.json'
+            prior = (json.loads(prior_record.read_text())['mapVersion']
+                     if prior_record.exists() else profile(region)['mapVersion'])
+            major, minor, patch = map(int, prior.split('.'))
+            version = f'{major}.{minor}.{patch + 1}'
+            (extract if arguments.extract_only else build)(region, **({} if arguments.extract_only else {'version': version}))
+        else:
+            (extract if arguments.extract_only else build)(region)

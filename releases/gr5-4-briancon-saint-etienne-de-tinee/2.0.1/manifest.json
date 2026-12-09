@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The formal GR5 from Brian\u00e7on to Saint-\u00c9tienne-de-Tin\u00e9e, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26148864,
+      "path": "releases/gr5-4-briancon-saint-etienne-de-tinee/2.0.1/maps/basemap.mbtiles",
+      "sha256": "824dd6a511ec5fb98499dea81a367f013d190ffa6e764bde43f63d66870f39d2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fb3a448d94f19066fd83474a2455f9237244fdaeb67f1c15076b11688fdec4d5",
+        "tile_count": 1056
+      }
+    },
+    "grid": {
+      "bytes": 364544,
+      "path": "releases/gr5-4-briancon-saint-etienne-de-tinee/2.0.1/maps/grid.mbtiles",
+      "sha256": "edc10d4f4856194eced4b51806198629a985e7cb299e71ca05df591420d37ab1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5ca08ee7dd4f574f6e2801340e1a7fd06d8a9364694515515a954259f15faec7",
+        "tile_count": 1030
+      }
+    },
+    "hillshade": {
+      "bytes": 3375104,
+      "path": "releases/gr5-4-briancon-saint-etienne-de-tinee/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "7f5e39e36ff910f3562fbf7a75f39f4144c72dc5efc22230dd9e348919cd01ce",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "91ce8a92386b0d586e45b8f6a2a4c83f8c2e33bae245efb6ebc208a064d754a6",
+        "tile_count": 96
+      }
+    },
+    "topography": {
+      "bytes": 25063424,
+      "path": "releases/gr5-4-briancon-saint-etienne-de-tinee/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "627c2feaa0c83517863621b13fd310bc7eca0583411aa89e643178d831d91203",
+      "validation": {
+        "empty_tile_count": 37796,
+        "logical_tiles_sha256": "42f242f6f5737aa5391aaed67d8f797c304a4a945b7d734b8da619be1b3683bd",
+        "tile_count": 41300
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12212224,
+    "path": "regions/gr5-4-briancon-saint-etienne-de-tinee/garmin/dist/OpenBareMap-GR5-4-Briancon-Saint-Etienne-de-Tinee-Glaciers.img",
+    "sha256": "6bcf5b25d67351bd5c04c63010889f72b95ef2fe6a11799d414af1418203b218"
+  },
+  "geometryReport": {
+    "path": "releases/gr5-4-briancon-saint-etienne-de-tinee/2.0.1/build-records/gr5-4-briancon-saint-etienne-de-tinee-geometry/geometry-report.json",
+    "sha256": "fe58e9c82b138e8eafaff005e1e036162cff4d8afd2f1d6339d8c0396af40f3d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 25756978,
+    "footprintSHA256": "6fba9a20dfd1e412e1290ac3b4b8ae1f49149fa76465b7408fc5fd125f018638",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr5-4-briancon-saint-etienne-de-tinee/gr5-4-briancon-saint-etienne-de-tinee-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "71e550ea7b19022c3294689868eefcd6a9a01b4324612da918cf494726d25081",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 60246474,
+        "path": "regions/gr5-4-briancon-saint-etienne-de-tinee/android/OpenBareMap-Android.zip",
+        "sha256": "de26bddf0427bfec2d6c2d5df2b99ed492e506314f7fa4fcd1f2b218003d5bfe"
+      },
+      "checksumsSHA256": "780ef0b029e91d0015d9af68786647cd61eca45b6c7ff5b434bc43f4982b8f3b",
+      "manifestSHA256": "972bf908e681a4d1d9c90dc2bb51e44ebf80f6d0d58a79aec2fcb94f5031a53b",
+      "path": "regions/gr5-4-briancon-saint-etienne-de-tinee/android",
+      "validationSHA256": "c51a1444529e03664d1592755a0a0c537f2f9c0ee93e4dd0c3fa2a819888ae3c"
+    },
+    "ios": {
+      "checksumsSHA256": "c71dd2b2749c59896356b97dd4563b95bdc9a4d9427d174429b0c5a7b7e4e097",
+      "manifestSHA256": "6021a1a9dec1ee38b509609102a03ec3d5590d012186f1ba03302a18b9c6d1c6",
+      "path": "regions/gr5-4-briancon-saint-etienne-de-tinee/ios",
+      "validationSHA256": "08bc83089f9038f676c3760ffb73e4646d8a8ddc0346a00152e2e8d27676ffa1"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr5-4-briancon-saint-etienne-de-tinee",
+  "styleSHA256": "b667e46c311a88a305f81633bb851348dfc056f7e7d189186b4d9ffc324bca37",
+  "terrainLockSHA256": "43b4f706c3ed0fedd211c994d5488c439f24703790b89d83fdcb54233005091e",
+  "validation": "validation.json"
+}

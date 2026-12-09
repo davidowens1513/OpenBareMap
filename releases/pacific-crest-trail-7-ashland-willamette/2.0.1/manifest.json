@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Ashland to Willamette Pass, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9146368,
+      "path": "releases/pacific-crest-trail-7-ashland-willamette/2.0.1/maps/basemap.mbtiles",
+      "sha256": "1139a7d4fb6f7b7c80ed90d4fc1cf91706899a6c809d40bea85b71e2df11764b",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "7235fc0d272cac4fc19500882423e4d05245fc78a22580b3ea12f81720b8c75d",
+        "tile_count": 2264
+      }
+    },
+    "grid": {
+      "bytes": 770048,
+      "path": "releases/pacific-crest-trail-7-ashland-willamette/2.0.1/maps/grid.mbtiles",
+      "sha256": "62b103c639dceceac03440bb7115e2ccf6425099ccb67d7bf5ed9c1561e2ddd6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "416cd748d2d1042c64f31639104b4d292a800d880d4d5aadbc2d38079a11d36b",
+        "tile_count": 2253
+      }
+    },
+    "hillshade": {
+      "bytes": 6303744,
+      "path": "releases/pacific-crest-trail-7-ashland-willamette/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "c35642a2f4f4a26f4e1f6796de43e4af5e32398e29aed1aa1f913d2ab6b54e9b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "80ca8a762bbe1eb75ece58316d666a483d8bd65479f01f6795543a20f65acafb",
+        "tile_count": 208
+      }
+    },
+    "topography": {
+      "bytes": 27959296,
+      "path": "releases/pacific-crest-trail-7-ashland-willamette/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "fe32b70d5e6627389302354fcb09afd2cd17509febd090288ca98fa3a4dd4988",
+      "validation": {
+        "empty_tile_count": 69025,
+        "logical_tiles_sha256": "8348a0dd86c2141bcea13036c5ae9b2cdc9ffa666a30594be835dabba48f85d5",
+        "tile_count": 75979
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14223360,
+    "path": "regions/pacific-crest-trail-7-ashland-willamette/garmin/dist/OpenBareMap-Pacific-Crest-Trail-7-of-10-Glaciers.img",
+    "sha256": "b7edfad8eec3f1a037abed049e22a609e2746fa4c691688fc7efc6d4c73519ee"
+  },
+  "geometryReport": {
+    "path": "releases/pacific-crest-trail-7-ashland-willamette/2.0.1/build-records/pacific-crest-trail-7-ashland-willamette-geometry/geometry-report.json",
+    "sha256": "a9ac9486d8d80ec28eaa217584dabaea884faa202841bc1bc31664a5ed24efe4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 4474687,
+    "footprintSHA256": "9897846a2bea0968f93e9a56af6cc5e1099a8f8be50fa124270ece111529e80b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-7-ashland-willamette/oregon-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "4d42c6a96d24adaaf504ce8fd81ee957ce43dcb8c2863428187a2556f3ddd525",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/oregon/oregon-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49594986,
+        "path": "regions/pacific-crest-trail-7-ashland-willamette/android/OpenBareMap-Android.zip",
+        "sha256": "5f532fc14a4edd45214704e330a3c1ee70238736eea4cfc35240a545109b734f"
+      },
+      "checksumsSHA256": "18c908b43eebde310ae7dbe1d51c5417f2493575fdcf28c02fc96e72c90be0e1",
+      "manifestSHA256": "a2dc6603659b242dd9be8c3f890b869718088588ce75b79777e00b04e2b32202",
+      "path": "regions/pacific-crest-trail-7-ashland-willamette/android",
+      "validationSHA256": "fab9714dc38578b6e2e0c3ac0beaaf4b261854f4dbf0107eddaddf4187693fb7"
+    },
+    "ios": {
+      "checksumsSHA256": "e1b558b241576049aa223833d27ce68f41adf036e30cb4208c50530bf8f9fc4b",
+      "manifestSHA256": "31f3731248b7ca47037b6e1aababd27cdc1afba7d7c6bd076901389b9f3091d0",
+      "path": "regions/pacific-crest-trail-7-ashland-willamette/ios",
+      "validationSHA256": "436f03af7de5f84c49315d6a95db0102cc048da8e76f580d3102b32ec6893c49"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-7-ashland-willamette",
+  "styleSHA256": "29bca3c664dde2531c180511034d268c756b0961ef2dfaf8a2adf287d7b3569b",
+  "terrainLockSHA256": "9086ca70f8b9ac10b4aa241181dbe1bb6bb5a55d22e237b1740329e38e3bc27b",
+  "validation": "validation.json"
+}

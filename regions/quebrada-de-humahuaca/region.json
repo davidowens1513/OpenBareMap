@@ -64,9 +64,9 @@
     -22.45
   ],
   "garminFamilyId": 5011,
-  "garminFilename": "OpenBareMap-Quebrada-de-Humahuaca.img",
+  "garminFilename": "OpenBareMap-Quebrada-de-Humahuaca-Glaciers.img",
   "garminName": "OpenBareMap Quebrada de Humahuaca",
-  "garminPackageRevision": "2.0.0-r1",
+  "garminPackageRevision": "2.0.1-glacier-r1",
   "garminTileStartId": 50110001,
   "garminUseSourceOutline": true,
   "garminVersionedDelivery": true,
@@ -86,7 +86,7 @@
   ],
   "label": "Quebrada de Humahuaca",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-  "mapVersion": "2.0.0",
+  "mapVersion": "2.0.1",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
@@ -101,16 +101,21 @@
     "hiking_route",
     "boundary"
   ],
-  "permanentIce": false,
+  "permanentIce": true,
+  "permanentIceLayer": "permanent_ice",
+  "permanentIceSourceNote": "Mapped glacier polygons were retained after the 9 December 2026 audit against Argentina\u2019s official National Glacier Inventory.",
   "projectedCRS": "EPSG:32720",
   "repairClippedCoastline": true,
   "requireBogFeatures": false,
+  "requiredPermanentIce": [
+    "glacier"
+  ],
   "sourceBaseURL": "https://download.geofabrik.de/south-america/argentina/",
   "sourceDate": "2026-12-04",
   "sourceSlugs": [
     "argentina"
   ],
-  "styleRevision": "2.0.0-quebrada-de-humahuaca-r1",
+  "styleRevision": "2.0.1-glacier-r1",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     -66,

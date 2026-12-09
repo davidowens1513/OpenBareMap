@@ -234,12 +234,26 @@ def validate(region):
     geometry=json.loads(geometry_path.read_text())
     if geometry['osm']['sha256']!=json.loads(region_path(region,'sources.lock.json').read_text())['osm']['sha256']:raise ValueError('Wrong geometry source record')
     output['geometryProcessing']=geometry['counts']
+    counts = permanent_ice_counts(p, geometry)
+    output['permanentIceSourceCounts'] = counts
+    if any(counts.values()) and not p.get('permanentIce'):
+        raise ValueError(
+            f'{region}: source contains permanent ice but the map profile disables it: {counts}'
+        )
     if p.get('permanentIce'):
-        counts = permanent_ice_counts(p, geometry)
-        output['permanentIceSourceCounts'] = counts
         for kind, count in counts.items():
             if count and not output['detail']['basemap']['permanentIce'][kind]:
                 raise ValueError(f'No {kind} polygons survived vector tiling')
+    write(region_path(region, 'ice-review.json'), {
+        'format': 'openbaremap-permanent-ice-review-v1',
+        'region': region,
+        'sourceSHA256': geometry['osm']['sha256'],
+        'counts': counts,
+        'enabled': bool(p.get('permanentIce')),
+        'glaciersAsSnowfields': bool(p.get('glaciersAsSnowfields')),
+        'excludedOSMIds': p.get('permanentIceExcludedOSMIds', []),
+        'sourceNote': p.get('permanentIceSourceNote'),
+    })
     garmin=json.loads((ROOT/'regions'/region/'garmin/build-report.json').read_text())
     if garmin['familyId']!=p['garminFamilyId'] or garmin['routing']:raise ValueError('Wrong Garmin identity or routing')
     if digest(ROOT/garmin['output']['path'])!=garmin['output']['sha256']:raise ValueError('Garmin checksum changed')

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The formally mapped GR5 sections from Tignes to Brian\u00e7on, with 10 km of offline topographic coverage on each side of the route. Unmapped gaps are not bridged.",
+  "datasets": {
+    "basemap": {
+      "bytes": 32292864,
+      "path": "releases/gr5-3-tignes-briancon/2.0.1/maps/basemap.mbtiles",
+      "sha256": "dc6c845126421d4187828397b172e199d40bf2e381c0293c20c66a91a9e460c3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b519a7b69251c8138f02085debdcc62d37a374771e40f44c3877abd50f3273db",
+        "tile_count": 1247
+      }
+    },
+    "grid": {
+      "bytes": 425984,
+      "path": "releases/gr5-3-tignes-briancon/2.0.1/maps/grid.mbtiles",
+      "sha256": "c6dc19cc2370c92423bc50655f614f2ee60cd74564aeeb536175aa01fea439b2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "91c28ce5d3fd5dcf4bf27fb844e9179e07260a19f010b4bfcdaf77b174c5b5e7",
+        "tile_count": 1215
+      }
+    },
+    "hillshade": {
+      "bytes": 3874816,
+      "path": "releases/gr5-3-tignes-briancon/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "f069ee66ef244c226bb0fbc7c66367696e6510ecea91d4b31559b75c0304fd2a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bf0620bfbc4e5cfbcae956ce90a74cb8531de1e67eccff4384a4aa6d370936ab",
+        "tile_count": 113
+      }
+    },
+    "topography": {
+      "bytes": 28311552,
+      "path": "releases/gr5-3-tignes-briancon/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "6a1b3088dbb7106d7379c27964a3f53302d18c5f7dfa9c742d10836bbbcfd391",
+      "validation": {
+        "empty_tile_count": 52736,
+        "logical_tiles_sha256": "521d1922876f961a0159f0018ef47ce141b578d182ee07d2048d863f3c987c9f",
+        "tile_count": 57469
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14121984,
+    "path": "regions/gr5-3-tignes-briancon/garmin/dist/OpenBareMap-GR5-3-Tignes-Briancon-Glaciers.img",
+    "sha256": "4ce66816e1e026382a12d0780be8bbde77dfd3df57f6f172544434c57649cd85"
+  },
+  "geometryReport": {
+    "path": "releases/gr5-3-tignes-briancon/2.0.1/build-records/gr5-3-tignes-briancon-geometry/geometry-report.json",
+    "sha256": "1e2c5f2c33e0e79aa63a8858f8ad108b58395d66375ef12096a84cec376305ef"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 42217557,
+    "footprintSHA256": "151c6aef0855d0869dbb0ef0c70873ee00ab11d2f1577502470e0b558e4f2aeb",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr5-3-tignes-briancon/gr5-3-tignes-briancon-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "4948bf5f34572822c4756f710765b3354ef337d3c5a37c1dcc79ddad62d7eda2",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 70501727,
+        "path": "regions/gr5-3-tignes-briancon/android/OpenBareMap-Android.zip",
+        "sha256": "52e5f880865175663f4c80ca9e5176a8d2cb23100962b3c8b87f4d072777d5e0"
+      },
+      "checksumsSHA256": "1befae3ecc647be00e8dda5f36d3f3fd5db7d469be047d1754f2a2e568b1c39f",
+      "manifestSHA256": "8709c08b573a0f2a9d513f4861ec4dd6b75c4d05876b7df9a51d2e5e39bdafc9",
+      "path": "regions/gr5-3-tignes-briancon/android",
+      "validationSHA256": "713a62f9f7cb0a124f262e698381f7dfaf62add63839a82852874a2f6f48134e"
+    },
+    "ios": {
+      "checksumsSHA256": "0a331c63461065e36552c8a44528064470074b22cc5eb0939074a0c1c6f59985",
+      "manifestSHA256": "1bc5d0ed4c83bf78177ec698e998a5a1463efbdf720076245dddde658146999f",
+      "path": "regions/gr5-3-tignes-briancon/ios",
+      "validationSHA256": "9856a5f8c58667dd5a7107d6817e26564a710b2b216fbf5aceb3f88008d950a0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr5-3-tignes-briancon",
+  "styleSHA256": "e84628e935e18c476ef5a1320c90cdde414ca77235f944bcd0866c7423ede467",
+  "terrainLockSHA256": "598fe77cb60e002098ac5a6649a9027a3b7bc688e67e4cb4e56bbb76a1cb6c12",
+  "validation": "validation.json"
+}

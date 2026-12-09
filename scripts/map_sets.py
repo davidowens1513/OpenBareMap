@@ -390,12 +390,14 @@ MAP_SETS = (
 )
 
 REVISED_PACKAGE_VERSIONS = {
+    'pacific-crest-trail': '1.0.1',
     'transcaucasian-trail': '1.0.1',
     'continental-divide-trail': '1.0.1',
     'via-alpina-red-trail': '1.0.1',
     'wales-coast-path': '1.0.1',
     'arizona-trail': '1.0.1',
-    'pacific-northwest-trail': '1.0.1',
+    'pacific-northwest-trail': '1.0.2',
+    'gr5': '1.0.1',
     'new-zealand-great-walks': '1.0.1',
     'st-olav-ways': '1.0.1',
     'heysen-trail': '1.0.1',

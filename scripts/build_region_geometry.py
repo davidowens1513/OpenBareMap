@@ -48,7 +48,7 @@ def permanent_ice_class(tags, *, glaciers_as_snowfields=False):
             return 'permanent_snow' if glaciers_as_snowfields else 'glacier'
     return None
 
-def landcover(source,destination,bounds=None,*,permanent_ice=False,ice_footprint=None,ice_only=False,glaciers_as_snowfields=False,official_ice=None):
+def landcover(source,destination,bounds=None,*,permanent_ice=False,ice_footprint=None,ice_only=False,glaciers_as_snowfields=False,official_ice=None,excluded_ice_ids=()):
     import osmium
     from shapely.geometry import shape,box
     extent=box(*bounds) if bounds else None
@@ -56,21 +56,25 @@ def landcover(source,destination,bounds=None,*,permanent_ice=False,ice_footprint
     classes={'wood':'wood','forest':'wood','farm':'farmland','village_green':'grass','recreation_ground':'grass','heath':'heath','scrub':'scrub','grassland':'grass','meadow':'grass','grass':'grass','farmland':'farmland','wetland':'wetland','beach':'beach','sand':'sand','shingle':'shingle'}
     counts={'smoothed':0,'retained':0,'empty_source_areas':[]}
     ice_counts = dict.fromkeys(PERMANENT_ICE, 0)
+    excluded_ice_ids = set(excluded_ice_ids)
     class Handler(osmium.SimpleHandler):
         def area(self,a):
-            if ice_only and a.tags.get('natural') not in ('glacier', 'snowfield'):
-                return
             tags=dict(a.tags);land=tags.get('landuse','');natural=tags.get('natural','');wetland=tags.get('wetland','')
+            ice_class = permanent_ice_class(tags, glaciers_as_snowfields=glaciers_as_snowfields)
+            if ice_class and a.orig_id() in excluded_ice_ids:
+                ice_class = None
+            if ice_only and not ice_class:
+                return
             cl=classes.get(land) or classes.get(natural)
             if land=='peat_cutting':cl='peat_cutting'
             if natural in ('bare_rock','scree','shingle'):cl=natural
             if natural=='bog' or natural=='wetland' and wetland in ('bog','string_bog'):cl='bog'
             if permanent_ice:
-                cl = permanent_ice_class(tags, glaciers_as_snowfields=glaciers_as_snowfields) or cl
-            if not cl or (ice_only and cl not in ice_counts):return
+                cl = ice_class or cl
+            if not cl and not ice_class:return
             # An authoritative regional inventory replaces only the classes it
             # supplies. OSM permanent snowfields remain available separately.
-            if official_ice is not None and cl in official_ice['classes']:
+            if official_ice is not None and ice_class in official_ice['classes']:
                 return
             try:
                 original=json.loads(factory.create_multipolygon(a))
@@ -86,10 +90,12 @@ def landcover(source,destination,bounds=None,*,permanent_ice=False,ice_footprint
             old=shape(original)
             if extent is not None and not extent.intersects(old):return
             geometry = original
-            if cl in ice_counts:
+            if ice_class:
                 if ice_footprint is not None and not ice_footprint.intersects(old):
                     return
-                ice_counts[cl] += 1
+                ice_counts[ice_class] += 1
+                if not permanent_ice:
+                    return
             else:
                 candidate=smooth_polygon_geometry(original,6)
                 new=shape(candidate)
@@ -112,15 +118,16 @@ def landcover(source,destination,bounds=None,*,permanent_ice=False,ice_footprint
                 continue
             if ice_footprint is not None and not ice_footprint.intersects(geometry):
                 continue
+            ice_counts[cl] += 1
+            if not permanent_ice:
+                continue
             properties = {key:value for key,value in feature['properties'].items()
                           if key in ('class','name','name_es','source','source_id','glacier_type','glacier_unit')}
             out.add(feature['geometry'],properties)
-            ice_counts[cl] += 1
             counts['retained'] += 1
     out.close()
     if not out.count:raise ValueError('No landcover')
-    if permanent_ice:
-        counts['permanentIce'] = ice_counts
+    counts['permanentIce'] = ice_counts
     return {'features':out.count,**counts}
 
 def grid(region,destination):
@@ -173,10 +180,9 @@ def build(region,topography):
         if digest(path) != permanent_ice_source['sha256']:
             raise ValueError('Official permanent-ice source changed')
         official_ice = {'path': path, 'classes': set(permanent_ice_source['classes'])}
-    counts={'contours':contours(topography/'contours.geojson',dest/'contours.geojson'),'landcover':landcover(osm,dest/'landcover.geojson',p['bounds'] if p.get('clipBasemap') else None,permanent_ice=p.get('permanentIce',False),ice_footprint=ice_footprint,glaciers_as_snowfields=p.get('glaciersAsSnowfields',False),official_ice=official_ice),'grid':grid(region,dest)}
+    counts={'contours':contours(topography/'contours.geojson',dest/'contours.geojson'),'landcover':landcover(osm,dest/'landcover.geojson',p['bounds'] if p.get('clipBasemap') else None,permanent_ice=p.get('permanentIce',False),ice_footprint=ice_footprint,glaciers_as_snowfields=p.get('glaciersAsSnowfields',False),official_ice=official_ice,excluded_ice_ids=p.get('permanentIceExcludedOSMIds',())),'grid':grid(region,dest)}
     report = {'region':region,'counts':counts,'osm':source,'contoursSourceSHA256':digest(topography/'contours.geojson'),'outputs':{f.name:digest(f) for f in dest.glob('*.geojson')},'builderSHA256':digest(Path(__file__)),'smootherSHA256':digest(Path(__file__).with_name('smooth_geometry.py'))}
-    if p.get('permanentIce'):
-        report['permanentIce'] = counts['landcover']['permanentIce']
+    report['permanentIce'] = counts['landcover']['permanentIce']
     if permanent_ice_source:
         report['permanentIceSource'] = permanent_ice_source
     write(dest/'geometry-report.json',report)

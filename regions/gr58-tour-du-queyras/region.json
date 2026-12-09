@@ -56,9 +56,9 @@
     44.93292854106419
   ],
   "garminFamilyId": 5185,
-  "garminFilename": "OpenBareMap-GR58-Tour-du-Queyras.img",
+  "garminFilename": "OpenBareMap-GR58-Tour-du-Queyras-Glaciers.img",
   "garminName": "OpenBareMap GR58 Tour du Queyras",
-  "garminPackageRevision": "2.0.0-r1",
+  "garminPackageRevision": "2.0.1-glacier-r1",
   "garminTileStartId": 51850001,
   "garminUseSourceOutline": true,
   "garminVersionedDelivery": true,
@@ -76,7 +76,7 @@
   "inspectionNames": [],
   "label": "GR58 Tour du Queyras",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c0\u00c2\u00c7\u00c9\u00c8\u00ca\u00cb\u00ce\u00cf\u00d4\u00d9\u00db\u00dc\u0178\u0152\u00e0\u00e2\u00e7\u00e9\u00e8\u00ea\u00eb\u00ee\u00ef\u00f4\u00f9\u00fb\u00fc\u00ff\u0153\u00c1\u00cd\u00d1\u00d3\u00e3\u00f5\u00c3\u00d5\u00b7\u2019",
-  "mapVersion": "2.0.0",
+  "mapVersion": "2.0.1",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
@@ -99,11 +99,16 @@
       44.74830259751413
     ]
   },
-  "permanentIce": false,
+  "permanentIce": true,
+  "permanentIceLayer": "permanent_ice",
+  "permanentIceSourceNote": "Permanent-ice polygons in the locked OpenStreetMap source were catalogue-audited on 9 December 2026 and are included.",
   "projectedCRS": "EPSG:32632",
   "repairClippedCoastline": true,
   "requireBogFeatures": false,
   "requireSummitFeatures": true,
+  "requiredPermanentIce": [
+    "glacier"
+  ],
   "routeBufferMetres": 10000,
   "routeCorridor": true,
   "routeOverlayId": "trail-route",
@@ -114,7 +119,7 @@
   "sourceSlugs": [
     "provence-alpes-cote-d-azur"
   ],
-  "styleRevision": "2.0.0-gr58-tour-du-queyras-r1",
+  "styleRevision": "2.0.1-glacier-r1",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     6,

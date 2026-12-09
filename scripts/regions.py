@@ -299,6 +299,99 @@ PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
 }
+
+# Permanent-ice decisions are catalogue policy, not optional batch-script
+# defaults.  Keeping them here means a preparation script cannot silently turn
+# ice off again; run_full_region synchronises these fields into region.json
+# before any release build.
+_ALPINE_ICE = {
+    'permanentIce': True,
+    'requiredPermanentIce': ['glacier'],
+    'permanentIceSourceNote': (
+        'Permanent-ice polygons in the locked OpenStreetMap source were '
+        'catalogue-audited on 9 December 2026 and are included.'),
+}
+_NORTH_AMERICAN_ICE = {
+    'permanentIce': True,
+    'requiredPermanentIce': ['glacier'],
+    'permanentIceSourceNote': (
+        'Glacier polygons in the locked OpenStreetMap source were '
+        'catalogue-audited on 9 December 2026 and are included.'),
+}
+PERMANENT_ICE_POLICIES = {
+    **{region: dict(_ALPINE_ICE) for region in (
+        'alta-via-1', 'alta-via-2', 'gr10-gr11-pyrenees',
+        'gr15-sendero-prepirenaico', 'gr52-traversee-du-mercantour',
+        'gr54-oisans-ecrins', 'gr58-tour-du-queyras', 'gr738-belledonne',
+        'gr5-1-saint-gingolph-les-houches', 'gr5-2-les-houches-tignes',
+        'gr5-3-tignes-briancon', 'gr5-4-briancon-saint-etienne-de-tinee',
+        'gr5-5-saint-etienne-de-tinee-nice',
+    )},
+    **{region: dict(_NORTH_AMERICAN_ICE) for region in (
+        'john-muir-trail',
+        'pacific-crest-trail-3-walker-tuolumne',
+        'pacific-crest-trail-4-tuolumne-donner',
+        'pacific-crest-trail-5-donner-burney',
+        'pacific-crest-trail-7-ashland-willamette',
+        'pacific-crest-trail-8-willamette-cascade-locks',
+        'pacific-crest-trail-9-cascade-locks-snoqualmie',
+        'pacific-crest-trail-10-snoqualmie-canada-border',
+        'pacific-northwest-trail-4-ross-lake-deception-pass',
+        'pacific-northwest-trail-5-deception-pass-cape-alava',
+    )},
+    'pacific-crest-trail-10-snoqualmie-canada-border': {
+        **_NORTH_AMERICAN_ICE, 'requiredPermanentIce': ['glacier', 'permanent_snow']},
+    'pacific-northwest-trail-5-deception-pass-cape-alava': {
+        **_NORTH_AMERICAN_ICE, 'requiredPermanentIce': ['glacier', 'permanent_snow']},
+    'durmitor': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'Debeli Namet is retained as a glacier after the 9 December 2026 '
+            'catalogue audit; current research identifies it as Montenegro’s '
+            'active glacier.'),
+    },
+    'peaks-of-the-balkans': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The mapped Prokletije permanent-ice polygon was retained after '
+            'the 9 December 2026 catalogue audit and comparison with published '
+            'research on the range’s small glaciers and firn ice.'),
+    },
+    'high-atlas-toubkal': {
+        'permanentIce': True, 'requiredPermanentIce': ['permanent_snow'],
+        'glaciersAsSnowfields': True,
+        'permanentIceSourceNote': (
+            'The locked OSM polygons are rendered as permanent snowfields, not '
+            'glaciers: the 9 December 2026 audit found research confirming '
+            'late-lying High Atlas snowpatches but no present-day glaciers.'),
+    },
+    'quebrada-de-humahuaca': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'Mapped glacier polygons were retained after the 9 December 2026 '
+            'audit against Argentina’s official National Glacier Inventory.'),
+    },
+    'tiger-leaping-gorge': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'Mapped glacier polygons on the Jade Dragon and Haba Snow Mountain '
+            'massifs were retained in the 9 December 2026 catalogue audit.'),
+    },
+    'picos-de-europa': {
+        'permanentIce': False, 'permanentIceExcludedOSMIds': [1201814787],
+        'permanentIceSourceNote': (
+            'El Neverón (OSM way 1201814787) was reviewed on 9 December 2026 '
+            'and excluded: it represents remnant seasonal ice patches rather '
+            'than a confirmed perennial glacier or permanent snowfield.'),
+    },
+    'camino-lebaniego-vadiniense': {
+        'permanentIce': False, 'permanentIceExcludedOSMIds': [1201814787],
+        'permanentIceSourceNote': (
+            'El Neverón (OSM way 1201814787) was reviewed on 9 December 2026 '
+            'and excluded: it represents remnant seasonal ice patches rather '
+            'than a confirmed perennial glacier or permanent snowfield.'),
+    },
+}
 REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS
 
 
@@ -308,7 +401,9 @@ def clips_to_coverage(edition):
 def profile(region='ireland'):
     if region not in REGIONS:
         raise ValueError('Unknown region: ' + region)
-    return json.loads((ROOT/'regions'/region/'region.json').read_text())
+    edition = json.loads((ROOT/'regions'/region/'region.json').read_text())
+    edition.update(copy.deepcopy(PERMANENT_ICE_POLICIES.get(region, {})))
+    return edition
 
 def region_path(region, name):
     if region not in REGIONS:

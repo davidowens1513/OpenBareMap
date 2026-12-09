@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete eleven-stage GR738 Haute Travers\u00e9e de Belledonne from Aiguebelle to Vizille, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 36954112,
+      "path": "releases/gr738-belledonne/2.0.1/maps/basemap.mbtiles",
+      "sha256": "a4159e1fbb8391bf71e4e607eda6f7d298a2ae3bce1240562bc55caf3817d57b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7f1555b86e8c52597d84c6f0a7161217ca7de15e260c1bcdac5e89366a993b33",
+        "tile_count": 999
+      }
+    },
+    "grid": {
+      "bytes": 348160,
+      "path": "releases/gr738-belledonne/2.0.0/maps/grid.mbtiles",
+      "sha256": "5b596cac3f240b1437d63cfbc1011c2c6cd173f79bccc007c65ed8cc06bec408",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4b48a988d360fabbf01924694938c5290d9c4c01aaf0c00a25831b5c6c88f607",
+        "tile_count": 966
+      }
+    },
+    "hillshade": {
+      "bytes": 2936832,
+      "path": "releases/gr738-belledonne/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "695e8896c3691c0ca287506f3b396abef3ef4a6ec636f3aa90725e83e6acb470",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ebe378a3d4ea9907af3df219ec7060be43af25a138857592ac320a5864b508c7",
+        "tile_count": 95
+      }
+    },
+    "topography": {
+      "bytes": 21790720,
+      "path": "releases/gr738-belledonne/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b668854b9935e4881ec4cd957fc3d7c887647cd230967f5f7d57b278cd7adcbb",
+      "validation": {
+        "empty_tile_count": 55195,
+        "logical_tiles_sha256": "0244dece2e8d0cb5c40b8002785b912d04452faf14a7b67c20049abc5a943a83",
+        "tile_count": 59889
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13494272,
+    "path": "regions/gr738-belledonne/garmin/dist/OpenBareMap-GR738-Haute-Traversee-de-Belledonne-Glaciers.img",
+    "sha256": "37023109f407d8f9dc3d73d75bf28e725527f2aa368db4270680a3e074895c45"
+  },
+  "geometryReport": {
+    "path": "releases/gr738-belledonne/2.0.1/build-records/gr738-belledonne-geometry/geometry-report.json",
+    "sha256": "a42990446be495f561e9973e3bef4bf198f297126b8194169490cad9e33d66b5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 38639257,
+    "footprintSHA256": "18fa145756d2335fa74afcd31605bb65e4ac67dbbae66ccb671d77285bc51bfc",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr738-belledonne/rhone-alpes-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "74426d471fe4bfab36699da849fe7f033befb6ac94192e79edc3e666b3aac3b6",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/france/rhone-alpes-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 67558372,
+        "path": "regions/gr738-belledonne/android/OpenBareMap-Android.zip",
+        "sha256": "24ad49d9c5b1c754296f56da736a84682281ce8eb281c55486ae24cf6b95667e"
+      },
+      "checksumsSHA256": "cb9536e6813f5e0c26cc913fa4ee2b304d0ec5c8420f3d44184d7431141aaf0b",
+      "manifestSHA256": "ed6f18d5fe48090b32bfc8a0744813c8fbafcaa7c42f89d96f488aad5bc53391",
+      "path": "regions/gr738-belledonne/android",
+      "validationSHA256": "f4fe8f159ca0d0396c5890b2fa72240f49197ed5bcb2bf53f1042182f2c72fc8"
+    },
+    "ios": {
+      "checksumsSHA256": "cb2e9d6a2a5446c67932240fd91b3039ddc6bd73cecfedc9787768e374b6e611",
+      "manifestSHA256": "d19497e55bd9b62388ae05b5cd3a5ab10396d6250c3b28b23a9accbbfb86366f",
+      "path": "regions/gr738-belledonne/ios",
+      "validationSHA256": "a052d2bdf1270b5f0235d90c19aa4fc7c857113b9cb583da733c3f4c11d121e2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr738-belledonne",
+  "styleSHA256": "7f35e24d1d19e3a14f12237bc8a7aa83d71687b1e220d0a0d8960f03fe619a1e",
+  "terrainLockSHA256": "34879b59ae73ffa464b10dc0c42aad80a652bc70f756114ccfee622d6bd29451",
+  "validation": "validation.json"
+}

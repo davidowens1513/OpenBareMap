@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pacific Northwest Trail from Deception Pass to Cape Alava, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 17821696,
+      "path": "releases/pacific-northwest-trail-5-deception-pass-cape-alava/2.0.1/maps/basemap.mbtiles",
+      "sha256": "946c3be554480bb04c4812f93fdb5ee5afb0414cc89f7946bc8bfd7c25418fca",
+      "validation": {
+        "empty_tile_count": 141,
+        "logical_tiles_sha256": "28bc0af13ce9b43fe76f916da7a95382c830e5b7dce6b1d264aaa6a29d62b9ae",
+        "tile_count": 3077
+      }
+    },
+    "grid": {
+      "bytes": 1048576,
+      "path": "releases/pacific-northwest-trail-5-deception-pass-cape-alava/2.0.0/maps/grid.mbtiles",
+      "sha256": "9def3270302761db5c8e620509c970b9a388ac67446b774b78cad7940e907e1a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "509227a713ac0449c4110a6b22506787136e82dc8b1d1e4ce8fbbfd05ec48db2",
+        "tile_count": 3194
+      }
+    },
+    "hillshade": {
+      "bytes": 7294976,
+      "path": "releases/pacific-northwest-trail-5-deception-pass-cape-alava/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cf944106533d8c3e762b548ec56e192444636abbcb30f45d82056669366b1531",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ac8d43df0025ae991b6655ade924494a6a302f2f2d31f6ad55cbfd062185f8eb",
+        "tile_count": 274
+      }
+    },
+    "topography": {
+      "bytes": 44482560,
+      "path": "releases/pacific-northwest-trail-5-deception-pass-cape-alava/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4d06ff9ece6d9864126bbafc86d7cde96e038d203bcc47a207952f4988f06b17",
+      "validation": {
+        "empty_tile_count": 58179,
+        "logical_tiles_sha256": "71c8771f3c672b7aa914566d68e3f1cd2ff0cefddc7b4416e6bbd9b324d2a8e1",
+        "tile_count": 64657
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21104640,
+    "path": "regions/pacific-northwest-trail-5-deception-pass-cape-alava/garmin/dist/OpenBareMap-Pacific-Northwest-Trail-5-of-5-Glaciers.img",
+    "sha256": "b2988f635d40d423609bb7a741fae7ccf2b88e53db86c98e4199f3cd8664c95e"
+  },
+  "geometryReport": {
+    "path": "releases/pacific-northwest-trail-5-deception-pass-cape-alava/2.0.1/build-records/pacific-northwest-trail-5-deception-pass-cape-alava-geometry/geometry-report.json",
+    "sha256": "bd197f18f4c6b04307a202e2965a97732f3b0271419623841ea42ee9b03305da"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 9207634,
+    "footprintSHA256": "9cf951499685eeb1da2e5991d27cf4681e47888e2e4268dfc1c5fc5ee548539f",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-northwest-trail-5-deception-pass-cape-alava/washington-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "945f4807e96f0f0b72e0951183e80f1ef29cfdeea75025b92f90c80609db121c",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/north-america/us/washington/washington-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 79212518,
+        "path": "regions/pacific-northwest-trail-5-deception-pass-cape-alava/android/OpenBareMap-Android.zip",
+        "sha256": "f477cc6106f3a408ac5e22a88cf1d395ea4b065acb66a087717226a4c29cd31e"
+      },
+      "checksumsSHA256": "9c7335bac7ff3e5ce4a7e8f9e62d284eff2d22ebbd8979698659d3a061e84845",
+      "manifestSHA256": "8cf98c1a82a02560eece14ae92056ea1b609450353599902f4be6e8f1fc65bcd",
+      "path": "regions/pacific-northwest-trail-5-deception-pass-cape-alava/android",
+      "validationSHA256": "ebe2eef346545660f646ab25fe5ed1bca24c24629e05d84665997d273a2b0c5f"
+    },
+    "ios": {
+      "checksumsSHA256": "1ebf0f140ee95de64fe48df20c16924eb2642d9f3e0ce895e2c81e7122579222",
+      "manifestSHA256": "b1feebdef616e9a00c45079ff916232ec9dc53e5851bb5609ec22b759a227003",
+      "path": "regions/pacific-northwest-trail-5-deception-pass-cape-alava/ios",
+      "validationSHA256": "1a27ad0dd7f653f2d72ab73ecc496691a12ae63b6f4df65916cf1ed999eea09a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pacific-northwest-trail-5-deception-pass-cape-alava",
+  "styleSHA256": "ca3832d0dfd253c04282ecdb05ca3b57b1437d072dfb9ee8d877d7f9ed6c8987",
+  "terrainLockSHA256": "94a8c31d05547ea16b82e88a059991273e55eae0aafde9e67dabca8e6339c567",
+  "validation": "validation.json"
+}

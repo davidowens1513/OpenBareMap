@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Willamette Pass to Cascade Locks, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13492224,
+      "path": "releases/pacific-crest-trail-8-willamette-cascade-locks/2.0.1/maps/basemap.mbtiles",
+      "sha256": "75ce13a1b301579e27cfae3ba8657f970c6834ea91b3a4e342009535abc71d04",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "cc05ef9e19abe44bfd521624637ac07a539947e1d16c47d2f806f31d7fbf0cb9",
+        "tile_count": 2904
+      }
+    },
+    "grid": {
+      "bytes": 970752,
+      "path": "releases/pacific-crest-trail-8-willamette-cascade-locks/2.0.1/maps/grid.mbtiles",
+      "sha256": "62c992b291d551ef3aeec29cd02d00257a1ebcfa71b63c047cc15d4f100e90cf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "270aba3b7d8c01bcbd0535fe433ed9e34050672b77eb01e8dd209773919b4ced",
+        "tile_count": 2857
+      }
+    },
+    "hillshade": {
+      "bytes": 8175616,
+      "path": "releases/pacific-crest-trail-8-willamette-cascade-locks/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "a7f96a428976a1aeca35a914235cb569ccda6b17e9169497b886db6b1f8fab11",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8cb8066e2da9cacee058cdcce8b43fd584f444e2408c9e57b4113239fbdd6c88",
+        "tile_count": 249
+      }
+    },
+    "topography": {
+      "bytes": 37097472,
+      "path": "releases/pacific-crest-trail-8-willamette-cascade-locks/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "ee739758d7711b56bc14f8d6c6ea67b7361a62b1f86274e3ee366f06c627ce64",
+      "validation": {
+        "empty_tile_count": 70911,
+        "logical_tiles_sha256": "b6ee0748d2dcc1f92d927bb6725682718718d592f72c2ea74fb30f957b732c94",
+        "tile_count": 78634
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18817024,
+    "path": "regions/pacific-crest-trail-8-willamette-cascade-locks/garmin/dist/OpenBareMap-Pacific-Crest-Trail-8-of-10-Glaciers.img",
+    "sha256": "c97072c00b68e04826c2345cd458a5efc51369745338c856b78f0e0753429b01"
+  },
+  "geometryReport": {
+    "path": "releases/pacific-crest-trail-8-willamette-cascade-locks/2.0.1/build-records/pacific-crest-trail-8-willamette-cascade-locks-geometry/geometry-report.json",
+    "sha256": "079c6c196926ba7734bfe37058112b9f7cd9d9dd58d0b4ef35e6ced0535ffb90"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 7203991,
+    "footprintSHA256": "2d0768b41d725f86d66a656e5fdefda55d7ce20e0f793c3fb5434b0c4b11f85f",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/pacific-crest-trail-8-willamette-cascade-locks/pacific-crest-trail-8-willamette-cascade-locks-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "97f416759244b0eebbd41e4a89047b354929c3e5fff7008db288cad4f8608a16",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 65664879,
+        "path": "regions/pacific-crest-trail-8-willamette-cascade-locks/android/OpenBareMap-Android.zip",
+        "sha256": "e90665f57c3c055be49b0699155ec24a0e8b81f84dfed6216f9e33f17a4d73e3"
+      },
+      "checksumsSHA256": "6e1f6175518cbcad40266bef54c1e7302175fad669d33ecb355db3755e3f20d9",
+      "manifestSHA256": "1228eca18d55bf2f4c24d47a6a1587c77e33a73cb8de57f24ed7b679f0e3f2a2",
+      "path": "regions/pacific-crest-trail-8-willamette-cascade-locks/android",
+      "validationSHA256": "614825434d48ee510b3307c38114766de4bb285871e45ff4e7f4c23d6dd085b2"
+    },
+    "ios": {
+      "checksumsSHA256": "3dbfc54bcb79cd3632d21962847d6246a14778fc62c5b0203da762a95ffb9030",
+      "manifestSHA256": "d56f59f1614d7238f2b341991bb5eb1a7e69652055e45a510d762347a82c1b6f",
+      "path": "regions/pacific-crest-trail-8-willamette-cascade-locks/ios",
+      "validationSHA256": "3a56edf2d3fdee75b8332b614f4c828f836bd7aadf11f747df10fa21907df2a7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-8-willamette-cascade-locks",
+  "styleSHA256": "b3024b296066a3824878e75e1f5e2df4c920023cb1c091737a58b2808b9b53ab",
+  "terrainLockSHA256": "74b6361beb448b1086e221a3b27686db61e8f75055f2a13a8d0087b038e0232a",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The formal GR5 from Saint-Gingolph to Les Houches, together with the mapped Thonon approach, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 45944832,
+      "path": "releases/gr5-1-saint-gingolph-les-houches/2.0.1/maps/basemap.mbtiles",
+      "sha256": "79dcdfd792f55d596f05e2ee4ae1daec9cd0f3fe6a26caf828a86f4b951b1554",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "371d2b087cf4d9765e51abf2e5d44ef140b87c813825ef5c74f6d82ebad544fb",
+        "tile_count": 1059
+      }
+    },
+    "grid": {
+      "bytes": 364544,
+      "path": "releases/gr5-1-saint-gingolph-les-houches/2.0.1/maps/grid.mbtiles",
+      "sha256": "f395538628d825df8c517247027a9dfd2e5bc7c37cc44fcbaf74c9b2e592f4a3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ce1a06b961aeea4b6ca977037fc496db8faeb14f4742fbaa5cc719318a956e18",
+        "tile_count": 1031
+      }
+    },
+    "hillshade": {
+      "bytes": 2985984,
+      "path": "releases/gr5-1-saint-gingolph-les-houches/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "bdd5ee997de6d2968183081f787028585f3642f7f7a2f67f60be8a566ed207a1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "edd91723c865f9350bbcabc27165510e099c15bab398304343a3643e183ba1b8",
+        "tile_count": 91
+      }
+    },
+    "topography": {
+      "bytes": 21266432,
+      "path": "releases/gr5-1-saint-gingolph-les-houches/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "420dac34f005bf6076e60e13ea7df70fd0effa24e3560def07d3f3e79efbfc0c",
+      "validation": {
+        "empty_tile_count": 44640,
+        "logical_tiles_sha256": "0d99f1c42e98a6afc2f9131b1a88cdabf9479753a73342865a8e188ebf98364d",
+        "tile_count": 48800
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15974400,
+    "path": "regions/gr5-1-saint-gingolph-les-houches/garmin/dist/OpenBareMap-GR5-1-Saint-Gingolph-Les-Houches-Glaciers.img",
+    "sha256": "578c35e8582d88e90320311c0cca86eb8e4691e4763e41fc631ce0e8461e8acf"
+  },
+  "geometryReport": {
+    "path": "releases/gr5-1-saint-gingolph-les-houches/2.0.1/build-records/gr5-1-saint-gingolph-les-houches-geometry/geometry-report.json",
+    "sha256": "5c06980926fe1b430b3823d01a2bc6b88127b92d5479288d396e0d1a6fd14f1f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 57475136,
+    "footprintSHA256": "220e24b6de04b151c31b7df3b04df3175f32a5e8f3b50da83000a3a077735e76",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr5-1-saint-gingolph-les-houches/gr5-1-saint-gingolph-les-houches-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "361372de71e2fe6c95cabdeac16dd8d2d1bbcc9c3550efd5a45031ab4cf9763d",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 75548491,
+        "path": "regions/gr5-1-saint-gingolph-les-houches/android/OpenBareMap-Android.zip",
+        "sha256": "716d6f9cca685a735d299d5dec1f8e355c8459c78c35bcf6241e124d5885a755"
+      },
+      "checksumsSHA256": "90bb75ae700599a6e2e6255c3add40a335f4b5dc84c2c17c3ffdf5ba7748c345",
+      "manifestSHA256": "eae680f49c8cc7a949b1de719c25e4b7e65fa73fe4cba98fc528d705908f0d5a",
+      "path": "regions/gr5-1-saint-gingolph-les-houches/android",
+      "validationSHA256": "a47cdd62dfaa63080d5099b34d09a9a481fc2c56373383beafb57e3b9cb07ab0"
+    },
+    "ios": {
+      "checksumsSHA256": "2ca810c1c13d395d655d208b025cea65c1597bc654244bc79202da52f3784019",
+      "manifestSHA256": "1f68c357ebf3c045d53e618daeddbd97851759946bca19d5d98bbf1ed773d2bc",
+      "path": "regions/gr5-1-saint-gingolph-les-houches/ios",
+      "validationSHA256": "eedf607c31a981f2c7fe1bde9a681cc225ec0cefa79a5dc2461bc0f915bc44bf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr5-1-saint-gingolph-les-houches",
+  "styleSHA256": "6acfcf7b854579328b5eea39eed7aa592e1fd2071a14807c3f2fd93fb6e5c38e",
+  "terrainLockSHA256": "96d9529cee051f1d00139a7ecd94062f63faa61d69c05c8419ccbbfbe5aa21c4",
+  "validation": "validation.json"
+}

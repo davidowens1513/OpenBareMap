@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete John Muir Trail from Happy Isles to the summit of Mount Whitney, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 24821760,
+      "path": "releases/john-muir-trail/2.0.1/maps/basemap.mbtiles",
+      "sha256": "71990b47e236dcb1bd743aaf891356a778011c1ab2d975cadddeb5642b3707c5",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "686427ff7f434c7df27a92f3f4dc8d4b439f8def940794b149a1acbede8ee9e6",
+        "tile_count": 2070
+      }
+    },
+    "grid": {
+      "bytes": 741376,
+      "path": "releases/john-muir-trail/2.0.1/maps/grid.mbtiles",
+      "sha256": "36fbca479816cb8a8d7cd748e24834e424f4a24b65587ded83fc163b3bbf35bd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "062c197561ba7aba0192e95a47edc577d12805c495948697d4c986c39e27e6c7",
+        "tile_count": 2022
+      }
+    },
+    "hillshade": {
+      "bytes": 6582272,
+      "path": "releases/john-muir-trail/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "c947d50fb1bf6e541b14847e5fb718d417f9677dabc5c8eecb01260c4c6ab630",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "65926a8f881337d2dd013a9b3956fb49952123c3afd0ff87b3b4b3bbb9bb5f44",
+        "tile_count": 191
+      }
+    },
+    "topography": {
+      "bytes": 45690880,
+      "path": "releases/john-muir-trail/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "d883e61e1eefdf3097bf01c956e5607b0093885c5177e022177b8b11139b76e9",
+      "validation": {
+        "empty_tile_count": 50624,
+        "logical_tiles_sha256": "c410b56cb27d087913995b69cddb1b7f1e2491eccad2e083335caad8e30d39df",
+        "tile_count": 56161
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22550528,
+    "path": "regions/john-muir-trail/garmin/dist/OpenBareMap-John-Muir-Trail-Glaciers.img",
+    "sha256": "47dcf1a42403a1a9f629298b7ee4c1064a0e233760248b8de0cd794568accbca"
+  },
+  "geometryReport": {
+    "path": "releases/john-muir-trail/2.0.1/build-records/john-muir-trail-geometry/geometry-report.json",
+    "sha256": "4478ae2c5f3849c08e691d2e6a7891e5b7b2d3a5263615d49b7f1128dc87acc6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 13698623,
+    "footprintSHA256": "5bdd81b8985be19c05f5ba210bca2867d9c3f59be72ed7a8b51a928b44669aa8",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/john-muir-trail/california-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "4a2d8459a3846227a543b0c66709db5bd7797e72d66e9f041db4aa4ac02589ca",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/california/california-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 83395267,
+        "path": "regions/john-muir-trail/android/OpenBareMap-Android.zip",
+        "sha256": "667ed876639b2916c6271d7be8d06bce0de0470d353751def7e0e39fab5cb56b"
+      },
+      "checksumsSHA256": "e806d532d9d58ae86241633b7f8dd194f5c1a9418be38083310445a0445b86ce",
+      "manifestSHA256": "784fecdc4c82f60638f2efbf18a6bb4e088244968ebab90b2e87473dc39d5c7e",
+      "path": "regions/john-muir-trail/android",
+      "validationSHA256": "ebe92e4ea3721d16d7d436c4eeb0e7d987d6d80c9af1152efdaa050df0c7e504"
+    },
+    "ios": {
+      "checksumsSHA256": "d99856989471e8a744f3d132036840d59936626a022bc7ab9fd54b9a7e247b8b",
+      "manifestSHA256": "527ef61868eecdd314eb330d88cf6c0a21eb89eb0a0395df7b26bc575014ede6",
+      "path": "regions/john-muir-trail/ios",
+      "validationSHA256": "100f42a273a1a0b89a9060bf7b81a53d28e1abe9418ec12a629cde3b5702d177"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "john-muir-trail",
+  "styleSHA256": "06a7fecc674ff647073216090c34d27d5b605c1b96aaa435f758ba1edde9b155",
+  "terrainLockSHA256": "dea3680a0017079aa77bdab515f52fb8ed974c677b1b7694ba32c94adcf100b5",
+  "validation": "validation.json"
+}

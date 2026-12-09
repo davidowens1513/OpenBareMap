@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Cascade Locks to Snoqualmie Pass, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 17424384,
+      "path": "releases/pacific-crest-trail-9-cascade-locks-snoqualmie/2.0.1/maps/basemap.mbtiles",
+      "sha256": "25d7fac65c71cc238bcba42a05dab5c37da2d543b13d11503211981390ab39c3",
+      "validation": {
+        "empty_tile_count": 6,
+        "logical_tiles_sha256": "3e4b0a62f2a09015f6babc5f3ec611f11506777803a7010c4132566b810d2d0a",
+        "tile_count": 2942
+      }
+    },
+    "grid": {
+      "bytes": 970752,
+      "path": "releases/pacific-crest-trail-9-cascade-locks-snoqualmie/2.0.1/maps/grid.mbtiles",
+      "sha256": "c536bfc79be6234e2d4e0cc7befa8611ab197836d7843c32c6e2f47bb2282ffc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1fa2768368b82703688cc064e493be4b8bdaceb6a458c9bd2c88380707411d01",
+        "tile_count": 2903
+      }
+    },
+    "hillshade": {
+      "bytes": 8708096,
+      "path": "releases/pacific-crest-trail-9-cascade-locks-snoqualmie/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "627c090d9dfc52443e4a677ded3fe25f9c13cdb71390cd47e5d0e19e89defb18",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b5dee0df81907eb76257a4cf1d8f118893dcb58f3b90e4eabbbf096bbf0a5b0f",
+        "tile_count": 262
+      }
+    },
+    "topography": {
+      "bytes": 49094656,
+      "path": "releases/pacific-crest-trail-9-cascade-locks-snoqualmie/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "76f8659d96374c42ca4e186bfdfd108d27e8e5d83d5a3741ce9ca792e98760f8",
+      "validation": {
+        "empty_tile_count": 72246,
+        "logical_tiles_sha256": "53a1ec38b0de937cbb812bb41aa62bb5726dbcda41baf231b6dbaf83d5552c24",
+        "tile_count": 80134
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22540288,
+    "path": "regions/pacific-crest-trail-9-cascade-locks-snoqualmie/garmin/dist/OpenBareMap-Pacific-Crest-Trail-9-of-10-Glaciers.img",
+    "sha256": "62550b92e0ab62bfeac8f858d3b4ea53db96280f28c84c36c7cd3865fef3fd2b"
+  },
+  "geometryReport": {
+    "path": "releases/pacific-crest-trail-9-cascade-locks-snoqualmie/2.0.1/build-records/pacific-crest-trail-9-cascade-locks-snoqualmie-geometry/geometry-report.json",
+    "sha256": "353c4d9ef13134ed464ee0b22b1a83f670cb50e07acc694eb5ff9403dcf274c8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 8544638,
+    "footprintSHA256": "841e4a9b3cde27b5cc94d26930e53089c0dd21d77a33b8eab316dc86488090a7",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/pacific-crest-trail-9-cascade-locks-snoqualmie/pacific-crest-trail-9-cascade-locks-snoqualmie-261204.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "f7c35453f53290916c8dcef96aa24bf095c6c2d63d26f7207bffd59a7be660ff",
+    "snapshot_date": "2026-12-04",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 83195765,
+        "path": "regions/pacific-crest-trail-9-cascade-locks-snoqualmie/android/OpenBareMap-Android.zip",
+        "sha256": "ed98a8233fe0797801c39e4864ddc6d7e6ec613d9e50f4fd626d019847488862"
+      },
+      "checksumsSHA256": "115fcca5c8306ccfad92697e19447679ff412781895e06c5dbccf06f0c23d919",
+      "manifestSHA256": "0787e42b136a470f155f1ae564de2c424b11ee630f3f0757cdda021d31235a71",
+      "path": "regions/pacific-crest-trail-9-cascade-locks-snoqualmie/android",
+      "validationSHA256": "0e86025b04336a48ac5e589ecdda3bb922bfdad760bf56907b1f9654c6ad0436"
+    },
+    "ios": {
+      "checksumsSHA256": "7425fd368a25b097acf5f98e1320ab794c01edda3bac93c0e024fc82e794c0b4",
+      "manifestSHA256": "b02277adba7393366a6f8373b493c0d7c69c7b775127828d68523307e4433e82",
+      "path": "regions/pacific-crest-trail-9-cascade-locks-snoqualmie/ios",
+      "validationSHA256": "1f256efc8c163aa2b9a451580a4e499922a5fd500ee98bd444763ac26c209a00"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-9-cascade-locks-snoqualmie",
+  "styleSHA256": "6abdfc8dd7957975d86770f5dffe58ba202e2163b69f3bd8ca37dc62bec27818",
+  "terrainLockSHA256": "759ca3cf65ac12d3c9c5d6463510379a09ea35b68a6bacdefeeca590c5e1f20f",
+  "validation": "validation.json"
+}

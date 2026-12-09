@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The formal GR5 from Les Houches to Tignes, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26042368,
+      "path": "releases/gr5-2-les-houches-tignes/2.0.1/maps/basemap.mbtiles",
+      "sha256": "f3b96166c406056a0bcfa2f8afd6ffdffcba72e0c8cb053bd9b09594477c5885",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "37118ce0a42ec2c710d65052a759fa70c0e91a6a9a84e892348589d244fee6b3",
+        "tile_count": 909
+      }
+    },
+    "grid": {
+      "bytes": 307200,
+      "path": "releases/gr5-2-les-houches-tignes/2.0.1/maps/grid.mbtiles",
+      "sha256": "150c8b88fb3c9b3ff8bd2c08846080f301a547137bb7c0da571976f88e368a52",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8467e0f38c89813678685d1aa6ed2234dc55231eea7f6b311a2953afba74b8ce",
+        "tile_count": 858
+      }
+    },
+    "hillshade": {
+      "bytes": 2699264,
+      "path": "releases/gr5-2-les-houches-tignes/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "9486915d489d43c2415ac16fbaf154d85f37d83edc0912794b6c424ee3ff675d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3ab2152d959db02d59aff79afb6d8f04492a6b75f312804ac945f0f941fdf231",
+        "tile_count": 83
+      }
+    },
+    "topography": {
+      "bytes": 19849216,
+      "path": "releases/gr5-2-les-houches-tignes/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "f241a6a37c327adf8beccd8253ef2a2fc9b8457c152ce761cd886967b55c0779",
+      "validation": {
+        "empty_tile_count": 44144,
+        "logical_tiles_sha256": "8ed991296cac69cf0b3939a3639902b7bde13033f69bd296e6cfbef8066aa2c6",
+        "tile_count": 48060
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10553344,
+    "path": "regions/gr5-2-les-houches-tignes/garmin/dist/OpenBareMap-GR5-2-Les-Houches-Tignes-Glaciers.img",
+    "sha256": "6bba020a3ce9ed41a67cce81d71bbbc3169cfb01238404d8441062ed12ab85ae"
+  },
+  "geometryReport": {
+    "path": "releases/gr5-2-les-houches-tignes/2.0.1/build-records/gr5-2-les-houches-tignes-geometry/geometry-report.json",
+    "sha256": "5a1c5f43b27a42eb6adcff591888e7c7759e12f303df604c540158b086afb256"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 36862677,
+    "footprintSHA256": "683bd4055154b2470ce494f37e21196278174a9ecac26f9a50ecd99c09ed48a2",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr5-2-les-houches-tignes/gr5-2-les-houches-tignes-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "295b6e9f9df1b17e32cf4050826776403742dcfea2ab9d8dcc6522658bc8857b",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 53762232,
+        "path": "regions/gr5-2-les-houches-tignes/android/OpenBareMap-Android.zip",
+        "sha256": "469917bd9b38c68066a05a31c97113c03690ed664e2ba6a45927630cfae14081"
+      },
+      "checksumsSHA256": "c28c5f65207886e8b5d6622b350e6d76b657c6f32d7c0ad73a3fce35e4fba718",
+      "manifestSHA256": "175631f02c5d44c0040f1845dd6a31de15af1c0de82492adc099ba12268030ad",
+      "path": "regions/gr5-2-les-houches-tignes/android",
+      "validationSHA256": "4602a54d404d53dab82c9845eca578649e79620a6f63532c12ddd7f50650e90a"
+    },
+    "ios": {
+      "checksumsSHA256": "4a84c1eadeb94166adbe05729aec35be1b7f26078c8106d2f95a697da4894f9c",
+      "manifestSHA256": "a76968a2664f3c3b0e855718429e8cc7a034d1570bd6653f58bbc2eecaa9fed3",
+      "path": "regions/gr5-2-les-houches-tignes/ios",
+      "validationSHA256": "2308a2330acbc5e55f83bfab6c6fc569778f740543204d37018fa833d7d52819"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr5-2-les-houches-tignes",
+  "styleSHA256": "57a00640bdc67a2635b06cdb3ad8598d701c86c85ea91da404963b51f29ebfa6",
+  "terrainLockSHA256": "5bec8a939b95cb7fc90a0919527b69a036f33f0d8243e986f18412e720283fb5",
+  "validation": "validation.json"
+}

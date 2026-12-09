@@ -5,11 +5,19 @@ import json
 import subprocess
 import sys
 from openbaremap import ROOT,digest
-from regions import NEPAL_REGIONS, REGIONS, profile, region_path, clips_to_coverage
+from regions import (NEPAL_REGIONS, PERMANENT_ICE_POLICIES, REGIONS, profile,
+                     region_path, clips_to_coverage)
+from openbaremap import write
 
 def run(*args):subprocess.run([sys.executable,*map(str,args)],cwd=ROOT,check=True)
 
 def main(region):
+    if policy := PERMANENT_ICE_POLICIES.get(region):
+        path = region_path(region, 'region.json')
+        stored = json.loads(path.read_text())
+        if any(stored.get(key) != value for key, value in policy.items()):
+            stored.update(policy)
+            write(path, stored)
     if not region_path(region,'python-runtime.json').exists():
         run('scripts/record_python_runtime.py','--region',region)
     selection=region_path(region,'active-map.json')

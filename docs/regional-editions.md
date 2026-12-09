@@ -911,14 +911,24 @@ cannot connect. Run all stages against the same SSD release checkout. If Wrangle
 or `npx` is absent, set up the CLI and authenticate before the builds. This
 preflight reads public and authenticated resources without changing them.
 
-After locking sources, check coverage and label scripts, and identify regions
-that need glacier and permanent-snowfield review against independent mapping or
-field studies. Record the two ice counts separately, including zero counts.
-Prepare regional offline glyphs before building mobile packages and previews.
-The regional package step checks the declared glyphs and reports the source ice
-counts before packaging. If an ice correction is needed, keep the earlier build
-and reuse the verified terrain and grid where possible. Check that the reviewed
-classes survive vector tiling and Garmin compilation.
+After locking sources, run
+`PYTHONPATH=work/python python3 scripts/audit_catalogue_permanent_ice.py --output maintenance/permanent-ice-audit-YYYY-MM-DD.json`
+and review
+every detected glacier or permanent-snowfield polygon against independent
+mapping or field studies. This is mandatory even when a batch definition did
+not request ice. `build_region_geometry.py` always records both source counts,
+including zero; `validate_region.py` now fails the build if either count is
+non-zero while `permanentIce` is disabled. A researched false positive must be
+listed explicitly in `permanentIceExcludedOSMIds`, with the reason in
+`permanentIceSourceNote`. Never use a default value of false as an ice review.
+
+Run `scripts/sync_permanent_ice_policy.py` before release building so the
+catalogue decisions in `scripts/regions.py` are persisted in every affected
+`region.json`. Prepare regional offline glyphs before building mobile packages
+and previews. The package step checks declared glyphs and verifies that all
+required ice classes survive vector tiling and Garmin compilation. If an ice
+correction is needed, keep the earlier build and reuse its verified terrain,
+hillshade, grid and non-ice basemap layers where possible.
 
 Run the collection script without a mode flag to stage the release. For every
 new map, supply a contextual `coverage.svg` in the website checkout or add a
@@ -1123,6 +1133,48 @@ have built, run the same script without options to stage the website and
 the updated nine-map US collection, then run it with `--publish-assets`
 to verify the collections, check preview byte ranges and update the online
 catalogues. Deploy the final website archive to the production Pages project.
+
+### 9 December 2026 catalogue-wide permanent-ice audit
+
+The second audit screened all 378 published editions, including the long-route
+maps added after the November review. Twenty-eight editions had permanent ice
+inside their exact coverage footprints but had been built without the ice
+layer. They were rebuilt from their locked sources while preserving the
+accepted terrain, hillshade, grid and every non-ice basemap layer. The affected
+editions are Alta Via 1 and 2; Durmitor; GR10 & GR11; GR15; all five GR5 maps;
+GR52, GR54, GR58 and GR738; High Atlas & Toubkal; John Muir Trail; Pacific
+Crest Trail maps 3, 4, 5 and 7–10; Pacific Northwest Trail maps 4 and 5; Peaks
+of the Balkans; Quebrada de Humahuaca; and Tiger Leaping Gorge.
+
+The exact clipped outputs contain 1,800 glacier polygons and nine permanent
+snowfield polygons. High Atlas & Toubkal's two OSM glacier-tagged polygons are
+rendered as permanent snowfields because the research review found late-lying
+snowpatches but no present-day High Atlas glaciers. Durmitor's Debeli Namet and
+the small Prokletije feature on Peaks of the Balkans remain glaciers after
+research review. The El Neverón feature encountered by Picos de Europa and the
+Camino Lebaniego/Vadiniense is explicitly excluded by OSM ID because it is a
+remnant seasonal ice patch rather than confirmed permanent ice.
+
+The build is now fail-closed. `build_region_geometry.py` always detects and
+counts glacier and permanent-snow polygons, even when rendering is disabled;
+`validate_region.py` rejects a map that contains either class while its profile
+disables permanent ice. Every accepted map records an `ice-review.json` with
+the locked source checksum, exact counts, policy and any reviewed exclusions.
+Central policy lives in `PERMANENT_ICE_POLICIES` in `scripts/regions.py`, and
+must be applied before building:
+
+```sh
+export PYTHONPATH=work/python
+python3 scripts/audit_catalogue_permanent_ice.py \
+  --output maintenance/permanent-ice-audit-YYYY-MM-DD.json
+python3 scripts/sync_permanent_ice_policy.py --regions <region> [<region> ...]
+python3 scripts/upgrade_permanent_ice.py <region> [<region> ...]
+```
+
+The audit is mandatory for every new or rebuilt map, including a zero-result
+record. A detected feature must be rendered, researched and reclassified, or
+explicitly excluded by stable source ID with the reason documented. Never rely
+on a batch-builder default to decide that an area has no permanent ice.
 
 ### Pyrenees ice review
 

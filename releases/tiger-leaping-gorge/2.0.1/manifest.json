@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Tiger Leaping Gorge between the Jade Dragon and Haba Snow Mountains, including Qiaotou, the High Trail, Walnut Garden and the approaches from Lijiang and Shangri-La.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15273984,
+      "path": "releases/tiger-leaping-gorge/2.0.1/maps/basemap.mbtiles",
+      "sha256": "dee165d08a18fac8e7e96126a31db02337bab8c04f03108090271227b5071386",
+      "validation": {
+        "empty_tile_count": 37,
+        "logical_tiles_sha256": "3c538178545a4df48342732fd742375140a7e0b659daa23872f24f34c185087f",
+        "tile_count": 3000
+      }
+    },
+    "grid": {
+      "bytes": 1265664,
+      "path": "releases/tiger-leaping-gorge/2.0.0/maps/grid.mbtiles",
+      "sha256": "797cb58d5ceb08f84ad94580417a12da03eb589ce6fae71e3e392bea9c5228ba",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ca04e409e3a61e2665343dccf4856a8e80233e4b52f0c91ff5eb69a563ef93a8",
+        "tile_count": 3274
+      }
+    },
+    "hillshade": {
+      "bytes": 12115968,
+      "path": "releases/tiger-leaping-gorge/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6c930d017ea2718129c06a446db9ccbe38730c94b9180eb0352752247dcd2851",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a6da237acc220f354af0f83f06d6fa30dc7a4500a0cf99ce918c02347da99a32",
+        "tile_count": 270
+      }
+    },
+    "topography": {
+      "bytes": 115552256,
+      "path": "releases/tiger-leaping-gorge/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d0529ba0284812af984cd6c41fe1770ec7b0a4d0e6bbe357a1886a7c2c8e1c7a",
+      "validation": {
+        "empty_tile_count": 44251,
+        "logical_tiles_sha256": "663bfdd26eb6ef76dfbc21ae1210839b0f08789b9990e50c679ce15e594963f6",
+        "tile_count": 50619
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 37650432,
+    "path": "regions/tiger-leaping-gorge/garmin/dist/OpenBareMap-Tiger-Leaping-Gorge-Glaciers.img",
+    "sha256": "a9d340aff47f29400861414b05319234a67fefe444e44d9527276462ed11e1c2"
+  },
+  "geometryReport": {
+    "path": "releases/tiger-leaping-gorge/2.0.1/build-records/tiger-leaping-gorge-geometry/geometry-report.json",
+    "sha256": "8a3d1077505341f86b85e4a4e54a8c0d2421fd6a94ad7630b885c3bd070484ff"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 171974575,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/tiger-leaping-gorge/china-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "f6396e8607af668d6b69c584306067395de60a924356146c441b2e3c828b4702",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/asia/china/china-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 148557575,
+        "path": "regions/tiger-leaping-gorge/android/OpenBareMap-Android.zip",
+        "sha256": "a42e9d65d8d102e0a36b9fd1f3d6dd1195e503c97aac51516e3c6fbe98a642b6"
+      },
+      "checksumsSHA256": "e0082d23a15d08d7e44b38b9c0b83084db9f1cf1cd803d380b221bd7a8b0f1c6",
+      "manifestSHA256": "46bb5fd006c69b53191bbba60f0f89565d4a518bc2787822fc88f529361d82a2",
+      "path": "regions/tiger-leaping-gorge/android",
+      "validationSHA256": "ad41f1364bfc6eb92e4dc5a1761d22d69e07c87dc38a0f7127283097601b139c"
+    },
+    "ios": {
+      "checksumsSHA256": "f4728d07249524d78bf648f0d63f4c5c1fbe94959167d73adf6b52aebfd255cf",
+      "manifestSHA256": "50fdc3e9006bada4807f62d3b0c8310b90ac741330ab30e6f26ddc75bd969dd8",
+      "path": "regions/tiger-leaping-gorge/ios",
+      "validationSHA256": "44b9e0347981aff0e6ab2d8bdc7927a7c19ddfab43d46c498645a9f03b9a3919"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "tiger-leaping-gorge",
+  "styleSHA256": "5a2e0557ca269044d15e698b860ce9b4c85dc227322d6d8b3f8c62d1f64892c9",
+  "terrainLockSHA256": "3536856c07d07be5ddd180376c74cf64601dcd11c5773e0eead7498ca34f71bd",
+  "validation": "validation.json"
+}

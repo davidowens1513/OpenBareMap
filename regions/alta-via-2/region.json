@@ -56,9 +56,9 @@
     46.78755615431987
   ],
   "garminFamilyId": 5211,
-  "garminFilename": "OpenBareMap-Alta-Via-2.img",
+  "garminFilename": "OpenBareMap-Alta-Via-2-Glaciers.img",
   "garminName": "OpenBareMap Alta Via 2",
-  "garminPackageRevision": "2.0.0-r1",
+  "garminPackageRevision": "2.0.1-glacier-r1",
   "garminTileStartId": 52110001,
   "garminUseSourceOutline": true,
   "garminVersionedDelivery": true,
@@ -78,7 +78,7 @@
   ],
   "label": "Alta Via 2",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c0\u00c8\u00c9\u00cc\u00d2\u00d9\u00e0\u00e8\u00e9\u00ec\u00f2\u00f9",
-  "mapVersion": "2.0.0",
+  "mapVersion": "2.0.1",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
@@ -101,10 +101,15 @@
       46.36918366921275
     ]
   },
-  "permanentIce": false,
+  "permanentIce": true,
+  "permanentIceLayer": "permanent_ice",
+  "permanentIceSourceNote": "Permanent-ice polygons in the locked OpenStreetMap source were catalogue-audited on 9 December 2026 and are included.",
   "projectedCRS": "EPSG:32632",
   "repairClippedCoastline": true,
   "requireBogFeatures": false,
+  "requiredPermanentIce": [
+    "glacier"
+  ],
   "routeBufferMetres": 10000,
   "routeCorridor": true,
   "routeOverlayId": "trail-route",
@@ -115,7 +120,7 @@
   "sourceSlugs": [
     "nord-est"
   ],
-  "styleRevision": "2.0.0-alta-via-2-r1",
+  "styleRevision": "2.0.1-glacier-r1",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     11,

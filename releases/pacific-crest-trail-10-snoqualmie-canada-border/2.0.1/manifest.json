@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Pacific Crest Trail from Snoqualmie Pass to Canada Border, with a 10 km corridor.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13242368,
+      "path": "releases/pacific-crest-trail-10-snoqualmie-canada-border/2.0.1/maps/basemap.mbtiles",
+      "sha256": "36a7db801d00f5e7f115d56314eb901734e67d6a5396ba8f7320920aab80ce09",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2d7367e6c82f7c41a748f050a2a5ef8318a3dcf4abdb35beebb8812c11955c60",
+        "tile_count": 2761
+      }
+    },
+    "grid": {
+      "bytes": 937984,
+      "path": "releases/pacific-crest-trail-10-snoqualmie-canada-border/2.0.1/maps/grid.mbtiles",
+      "sha256": "3c7c61b88c494ec7a1814770c8fb5f9ea11834bb685a6446e667a9edd282f07e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8d4fee13980bd9eecfebb881e99ca8cb0f70d2bfe158a4da63bc8bc5fd335fd0",
+        "tile_count": 2792
+      }
+    },
+    "hillshade": {
+      "bytes": 8622080,
+      "path": "releases/pacific-crest-trail-10-snoqualmie-canada-border/2.0.1/maps/hillshade.mbtiles",
+      "sha256": "97d5e91029fa389d9b397fcadfffb709932a028b405c66d01b405b390a27b69a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4f8ffa5c74aaa5499251df8ab48582c7ffe00b67ea1d4f6e00c2d370524643e9",
+        "tile_count": 251
+      }
+    },
+    "topography": {
+      "bytes": 61579264,
+      "path": "releases/pacific-crest-trail-10-snoqualmie-canada-border/2.0.1/maps/topography-context.mbtiles",
+      "sha256": "22f661a2884f56b332aa1a74c9ea4e0a2bd4ba7a3f88df5a459be97b93a42154",
+      "validation": {
+        "empty_tile_count": 76100,
+        "logical_tiles_sha256": "39f4989114a77c1ed37c199a657c97c5442dd78b59a6e32e24066ae3c37a5907",
+        "tile_count": 84201
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22724608,
+    "path": "regions/pacific-crest-trail-10-snoqualmie-canada-border/garmin/dist/OpenBareMap-Pacific-Crest-Trail-10-of-10-Glaciers.img",
+    "sha256": "07b51319e1aa0b4493e0abc246d4c774f155ef5300aa19da4bf14445df57c28a"
+  },
+  "geometryReport": {
+    "path": "releases/pacific-crest-trail-10-snoqualmie-canada-border/2.0.1/build-records/pacific-crest-trail-10-snoqualmie-canada-border-geometry/geometry-report.json",
+    "sha256": "ff1f5ce4a0722c588d48a8e2d759fb3f027fed2466da1d77ea6d468abb38c551"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 6132696,
+    "footprintSHA256": "4ba8ca33427e9ef590f217da358f01bf391bd1b98e25c8a7a54d99c14d8cd726",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pacific-crest-trail-10-snoqualmie-canada-border/washington-261204.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-04T21:21:30Z",
+    "sha256": "ab8afaba2846a20971240ea2891968baa155d30dd3665293f17180037a7e9784",
+    "snapshot_date": "2026-12-04",
+    "url": "https://download.geofabrik.de/north-america/us/washington/washington-261204.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 90787670,
+        "path": "regions/pacific-crest-trail-10-snoqualmie-canada-border/android/OpenBareMap-Android.zip",
+        "sha256": "6eb6fe7315644e8b9da36f651e2f0004203ead5793377ba6b3abc95c25a0ced9"
+      },
+      "checksumsSHA256": "7cc71db22ba16d214c85051ef0f218663e144cfab478fb5070b1c01d21a4d149",
+      "manifestSHA256": "8e16d42d19bd11db317f7369546af7fbd3e5dc76b918122527e0fb7a5149506e",
+      "path": "regions/pacific-crest-trail-10-snoqualmie-canada-border/android",
+      "validationSHA256": "e2be81cd570f68caecefcdab1571f1cb6d7b5e1ac9ea06796d58bc7ad06ab88d"
+    },
+    "ios": {
+      "checksumsSHA256": "2feb7ae7a01d7e681202e1efef01ff8deca3442ede56a272f32b8623feb69a97",
+      "manifestSHA256": "5d9c65ed06de8d25f7e94759f2583301e0beae987ef48505ee211f7b18d7693f",
+      "path": "regions/pacific-crest-trail-10-snoqualmie-canada-border/ios",
+      "validationSHA256": "715a7a6b3bbffc60450582a2f9fe553eaeba6463542da28b5a32bf21c24db538"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "pacific-crest-trail-10-snoqualmie-canada-border",
+  "styleSHA256": "53357b8e04d547143d01e137613e89a66914bf2ecd4e211df119b06d93902fbb",
+  "terrainLockSHA256": "b16ca2ce841da47fff358452dfa8d09ef87054e3b6f712593fe1c5ddfaf92c71",
+  "validation": "validation.json"
+}

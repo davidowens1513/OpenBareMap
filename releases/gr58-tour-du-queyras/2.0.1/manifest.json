@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR58 Tour du Queyras circuit, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11661312,
+      "path": "releases/gr58-tour-du-queyras/2.0.1/maps/basemap.mbtiles",
+      "sha256": "67f6865d6a4061c694f1a44aa4c79800e308cf409409aac585b7f51f88775004",
+      "validation": {
+        "empty_tile_count": 12,
+        "logical_tiles_sha256": "f6c6c3ce98b9aa9dac1a7b848cbb996a5d14d1cf7a6e8ee0acef6bc1a581aaab",
+        "tile_count": 660
+      }
+    },
+    "grid": {
+      "bytes": 245760,
+      "path": "releases/gr58-tour-du-queyras/2.0.0/maps/grid.mbtiles",
+      "sha256": "7116c55ca90f09556f757b6a779af3ec3202b340be176784906a849ab2c562f7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6bbfe4d7dbca278ec4bfe37e1557e187b91b8c2facd375bb497b1fdc0fa463ea",
+        "tile_count": 664
+      }
+    },
+    "hillshade": {
+      "bytes": 2207744,
+      "path": "releases/gr58-tour-du-queyras/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b3a919c5328340b82321ba5cc9147944e5781b2735c4b21e1b026b73abbc8f58",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bb2731ccdb4faf72613def27334791e8f05b4fa95a409673940843c1383a7b4b",
+        "tile_count": 65
+      }
+    },
+    "topography": {
+      "bytes": 17846272,
+      "path": "releases/gr58-tour-du-queyras/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "66f78e91e7de62c2a0f0af1b6b0b21539566f309ea61319264ac835bd00819e3",
+      "validation": {
+        "empty_tile_count": 38139,
+        "logical_tiles_sha256": "b6466fefc56d3b20086138b370f0265c9ae0b5d82c1d0cdb51b0e2e2e772dc04",
+        "tile_count": 41300
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6615040,
+    "path": "regions/gr58-tour-du-queyras/garmin/dist/OpenBareMap-GR58-Tour-du-Queyras-Glaciers.img",
+    "sha256": "a50de169a7c56d67f2c585809fdadd4adf8f89f50c474b4a1988ada94f0126b3"
+  },
+  "geometryReport": {
+    "path": "releases/gr58-tour-du-queyras/2.0.1/build-records/gr58-tour-du-queyras-geometry/geometry-report.json",
+    "sha256": "95579751a4c5d73e9f5c8bc80bf16cf85c8bb69b7aa22f45401f2355e4f2636b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 10390175,
+    "footprintSHA256": "2dffe5fdab3f395716e2e0c66454eaecc93f1dfd164a8dfcbacaaba2fa15dfc4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr58-tour-du-queyras/provence-alpes-cote-d-azur-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "bd356d1c7430146b0e5bfe0053ecb142d7d4f50936b91291f1afe633441ab421",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 37195006,
+        "path": "regions/gr58-tour-du-queyras/android/OpenBareMap-Android.zip",
+        "sha256": "d038c4e0c97e4c2e07142d45eb34b898fb17966900aeec2dc60b6f7c6732d483"
+      },
+      "checksumsSHA256": "6c75817851ffcf16ce622b5230b747ae1d2d00b28b04d577db9b5924f9205412",
+      "manifestSHA256": "a1f47bc372b5e2f9cbea169be0a5dfdc47b4646dd67c52638ad061f0d5111a83",
+      "path": "regions/gr58-tour-du-queyras/android",
+      "validationSHA256": "c0773b4a2ba22b229cd05bdbf69cbbf5b49e2abb3614bfbc295c16dbf7770fae"
+    },
+    "ios": {
+      "checksumsSHA256": "e0c1d49b6bf5a69da11ee9728cd7c349ec10d3c9c719cf264624e5af96755b21",
+      "manifestSHA256": "91e5c67ddc9f3c2664ed3539b554f6d99292738ae36f9c600032fd8a2a9d3c64",
+      "path": "regions/gr58-tour-du-queyras/ios",
+      "validationSHA256": "aa02c23d4b6b33141eb23177749249734ce67d00defec4c8a82abc7cdd744f60"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr58-tour-du-queyras",
+  "styleSHA256": "36d74b36e06222353ff85bf3b80bfc8473c74495d1f1d00d57f3079b5b9df514",
+  "terrainLockSHA256": "6bae1449dd7168923505f576425f69b305840582040f9e846dc0e36168dda412",
+  "validation": "validation.json"
+}

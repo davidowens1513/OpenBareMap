@@ -73,9 +73,9 @@
     49.09129139522276
   ],
   "garminFamilyId": 4986,
-  "garminFilename": "OpenBareMap-Pacific-Crest-Trail-10-of-10.img",
+  "garminFilename": "OpenBareMap-Pacific-Crest-Trail-10-of-10-Glaciers.img",
   "garminName": "OpenBareMap PCT 10-10 Snoqualmie-Canada",
-  "garminPackageRevision": "2.0.0-r1",
+  "garminPackageRevision": "2.0.1-glacier-r1",
   "garminTileStartId": 49860001,
   "garminUseSourceOutline": true,
   "garminVersionedDelivery": true,
@@ -96,7 +96,7 @@
   ],
   "label": "Pacific Crest Trail 10/10 Snoqualmie Pass\u2013Canada Border",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-  "mapVersion": "2.0.0",
+  "mapVersion": "2.0.1",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
@@ -121,10 +121,16 @@
       47.427125134928346
     ]
   },
-  "permanentIce": false,
+  "permanentIce": true,
+  "permanentIceLayer": "permanent_ice",
+  "permanentIceSourceNote": "Glacier polygons in the locked OpenStreetMap source were catalogue-audited on 9 December 2026 and are included.",
   "projectedCRS": "EPSG:32610",
   "repairClippedCoastline": true,
   "requireBogFeatures": false,
+  "requiredPermanentIce": [
+    "glacier",
+    "permanent_snow"
+  ],
   "routeCorridor": true,
   "routeOverlayLabel": "Pacific Crest Trail 10/10 Snoqualmie Pass\u2013Canada Border",
   "sourceBaseOverrides": {
@@ -136,7 +142,7 @@
   "sourceSlugs": [
     "washington"
   ],
-  "styleRevision": "2.0.0-pacific-crest-trail-10-r1",
+  "styleRevision": "2.0.1-glacier-r1",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     -122,

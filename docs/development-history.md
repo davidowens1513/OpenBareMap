@@ -2,6 +2,22 @@
 
 This document records the development of OpenBareMap and the structure of its build pipeline. The [main README](../README.md) describes the available map and platform packages.
 
+## 9 December 2026 · Catalogue-wide permanent-ice repair
+
+Audited all 378 published editions against their locked sources and exact map
+footprints. Twenty-eight maps omitted permanent ice despite containing mapped
+glaciers or permanent snowfields. Their iOS, Android and Garmin editions were
+rebuilt without changing accepted terrain or unrelated basemap layers. The
+repair also refreshes the GR5, Pacific Crest Trail and Pacific Northwest Trail
+complete-download sets.
+
+Permanent-ice handling is now fail-closed: source geometry is counted on every
+build, validation rejects an ice-disabled map with detected features, and each
+edition records a machine-readable ice review. High Atlas glacier-tagged
+features are deliberately rendered as permanent snowfields; two El Neverón
+false positives are explicitly excluded by source ID. See the
+[audit and workflow record](regional-editions.md#9-december-2026-catalogue-wide-permanent-ice-audit).
+
 ## 23 November 2026 · Nepal trekking maps
 
 Everest & Khumbu adds the Lukla approaches, Everest Base Camp, Gokyo and the

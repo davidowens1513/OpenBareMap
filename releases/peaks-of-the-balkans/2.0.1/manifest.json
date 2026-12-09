@@ -1,0 +1,106 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Peaks of the Balkans circuit through Albania, Montenegro and Kosovo, including Theth, Valbona, Plav, the Rugova valley and Pej\u00eb.",
+  "datasets": {
+    "basemap": {
+      "bytes": 32940032,
+      "path": "releases/peaks-of-the-balkans/2.0.1/maps/basemap.mbtiles",
+      "sha256": "9cbe37d6dcd92c3b3044d07a1566ca55cf299bc1fee4b09f3bcb2ec67b2199d6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "03decaca3b1f947bbe07d4814a7b123ad92d32b85d13655cd50bb6227faa51b9",
+        "tile_count": 1895
+      }
+    },
+    "grid": {
+      "bytes": 663552,
+      "path": "releases/peaks-of-the-balkans/2.0.0/maps/grid.mbtiles",
+      "sha256": "fd336b882347cebe90181b4fce5b71ef0a7a28bd49ee4ed314930e4e06db2bee",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "32f162b4d482f83a676f6bf3f08005a291a9d87e018628e6c03bb94de68f1f4a",
+        "tile_count": 1884
+      }
+    },
+    "hillshade": {
+      "bytes": 6426624,
+      "path": "releases/peaks-of-the-balkans/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0574306b0eeec448c05a92cc66b5a6e647c323545664d263e2725aa82778a1bb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8fd2ee750ab0bd74c22d3ccffb928aec4b6bc90c241df36c95b7472aede21692",
+        "tile_count": 132
+      }
+    },
+    "topography": {
+      "bytes": 44847104,
+      "path": "releases/peaks-of-the-balkans/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7eaee48f5c137d63d7ae54f8ed859d1a17645c431d8207895d5ee4f7acc57317",
+      "validation": {
+        "empty_tile_count": 36604,
+        "logical_tiles_sha256": "578f96cfc933c9739f943d59a5f211e9d27b42c1022df7b7339bf740cf92819d",
+        "tile_count": 40927
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21600256,
+    "path": "regions/peaks-of-the-balkans/garmin/dist/OpenBareMap-Peaks-of-the-Balkans-Glaciers.img",
+    "sha256": "40870637547af302a160c009e06c34f8784c7cdef6eef8df51223de0688816ea"
+  },
+  "geometryReport": {
+    "path": "releases/peaks-of-the-balkans/2.0.1/build-records/peaks-of-the-balkans-geometry/geometry-report.json",
+    "sha256": "443bb7363eb0106ad68e46234330ec5e3e1e1cf21f5c0f92b6f9156113a10d33"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 14942443,
+    "operation": "Complete-feature bbox extraction with nested relation references, then libosmium sorted merge; duplicate OSM objects resolved by version",
+    "path": "data/regions/peaks-of-the-balkans/peaks-of-the-balkans-261122.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "ede22e9aa318e5c3e4d6540329646783accc444d764d3f0aa04b5edccf15f7cb",
+    "snapshot_date": "2026-11-22",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 89297757,
+        "path": "regions/peaks-of-the-balkans/android/OpenBareMap-Android.zip",
+        "sha256": "90f968e6bba5c494c10d87bbe176c5b48b7bf868d0e2438ea48c34fe43189c97"
+      },
+      "checksumsSHA256": "4535a4dac0d75813f403bcc91a1409ef70ec4a87975c161e6256b7bca7b8be48",
+      "manifestSHA256": "b56ed3c0aaad0a4938f76b44c2f1280ec3382cd45831ef495c47cb1e421b363c",
+      "path": "regions/peaks-of-the-balkans/android",
+      "validationSHA256": "9c8e64d63807752ac55e8e13f4293e288bd3e08633628a1524ba1d33767d4578"
+    },
+    "ios": {
+      "checksumsSHA256": "6d1a3afa8e72d70365a325b2892a94696ed0d27f6aac9d7dbcc51328f13c7286",
+      "manifestSHA256": "82e6949d9b9dd888e7748fbf0bb35a1dd8774a8ab2ab5a532acc27a986d23bf7",
+      "path": "regions/peaks-of-the-balkans/ios",
+      "validationSHA256": "e43346d4cdd887cad5ead4ab141837ae3f61d7b50d422d87313ddce9db95764c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "427f12ff8b49bfebac0a7d453c2f65bd15d6695584b18e6ecee1fdfeed20a36c"
+  },
+  "region": "peaks-of-the-balkans",
+  "styleSHA256": "8446fe4100c73d2743b43667899c7d425b551b74687900a9ae0653c1a5f225b7",
+  "terrainLockSHA256": "4b50d342f27d530b58dcf5b98526c86c592dd664e07642ecd17affa165cfccf8",
+  "validation": "validation.json"
+}

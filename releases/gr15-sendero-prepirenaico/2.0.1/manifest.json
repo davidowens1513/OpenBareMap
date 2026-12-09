@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete GR15 Sendero Prepirenaico and its formal variants from Pont de Suert to the Navarre boundary, with 10 km of offline topographic coverage on each side of the mapped routes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 23633920,
+      "path": "releases/gr15-sendero-prepirenaico/2.0.1/maps/basemap.mbtiles",
+      "sha256": "b5996169c9de6fea759ee95ad7ae1eea9b9548fb80a040c8e1ce9fc8ddf22c88",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "2b1c04d066c561d0d9d5d4b3b9f4f39313a3e33d1cf8f09cd97d8693a25dbf9f",
+        "tile_count": 1730
+      }
+    },
+    "grid": {
+      "bytes": 618496,
+      "path": "releases/gr15-sendero-prepirenaico/2.0.0/maps/grid.mbtiles",
+      "sha256": "f34f88bb2bce4e5cf8504c3e9e6acc78e946e824f796db8539542dbdc4cd56a0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1ce01c737e616f75712bc6cdc5dc0f77e23eb3b15254f5444e3c68f538f367fe",
+        "tile_count": 1697
+      }
+    },
+    "hillshade": {
+      "bytes": 5521408,
+      "path": "releases/gr15-sendero-prepirenaico/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "57ecd24b638d935b05b196631e9f1035a3bc8c7e015d86181ee69ffdd1432736",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7eb8930fd8ca69845570551486f4180ec16d64d857804c3e0b4e8dbbf37f8c11",
+        "tile_count": 152
+      }
+    },
+    "topography": {
+      "bytes": 38682624,
+      "path": "releases/gr15-sendero-prepirenaico/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "105d9ce2ef23071f76e4d98f73c71d51e771c2e179f9c5d2f0fe79787aad08f7",
+      "validation": {
+        "empty_tile_count": 49931,
+        "logical_tiles_sha256": "8bfcc2a06a0ff799789bfff21e5f79e17fe6113ae6168d260bfe71d60fae3856",
+        "tile_count": 54941
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16158720,
+    "path": "regions/gr15-sendero-prepirenaico/garmin/dist/OpenBareMap-GR15-Sendero-Prepirenaico-Glaciers.img",
+    "sha256": "2a2a33290a6526e56eee6ce26320b1405954ee337d596c236975aca88ee06c22"
+  },
+  "geometryReport": {
+    "path": "releases/gr15-sendero-prepirenaico/2.0.1/build-records/gr15-sendero-prepirenaico-geometry/geometry-report.json",
+    "sha256": "4140b633809e8e64da46a2a7130b71dac7842854c79c42377bf40447581742e7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.1",
+  "osm": {
+    "bytes": 16608065,
+    "footprintSHA256": "d7458ca0590d68d74b5f25e579e1d8645bd649eb75b9462334e10fdb071ea4c0",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr15-sendero-prepirenaico/gr15-sendero-prepirenaico-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "91a970192896cdd38b99b404da7826d0dc06728912ec79aceb692844b7366e84",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 74195629,
+        "path": "regions/gr15-sendero-prepirenaico/android/OpenBareMap-Android.zip",
+        "sha256": "8a046cdd0470fb69e63a702f7ab06758e13717b1cc66b6e674ec1a30141d9eb7"
+      },
+      "checksumsSHA256": "ee80c379634d603cb7f03ac273f8070ed827d687fb3336bb10cac94ca8a61988",
+      "manifestSHA256": "bdc5401208cdb27903b46764ceaf74bdfaccac1bd30d233efd39b63523977033",
+      "path": "regions/gr15-sendero-prepirenaico/android",
+      "validationSHA256": "9b2247d0c9e6c41a9639217fccb6e23f20276d14ead1836479c7bf1f1d252cae"
+    },
+    "ios": {
+      "checksumsSHA256": "f5c183021d6386d82a4993868f01e4ad6763a98fbdc267fe1f0be342ab1a1ca2",
+      "manifestSHA256": "df5a7dd04024a935c991d3e0a2b97935e5d0f73662581156a6ea720e538ac9aa",
+      "path": "regions/gr15-sendero-prepirenaico/ios",
+      "validationSHA256": "05819eb93bcf1979f210f9b50d89c8315b16b2fb9237c9d6e173e57a6d26f158"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr15-sendero-prepirenaico",
+  "styleSHA256": "30313b712e873d19470dccac54997bf055dc39012a18a2780fc99009568cd413",
+  "terrainLockSHA256": "9afd87892a7050ff05b67b46da6bcf5842b9b43f0b5db94701581161aa0eda57",
+  "validation": "validation.json"
+}
