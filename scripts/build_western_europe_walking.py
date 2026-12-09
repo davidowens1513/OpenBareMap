@@ -72,7 +72,8 @@ def build(region, log):
     if not (output / 'preview/manifest.json').is_file():
         run(log, 'scripts/build_web_previews.py', '--regions', region, '--output', output / 'preview',
             '--cached-preview', ROOT / 'work/camino-primitivo-release/preview',
-            '--origin', f'https://downloads.appsbyonzy.dev/OpenBareMap/{region}/2.0.0/preview')
+            '--origin', (f'https://downloads.appsbyonzy.dev/OpenBareMap/{region}/'
+                         f'{profile(region)["mapVersion"]}/preview'))
 
 
 def main():
