@@ -10,7 +10,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from build_region_geometry import permanent_ice_class
 from garmin.prepare_inputs import features as garmin_features
-from regions import CANADIAN_ROCKIES_REGIONS, PERMANENT_ICE, region_style
+from regions import (CANADIAN_ROCKIES_REGIONS, PERMANENT_ICE,
+                     PERMANENT_ICE_POLICIES, profile, region_style)
 
 
 class PermanentIceTests(unittest.TestCase):
@@ -65,3 +66,25 @@ class PermanentIceTests(unittest.TestCase):
         layers = {layer['id']: layer for layer in region_style('high-tatras')['layers']}
         self.assertNotIn('glacier', layers)
         self.assertEqual(layers['permanent_snow']['source-layer'], 'permanent_ice')
+
+    def test_catalogue_ice_policy_is_fail_closed(self):
+        enabled = {
+            region: policy for region, policy in PERMANENT_ICE_POLICIES.items()
+            if policy.get('permanentIce')
+        }
+        self.assertGreaterEqual(len(enabled), 23)
+        for region, policy in enabled.items():
+            with self.subTest(region=region):
+                edition = profile(region)
+                self.assertTrue(edition['permanentIce'])
+                self.assertEqual(edition['requiredPermanentIce'],
+                                 policy['requiredPermanentIce'])
+                self.assertTrue(edition['permanentIceSourceNote'])
+
+    def test_reviewed_picos_false_positive_is_explicit(self):
+        for region in ('picos-de-europa', 'camino-lebaniego-vadiniense'):
+            with self.subTest(region=region):
+                edition = profile(region)
+                self.assertFalse(edition['permanentIce'])
+                self.assertEqual(edition['permanentIceExcludedOSMIds'],
+                                 [1201814787])

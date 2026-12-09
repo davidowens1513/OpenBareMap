@@ -132,6 +132,20 @@ class CollectionPublicationTests(unittest.TestCase):
             with patch.object(delivery, 'public_bytes', return_value=(website / 'site/index.html').read_bytes()):
                 delivery.verify_site('appsbyonzy', website, website, 137, 'release')
 
+    def test_cloudflare_email_protection_is_reversed_for_exact_page_checks(self):
+        encoded = '2445545457465d4b4a5e5d644349454d480a474b49'
+        transformed = (
+            '<footer><a href="/cdn-cgi/l/email-protection#' + encoded + '">'
+            '<span class="__cf_email__" data-cfemail="' + encoded + '">'
+            '[email&#160;protected]</span></a></footer>'
+            '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/'
+            'cloudflare-static/email-decode.min.js"></script>'
+        ).encode()
+        self.assertEqual(
+            delivery.undo_cloudflare_email_protection(transformed),
+            b'<footer><a href="mailto:appsbyonzy@gmail.com">appsbyonzy@gmail.com</a></footer>',
+        )
+
     def test_openbaremap_site_verification_compares_generated_topic_pages(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)

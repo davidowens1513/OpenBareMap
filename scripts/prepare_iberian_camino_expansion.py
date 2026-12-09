@@ -297,6 +297,15 @@ def main():
                                  edition['stops'][-1]: list(STOPS[edition['stops'][-1]][1:])},
             validationAnchors={key: list(stop[1:]) for key, stop in stop_records.items()},
         )
+        if edition['slug'] == 'camino-lebaniego-vadiniense':
+            profile.update(
+                permanentIceExcludedOSMIds=[1201814787],
+                permanentIceSourceNote=(
+                    'El Neverón (OSM way 1201814787) was reviewed on 9 December 2026 and '
+                    'excluded: it represents remnant seasonal ice patches rather than a '
+                    'confirmed perennial glacier or permanent snowfield.'
+                ),
+            )
         write(out / 'region.json', profile)
         print(f'{edition["label"]}: {sum(geometry.length for _, geometry in selected) / 1000:,.1f} km displayed, {corridor.area / 1e6:,.1f} km²')
 

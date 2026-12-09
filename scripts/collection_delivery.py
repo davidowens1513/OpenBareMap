@@ -68,6 +68,34 @@ def public_bytes(url):
     return capture('curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '45', url)
 
 
+def undo_cloudflare_email_protection(content):
+    """Restore only Cloudflare's deterministic email-obfuscation rewrite.
+
+    Cloudflare applies this managed transformation at the custom-domain edge,
+    after Pages has served the reviewed file.  Decode it before byte comparison
+    so a real content difference still fails publication.
+    """
+    pattern = re.compile(
+        rb'<a href="/cdn-cgi/l/email-protection#[0-9a-fA-F]+">'
+        rb'<span class="__cf_email__" data-cfemail="([0-9a-fA-F]+)">'
+        rb'\[email&#160;protected\]</span></a>'
+    )
+
+    def restore(match):
+        encoded = bytes.fromhex(match.group(1).decode())
+        if len(encoded) < 2:
+            raise ValueError('Cloudflare email-protection payload is empty')
+        address = bytes(value ^ encoded[0] for value in encoded[1:])
+        return b'<a href="mailto:' + address + b'">' + address + b'</a>'
+
+    content = pattern.sub(restore, content)
+    return re.sub(
+        rb'<script data-cfasync="false" src="/cdn-cgi/scripts/[^"<>]+/'
+        rb'cloudflare-static/email-decode\.min\.js"></script>',
+        b'', content,
+    )
+
+
 def preflight(website, worldwide, *, sources):
     if sources:
         check_geofabrik()
@@ -189,7 +217,7 @@ def verify_site(site, website, output, count, revision):
             source = website / site / path.lstrip('/')
             if source.is_dir():
                 source /= 'index.html'
-            if published[path] != source.read_bytes():
+            if undo_cloudflare_email_protection(published[path]) != source.read_bytes():
                 raise ValueError(f'Public page differs from the staged site: {origin}{path}')
         sitemap = published['/sitemap.xml']
         plan = json.loads((output / 'release-plan.json').read_text())
@@ -220,7 +248,7 @@ def deploy_sites(output, website, wrangler, projects):
                     archive.extractall(directory)
                 subprocess.run([*wrangler, 'pages', 'deploy', '.', '--project-name', project],
                                cwd=directory, check=True)
-            for attempt in range(3):
+            for attempt in range(8):
                 try:
                     # Do not reuse the pre-deployment cache-buster. A Pages
                     # Worker can briefly retain that response while the new
@@ -228,9 +256,9 @@ def deploy_sites(output, website, wrangler, projects):
                     verify_site(site, website, output, count, f'{revision}-{attempt + 1}')
                     break
                 except (ValueError, subprocess.CalledProcessError):
-                    if attempt == 2:
+                    if attempt == 7:
                         raise
-                    time.sleep(3)
+                    time.sleep(min(2 ** attempt, 10))
         print(f'Verified live Pages site {SITES[site]}', flush=True)
 
 
