@@ -63,7 +63,7 @@ class CollectionPublicationTests(unittest.TestCase):
         self.assertIn('href="https://baregps.com/apps/worldwide/setup/#iphone">iPhone setup guide</a>', page)
         self.assertIn('href="https://baregps.com/apps/worldwide/setup/#android">Android setup guide</a>', page)
         self.assertIn('Download Android bundle', page)
-        self.assertIn('href="/sets/">Map sets</a>', page)
+        self.assertNotIn('href="/sets/">Map sets</a>', page)
         self.assertIn('© 2026 Apps by Onzy', page)
         self.assertIn('OpenStreetMap data and licence', page)
         self.assertNotIn('OpenBareMap project and source', page)

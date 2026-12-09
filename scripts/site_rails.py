@@ -4,7 +4,6 @@
 def openbaremap_header(current=None):
     links = (
         ('maps', '/maps/', 'All map areas'),
-        ('sets', '/sets/', 'Map sets'),
         ('install', '/install/', 'Installation help'),
         (None, 'https://baregps.com/', 'BareGPS apps'),
     )

@@ -482,7 +482,7 @@ def page_shell(title, description, canonical, eyebrow, heading, lede, content):
   <title>{escape(title)} | OpenBareMap</title>
 </head>
 <body>
-{openbaremap_header('sets')}
+{openbaremap_header()}
   <main class="wrap explore-page map-set-page" id="main">
     <header class="explore-header"><p class="eyebrow">{escape(eyebrow)}</p><h1>{escape(heading)}</h1><p class="lede">{escape(lede)}</p></header>
     {content}
