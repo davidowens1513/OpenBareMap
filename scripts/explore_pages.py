@@ -6,6 +6,7 @@ from pathlib import Path
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
 from regions import UK_IRELAND_TRAILS, profile
+from site_rails import openbaremap_footer, openbaremap_header
 
 
 EXPLORE_ROUTES = ('caminos', 'islands', 'long-distance-walks', 'national-parks')
@@ -342,13 +343,7 @@ def render_topic(route, available, countries):
   <title>{escape(topic['title'])} | OpenBareMap</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap topbar">
-      <a class="brand" href="/"><img src="/assets/openbaremap.png" width="32" height="32" alt="">OpenBareMap</a>
-      <nav aria-label="Main navigation"><a href="/maps/">All map areas</a> <a href="/sets/">Map sets</a> <a href="/install/">Installation help</a> <a href="https://baregps.com/">BareGPS apps</a></nav>
-    </div>
-  </header>
+{openbaremap_header()}
   <main class="wrap explore-page" id="main">
     <header class="explore-header">
       <p class="eyebrow">{escape(topic['eyebrow'])}</p>
@@ -359,10 +354,7 @@ def render_topic(route, available, countries):
     </header>
     {groups}
   </main>
-  <footer><div class="wrap">
-    <a href="https://github.com/davidowens1513/OpenBareMap">OpenBareMap project and source</a>
-    <a href="https://www.openstreetmap.org/copyright">OpenStreetMap data and licence</a>
-  </div></footer>
+{openbaremap_footer()}
 </body>
 </html>
 '''

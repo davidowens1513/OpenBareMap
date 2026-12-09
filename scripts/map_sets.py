@@ -4,6 +4,8 @@ from html import escape
 from pathlib import Path
 import re
 
+from site_rails import openbaremap_footer, openbaremap_header
+
 from regions import (APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      AUSTRALIAN_ALPS_WALKING_TRACK, BIBBULMUN_TRACK,
                      CONTINENTAL_DIVIDE_TRAIL, GR5, GR131, HEYSEN_TRAIL,
@@ -480,16 +482,12 @@ def page_shell(title, description, canonical, eyebrow, heading, lede, content):
   <title>{escape(title)} | OpenBareMap</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap topbar">
-    <a class="brand" href="/"><img src="/assets/openbaremap.png" width="32" height="32" alt="">OpenBareMap</a>
-    <nav aria-label="Main navigation"><a href="/maps/">All map areas</a> <a href="/sets/">Map sets</a> <a href="/install/">Installation help</a> <a href="https://baregps.com/">BareGPS apps</a></nav>
-  </div></header>
+{openbaremap_header('sets')}
   <main class="wrap explore-page map-set-page" id="main">
     <header class="explore-header"><p class="eyebrow">{escape(eyebrow)}</p><h1>{escape(heading)}</h1><p class="lede">{escape(lede)}</p></header>
     {content}
   </main>
-  <footer><div class="wrap"><a href="https://github.com/davidowens1513/OpenBareMap">OpenBareMap project and source</a><a href="https://www.openstreetmap.org/copyright">OpenStreetMap data and licence</a></div></footer>
+{openbaremap_footer()}
 </body>
 </html>
 '''

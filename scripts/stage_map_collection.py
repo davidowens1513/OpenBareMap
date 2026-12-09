@@ -29,6 +29,7 @@ from map_sets import MAP_SETS, MAP_SET_URLS, member_set_links, render_map_set_pa
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
+from site_rails import openbaremap_footer, openbaremap_header
 from stage_mountain_editions import PUBLIC, download_row, publish, stage, stage_website_archive
 from stage_worldwide_trekking import merge_worldwide_catalogue
 
@@ -130,16 +131,16 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
         'developer bundles now, but it is not yet present in the live BareGPS Worldwide catalogue. '
         'It will appear after the compatible iPhone, iPad and Android releases are live.</p>'
         '<p><a href="https://baregps.com/apps/worldwide/">Find BareGPS Worldwide</a> · '
-        '<a href="/install/#iphone">iPhone setup guide</a> · '
-        '<a href="/install/#android">Android setup guide</a></p></article>'
+        '<a href="https://baregps.com/apps/worldwide/setup/#iphone">iPhone setup guide</a> · '
+        '<a href="https://baregps.com/apps/worldwide/setup/#android">Android setup guide</a></p></article>'
         if catalogue_deferred else
         f'<article class="card"><h3>BareGPS Worldwide for iPhone and Android.</h3><ol>'
         f'<li>Open <strong>Settings</strong> in BareGPS Worldwide.</li>'
         f'<li>Open <strong>OpenBareMap Downloads</strong> and select <strong>{label}</strong> · '
         f'{format_megabytes(ios["bytes"])}.</li><li>Download the region in the app over Wi-Fi.</li>'
         f'</ol><p><a href="https://baregps.com/apps/worldwide/">Find BareGPS Worldwide</a> · '
-        f'<a href="/install/#iphone">iPhone setup guide</a> · '
-        f'<a href="/install/#android">Android setup guide</a></p></article>'
+        f'<a href="https://baregps.com/apps/worldwide/setup/#iphone">iPhone setup guide</a> · '
+        f'<a href="https://baregps.com/apps/worldwide/setup/#android">Android setup guide</a></p></article>'
     )
     memberships = member_set_links(region)
     memberships_line = f'\n        {memberships}' if memberships else ''
@@ -149,21 +150,21 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Free offline OpenBareMap for {label}. {coverage}">
-  <meta name="theme-color" content="#146b35">
+  <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="{SITE_URL}/maps/{region}/">
   <link rel="stylesheet" href="../area.css?v=20261208-map-set-links">
   <title>{label} Offline Hiking Map for Garmin &amp; BareGPS | OpenBareMap</title>
 </head>
 <body>
-  <header><div class="wrap topbar"><a class="brand" href="/"><img src="/assets/openbaremap.png" width="34" height="34" alt=""><span class="brand-label"><span>Apps by Onzy<span aria-hidden="true"> ↗</span></span> <span>- OpenBareMap</span></span></a><nav aria-label="Main navigation"><a href="/maps/">All maps</a> <a href="/install/">Installation help</a></nav></div></header>
-  <main class="wrap">
+{openbaremap_header('maps')}
+  <main class="wrap" id="main">
     <div class="hero">
       <section aria-labelledby="page-title">
         <p class="eyebrow">OpenBareMap · {country}</p>
         <h1 id="page-title">{label} offline hiking map</h1>
         <p class="lede">Free offline topographic mapping for compatible Garmin devices and BareGPS Worldwide.</p>
         <p class="version">Version {metadata['mapVersion']} · mobile build r3 / Garmin build {metadata['garminPackageRevision']}</p>
-        <div class="hero-actions"><a class="button" href="#download">Get the offline map</a><a href="{preview}">Open interactive map</a></div>{memberships_line}
+        <div class="hero-actions"><a class="button" href="#download">Get the offline map</a><a href="{preview}">Explore this map online</a></div>{memberships_line}
       </section>
       <section class="hero-coverage" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Map coverage and detail</h2>
@@ -180,7 +181,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
       <details class="card developers"><summary>iOS and Android bundles for app developers</summary><ul><li><a href="{escape(ios['url'], quote=True)}">Download iOS bundle</a> · {format_megabytes(ios['bytes'])} · <a href="{escape(ios['instructionsURL'], quote=True)}">iOS bundle instructions</a></li><li><a href="{escape(android['url'], quote=True)}">Download Android bundle</a> · {format_megabytes(android['bytes'])} · <a href="{escape(android['instructionsURL'], quote=True)}">Android bundle instructions</a></li></ul></details>
     </section>
   </main>
-  <footer><div class="wrap"><a href="https://github.com/davidowens1513/OpenBareMap">OpenBareMap project and source</a><a href="https://www.openstreetmap.org/copyright">OpenStreetMap data and licence</a></div></footer>
+{openbaremap_footer('map')}
 </body>
 </html>
 '''

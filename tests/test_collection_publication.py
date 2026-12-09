@@ -60,9 +60,13 @@ class CollectionPublicationTests(unittest.TestCase):
             page = area_page('test-region', entries, {'test-region': 'Test Country'},
                              '© OpenStreetMap contributors')
         self.assertIn('<h3>BareGPS Worldwide for iPhone and Android.</h3>', page)
-        self.assertIn('href="/install/#iphone">iPhone setup guide</a>', page)
-        self.assertIn('href="/install/#android">Android setup guide</a>', page)
+        self.assertIn('href="https://baregps.com/apps/worldwide/setup/#iphone">iPhone setup guide</a>', page)
+        self.assertIn('href="https://baregps.com/apps/worldwide/setup/#android">Android setup guide</a>', page)
         self.assertIn('Download Android bundle', page)
+        self.assertIn('href="/sets/">Map sets</a>', page)
+        self.assertIn('© 2026 Apps by Onzy', page)
+        self.assertIn('OpenStreetMap data and licence', page)
+        self.assertNotIn('OpenBareMap project and source', page)
 
     def test_apps_homepage_uses_non_exact_map_count_wording(self):
         page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'
