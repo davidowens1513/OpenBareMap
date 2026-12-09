@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete implemented GR131 El Bast\u00f3n across La Palma from Puerto de Tazacorte to Fuencaliente, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10256384,
+      "path": "releases/gr131-6-la-palma/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4b407c4d93ad11b2be299e1f4867b43a0cdc63094916a18d6c3d9ac559363795",
+      "validation": {
+        "empty_tile_count": 100,
+        "logical_tiles_sha256": "90828c97c1bbc8f4874f0c6abd7c711f9a3b41e3d7a9b38b2068d52d05417afc",
+        "tile_count": 386
+      }
+    },
+    "grid": {
+      "bytes": 184320,
+      "path": "releases/gr131-6-la-palma/2.0.0/maps/grid.mbtiles",
+      "sha256": "04ceaa94935f75fcadf3b519e69fd8877e42495b7be9ff803a355cf59d5aa549",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cd88df670c97ce21294acd8da2130dff2b92571b6d050891e91bbc89f0e9a8f5",
+        "tile_count": 443
+      }
+    },
+    "hillshade": {
+      "bytes": 856064,
+      "path": "releases/gr131-6-la-palma/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0a4784ebb06ac8dc455fce10c7e72fe9318cec5df8209ecda63c9064a4a80220",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3341015106e58a76e1d37a08a1da311477089126881af87196df90da36658e01",
+        "tile_count": 48
+      }
+    },
+    "topography": {
+      "bytes": 6819840,
+      "path": "releases/gr131-6-la-palma/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c34ba4b76fbf38283406a698da212e52c4adeecb8cd74b7b46327b15646d8bb6",
+      "validation": {
+        "empty_tile_count": 2066,
+        "logical_tiles_sha256": "b4f9e0c2e2764e92eabb7e368d383e73a064d2905f776f7b21652412a42a6160",
+        "tile_count": 2461
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4382720,
+    "path": "regions/gr131-6-la-palma/garmin/dist/OpenBareMap-GR131-6-Puerto-de-Tazacorte-Fuencaliente.img",
+    "sha256": "a2ed6965d7264e4a8d9b4764520b90e24c1f679ed8c97fc2df31adb22f1849f7"
+  },
+  "geometryReport": {
+    "path": "build/gr131-6-la-palma-geometry/geometry-report.json",
+    "sha256": "517459e37926424e0863402751bea1c39e379913305a5ebb3c4244b3792ac1b8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8263460,
+    "footprintSHA256": "560e98ae147243843b61e64c17771fe154506d5a7135c09b13762897b91d0c75",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr131-6-la-palma/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "ed9055f444a79603413d89d58fab8db00527b3339d7534c6ec2cad0538f2189a",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22800599,
+        "path": "regions/gr131-6-la-palma/android/OpenBareMap-Android.zip",
+        "sha256": "79a81709bbbec7ca602a6e77299fb4bb5ef4ee51ba9c8a75e65edf4bd02dd0ad"
+      },
+      "checksumsSHA256": "2e2cdb0e743cfacc57e454947a31ee7e5ea366725be603d85d564444b7dbb577",
+      "manifestSHA256": "13637795dbfa6965725497b83f64a558e71807f9ec5ae6e1241e006f296ca39d",
+      "path": "regions/gr131-6-la-palma/android",
+      "validationSHA256": "b14006fe417ff768130d20b79206ce48b7f8810762ffb07a81a4d4473170af22"
+    },
+    "ios": {
+      "checksumsSHA256": "4407fc016e26f1111b01ddd4e76ccf0e7848c2724a9302c5d71f8e6bada38e89",
+      "manifestSHA256": "b8e554477e89eaff959c55ba0c08382cff7d4009c3a66b4c6cc3feecf518cad3",
+      "path": "regions/gr131-6-la-palma/ios",
+      "validationSHA256": "963e9f7ac1ad8a993c8051cd4f9d7e7204bc48d8e802d713d58aa78c64d9ec82"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr131-6-la-palma",
+  "styleSHA256": "a6ab657faf726681b05a50cea6196ae929e49ca78b3be658dab2eb54ee585df2",
+  "terrainLockSHA256": "07443467cfc0f50a6d2369c92ad857b97633ce7af64097daf51f59008317cdc8",
+  "validation": "validation.json"
+}

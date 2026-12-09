@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.4787096976755745,
+    44.80775673360377,
+    7.168580308422871,
+    45.55991740054192
+  ],
+  "contextEnvelope": [
+    6.4787096976755745,
+    44.80775673360377,
+    7.168580308422871,
+    45.55991740054192
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 46178,
+    "path": "regions/gr5-3-tignes-briancon/garmin/render-coverage.geojson",
+    "sha256": "a89023c24a5de3ead2fc18fd736f34b738a0f06782fb1ec3cfae44a4f2c39536"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr5-3-tignes-briancon/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "151c6aef0855d0869dbb0ef0c70873ee00ab11d2f1577502470e0b558e4f2aeb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      6.671046500000001,
+      45.202346399999996
+    ],
+    "middle": [
+      6.829714225571419,
+      45.33140973984832
+    ],
+    "start": [
+      6.977754700000002,
+      45.4456045
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr5-3-tignes-briancon",
+  "transparentNativeMap": true
+}

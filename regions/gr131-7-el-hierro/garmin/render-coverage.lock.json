@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -18.248427923354047,
+    27.614047747755535,
+    -17.793550759849328,
+    27.914573539662502
+  ],
+  "contextEnvelope": [
+    -18.248427923354047,
+    27.614047747755535,
+    -17.793550759849328,
+    27.914573539662502
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 25620,
+    "path": "regions/gr131-7-el-hierro/garmin/render-coverage.geojson",
+    "sha256": "56b6734350f6251c51f11e6b9fae272dd24392217d07f784598cc180bcd58fe7"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr131-7-el-hierro/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "93ce5d905cb697d69f44a96177d3969f4740cfac6079a9c15d2c705e7a1dc9af"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -18.1332718,
+      27.70421839999999
+    ],
+    "middle": [
+      -18.016410645861672,
+      27.72744798930109
+    ],
+    "start": [
+      -17.8949653,
+      27.82435
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr131-7-el-hierro",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete six-stage GR141 Gran Senda de la Serran\u00eda de Ronda circuit, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6877184,
+      "path": "releases/gr141-serrania-de-ronda/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a464220e980c413d14374abad4ae4690b3a664962ab2de9c01912a427c2456d0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fe33788dc8859acd605de29bbac78d28c43260abd05feb09446aebcd0754f9c2",
+        "tile_count": 480
+      }
+    },
+    "grid": {
+      "bytes": 184320,
+      "path": "releases/gr141-serrania-de-ronda/2.0.0/maps/grid.mbtiles",
+      "sha256": "5c9cc35b7dbc31a70b9845b40581f1b77052c5a6ba9e3249de988019733f1f24",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0674de886e8b01bfdd202dfbabd3a589ba5f939acd6dc0fa2841387701a7258f",
+        "tile_count": 466
+      }
+    },
+    "hillshade": {
+      "bytes": 1437696,
+      "path": "releases/gr141-serrania-de-ronda/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5132268d6535477c791c333917f002bb1213813cb3b7970d33869637d7379425",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2725414db85cf4dff4056c3c37e27e8303ad504738a9b3de7c6bc84b5b4fec5e",
+        "tile_count": 48
+      }
+    },
+    "topography": {
+      "bytes": 9236480,
+      "path": "releases/gr141-serrania-de-ronda/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0bdcdd625a21f1d7b6af9e922ebb9c94d8bdafd206217ac4c5c151bedc3e8320",
+      "validation": {
+        "empty_tile_count": 21110,
+        "logical_tiles_sha256": "5dec128745576ca6bb00717c36beba20ebefcff1b492fc15ff38dc88d52de104",
+        "tile_count": 22951
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3805184,
+    "path": "regions/gr141-serrania-de-ronda/garmin/dist/OpenBareMap-GR141-Gran-Senda-de-la-Serrania-de-Ronda.img",
+    "sha256": "722a017b14da4bcd0f0b1fb4e71b10e6046f691dee963bb04e2c05946217d576"
+  },
+  "geometryReport": {
+    "path": "build/gr141-serrania-de-ronda-geometry/geometry-report.json",
+    "sha256": "8f288b3796c4ad3618ffcd296b24ed365e68fda6b1d0cc42fedd9e9d807e5640"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17518463,
+    "footprintSHA256": "f63f1c01cc040a74b92b6427d73042bdb703764c95efe0a54b5e6593b7f3b6bc",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr141-serrania-de-ronda/spain-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "45c76375e36e28208a430f0e439e795227ac9051f0cba73de0b0a8ad9c8c0bfc",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22405462,
+        "path": "regions/gr141-serrania-de-ronda/android/OpenBareMap-Android.zip",
+        "sha256": "9be6fe081af589f68f5932adb68f4ef8d88f8bcaca45d362714d38e0c698517e"
+      },
+      "checksumsSHA256": "88e673b2509ccca6f4400ce75d4bb3756b879b1250a63400b44a2ec8bdbaa308",
+      "manifestSHA256": "5b83d106fc4b3094e2541c912a62481a12ad386feb47cea17dad150706a483e5",
+      "path": "regions/gr141-serrania-de-ronda/android",
+      "validationSHA256": "fdf56c91c67f927a8c2d7e781927dfa7f347ec82e665c748e9d0927cfc47286e"
+    },
+    "ios": {
+      "checksumsSHA256": "e58af83d71d211ec169c06d6944e3d807df9e5438dc05cf7e817522d346d4ee8",
+      "manifestSHA256": "69f38f82cfbdaa3b3f69e73626f3322d93d4598e971f6c6aa198e681b7c08039",
+      "path": "regions/gr141-serrania-de-ronda/ios",
+      "validationSHA256": "d62611f3ec7faa9091f4499e16504b1a3bdd9fd64541705576a120a811bab2c6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr141-serrania-de-ronda",
+  "styleSHA256": "1589cd0310a1a8bde6b94ca14867cd84ec039f80942bbafe1971bb052e5a39cf",
+  "terrainLockSHA256": "2a5b6d0523458b5ff7e360e79de18211633eb26367bf95bd2baee29d19c0320b",
+  "validation": "validation.json"
+}

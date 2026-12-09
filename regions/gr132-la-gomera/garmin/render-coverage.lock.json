@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -17.43953156599171,
+    27.938704116188532,
+    -17.006534377508235,
+    28.29757171518039
+  ],
+  "contextEnvelope": [
+    -17.43953156599171,
+    27.938704116188532,
+    -17.006534377508235,
+    28.29757171518039
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 26568,
+    "path": "regions/gr132-la-gomera/garmin/render-coverage.geojson",
+    "sha256": "755f9a5a359e57c0ca10350fce592f7576e9e9fb1cfe839eca5ce913eab81986"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr132-la-gomera/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "18e2f4f037d3af9223bdfb3664d4efe379ed77964d056aaad4acd2fe6a628593"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -17.2377522,
+      28.1872303
+    ],
+    "middle": [
+      -17.218156169325194,
+      28.05086054898027
+    ],
+    "start": [
+      -17.2377522,
+      28.1872303
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr132-la-gomera",
+  "transparentNativeMap": true
+}

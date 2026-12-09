@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The implemented GR131 Camino Natural de Fuerteventura from Corralejo towards Punta de Jand\u00eda, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7012352,
+      "path": "releases/gr131-2-fuerteventura/2.0.0/maps/basemap.mbtiles",
+      "sha256": "14323e0fe1e3b1fe0d66593c99349073a67ef4c85df8b3be779bf51705c75c56",
+      "validation": {
+        "empty_tile_count": 24,
+        "logical_tiles_sha256": "91e20d12713c3350b76607703326d5eb91f71cfcda06e309681e2076c1220691",
+        "tile_count": 644
+      }
+    },
+    "grid": {
+      "bytes": 356352,
+      "path": "releases/gr131-2-fuerteventura/2.0.0/maps/grid.mbtiles",
+      "sha256": "33a7c57c08261cf84d2350d9b2f69646c7cac3a9e652e62609d856ec91e67282",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5901f91dc5ea4d4ee529374dc65fb98f6d5f59ed2da001f474e07cfd2d2ec859",
+        "tile_count": 919
+      }
+    },
+    "hillshade": {
+      "bytes": 1363968,
+      "path": "releases/gr131-2-fuerteventura/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "22745d0b62aa4d2a4ed1595fab255ac9c6004b5e74b1b53157c6ba800db418ff",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "83d032b3c5602ed7394e1f22fb0d5571d64f4a5858bb53804e73f1c7ce99502d",
+        "tile_count": 98
+      }
+    },
+    "topography": {
+      "bytes": 6320128,
+      "path": "releases/gr131-2-fuerteventura/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "64f8a75dfd88fcac9c9a4893a124fb04f7936d939ddb12383ac50748614d8f23",
+      "validation": {
+        "empty_tile_count": 13317,
+        "logical_tiles_sha256": "16d0a5db35c03a2f16bf2271b66944d763a6d319d8a8df121660e2e012426293",
+        "tile_count": 14682
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3921920,
+    "path": "regions/gr131-2-fuerteventura/garmin/dist/OpenBareMap-GR131-2-Corralejo-Punta-de-Jandia.img",
+    "sha256": "9ebd17ce286427af96b48a35004e50638338231cff2a2a386a1b015ecaacecb4"
+  },
+  "geometryReport": {
+    "path": "build/gr131-2-fuerteventura-geometry/geometry-report.json",
+    "sha256": "8c27d0d8b4bb922f562accda1c39721a133bcffc17b6b764d3106653e927ebf4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4786973,
+    "footprintSHA256": "74cb2cf45815615e4014e9421e77bc1b85417fac0dd9ee9771eb9aae4370c14a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr131-2-fuerteventura/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "a4e078da0ef6039cfc74a460be67c1d0097b6027a4c01631e3d9c14b000e85f9",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20080826,
+        "path": "regions/gr131-2-fuerteventura/android/OpenBareMap-Android.zip",
+        "sha256": "18ce1bef72501ef5b3b2f12f11041f9a88378a2a682817ef726d89093822d0f7"
+      },
+      "checksumsSHA256": "5cb9cc671902ded1a23e0a8f3c50c093d06389a6f5590e0843087c25e51a2195",
+      "manifestSHA256": "dcc591ff9a553f26cc3836c4e371ba171d6c52c98586e92ce2cc61b3884a7141",
+      "path": "regions/gr131-2-fuerteventura/android",
+      "validationSHA256": "6521f55152e961dfcbe9c52dd873c81d3f9e4b4eeb948e252ff6465072197b57"
+    },
+    "ios": {
+      "checksumsSHA256": "f8a6eff689fe4f547b4a01cf42585ec3ee2497c3f0c8b431c1a3a989109f02b1",
+      "manifestSHA256": "7db79bbb914264ad120a3ab91d21762155fd3f5c72a934682fac553a39994ffe",
+      "path": "regions/gr131-2-fuerteventura/ios",
+      "validationSHA256": "ba68de1e7f136ec1ce4eccf33296b36b09bcea4613e42b23e2b781a007fd6cc8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr131-2-fuerteventura",
+  "styleSHA256": "ff0f2a5592fda3326b58e6f89989abf1a4ab14b5c7c3953203c3f2456f6d4f93",
+  "terrainLockSHA256": "975771fc15a3720b1188fd4e7b2b2cb9ebba6ba4ff92e3bad2be829d40afc36f",
+  "validation": "validation.json"
+}

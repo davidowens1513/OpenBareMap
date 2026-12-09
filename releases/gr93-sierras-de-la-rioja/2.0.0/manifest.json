@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete implemented GR93 Sierras de La Rioja, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13344768,
+      "path": "releases/gr93-sierras-de-la-rioja/2.0.0/maps/basemap.mbtiles",
+      "sha256": "56a776332ff8c61be8ce56e8eb61cb9644d73f08ca20215adb7b44aac645621f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ed458f548bee03d76ef4813a6cd4e0321b43d6047c4d3b35607679b1a9cb514",
+        "tile_count": 1457
+      }
+    },
+    "grid": {
+      "bytes": 495616,
+      "path": "releases/gr93-sierras-de-la-rioja/2.0.0/maps/grid.mbtiles",
+      "sha256": "d588f392faa34a443581901c2bd5fd2dd8440c6058ecf3dd99286406451d3082",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4b457dbbebd5e0560a8055ef3d2e2a0c1fb346bf575e44e8af9b818d0c5b8802",
+        "tile_count": 1419
+      }
+    },
+    "hillshade": {
+      "bytes": 4149248,
+      "path": "releases/gr93-sierras-de-la-rioja/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a84b5b4d12b1603a5a2d69e94047d386b8460677c8f6038fec70cf8203a75593",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21bbc06b877d2cf996a952cc831ecc93669943304fb060e0a79df7609b017263",
+        "tile_count": 129
+      }
+    },
+    "topography": {
+      "bytes": 23744512,
+      "path": "releases/gr93-sierras-de-la-rioja/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "51016dfb3f6bb89609c6f551fd727bde1f9a23beebbba24ee986011dafca6158",
+      "validation": {
+        "empty_tile_count": 63410,
+        "logical_tiles_sha256": "73cc356ffefe81531dfe3e46553d1fd94074286b716fd3220c35ef183d1239bc",
+        "tile_count": 69040
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10038272,
+    "path": "regions/gr93-sierras-de-la-rioja/garmin/dist/OpenBareMap-GR93-Sierras-de-La-Rioja.img",
+    "sha256": "f486d0af9a4b0cce4784a0a4d5d4df52b811360eb2776cd51ef3a8c37da2f4ff"
+  },
+  "geometryReport": {
+    "path": "build/gr93-sierras-de-la-rioja-geometry/geometry-report.json",
+    "sha256": "63e2031bc8fc1b486e57c9fbfdad403717678a88558dcbe8dd1f073db89f2d8e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 22678651,
+    "footprintSHA256": "4ddb9b2067c24e2a8f970089f0d13709d184f913a0e618d355f4ce70b3bd5221",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr93-sierras-de-la-rioja/spain-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "ceba5b7f3a015cc5548dbb11197e8b570984acbbf893dcaa028ca293be0d20a3",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/spain/spain-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47184830,
+        "path": "regions/gr93-sierras-de-la-rioja/android/OpenBareMap-Android.zip",
+        "sha256": "e641bf19b7f3ca2022bcd0426fa34c59f3d13a3ae9857c3716c56bce5f026679"
+      },
+      "checksumsSHA256": "4b7d85150d018706a0e45551e5defe3d4ced8731e8a69805395bb1f03b7e09b9",
+      "manifestSHA256": "31abda8c8a8699c12d6919aaee6752b751a79c4afc5cf4e2cdb1d1ebf6064333",
+      "path": "regions/gr93-sierras-de-la-rioja/android",
+      "validationSHA256": "fdeaa15bcf1fb4d71695927ee15b1ac66208ac3bb6c818bd70ed8a102e71c80a"
+    },
+    "ios": {
+      "checksumsSHA256": "4fe230133266a8f4f54f6af09ff1abe79835fc75ddd4dd97e0aba81b12953dbb",
+      "manifestSHA256": "d07480620d379b4abcb5fa7b252b1be2250e9eac5f22d1b0823286b8bbc2b538",
+      "path": "regions/gr93-sierras-de-la-rioja/ios",
+      "validationSHA256": "c58ccbf245205809ad09f53a2a43fcd4f899469ae6cd20f25fb51578f15f30c7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr93-sierras-de-la-rioja",
+  "styleSHA256": "96c04410ca1d12b543a47dc669b892a6542ee5f8737ba6a6c2c92f9e4eb449fc",
+  "terrainLockSHA256": "8e101aa2752c47c337eaa9170e5ac412e552470eb057a1f129c41febf99ba66b",
+  "validation": "validation.json"
+}

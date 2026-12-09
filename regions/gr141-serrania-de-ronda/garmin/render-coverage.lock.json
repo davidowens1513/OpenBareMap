@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -5.4959874236724024,
+    36.42959141227217,
+    -5.053184083340833,
+    36.823634007854565
+  ],
+  "contextEnvelope": [
+    -5.4959874236724024,
+    36.42959141227217,
+    -5.053184083340833,
+    36.823634007854565
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 19950,
+    "path": "regions/gr141-serrania-de-ronda/garmin/render-coverage.geojson",
+    "sha256": "37385f696739b346b05737a4e691b6afc1fa98e27d40091aba08776ff0980352"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr141-serrania-de-ronda/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f63f1c01cc040a74b92b6427d73042bdb703764c95efe0a54b5e6593b7f3b6bc"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -5.3081471,
+      36.5979137
+    ],
+    "middle": [
+      -5.350100265285711,
+      36.570416944348004
+    ],
+    "start": [
+      -5.3825148,
+      36.53890329999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr141-serrania-de-ronda",
+  "transparentNativeMap": true
+}

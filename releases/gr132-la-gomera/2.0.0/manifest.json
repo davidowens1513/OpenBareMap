@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete eight-stage GR132 Camino Natural Costas de La Gomera circuit and its mapped alternative, with 10 km of offline topographic coverage on each side of the routes.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5287936,
+      "path": "releases/gr132-la-gomera/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7a64991500e1d46b4f10d55cd0b44acbf942c7fb4081c4e360b78001ba91198f",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "1e7609d61b13e1f6c6429bf0ce905b061ffcea22fb1344a8384ddfecb1aec7ee",
+        "tile_count": 220
+      }
+    },
+    "grid": {
+      "bytes": 180224,
+      "path": "releases/gr132-la-gomera/2.0.0/maps/grid.mbtiles",
+      "sha256": "fe220fc1d96f0440dbb28f6856de3e31e005fa8a35faf496980d3a3ff8cb2530",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d7263eacaee878faa4de0b794068b4f9ca53e8eb36956b9f08d24dc7b95a76e2",
+        "tile_count": 429
+      }
+    },
+    "hillshade": {
+      "bytes": 532480,
+      "path": "releases/gr132-la-gomera/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ce3d2aa6f1b1fbabfa76517dd059550b58e444a808ec04c362602a3eb44ec158",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7084310890877d0809981f636bcab770e70c42f86dc91915f6edd0dc647722b0",
+        "tile_count": 41
+      }
+    },
+    "topography": {
+      "bytes": 4726784,
+      "path": "releases/gr132-la-gomera/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "501734abfe7a2bd491fe1184fd16dfbe7ccc49e5672466e36a6a929af148904e",
+      "validation": {
+        "empty_tile_count": 2167,
+        "logical_tiles_sha256": "3618d02e38ae2f843691c8c7ad7a6fa996bdbb005d9c6866b3da9d61ee4a2d8a",
+        "tile_count": 2461
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2283520,
+    "path": "regions/gr132-la-gomera/garmin/dist/OpenBareMap-GR132-Camino-Natural-Costas-de-La-Gomera.img",
+    "sha256": "e4e0b26f8f53f000c1341ebb2264ec9504329bd259dc5af0ea96bbb276987f92"
+  },
+  "geometryReport": {
+    "path": "build/gr132-la-gomera-geometry/geometry-report.json",
+    "sha256": "153f7942a3a2bd3b30bda5553b95b40fbe8b241bc9f97b8be462209ded1b71e5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4179612,
+    "footprintSHA256": "18e2f4f037d3af9223bdfb3664d4efe379ed77964d056aaad4acd2fe6a628593",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr132-la-gomera/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "b5ea4d263a152fb10220c266423e4d59da484f383fdb81fb74bc3df0629d68a5",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15687565,
+        "path": "regions/gr132-la-gomera/android/OpenBareMap-Android.zip",
+        "sha256": "e78a23d58f2f971e11a75a1d9ed6fc502c90d7bad959a7bd9b33bb35cd03b5f4"
+      },
+      "checksumsSHA256": "8661ed0c8b528430e0573f1cb5df732cc24ae18654482b6c5c055373b48531ee",
+      "manifestSHA256": "e17b34dc7d085c216289a96778374960904a2f608e3c9ad25c714c4decdde017",
+      "path": "regions/gr132-la-gomera/android",
+      "validationSHA256": "c98fff5225cc062ba685c74cf9a81afa11fa93fe4b692c3cbf7e5655af2353d5"
+    },
+    "ios": {
+      "checksumsSHA256": "cb7026e6961269c202abed855b6f56d78d57482b8b2e05a1c94e1025b1408bd3",
+      "manifestSHA256": "034b33a5cc85496e3ad6355ef16b7948ba720a3afaf3e98f33d251e521c5a418",
+      "path": "regions/gr132-la-gomera/ios",
+      "validationSHA256": "adf97ab739e840f9ba57f7a65d10df6fe6ee8106d2d9a71dd414845b9ceda399"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr132-la-gomera",
+  "styleSHA256": "4f0fa2b2440861aab7e869430a967f1e26fe2517d8757566e0d56916833350f2",
+  "terrainLockSHA256": "b308e353603eb22b6099aec76a7bc8be43c9278981dd54a874548f6dd4724ffa",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -13.932957971945301,
+    28.77297044098569,
+    -13.347547789723256,
+    29.313785630074932
+  ],
+  "contextEnvelope": [
+    -13.932957971945301,
+    28.77297044098569,
+    -13.347547789723256,
+    29.313785630074932
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 46306,
+    "path": "regions/gr131-1-lanzarote/garmin/render-coverage.geojson",
+    "sha256": "d466f575dd6460e09d7f575e5813760d477b81d72c41a7930d6209ab8b2ea398"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr131-1-lanzarote/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "902488d7f3616a74de468c510fefabf3f6ab74feabf12c5de772d9d112466205"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -13.6099768,
+      29.003098899999994
+    ],
+    "middle": [
+      -13.520990641701738,
+      29.11423325326855
+    ],
+    "start": [
+      -13.4524302,
+      29.223333099999998
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr131-1-lanzarote",
+  "transparentNativeMap": true
+}

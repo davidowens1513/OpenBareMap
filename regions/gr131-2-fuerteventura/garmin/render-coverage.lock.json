@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -14.609322880713346,
+    27.95653736296486,
+    -13.766167164382075,
+    28.82909182341244
+  ],
+  "contextEnvelope": [
+    -14.609322880713346,
+    27.95653736296486,
+    -13.766167164382075,
+    28.82909182341244
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 54283,
+    "path": "regions/gr131-2-fuerteventura/garmin/render-coverage.geojson",
+    "sha256": "60a07d1c621cadc385b26cc625a401293fccf43538d42b3fc9fead7098814beb"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr131-2-fuerteventura/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "74cb2cf45815615e4014e9421e77bc1b85417fac0dd9ee9771eb9aae4370c14a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -14.1405999,
+      28.2615978
+    ],
+    "middle": [
+      -14.008571037046536,
+      28.52460636987563
+    ],
+    "start": [
+      -13.8685714,
+      28.738764999999997
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr131-2-fuerteventura",
+  "transparentNativeMap": true
+}

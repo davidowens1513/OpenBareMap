@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -3.1306205636976006,
+    41.88090349245198,
+    -1.7409746598100357,
+    42.52923155109787
+  ],
+  "contextEnvelope": [
+    -3.1306205636976006,
+    41.88090349245198,
+    -1.7409746598100357,
+    42.52923155109787
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 55386,
+    "path": "regions/gr93-sierras-de-la-rioja/garmin/render-coverage.geojson",
+    "sha256": "17c8a42d4ce639c9176d9cfe0e9f577c85ba10bcf2815877df8346a63361e335"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr93-sierras-de-la-rioja/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "4ddb9b2067c24e2a8f970089f0d13709d184f913a0e618d355f4ce70b3bd5221"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -2.8613597,
+      42.3275513
+    ],
+    "middle": [
+      -2.746488755706163,
+      42.25349066220814
+    ],
+    "start": [
+      -2.6512200000000004,
+      42.1661474
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr93-sierras-de-la-rioja",
+  "transparentNativeMap": true
+}

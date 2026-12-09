@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -18.081485485127278,
+    28.411672576229584,
+    -17.636517243686505,
+    28.93119985023628
+  ],
+  "contextEnvelope": [
+    -18.081485485127278,
+    28.411672576229584,
+    -17.636517243686505,
+    28.93119985023628
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 35323,
+    "path": "regions/gr130-la-palma/garmin/render-coverage.geojson",
+    "sha256": "f6347d13fa724a0f45801e9dc655848dcd8298011721da801f3d83b38cdaf12f"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr130-la-palma/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "cec37fb1893829a4d66be0005470c2e3732fe3714debd795540c395ca6ada29c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -17.9743055,
+      28.76920529999999
+    ],
+    "middle": [
+      -17.750471451832052,
+      28.766922456405688
+    ],
+    "start": [
+      -17.8800278,
+      28.5886658
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr130-la-palma",
+  "transparentNativeMap": true
+}

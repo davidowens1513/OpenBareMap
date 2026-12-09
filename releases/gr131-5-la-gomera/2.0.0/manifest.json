@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete implemented GR131 across La Gomera from San Sebasti\u00e1n to Vallehermoso, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5287936,
+      "path": "releases/gr131-5-la-gomera/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f7c0e18e1e88653d0b3a72c9c30e7905481f8e4a68ac5fdbb97c923c8ca20578",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "bd26c5b91cfc45167c9de33918c6266f10553546aee6a7fdedd07d6215d89b64",
+        "tile_count": 214
+      }
+    },
+    "grid": {
+      "bytes": 131072,
+      "path": "releases/gr131-5-la-gomera/2.0.0/maps/grid.mbtiles",
+      "sha256": "6dbe3f6919bf196dc038390075243cf6ff32922cb1f465791cefe44bed8ae41a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "368829a9b83d75c14a8b7fb009a8efb9a7353a661a00d8b8a9c0e59818cdb55a",
+        "tile_count": 304
+      }
+    },
+    "hillshade": {
+      "bytes": 516096,
+      "path": "releases/gr131-5-la-gomera/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "04e081d0028a49ffc5fac7225e5caf61b500d46f539d34c9a37db5d1d31b31d9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ecffbc9ab1fd47a9eb226184a7a2a2aebf705ce015fe900863ea85ea3d3c68f0",
+        "tile_count": 27
+      }
+    },
+    "topography": {
+      "bytes": 4722688,
+      "path": "releases/gr131-5-la-gomera/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0a86d92795f88d88eb613eb321241f7c6c5cc558872cf686ab7f7ba530fd9980",
+      "validation": {
+        "empty_tile_count": 2168,
+        "logical_tiles_sha256": "28598149719fdf4abbd869d3d797b9c4d5835ec917c34636de6b8a6732753b69",
+        "tile_count": 2461
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2263040,
+    "path": "regions/gr131-5-la-gomera/garmin/dist/OpenBareMap-GR131-5-San-Sebastian-Vallehermoso.img",
+    "sha256": "74e2037ebdb317499cbdabbc3b8e22f357e89e7339b431af26cf5b10a8da65a4"
+  },
+  "geometryReport": {
+    "path": "build/gr131-5-la-gomera-geometry/geometry-report.json",
+    "sha256": "f4c6ad67d6b5dc6022d5065c5fc3f574aa7227a0ffcaea0928443893471f2e5a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4179612,
+    "footprintSHA256": "1c2bc7e8fa3de11f0031fdca9853a815cf7eb4ea6ec409c0c6d6aac5aa0dc839",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr131-5-la-gomera/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "b5ea4d263a152fb10220c266423e4d59da484f383fdb81fb74bc3df0629d68a5",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15224911,
+        "path": "regions/gr131-5-la-gomera/android/OpenBareMap-Android.zip",
+        "sha256": "f50dbbbdb2dcbb5f0bc2e1371090e565e704eebfddc131cc680e4912a989054b"
+      },
+      "checksumsSHA256": "846d921dcf93efd065b8663cd7510195aba6e8e5f6c553145b0c14e426897db6",
+      "manifestSHA256": "7b2096e8327fdb683e3e51c817161ee5f139e4267334345c029e6c3dd67f00fa",
+      "path": "regions/gr131-5-la-gomera/android",
+      "validationSHA256": "057e5900d5f28498ab5d27f0ac99b973435cd62a599246f4a5f4707b1850c313"
+    },
+    "ios": {
+      "checksumsSHA256": "c13c950ca8804a2574ec5c744162bab49ad9e7bf3abdd4e33c6cdcc20341c654",
+      "manifestSHA256": "f1e91c63f87d923d588f51068fe2e0f3c3370455f97d424ab562209b3d6c73fa",
+      "path": "regions/gr131-5-la-gomera/ios",
+      "validationSHA256": "a10c6410711abd36abbb1907835adcb66eef3407e32474d1a50345b2baa194e4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr131-5-la-gomera",
+  "styleSHA256": "6e32c037345564d0d6f2cf46d788d6401a06dace1bd96093f8593b4517c5b6e9",
+  "terrainLockSHA256": "9908cf166e640c463543ea0db1190f238f7db00f2f03386b13ee151b9d39899f",
+  "validation": "validation.json"
+}

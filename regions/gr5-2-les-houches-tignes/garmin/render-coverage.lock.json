@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.50743623268176,
+    45.36467969882317,
+    7.035900925962219,
+    45.98260794092457
+  ],
+  "contextEnvelope": [
+    6.50743623268176,
+    45.36467969882317,
+    7.035900925962219,
+    45.98260794092457
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 35430,
+    "path": "regions/gr5-2-les-houches-tignes/garmin/render-coverage.geojson",
+    "sha256": "f596f686b80ddd5d9bf67be310486014d3a0d435269f8001bd2543fe2924fbb4"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr5-2-les-houches-tignes/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "683bd4055154b2470ce494f37e21196278174a9ecac26f9a50ecd99c09ed48a2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      6.908035000000001,
+      45.468215199999996
+    ],
+    "middle": [
+      6.641899583935996,
+      45.651321180532136
+    ],
+    "start": [
+      6.797699100000001,
+      45.8896854
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr5-2-les-houches-tignes",
+  "transparentNativeMap": true
+}

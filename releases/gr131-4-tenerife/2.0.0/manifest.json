@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete implemented GR131 Camino Natural Anaga\u2013Chasna from La Esperanza to Arona, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 23322624,
+      "path": "releases/gr131-4-tenerife/2.0.0/maps/basemap.mbtiles",
+      "sha256": "097014d5e879d52731404f864898e0280f24310e353422ccdda32a9b289318c4",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "e87647cf8fc97e911c9b07b93d4a29acca678ca17084cf9513be07adb7664ba4",
+        "tile_count": 500
+      }
+    },
+    "grid": {
+      "bytes": 208896,
+      "path": "releases/gr131-4-tenerife/2.0.0/maps/grid.mbtiles",
+      "sha256": "e796f5e5394e8a1f28866d457a9407fc71d11875ef4e76a99984d07b3d048361",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "766bff14f0b44e687c95fbf97693d3f9de247fd01f0ba1bad24f18cfd0b841fe",
+        "tile_count": 517
+      }
+    },
+    "hillshade": {
+      "bytes": 1413120,
+      "path": "releases/gr131-4-tenerife/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "908a9dd89e8e66d74f27af06de23c84716dac2f1eae47ef1ff98d92748dc8771",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ec3993339d7e3d67365f98434b2a6b1adf54c3522c7e6b0ff107fb008a7bec41",
+        "tile_count": 53
+      }
+    },
+    "topography": {
+      "bytes": 8474624,
+      "path": "releases/gr131-4-tenerife/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "efdab97a8e79d158983588be2b572d68463a8e5069dd56dd0a355776655b2294",
+      "validation": {
+        "empty_tile_count": 2500,
+        "logical_tiles_sha256": "5dd3ce3f47b2e13e8a23cacd03aa02b2f5f7a5f894707b40cce8a1a2d94afe93",
+        "tile_count": 3140
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8217088,
+    "path": "regions/gr131-4-tenerife/garmin/dist/OpenBareMap-GR131-4-La-Esperanza-Arona.img",
+    "sha256": "f466b1defefc336019b8e641e71650e4e48f31db344867e228ef39b07ae20858"
+  },
+  "geometryReport": {
+    "path": "build/gr131-4-tenerife-geometry/geometry-report.json",
+    "sha256": "3e13f3c1a8cebb0fa23e49cff2fde118c37e4a3f0f5017d1795c33a7fd83b15a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 18334053,
+    "footprintSHA256": "3791031d09b26d626301fef6a98b543df0c82635617952f2cbba87f869e0d2a4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr131-4-tenerife/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "a5771e88b77fdcc4f0fa5c2944219005b8dec862ca5b81d3666444b67d0ddcd3",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 38203662,
+        "path": "regions/gr131-4-tenerife/android/OpenBareMap-Android.zip",
+        "sha256": "8a33d1391915fbd72891c7a9040cb4bc7792cd03b66259e6fda28da2dfc62fb4"
+      },
+      "checksumsSHA256": "8b7d4b5bff555271e2a85840f99386f834f65cb2512b92417e70c7d7d3e6dbfc",
+      "manifestSHA256": "4e69f88b2a64013f10f80f8b9bc35d3f20a4d26a66612f04a4d46f9156f18307",
+      "path": "regions/gr131-4-tenerife/android",
+      "validationSHA256": "024621da2bcc8127e78c5f3d5b29a9beb007a2519d8050204e7f5a087ad50d75"
+    },
+    "ios": {
+      "checksumsSHA256": "02f6da1bd70a12a23f52e59e8c90155ac22c34bdcfca34bccb2ac25bb68ab613",
+      "manifestSHA256": "a85287b87853a026eb583c09397ad590ce57d95c354678291e3825b4965b266b",
+      "path": "regions/gr131-4-tenerife/ios",
+      "validationSHA256": "2854d0bef3e5843093baf579bbda9fdd28509928ab9fa6b7cd515b699c523a6a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr131-4-tenerife",
+  "styleSHA256": "a301dcdb1e87daf6d5d6546ff1645e0e19ec56d200c9c364efa0a33229554136",
+  "terrainLockSHA256": "dbe1fc7c74844eb620de536b870a7b746812e066c4802e6d22c4a9fee1a09175",
+  "validation": "validation.json"
+}

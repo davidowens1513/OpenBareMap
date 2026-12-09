@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -15.812134386868136,
+    27.81495102629742,
+    -15.284736325541294,
+    28.19231196956582
+  ],
+  "contextEnvelope": [
+    -15.812134386868136,
+    27.81495102629742,
+    -15.284736325541294,
+    28.19231196956582
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 26524,
+    "path": "regions/gr131-3-gran-canaria/garmin/render-coverage.geojson",
+    "sha256": "d06b5e078b3ff90e39eb4a5379d5113f6dd361884b15d124b541efa60173a910"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr131-3-gran-canaria/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "e6d2aa2950379da8995baf0237055321c7e3add58734767dce9973e9d2e0f032"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -15.710357900000002,
+      28.100959299999996
+    ],
+    "middle": [
+      -15.586337843262031,
+      27.979732693369062
+    ],
+    "start": [
+      -15.386347600000002,
+      27.907713
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr131-3-gran-canaria",
+  "transparentNativeMap": true
+}

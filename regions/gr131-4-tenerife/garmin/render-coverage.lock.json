@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -16.79824673587399,
+    28.007906205666917,
+    -16.26558526093719,
+    28.5418778949903
+  ],
+  "contextEnvelope": [
+    -16.79824673587399,
+    28.007906205666917,
+    -16.26558526093719,
+    28.5418778949903
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 31553,
+    "path": "regions/gr131-4-tenerife/garmin/render-coverage.geojson",
+    "sha256": "16e82920e81ac539e7c4a62af024a231b39707efde8cc10b8584eceb2584b09f"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr131-4-tenerife/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "3791031d09b26d626301fef6a98b543df0c82635617952f2cbba87f869e0d2a4"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -16.6816495,
+      28.098148
+    ],
+    "middle": [
+      -16.56533855645592,
+      28.304510216945882
+    ],
+    "start": [
+      -16.3676887,
+      28.451639800000002
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr131-4-tenerife",
+  "transparentNativeMap": true
+}

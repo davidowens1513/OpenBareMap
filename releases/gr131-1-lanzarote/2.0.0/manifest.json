@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete implemented GR131 across Lanzarote from \u00d3rzola to Playa Blanca, with 10 km of offline topographic coverage on each side of the route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7294976,
+      "path": "releases/gr131-1-lanzarote/2.0.0/maps/basemap.mbtiles",
+      "sha256": "67e9fb3c3f54eb60e7798c12023ee29cf5159f5ad6bddcfbba48070a1252b5cf",
+      "validation": {
+        "empty_tile_count": 72,
+        "logical_tiles_sha256": "a8e1337a520f22fbd0a4d95108229cc5157800a3f5d5696cb8840c6deca73185",
+        "tile_count": 477
+      }
+    },
+    "grid": {
+      "bytes": 217088,
+      "path": "releases/gr131-1-lanzarote/2.0.0/maps/grid.mbtiles",
+      "sha256": "ebbea8fe4ad272f91d90776c89351bb27d6ca1d832e408e910df61b7d6f4cf07",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "eb46db51ec6a23ae7f50a22a0c088f5178c6b5a9c7783e82a205dcacb0cbc2de",
+        "tile_count": 546
+      }
+    },
+    "hillshade": {
+      "bytes": 770048,
+      "path": "releases/gr131-1-lanzarote/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "11a657862c48f0d67dbfa948d2b2d8e3da953942ce8f6a14bc9e3eb795d2faa5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4a927fb72f210f869d7efcfca9028678d3b61f5608f6a2e644dcad2ff3e7a25d",
+        "tile_count": 57
+      }
+    },
+    "topography": {
+      "bytes": 2637824,
+      "path": "releases/gr131-1-lanzarote/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "951bb823f9bf9798a3e14d9338bc0501ec198da382627f4ef348dec5380d43a0",
+      "validation": {
+        "empty_tile_count": 6265,
+        "logical_tiles_sha256": "7b7202c7b4761bce0842357cdd5e82cbea97be57d291a1b2921bc6aca91cd63e",
+        "tile_count": 6977
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2719744,
+    "path": "regions/gr131-1-lanzarote/garmin/dist/OpenBareMap-GR131-1-Orzola-Playa-Blanca.img",
+    "sha256": "b74ad34612e54ee764639eec4a93a09e3428ef355f4ecbc0b988f37593cdf144"
+  },
+  "geometryReport": {
+    "path": "build/gr131-1-lanzarote-geometry/geometry-report.json",
+    "sha256": "93a1c72013a13ef34f0e64b9d8c442863658ba9b78d3a989fbc033274577136d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6121198,
+    "footprintSHA256": "902488d7f3616a74de468c510fefabf3f6ab74feabf12c5de772d9d112466205",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr131-1-lanzarote/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "72918bf89ac724e52965d88b3dbd9494fd2d8ccc99fe74c53745887ca04d3606",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15555787,
+        "path": "regions/gr131-1-lanzarote/android/OpenBareMap-Android.zip",
+        "sha256": "aab0a2be6a3f126b928bafc8f7e0e0330a0cb11113d639e1f7315d1eb44b8c96"
+      },
+      "checksumsSHA256": "3bcdcb6c8da27393d8ec3a414e567cb9dfd09c4354d226358638a76fd1482246",
+      "manifestSHA256": "a589434bc784c04d66acfc1b78b540d4f8b60e64e90e604bf95c152853e94690",
+      "path": "regions/gr131-1-lanzarote/android",
+      "validationSHA256": "0ca92c58ddd5426e13f0c80f7a090bf16a06819c3283cdc18a2908282b188d27"
+    },
+    "ios": {
+      "checksumsSHA256": "2fbfc67f5de31bf41c3e2a4d2984632b0e7d44f02ebe8bf055f9db36aa8c8ae3",
+      "manifestSHA256": "d95267269be3b03a5725bba6f9be0cbdad3508f2471fa4dfc0ed9e52c983bd7c",
+      "path": "regions/gr131-1-lanzarote/ios",
+      "validationSHA256": "3eefca1ce7a2a3a99b1ec56d38261ba2785fc8197f8da5946c3e15e457a44726"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr131-1-lanzarote",
+  "styleSHA256": "c44e3cf1ed134fe52283a101bae1a8ff594fa960f63787a7c5656fddaa484cb6",
+  "terrainLockSHA256": "8149f378b2e3b46a122a0904ac97ffb517308202fb3958bace7b764a7761b4d6",
+  "validation": "validation.json"
+}

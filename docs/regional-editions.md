@@ -2043,3 +2043,50 @@ export PYTHONPATH=scripts:work/python
   --website-repo work/AppsByOnzy-Website \
   --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
 ```
+
+## GR5 and the Canary and Spanish GR routes
+
+This batch adds 16 formal route-corridor maps. The Alpine GR5 from
+Saint-Gingolph to Nice is a five-map route set. GR131 is a seven-map route set,
+with one numbered member for each implemented Canary Island route: Lanzarote,
+Fuerteventura, Gran Canaria, Tenerife, La Gomera, La Palma and El Hierro.
+GR130, GR132, GR141 and GR93 each fit one standalone map.
+
+The route-set member labels must retain the sortable forms `GR5 1/5
+Saint-Gingolph–Les Houches` through `GR5 5/5
+Saint-Étienne-de-Tinée–Nice`, and `GR131 1/7 Órzola–Playa Blanca` through
+`GR131 7/7 Tamaduste–Orchilla`. GR5 is grouped under European Alps; GR130,
+GR131 and GR132 under Atlantic Islands; and GR141 and GR93 under Western
+Europe. All remain classified as long-distance trails because every edition
+has a formal route polyline.
+
+The dated French, Swiss, north-west Italian, Spanish and Canary Geofabrik
+extracts and seven exact GR5 relation snapshots are pinned build inputs. The
+neighbouring-country extracts keep the full 10 km Alpine corridor intact at
+national borders. The GR5 Tignes–Briançon relation currently contains
+disconnected mapped components; the release preserves those formal components
+and does not invent straight connectors across gaps. Every map uses a 10 km
+route corridor and Garmin family IDs 5194–5209.
+
+```sh
+export PYTHONPATH=scripts:work/python
+.venv/bin/python scripts/build_next_gr_routes.py --sources-only
+.venv/bin/python scripts/build_next_gr_routes.py
+.venv/bin/python scripts/stage_next_gr_routes.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+.venv/bin/python scripts/build_map_set_packages.py \
+  --sets gr5 gr131 \
+  --catalog work/next-gr-routes-publication/app-bundles-catalog.json \
+  --garmin-manifests work/next-gr-routes-publication/garmin-manifests \
+  --upload
+.venv/bin/python scripts/stage_next_gr_routes.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+```
+
+The second staging pass records the uploaded complete-set package manifests
+before publication. Final checks must cover all 16 individual pages and
+downloads, the two set pages and all three aggregate packages per set, both app
+catalogues, the canonical Explore groups, sitemap, statistics and all three Git
+repositories.

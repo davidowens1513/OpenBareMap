@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The currently implemented GR131 across Gran Canaria from Agaete to El Burreo, with 10 km of offline topographic coverage on each side of the mapped route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11997184,
+      "path": "releases/gr131-3-gran-canaria/2.0.0/maps/basemap.mbtiles",
+      "sha256": "77993c0bc279f8ec1644f8a67aec2b835120161f917d580ff9457f32b9599948",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "1e9a56efa39004ace57f9fc1f4a62843a538f7b474527a7e1b4374e1091165e9",
+        "tile_count": 365
+      }
+    },
+    "grid": {
+      "bytes": 176128,
+      "path": "releases/gr131-3-gran-canaria/2.0.0/maps/grid.mbtiles",
+      "sha256": "a80ab32ee4e702e27eccef7dff33b759712ef6aa6a6472273e009603144a40e5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "23c658fff3bdc5ae0c2a9d4cdc617af43cbcc3271a17b460df41637cd15de211",
+        "tile_count": 428
+      }
+    },
+    "hillshade": {
+      "bytes": 1056768,
+      "path": "releases/gr131-3-gran-canaria/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "96a1ffcb30df13a133e8f94ea681b0e13946d5f38640afe92cb4064f83d9b865",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "385bfcfd16b092696f6d9f2ff82ddf8de118631e91a1f90d7b7e64a18d7b297d",
+        "tile_count": 46
+      }
+    },
+    "topography": {
+      "bytes": 7700480,
+      "path": "releases/gr131-3-gran-canaria/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1795624b84411316e760528e26efdd14ba7ef466d3bdd5f94fd43418dc85e2ef",
+      "validation": {
+        "empty_tile_count": 3804,
+        "logical_tiles_sha256": "a7c7c0a3a716fa13a6dc6c373e619b90f8bba587a9e2bb2fcc1c0895d08215d3",
+        "tile_count": 4363
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4752384,
+    "path": "regions/gr131-3-gran-canaria/garmin/dist/OpenBareMap-GR131-3-Agaete-El-Burreo.img",
+    "sha256": "10c2848013602d2a2c14c59d02eb12e86bc93d80d7b90d9b13532b335213e669"
+  },
+  "geometryReport": {
+    "path": "build/gr131-3-gran-canaria-geometry/geometry-report.json",
+    "sha256": "27430601446c93c35f8e9632665e3ef4083b6de35b52fce0060461c268ec6e76"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7084067,
+    "footprintSHA256": "e6d2aa2950379da8995baf0237055321c7e3add58734767dce9973e9d2e0f032",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr131-3-gran-canaria/canary-islands-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "aba565cb9acf3e3ac56ea3903e3f6ae5de5d888acb1f53c6365a37e8f6936b75",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 25569594,
+        "path": "regions/gr131-3-gran-canaria/android/OpenBareMap-Android.zip",
+        "sha256": "0d7f0d20525ec1561e4fce96ae0f213c124e68562aa53cdafb15f6535def087d"
+      },
+      "checksumsSHA256": "c3ae139d8c4faa7e2909e385a23660fc1a240a2715a2236f3cd50384030e78d8",
+      "manifestSHA256": "e2e981bdbfc18c4cc757889c4bd18d8f400de1459bfd0793b31f42df8247dcf4",
+      "path": "regions/gr131-3-gran-canaria/android",
+      "validationSHA256": "3553cb368296ef842d2b83efb607f91b4b1df76261ffa4482dbd4060f74ac127"
+    },
+    "ios": {
+      "checksumsSHA256": "50cd769894934707c747d6ad6ed62fffe7e51091dba81b4cb117b777b1f89a50",
+      "manifestSHA256": "8a259efbc9ba8c0b8a3e1fbee9a3e7bfe8a44a3c7bda9d2ea49e4a4f895ddf02",
+      "path": "regions/gr131-3-gran-canaria/ios",
+      "validationSHA256": "f7d1a6c7946754b92b6682b05eee402963270b4c9c42f9427cb7b7bb6ec4c6b5"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr131-3-gran-canaria",
+  "styleSHA256": "e811d19fe027a39466cb0c6b5fd18e422ddf50a85d027ee524c4f9966000154b",
+  "terrainLockSHA256": "8580ca6bc75bcffc7f5deb181ca003025bb7d61c98e0b09b4e51a00477867759",
+  "validation": "validation.json"
+}
