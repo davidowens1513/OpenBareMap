@@ -2090,3 +2090,36 @@ before publication. Final checks must cover all 16 individual pages and
 downloads, the two set pages and all three aggregate packages per set, both app
 catalogues, the canonical Explore groups, sitemap, statistics and all three Git
 repositories.
+
+## Alta Via 1, Alta Via 2, Via degli Dei and the Pyrenees HRP update
+
+Alta Via 1, Alta Via 2 and Via degli Dei are independent Italian
+long-distance-trail maps, not a map set. Alta Via 1 and 2 are grouped under
+European Alps; Via degli Dei is grouped under Western Europe. Their route
+overlays use only the principal OpenStreetMap relation members: optional
+branches are excluded unless they form part of the defined route scope. Via
+degli Dei is assembled from its six principal stage relations, with no invented
+connectors.
+
+The existing stable map ID `gr10-gr11-pyrenees` is retained and advanced to map
+version 2.0.1 and Garmin revision 2.0.1-r1. Its name becomes `GR10, GR11 & HRP
+Pyrenees`, and its overlay contains three separately labelled lines. The HRP
+uses the principal `HRP Principale` super-route; the separate alternative
+network is excluded. Its outer map bounds remain effectively unchanged.
+
+```sh
+export PYTHONPATH=scripts:work/python
+.venv/bin/python scripts/build_alta_via_via_degli_dei_hrp.py --sources-only
+.venv/bin/python scripts/build_alta_via_via_degli_dei_hrp.py
+.venv/bin/python scripts/stage_alta_via_via_degli_dei_hrp.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+```
+
+For any versioned map update, do not accept an existing active map, mobile
+package, Garmin report or preview work directory merely because it exists.
+Check that `mapVersion`, `storageRevision`, `garminPackageRevision` and preview
+`dataOrigin` match the new profile. Move stale derived outputs aside and rebuild
+them. Preview origins must be generated from `profile(region)['mapVersion']`,
+never from a hard-coded version. Final staging must update the unique catalogue
+count, sitemap, website statistics catalogue and all affected download URLs.

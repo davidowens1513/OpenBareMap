@@ -1,11 +1,11 @@
 {
-  "appBundleName": "GR10-and-GR11-Pyrenees",
+  "appBundleName": "GR10-GR11-and-HRP-Pyrenees",
   "boundaryAttribution": "OpenStreetMap contributors, ODbL",
   "bounds": [
-    -1.9249598198175948,
-    42.202690351094205,
-    3.4431037046298614,
-    43.482968951668866
+    -1.9249771156045212,
+    42.20269035113131,
+    3.443132936046528,
+    43.4830607326959
   ],
   "clipBasemap": true,
   "clipSource": true,
@@ -18,7 +18,7 @@
   ],
   "contourIntervalMetres": 20,
   "country": "France, Spain & Andorra",
-  "coverage": "The complete GR10 and GR11 Pyrenees crossings, shown as two labelled route lines within a shared 10 km offline topographic corridor.",
+  "coverage": "The complete mapped GR10, GR11 and principal Haute Randonn\u00e9e Pyr\u00e9n\u00e9enne (HRP) crossings, shown as three labelled route lines within a shared 10 km offline topographic corridor.",
   "coverageBoundary": true,
   "coverageBoundaryLabel": "10 km map coverage limit",
   "destinationLabels": {
@@ -26,8 +26,9 @@
     "gr10-mediterranean": "GR10 Mediterranean",
     "gr11-atlantic": "GR11 Atlantic",
     "gr11-mediterranean": "GR11 Mediterranean",
-    "island": "GR10 & GR11 Pyrenees",
-    "middle": "Route midpoint"
+    "hrp-atlantic": "HRP Atlantic",
+    "hrp-mediterranean": "HRP Mediterranean",
+    "island": "GR10, GR11 & HRP Pyrenees"
   },
   "destinations": {
     "gr10-atlantic": [
@@ -41,36 +42,41 @@
       13
     ],
     "gr11-atlantic": [
-      -1.8018679999999987,
+      -1.8018679999999978,
       43.34596909999999,
       13
     ],
     "gr11-mediterranean": [
       3.3218787999999995,
-      42.31929610000001,
+      42.31929610000002,
+      13
+    ],
+    "hrp-atlantic": [
+      -1.7740068000000004,
+      43.3701519,
+      13
+    ],
+    "hrp-mediterranean": [
+      3.1291223,
+      42.4820188,
       13
     ],
     "island": [
-      0.8936466601467188,
-      42.82750525652513,
+      0.8920111833312095,
+      42.82616134152971,
       8
-    ],
-    "middle": [
-      0.8936466601467188,
-      42.82750525652513,
-      13
     ]
   },
   "garminContextBounds": [
-    -1.9249598198175948,
-    42.202690351094205,
-    3.4431037046298614,
-    43.482968951668866
+    -1.9249771156045212,
+    42.20269035113131,
+    3.443132936046528,
+    43.4830607326959
   ],
   "garminFamilyId": 5161,
-  "garminFilename": "OpenBareMap-GR10-and-GR11-Pyrenees.img",
-  "garminName": "OpenBareMap GR10 & GR11 Pyrenees",
-  "garminPackageRevision": "2.0.0-r1",
+  "garminFilename": "OpenBareMap-GR10-GR11-and-HRP-Pyrenees.img",
+  "garminName": "OpenBareMap GR10, GR11 & HRP Pyrenees",
+  "garminPackageRevision": "2.0.1-r1",
   "garminTileStartId": 51610001,
   "garminUseSourceOutline": true,
   "garminVersionedDelivery": true,
@@ -86,13 +92,13 @@
   "id": "gr10-gr11-pyrenees",
   "ignoreSourceHeaderBounds": true,
   "inspectionNames": [],
-  "label": "GR10 & GR11 Pyrenees",
+  "label": "GR10, GR11 & HRP Pyrenees",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c0\u00c1\u00c7\u00c8\u00c9\u00cd\u00d1\u00d2\u00d3\u00da\u00dc\u00e0\u00e1\u00e7\u00e8\u00e9\u00ed\u00f1\u00f2\u00f3\u00fa\u00fc",
-  "mapVersion": "2.0.0",
+  "mapVersion": "2.0.1",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
-  "name": "OpenBareMap GR10 & GR11 Pyrenees",
+  "name": "OpenBareMap GR10, GR11 & HRP Pyrenees",
   "nativeLanguage": "es",
   "optionalBasemapLayers": [
     "water_name",
@@ -107,8 +113,8 @@
   ],
   "overviewLandAnchors": {
     "route midpoint": [
-      0.8936466601467188,
-      42.82750525652513
+      0.8920111833312095,
+      42.82616134152971
     ]
   },
   "permanentIce": false,
@@ -118,7 +124,7 @@
   "routeBufferMetres": 10000,
   "routeCorridor": true,
   "routeOverlayId": "trail-route",
-  "routeOverlayLabel": "GR10 & GR11",
+  "routeOverlayLabel": "GR10, GR11 & HRP",
   "sourceBaseOverrides": {
     "andorra": "https://download.geofabrik.de/europe/",
     "aragon": "https://download.geofabrik.de/europe/spain/",
@@ -140,7 +146,7 @@
     "pais-vasco",
     "andorra"
   ],
-  "styleRevision": "2.0.0-gr10-gr11-pyrenees-r1",
+  "styleRevision": "2.0.1-gr10-gr11-pyrenees-r1",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     -2,
@@ -149,21 +155,33 @@
     44
   ],
   "terrainCacheRegion": "german-pyrenees-trails-inputs",
-  "terrainNotice": "GR10 & GR11 Pyrenees elevation: Copernicus DEM GLO-30 Public (AWS 2021 release).\n\nproduced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\n\nThe organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.\n\nLicense: https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf\nSource: https://registry.opendata.aws/copernicus-dem/\nVertical datum: EGM2008 orthometric metres. Native approximately 30 m cells are bilinearly resampled to point-aligned Int16 HGT for the shared terrain pipeline. Ocean-only cells absent from the official public inventory are zero.\n",
+  "terrainNotice": "GR10, GR11 & HRP Pyrenees elevation: Copernicus DEM GLO-30 Public (AWS 2021 release).\n\nproduced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\n\nThe organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.\n\nLicense: https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf\nSource: https://registry.opendata.aws/copernicus-dem/\nVertical datum: EGM2008 orthometric metres. Native approximately 30 m cells are bilinearly resampled to point-aligned Int16 HGT for the shared terrain pipeline. Ocean-only cells absent from the official public inventory are zero.\n",
   "terrainProvider": "copernicus-glo30",
   "townlands": false,
   "validationAnchors": {
-    "finish": [
-      1.498288100000001,
-      42.694292999999995
+    "gr10-atlantic": [
+      -1.7740068000000004,
+      43.3701519
     ],
-    "middle": [
-      0.8936466601467188,
-      42.82750525652513
+    "gr10-mediterranean": [
+      3.1291223,
+      42.4820188
     ],
-    "start": [
-      -0.011836899999998656,
-      42.85521059999999
+    "gr11-atlantic": [
+      -1.8018679999999978,
+      43.34596909999999
+    ],
+    "gr11-mediterranean": [
+      3.3218787999999995,
+      42.31929610000002
+    ],
+    "hrp-atlantic": [
+      -1.7740068000000004,
+      43.3701519
+    ],
+    "hrp-mediterranean": [
+      3.1291223,
+      42.4820188
     ]
   }
 }

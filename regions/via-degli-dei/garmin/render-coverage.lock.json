@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    11.12824945053478,
+    43.69775494693877,
+    11.472764081864113,
+    44.581277900455014
+  ],
+  "contextEnvelope": [
+    11.12824945053478,
+    43.69775494693877,
+    11.472764081864113,
+    44.581277900455014
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 35086,
+    "path": "regions/via-degli-dei/garmin/render-coverage.geojson",
+    "sha256": "17589c4a10e826d43717a5e4b13330e48804391c0778d94866cf2b8a88417210"
+  },
+  "inputs": [
+    {
+      "path": "regions/via-degli-dei/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "db3bb94fb0e9e928430355b01d24e117c4ab11482499e75e6e4dec7d4e68effe"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      11.2558,
+      43.7696
+    ],
+    "middle": [
+      11.2788,
+      44.0947
+    ],
+    "start": [
+      11.343,
+      44.4938
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "via-degli-dei",
+  "transparentNativeMap": true
+}

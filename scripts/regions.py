@@ -290,6 +290,8 @@ NEXT_GR_ROUTES = GR5 + (
     'gr132-la-gomera', 'gr141-serrania-de-ronda',
     'gr93-sierras-de-la-rioja',
 )
+ITALIAN_ROUTE_TRAILS = ('alta-via-1', 'alta-via-2', 'via-degli-dei')
+ALTA_VIA_VIA_DEGLI_DEI_HRP = ITALIAN_ROUTE_TRAILS + ('gr10-gr11-pyrenees',)
 # BareGPS Worldwide 2.0.2 was released on 8 December 2026; no completed map is
 # now held out of the app catalogues. Jeju Olle is not registered in REGIONS.
 DEFERRED_APP_CATALOGUE_REGIONS = ()
@@ -297,7 +299,7 @@ PERMANENT_ICE = {
     'glacier': ('Glacier', '#badde9', '#709bab', '0x1010c'),
     'permanent_snow': ('Permanent snowfield', '#f0f8fc', '#93b3c3', '0x1010d'),
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS
 
 
 def clips_to_coverage(edition):

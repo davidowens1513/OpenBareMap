@@ -1,42 +1,54 @@
 {
   "bounds": [
-    -1.9249598198175948,
-    42.202690351094205,
-    3.4431037046298614,
-    43.482968951668866
+    -1.9249771156045212,
+    42.20269035113131,
+    3.443132936046528,
+    43.4830607326959
   ],
   "contextEnvelope": [
-    -1.9249598198175948,
-    42.202690351094205,
-    3.4431037046298614,
-    43.482968951668866
+    -1.9249771156045212,
+    42.20269035113131,
+    3.443132936046528,
+    43.4830607326959
   ],
   "drawPriority": 25,
   "format": "openbaremap-garmin-render-footprint-v1",
   "geometry": {
-    "bytes": 207657,
+    "bytes": 196898,
     "path": "regions/gr10-gr11-pyrenees/garmin/render-coverage.geojson",
-    "sha256": "b8908151ce2267072d5ca2cf0bcc50a44845efeaee005c20dbd155a7336e71c6"
+    "sha256": "86ded936ee3af3d1c001c124c0c76ce1f40fd5aee2586535bb3cc6b302595f1f"
   },
   "inputs": [
     {
       "path": "regions/gr10-gr11-pyrenees/coverage.geojson",
       "purpose": "Exact regional footprint for drawing the native map background",
-      "sha256": "302e82aa96072cc54ee4829948981a9942a68d7f79e9b03b2193bc1f46e8c5f8"
+      "sha256": "5c470a5d0fbce9da350a3512635761c9df760611218f9db6ba6e81e6a5e3a731"
     }
   ],
   "knownDestinationsCovered": {
-    "finish": [
-      1.498288100000001,
-      42.694292999999995
+    "gr10-atlantic": [
+      -1.7740068000000004,
+      43.3701519
     ],
-    "middle": [
-      0.8936466601467188,
-      42.82750525652513
+    "gr10-mediterranean": [
+      3.1291223,
+      42.4820188
     ],
-    "start": [
-      -0.011836899999998656,
-      42.85521059999999
+    "gr11-atlantic": [
+      -1.8018679999999978,
+      43.34596909999999
+    ],
+    "gr11-mediterranean": [
+      3.3218787999999995,
+      42.31929610000002
+    ],
+    "hrp-atlantic": [
+      -1.7740068000000004,
+      43.3701519
+    ],
+    "hrp-mediterranean": [
+      3.1291223,
+      42.4820188
     ]
   },
   "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",

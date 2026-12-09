@@ -389,6 +389,9 @@ public class CheckRegionalBackgrounds {
    case "gr132-la-gomera" -> new double[][]{{-17.43953,27.93870},{-17.00653,27.93870},{-17.43953,28.29757},{-17.00653,28.29757}};
    case "gr141-serrania-de-ronda" -> new double[][]{{-5.49599,36.42959},{-5.05318,36.42959},{-5.49599,36.82363},{-5.05318,36.82363}};
    case "gr93-sierras-de-la-rioja" -> new double[][]{{-3.13062,41.88090},{-1.74097,41.88090},{-3.13062,42.52923},{-1.74097,42.52923}};
+   case "alta-via-1" -> new double[][]{{11.87389,46.04807},{12.34615,46.04807},{11.87389,46.78855},{12.34615,46.78855}};
+   case "alta-via-2" -> new double[][]{{11.55198,45.94788},{12.07898,45.94788},{11.55198,46.78756},{12.07898,46.78756}};
+   case "via-degli-dei" -> new double[][]{{11.12825,43.69775},{11.47276,43.69775},{11.12825,44.58128},{11.47276,44.58128}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

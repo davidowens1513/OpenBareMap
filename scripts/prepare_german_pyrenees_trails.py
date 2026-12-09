@@ -92,24 +92,27 @@ EDITIONS = {
         'Rennsteig', 5160, ('thueringen', 'bayern'), 'Rennsteig',
         ((398874, {''}),), 'https://sonneberg-tourismus.de/portfolio-item/rennsteig/'),
     'gr10-gr11-pyrenees': {
-        'label': 'GR10 & GR11 Pyrenees', 'bundle': 'GR10-and-GR11-Pyrenees',
+        'label': 'GR10, GR11 & HRP Pyrenees', 'bundle': 'GR10-GR11-and-HRP-Pyrenees',
         'family': 5161, 'country': 'France, Spain & Andorra',
         'sources': ('midi-pyrenees', 'aquitaine', 'languedoc-roussillon',
                     'cataluna', 'aragon', 'navarra', 'pais-vasco', 'andorra'),
-        'route': 'GR10 & GR11', 'roots': (), 'zone': 31, 'base': FRANCE_BASE,
+        'route': 'GR10, GR11 & HRP', 'roots': (), 'zone': 31, 'base': FRANCE_BASE,
+        'version': '2.0.1',
         'overrides': {
             'cataluna': SPAIN_BASE, 'aragon': SPAIN_BASE, 'navarra': SPAIN_BASE,
             'pais-vasco': SPAIN_BASE, 'andorra': 'https://download.geofabrik.de/europe/',
         },
         'language': 'es',
         'glyphs': 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÀÁÇÈÉÍÑÒÓÚÜàáçèéíñòóúü',
-        'coverage': ('The complete GR10 and GR11 Pyrenees crossings, shown as two labelled route '
-                     'lines within a shared 10 km offline topographic corridor.'),
-        'reference': 'https://www.ffrandonnee.fr/randonner/sentiers/gr-10-la-grande-traversee-des-pyrenees',
+        'coverage': ('The complete mapped GR10, GR11 and principal Haute Randonnée '
+                     'Pyrénéenne (HRP) crossings, shown as three labelled route lines '
+                     'within a shared 10 km offline topographic corridor.'),
+        'reference': 'https://www.hrp-topo.org/',
     },
 }
 
 GR10 = 7411272
+HRP = 8386002
 GR11_STAGES = (
     10603082, 10603081, 10603080, 10603079, 10603078, 10603077, 10603076,
     10603075, 10603074, 10603073, 10603164, 10603163, 10603162, 10603161,
@@ -190,7 +193,11 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
     crs = f'EPSG:{32600 + spec["zone"]}'
     project = Transformer.from_crs(4326, crs, always_xy=True).transform
     unproject = Transformer.from_crs(crs, 4326, always_xy=True).transform
-    metric_routes = [(name, transform(route, project, interleaved=False))
+    # Five metres is far below the 10 km coverage buffer and the on-screen
+    # line width. Simplifying before the union avoids pathological buffering
+    # costs on long, heavily segmented super-routes such as the HRP.
+    metric_routes = [(name, transform(route, project, interleaved=False).simplify(
+        5, preserve_topology=True))
                      for name, route in named_routes]
     if any(route.is_empty for _name, route in metric_routes):
         raise ValueError(f'{slug}: empty route geometry')
@@ -218,11 +225,14 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
         }
         if path in known:
             return known[path]
-        stamp = SNAPSHOT.replace('-', '')[2:]
+        snapshot = spec.get('snapshot', SNAPSHOT)
+        stamp = snapshot.replace('-', '')[2:]
         marker = f'-{stamp}.osm.pbf'
         if path.name.endswith(marker):
             source_slug = path.name[:-len(marker)]
             return spec['overrides'].get(source_slug, spec['base']) + path.name
+        if path.suffix == '.osm' and path.stem.isdigit():
+            return f'https://api.openstreetmap.org/api/0.6/relation/{path.stem}/full'
         return None
 
     sources = [{
@@ -256,8 +266,9 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
         for key, label, point in zip(('start', 'middle', 'finish'),
                                      ('Route start', 'Route midpoint', 'Route finish'), points)
     }
+    stops = spec.get('destinations', stops)
     if slug == 'gr10-gr11-pyrenees':
-        # The two coast-to-coast routes share a corridor, so identify each
+        # The three coast-to-coast routes share a corridor, so identify each
         # route at each coast instead of showing ambiguous generic markers.
         route_points = {}
         for name, route in metric_routes:
@@ -275,14 +286,19 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
             'gr10-mediterranean': ('GR10 Mediterranean', *route_points['GR10'][1]),
             'gr11-atlantic': ('GR11 Atlantic', *route_points['GR11'][0]),
             'gr11-mediterranean': ('GR11 Mediterranean', *route_points['GR11'][1]),
+            'hrp-atlantic': ('HRP Atlantic', *route_points['HRP'][0]),
+            'hrp-mediterranean': ('HRP Mediterranean', *route_points['HRP'][1]),
         }
     prepare_profile(slug, {
         'label': spec['label'], 'bundle': spec['bundle'], 'family': spec['family'],
-        'zone': spec['zone'], 'bounds': list(corridor.bounds), 'date': SNAPSHOT,
+        'zone': spec['zone'], 'bounds': list(corridor.bounds),
+        'date': spec.get('snapshot', SNAPSHOT),
         'sources': list(spec['sources']), 'base': spec['base'],
-        'overrides': spec['overrides'], 'cache': CACHE, 'terrain_cache': CACHE,
+        'overrides': spec['overrides'], 'cache': spec.get('cache', CACHE),
+        'terrain_cache': spec.get('terrain_cache', spec.get('cache', CACHE)),
         'language': spec['language'], 'glyphs': spec['glyphs'],
-        'coverage': spec['coverage'], 'destinations': stops, 'inspection': [],
+        'coverage': spec['coverage'], 'destinations': stops,
+        'inspection': spec.get('inspection', []),
     })
     profile_path = directory / 'region.json'
     profile = json.loads(profile_path.read_text())
@@ -305,6 +321,12 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
                                   'cycling_route', 'island_name', 'boundary',
                                   'hiking_route', 'natural_line'],
     })
+    if version := spec.get('version'):
+        profile.update({
+            'mapVersion': version,
+            'garminPackageRevision': f'{version}-r1',
+            'styleRevision': f'{version}-{slug}-r1',
+        })
     write(profile_path, profile)
     print(f'{spec["label"]}: ' + ', '.join(f'{name} {length:,.1f} km'
           for name, length in lengths.items()), flush=True)
@@ -348,13 +370,15 @@ def main():
         }.get(slug, (GERMANY,))
         prepare(slug, spec, ((spec['route'], geometry),), versions, route_sources)
 
-    pyrenees_specs = ((GR10, None), *((root, None) for root in GR11_STAGES))
+    pyrenees_specs = ((GR10, None), (HRP, {''}),
+                      *((root, None) for root in GR11_STAGES))
     pyrenees = relation_geometries(PYRENEES, pyrenees_specs)
     gr11 = line_merge(union_all([pyrenees[root][0] for root in GR11_STAGES]))
     versions = {key: value for root, _roles in pyrenees_specs
                 for key, value in pyrenees[root][1].items()}
     prepare('gr10-gr11-pyrenees', EDITIONS['gr10-gr11-pyrenees'],
-            (('GR10', pyrenees[GR10][0]), ('GR11', gr11)), versions, PYRENEES)
+            (('GR10', pyrenees[GR10][0]), ('GR11', gr11),
+             ('HRP', pyrenees[HRP][0])), versions, PYRENEES)
     register()
     print('Prepared nine standalone trail editions with Garmin families 5153–5161.')
 

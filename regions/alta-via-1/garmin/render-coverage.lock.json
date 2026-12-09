@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    11.873891137684677,
+    46.048067993475435,
+    12.34615487734947,
+    46.78854885741021
+  ],
+  "contextEnvelope": [
+    11.873891137684677,
+    46.048067993475435,
+    12.34615487734947,
+    46.78854885741021
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 31971,
+    "path": "regions/alta-via-1/garmin/render-coverage.geojson",
+    "sha256": "f086f8a19044f93e01e3c59ebc8057f06b0327875038aa4ed1cf2eae0a5bbe58"
+  },
+  "inputs": [
+    {
+      "path": "regions/alta-via-1/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "df9f99d6969f9eb6d75d98c0ed0cde2e7f33de360d0da2681e8c0f105de41690"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      12.217,
+      46.138
+    ],
+    "middle": [
+      12.0091,
+      46.5192
+    ],
+    "start": [
+      12.0855,
+      46.6947
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "alta-via-1",
+  "transparentNativeMap": true
+}

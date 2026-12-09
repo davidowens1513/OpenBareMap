@@ -23,19 +23,20 @@ class GermanPyreneesTrailsTest(unittest.TestCase):
         german = set(GERMAN_PYRENEES_TRAILS[:8])
         self.assertFalse(any(german <= set(item['members']) for item in MAP_SETS))
 
-    def test_combined_pyrenees_map_has_two_named_lines(self):
+    def test_combined_pyrenees_map_has_three_named_lines(self):
         path = region_path('gr10-gr11-pyrenees', 'trail-route.geojson')
         overlay = json.loads(path.read_text())
         self.assertEqual([feature['properties']['name'] for feature in overlay['features']],
-                         ['GR10', 'GR11'])
+                         ['GR10', 'GR11', 'HRP'])
 
     def test_combined_pyrenees_coverage_names_both_routes_at_both_coasts(self):
         edition = profile('gr10-gr11-pyrenees')
         self.assertEqual(
             {edition['destinationLabels'][key] for key in edition['destinations']
-             if key.startswith(('gr10-', 'gr11-'))},
+             if key.startswith(('gr10-', 'gr11-', 'hrp-'))},
             {'GR10 Atlantic', 'GR10 Mediterranean',
-             'GR11 Atlantic', 'GR11 Mediterranean'},
+             'GR11 Atlantic', 'GR11 Mediterranean',
+             'HRP Atlantic', 'HRP Mediterranean'},
         )
 
     def test_garmin_families_are_consecutive_and_unique(self):

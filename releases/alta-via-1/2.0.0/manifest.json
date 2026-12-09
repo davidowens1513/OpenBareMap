@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The principal Alta Via 1 through the Dolomites from Lago di Braies to Belluno, with 10 km of offline topographic coverage on each side of the formal route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 29474816,
+      "path": "releases/alta-via-1/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5df02e23e810b3fe2de178033ef256678c07e1c2d6d62293e4fe81630bfc6b59",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "755235c999cd7ae4b877c702cd10b647a2121d759e764538f3d14fe80c086429",
+        "tile_count": 1043
+      }
+    },
+    "grid": {
+      "bytes": 364544,
+      "path": "releases/alta-via-1/2.0.0/maps/grid.mbtiles",
+      "sha256": "58d593214b2974c92c56dad42e8d63460cf12650f76dc95ff11512d4c0f68ac1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ae7e0bc9856b9f721ce2b9258c92e303bd60bc25a428cdd0daf8b14473bbbed2",
+        "tile_count": 1016
+      }
+    },
+    "hillshade": {
+      "bytes": 3309568,
+      "path": "releases/alta-via-1/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c79c866ddf81bdc16b97272baced74c2baf51d0749a96a40bea8503250ba765b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21a4320574e32b4012b0000d4b588e6c64cb91e631fddc38a5f58cdcfc17c8ad",
+        "tile_count": 98
+      }
+    },
+    "topography": {
+      "bytes": 24563712,
+      "path": "releases/alta-via-1/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0ce08ff8c5c94e1de6d76f3778ef4a999cb8d2acb70f6695d511d6b672e2d0b3",
+      "validation": {
+        "empty_tile_count": 44830,
+        "logical_tiles_sha256": "cd567968130f94e58c2240d14749f7914cfd017033ce5aa86425be8dfdf30ed4",
+        "tile_count": 48882
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13047808,
+    "path": "regions/alta-via-1/garmin/dist/OpenBareMap-Alta-Via-1.img",
+    "sha256": "00dc2da170713059b1f516ef9c7fdfb55fbfdb5a4d2a03c8b76a5e6ebd3b5836"
+  },
+  "geometryReport": {
+    "path": "build/alta-via-1-geometry/geometry-report.json",
+    "sha256": "d481c9c5ca4c7ce5fb3d8315befe8cccff80527fc05a81d182226b05e2571856"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23077728,
+    "footprintSHA256": "df9f99d6969f9eb6d75d98c0ed0cde2e7f33de360d0da2681e8c0f105de41690",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/alta-via-1/nord-est-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "5fb5810a0a6922a4ef727cf1379f107fd7bccbbe1b3dee354676b21d514a6079",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 62750593,
+        "path": "regions/alta-via-1/android/OpenBareMap-Android.zip",
+        "sha256": "84438300bd9bd807b5e165a7ff1b4bb9a9e54f31e525af7b13489c3e0fcf8194"
+      },
+      "checksumsSHA256": "1216e1002f45fdb2b02c53d33490db3331e215a8aa78b8acc3305eac0c77b0b4",
+      "manifestSHA256": "9cc728543a19a9d84f23be39b8e73173d925dd3e5905a7f98c1804ed331ec5dc",
+      "path": "regions/alta-via-1/android",
+      "validationSHA256": "45875b0ca2bc5d470d294cf00df986448b0408edf2a615675e19cf5978d66e72"
+    },
+    "ios": {
+      "checksumsSHA256": "d7c2a722c2a9248994b5b88ff08e0714c75b6caa8f5bf3219ec66cee2630180d",
+      "manifestSHA256": "661662577192c69259416c51292fab55f99dc9c13398ae5148a2b54004f4fd95",
+      "path": "regions/alta-via-1/ios",
+      "validationSHA256": "0337d8dff21508153e0befbb1952d49fe0271d50b03255a16858d9340b8f64fc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "alta-via-1",
+  "styleSHA256": "29e6fe4eda63a0a199fa50670130407e2e1fd33bbb2e8d96cc12398238b31d6e",
+  "terrainLockSHA256": "8562ac3aece5c6c0d9a6d5d8c2fbca15eba0970602f35a54f315f2e8b9b566db",
+  "validation": "validation.json"
+}
