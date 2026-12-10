@@ -149,3 +149,20 @@ local recovery stashes and one Codex checkpoint; they do not occur on current
 branches or tags. GitHub's orphaned remote LFS storage still requires the
 already-prepared support purge rather than a repository command. Details are in
 `maintenance/lfs-prune-2026-12-10.json`.
+
+After the glacier rebuild and 42-map European route release, a second
+version-aware R2 audit restored the three missing current GR34 aggregate
+packages, then removed 583 superseded objects totalling 17,141,224,954 bytes.
+The deleted objects were seven obsolete preview-version trees and 265 small
+legacy Garmin or publication sidecars. The complete current app, preview,
+Garmin, map-set, statistics and BareGPS Ireland inventories were checked again:
+26,233 current objects remain, with zero missing, zero extra and no raw source
+or build-intermediate objects. The exact totals and repaired package hashes are
+recorded in `maintenance/r2-cleanup-2026-12-10-post-release.json`.
+
+The matching local cleanup removed 1,077 reproducible build and staging targets,
+recovering approximately 890 GB. Small tracked coverage polygons and provenance
+records remain because the build tests verify their recorded checksums. The
+retained `work` and `data` trees total about 1.4 GB and 6.1 MB respectively, and
+the post-cleanup suite passes all 235 tests (with one intentional skip). Details
+are recorded in `maintenance/local-cleanup-2026-12-10.json`.
