@@ -5,7 +5,8 @@ from pathlib import Path
 
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
-from regions import UK_IRELAND_TRAILS, profile
+from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_TRAILS,
+                     WESTERN_WAY, profile)
 from site_rails import openbaremap_footer, openbaremap_header
 
 
@@ -102,6 +103,9 @@ ISLANDS = canonical_topic_groups(ISLANDS)
 LONG_DISTANCE_WALKS = (
     ('United Kingdom & Ireland', (
         *(item(region) for region in UK_IRELAND_TRAILS),
+        *(item(region) for region in IRELAND_UK_TRAIL_TRANCHE
+          if region not in WESTERN_WAY),
+        set_entry('western-way'),
         set_entry('wales-coast-path'),
         item('hadrians-wall-path'),
         item('coast-to-coast-path'),

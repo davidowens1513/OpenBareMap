@@ -10,7 +10,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from explore_pages import TOPICS, render_explore_pages, render_topic, topic_region_ids
 from catalogue_presentation import website_countries
-from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
+from regions import (IRELAND_UK_TRAIL_TRANCHE, REGIONS, WESTERN_WAY,
+                     has_route_overlay, profile, region_path, route_overlay_id)
 
 
 class ExplorePagesTest(unittest.TestCase):
@@ -53,12 +54,17 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertNotIn('href="/maps/pacific-crest-trail-', walks)
         self.assertNotIn('href="/maps/via-francigena-', walks)
         self.assertNotIn('href="/maps/rota-vicentina/"', walks)
+        self.assertEqual(walks.count('<h3>Western Way</h3>'), 1)
+        self.assertIn('href="/sets/western-way/"', walks)
+        for region in IRELAND_UK_TRAIL_TRANCHE:
+            if region not in WESTERN_WAY:
+                self.assertIn(f'href="/maps/{region}/"', walks)
 
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 66)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 194)
+        self.assertEqual(len(entries), 74)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 203)
         for entry in entries:
             for region in entry['regions']:
                 metadata = profile(region)

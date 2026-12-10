@@ -4,6 +4,7 @@ import unittest
 from openbaremap import ROOT, digest
 from prepare_ireland_uk_trail_tranche import EDITIONS
 from catalogue_presentation import COUNTRY_PRESENTATION
+from explore_pages import TOPICS, topic_region_ids
 from regions import (IRELAND_UK_TRAIL_TRANCHE, REGIONS, WESTERN_WAY, profile)
 
 
@@ -52,6 +53,12 @@ class IrelandUKTrailTrancheTest(unittest.TestCase):
     def test_every_country_has_catalogue_presentation(self):
         for spec in EDITIONS.values():
             self.assertIn(spec['country'], COUNTRY_PRESENTATION)
+
+    def test_every_trail_is_in_the_long_distance_walks_collection(self):
+        self.assertLessEqual(
+            set(IRELAND_UK_TRAIL_TRANCHE),
+            topic_region_ids(TOPICS['long-distance-walks']),
+        )
 
 
 if __name__ == '__main__':
