@@ -128,3 +128,24 @@ repository alone does not release remote storage. The maintenance record and
 prepared support request identify the repository and measured objects for the
 required GitHub-side purge. A pre-rewrite Git bundle is retained locally until
 that purge and the rewritten clones have been accepted.
+
+## Follow-up on 10 December 2026
+
+The Sentiero Italia publication was followed by a new production R2 inventory.
+All 1,292 currently referenced ZIP, IMG and APK delivery objects were present.
+No raw OSM, elevation, source, cache, build or temporary objects were found.
+Seven unreferenced delivery objects were removed: the superseded BareGPS
+Worldwide 2.0.1 APK and the legacy standalone iOS and Android ZIPs for England
+& Wales, Scotland and Sierra Nevada. Their current app-bundle replacements were
+verified first. The deletion freed 10,047,767,711 bytes; exact paths are in
+`maintenance/r2-cleanup-2026-12-10.json`. A post-delete comparison found zero
+missing and zero extra delivery binaries.
+
+Current OpenBareMap, AppsByOnzy-Website and BareGPS-Worldwide branches contain
+no Git LFS files. `git lfs prune --verify-remote` verified the removable local
+objects against GitHub and pruned 1,023 cached files, reducing `.git/lfs/objects`
+from 75 GB to 1.4 GB. The remaining all-ref pointers belong only to retained
+local recovery stashes and one Codex checkpoint; they do not occur on current
+branches or tags. GitHub's orphaned remote LFS storage still requires the
+already-prepared support purge rather than a repository command. Details are in
+`maintenance/lfs-prune-2026-12-10.json`.
