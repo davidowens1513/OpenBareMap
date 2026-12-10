@@ -44,9 +44,11 @@ class ExplorePagesTest(unittest.TestCase):
         walks = render_topic('long-distance-walks', set(REGIONS), self.countries)
         self.assertEqual(walks.count('<h3>Appalachian Trail</h3>'), 1)
         self.assertEqual(walks.count('<h3>Pacific Crest Trail</h3>'), 1)
+        self.assertEqual(walks.count('<h3>Sentiero Italia</h3>'), 1)
         self.assertNotIn('<h3>Via Francigena</h3>', walks)
         self.assertIn('href="/sets/appalachian-trail/"', walks)
         self.assertIn('href="/sets/pacific-crest-trail/"', walks)
+        self.assertIn('View all 21 maps in this set', walks)
         self.assertNotIn('href="/maps/appalachian-trail-', walks)
         self.assertNotIn('href="/maps/pacific-crest-trail-', walks)
         self.assertNotIn('href="/maps/via-francigena-', walks)
@@ -55,7 +57,7 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 63)
+        self.assertEqual(len(entries), 61)
         self.assertEqual(sum(len(entry['regions']) for entry in entries), 189)
         for entry in entries:
             for region in entry['regions']:
@@ -64,6 +66,15 @@ class ExplorePagesTest(unittest.TestCase):
                 self.assertTrue(metadata.get('routeOverlayLabel'), region)
                 overlay = region_path(region, route_overlay_id(metadata) + '.geojson')
                 self.assertTrue(overlay.is_file(), region)
+
+    def test_map_sets_are_not_split_across_explore_cards(self):
+        for route, topic in TOPICS.items():
+            slugs = [
+                entry['set']
+                for _heading, group in topic['groups']
+                for entry in group if entry.get('set')
+            ]
+            self.assertEqual(len(slugs), len(set(slugs)), route)
 
     def test_islands_contains_only_curated_atlantic_and_mediterranean_maps(self):
         islands = render_topic('islands', set(REGIONS), self.countries)

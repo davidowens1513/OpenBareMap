@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from area_groups import area_groups, collection_groups, groups_by_region
 from catalogue_presentation import classification_for
 from explore_pages import TOPICS, topic_region_ids
+from map_sets import MAP_SETS
 from regions import REGIONS
 
 
@@ -19,11 +20,11 @@ class AreaGroupsTest(unittest.TestCase):
             [(group['title'], len(group['regions'])) for group in groups],
             [
                 ('Ireland & British Isles', 50),
-                ('Western Europe', 143),
-                ('European Alps', 39),
+                ('Western Europe', 154),
+                ('European Alps', 30),
                 ('Eastern Europe', 20),
                 ('Caucasus', 13),
-                ('Mediterranean Islands', 24),
+                ('Mediterranean Islands', 22),
                 ('Atlantic Islands', 14),
                 ('Asia & Africa', 15),
                 ('North America', 64),
@@ -46,6 +47,14 @@ class AreaGroupsTest(unittest.TestCase):
     def test_collections_use_only_canonical_groups(self):
         grouped = collection_groups(('upper-svaneti', 'mount-kenya', 'dolomites'))
         self.assertEqual(list(grouped), ['european-alps', 'caucasus', 'asia-africa'])
+
+    def test_route_sets_are_never_split_between_large_areas(self):
+        assignments = groups_by_region()
+        for map_set in MAP_SETS:
+            if map_set['kind'] != 'Route set':
+                continue
+            groups = {assignments[region]['title'] for region in map_set['members']}
+            self.assertEqual(len(groups), 1, f'{map_set["slug"]}: {sorted(groups)}')
 
     def test_every_explore_page_uses_canonical_area_headings(self):
         canonical = {group['title']: group for group in area_groups()}

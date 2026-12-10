@@ -5,7 +5,7 @@ from pathlib import Path
 
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
-from regions import SENTIERO_ITALIA, UK_IRELAND_TRAILS, profile
+from regions import UK_IRELAND_TRAILS, profile
 from site_rails import openbaremap_footer, openbaremap_header
 
 
@@ -142,12 +142,7 @@ LONG_DISTANCE_WALKS = (
         set_entry('via-alpina-red-trail'),
         item('tour-du-mont-blanc'),
         set_entry('st-olav-ways'),
-        set_entry('sentiero-italia', regions=SENTIERO_ITALIA[:2],
-                  title='Sentiero Italia · islands'),
-        set_entry('sentiero-italia', regions=SENTIERO_ITALIA[2:12],
-                  title='Sentiero Italia · Apennines'),
-        set_entry('sentiero-italia', regions=SENTIERO_ITALIA[12:],
-                  title='Sentiero Italia · Alps'),
+        set_entry('sentiero-italia'),
         item('laugavegur-fimmvorduhals'),
         item('lycian-way'),
         item('via-transilvanica-terra-saxonum'),

@@ -901,7 +901,11 @@ directory, all Explore-page headings, preview menus and BareGPS Worldwide
 catalogue groups. Upper Svaneti is the first Caucasus edition. Collection
 staging ignores historical per-release grouping dictionaries and derives the
 group from this canonical file, so a new map cannot be published without one
-of these assignments.
+of these assignments. Every member of a registered `Route set` must use the
+same canonical large-area group, even when the route crosses islands, mountain
+ranges or other areas that would normally have different headings. Keep the
+route discoverable as one ordered whole; `tests/test_area_groups.py` rejects a
+route set split between groups.
 
 Before acquiring sources, run the collection script with `--preflight` in
 the shell that will publish. It checks Geofabrik, all three GitHub `main`
@@ -2182,11 +2186,11 @@ Sentiero Italia is one 21-map route set. Its member labels use the exact sortabl
 form `Sentiero Italia N/21 From–To`; the number follows the common route name and
 no square brackets are used. The complete iOS, Android and Garmin packages must
 contain all 21 members in walking order. The first two maps are catalogued under
-Mediterranean Islands, maps 3–12 under Western Europe and maps 13–21 under
-European Alps. The Long-distance Walks page therefore presents three regional
-entry cards that all link to the same complete set page. A route set may cross
-canonical website areas; never duplicate or divide its aggregate downloads just
-to match those area headings.
+Western Europe with maps 3–21, so the complete route remains together in every
+catalogue and Explore view. The Long-distance Walks page presents one regional
+entry that links to the complete set page. Never split a route set across
+canonical website areas or divide its aggregate downloads to match the terrain
+crossed by individual stages.
 
 The route overlay is assembled from the 499 distinct stage geometries published
 on the [official CAI stage sheets](https://sentieroitalia.cai.it/en/the-trail/stage-sheets/).
