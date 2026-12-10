@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Mourne Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11669504,
+      "path": "releases/mourne-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ace6740b5b92028e16f688bd45a4d9370dac0b8a82d42939c1d1463d4844d74f",
+      "validation": {
+        "empty_tile_count": 64,
+        "logical_tiles_sha256": "76559ef99586b70108d343009a619b2fc1c751801bc1837b19d0c4218462feb0",
+        "tile_count": 666
+      }
+    },
+    "grid": {
+      "bytes": 217088,
+      "path": "releases/mourne-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "c95b09c7225e5626eed4ca270418f9934efdc0da30c8f6f82fe9aac0cb578c4a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "552bd39ffb0933a7ac5f88c924884d08156677a8c96b248b36ceac7ff41a2093",
+        "tile_count": 632
+      }
+    },
+    "hillshade": {
+      "bytes": 1159168,
+      "path": "releases/mourne-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b943622da30a57f9f5b4990e0f8a152c59217bf9feaa76a98e46490f37fbd189",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "009028e464f1ea145a539f00fe244c2e6c4e305e4ccc016e06d8b446e988953b",
+        "tile_count": 61
+      }
+    },
+    "topography": {
+      "bytes": 5836800,
+      "path": "releases/mourne-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2c46bbe4af234afceebf8f453cb506e353a3d79cd25845c05a3f81ec3d903fbf",
+      "validation": {
+        "empty_tile_count": 35173,
+        "logical_tiles_sha256": "c933272cc4bee75604bfd6cb852fd00928de7c4f632e9c25ed86936581111904",
+        "tile_count": 38108
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3970048,
+    "path": "regions/mourne-way/garmin/dist/OpenBareMap-Mourne-Way.img",
+    "sha256": "1faf8d88246716d8910762a58229d8fdf784926558dcdf5b0f86e60a947177c9"
+  },
+  "geometryReport": {
+    "path": "build/mourne-way-geometry/geometry-report.json",
+    "sha256": "c4b32b981e9f28d57fec0009e10c213d7ab865d0a6b811886747a45a6d61b4d2"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11728910,
+    "footprintSHA256": "58a1ffd803a681ba84ec3b405d209b0d63a1d5b3cad066294f8fc0064ae095cc",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/mourne-way/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "b549be2f6a4a988edc9c75c63efada256d6b76ec7258eed780ef974933cd02d8",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 24586694,
+        "path": "regions/mourne-way/android/OpenBareMap-Android.zip",
+        "sha256": "f2a0a6151e76c3f19ea3f0efb1f2b51bcd327fcc326ba9c758355bb77b2649ff"
+      },
+      "checksumsSHA256": "c831e9da07ebca0994dae6d39acd6061a8f00d3e6d021b0230f1421abade85ac",
+      "manifestSHA256": "4636dfd1bc11ebed34b075880a540441f7d2f4415bd9fda688209baa755a6292",
+      "path": "regions/mourne-way/android",
+      "validationSHA256": "9aa0eecca06c49646f3f4e0855510dd530abc6d15af46ce86e65bdb30ad39770"
+    },
+    "ios": {
+      "checksumsSHA256": "f9ac7385a929e24e062cd353cd0571fb8251726ba32c80da48e6f854f636c3fb",
+      "manifestSHA256": "1e73911c3a19732082ae5262de430bac34dcbf1c4b5011ae52e63c891a34ad9e",
+      "path": "regions/mourne-way/ios",
+      "validationSHA256": "7bf21fae87106cbfc5e8fa7c76f1774b227d07aae24e7f73544f638a615e6451"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "mourne-way",
+  "styleSHA256": "81fdd33d6ad735b1c6e77f3322b8f535031773095bea6aaf014f4ec75d6507fa",
+  "terrainLockSHA256": "5e62dce2db2e82ea1c967e5d2106db0877ebc3d598d7061377f6bb25d7c17515",
+  "validation": "validation.json"
+}

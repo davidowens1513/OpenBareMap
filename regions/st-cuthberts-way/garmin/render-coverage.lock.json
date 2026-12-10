@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -2.881704003824508,
+    55.41184801489066,
+    -1.6423769800829118,
+    55.77341952967457
+  ],
+  "contextEnvelope": [
+    -2.881704003824508,
+    55.41184801489066,
+    -1.6423769800829118,
+    55.77341952967457
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 30201,
+    "path": "regions/st-cuthberts-way/garmin/render-coverage.geojson",
+    "sha256": "bce7010dfeff82c957e68a6c01fb25519cbdcb009b89609b563210aef1532b10"
+  },
+  "inputs": [
+    {
+      "path": "regions/st-cuthberts-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "dbe7436fbcc101af633d65233f0bb619611ed17233f1071e7fb95b2674154740"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -2.7190926521166427,
+      55.59905233743227
+    ],
+    "route-2": [
+      -2.2740328899905826,
+      55.54599618732043
+    ],
+    "route-3": [
+      -1.8013739864435123,
+      55.67373629910608
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "st-cuthberts-way",
+  "transparentNativeMap": true
+}

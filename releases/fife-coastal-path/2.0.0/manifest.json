@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Fife Coastal Path, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 48865280,
+      "path": "releases/fife-coastal-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bef83f0ef7e5078d5d2e8a6ceccf5fcd8da90e1d19f2a7805d2d03715c4c7144",
+      "validation": {
+        "empty_tile_count": 498,
+        "logical_tiles_sha256": "20657e3c5d6e404faf8ad2cb37fc88d306cd32610a63d3a534fc452c65bf26c5",
+        "tile_count": 2520
+      }
+    },
+    "grid": {
+      "bytes": 733184,
+      "path": "releases/fife-coastal-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "5d6cfae678b33c1b312671dba8f8c6e29f0ab43951661b16ad4d1df9bee50608",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7965057f50d6e56639aa4609ddf9adfaf0b09fdbea7e5f30d0eeab869cda0603",
+        "tile_count": 2475
+      }
+    },
+    "hillshade": {
+      "bytes": 3162112,
+      "path": "releases/fife-coastal-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "40cdc35bb9b0bba90a2b4e9023fc65845e59f5f683a7ed8048292488a8103138",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b4da7f1d44103e81b14d8f12a640a4bdcb9518f9191a46c68582136805da46de",
+        "tile_count": 206
+      }
+    },
+    "topography": {
+      "bytes": 8544256,
+      "path": "releases/fife-coastal-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "eb35e2d31ac6f907cda55be96dcec5677a9fcb415fe5dccb36f67693815a1312",
+      "validation": {
+        "empty_tile_count": 54410,
+        "logical_tiles_sha256": "167ab5b29211b24356bedb0709cdc4cd2ad5b21556d32e74e04dd5b735c795e9",
+        "tile_count": 59600
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15297536,
+    "path": "regions/fife-coastal-path/garmin/dist/OpenBareMap-Fife-Coastal-Path.img",
+    "sha256": "5fbc12f43edf17290b10e23b65e7a212f58b1694abecbc7d843b0a52417b897a"
+  },
+  "geometryReport": {
+    "path": "build/fife-coastal-path-geometry/geometry-report.json",
+    "sha256": "652e5947dce8d8ff6996e4ab94ba5244ccb9108d0da49eb93f12068a193dce05"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 47892824,
+    "footprintSHA256": "b22fa7286d4d1d7792ca6bbc4884ad1e8216a8ad351f5feca194d8196b4d9fba",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/fife-coastal-path/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "76ffa11648cbdf5da0baa0ff903c1267862814cd4b8cda16d7f3117bc723379f",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 67340279,
+        "path": "regions/fife-coastal-path/android/OpenBareMap-Android.zip",
+        "sha256": "aa2c6d6da2a40a158375e5dde523255505c3447469566ef5d6c7ce959e5ec299"
+      },
+      "checksumsSHA256": "109b8c273ab993f4fcc5de6ecf9e534340ae3172572359c014139419e97c29b7",
+      "manifestSHA256": "6c51f8c075f89f6de3ae979d5ced4056fa6ab38ad10f5a615e93ebef4ad89868",
+      "path": "regions/fife-coastal-path/android",
+      "validationSHA256": "38ff29ae98ad674cc5678f4b2c2d366c92d87dec2525cfbe51110f512f9c1c53"
+    },
+    "ios": {
+      "checksumsSHA256": "e00ba56ea266489de8bf16ef85560ccde9824b890cfae30b7260b1202977b0d8",
+      "manifestSHA256": "7da59095a9a2b0d9f30e69fbfa55b84c979de643c25268bcdfab5bc4a93ad26b",
+      "path": "regions/fife-coastal-path/ios",
+      "validationSHA256": "da0b6babbc732c932d2d67582090130b840038e080707e850606e04cfbefecf0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "fife-coastal-path",
+  "styleSHA256": "aa67db369cddff67a0da611263df1c1bac199711526e204d274cd6407d876725",
+  "terrainLockSHA256": "f59eda850154fb3086812d64997a329ce0f9b2214d51b66d14aec78d9cf9c0e6",
+  "validation": "validation.json"
+}

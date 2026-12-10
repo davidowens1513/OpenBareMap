@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped St Cuthbert\u2019s Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22298624,
+      "path": "releases/st-cuthberts-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0058a76c6d3a7196782a5ac86b71496633192a6c6c6a237e94dda06719665749",
+      "validation": {
+        "empty_tile_count": 133,
+        "logical_tiles_sha256": "e97442f4c88eb2447dd174c2e35150ae06906afbcff94f210a88fc3911fddd30",
+        "tile_count": 1500
+      }
+    },
+    "grid": {
+      "bytes": 434176,
+      "path": "releases/st-cuthberts-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "248f8f92e2a1a3b0b8a721d79194816d208e434a3ae98701db5d74e3d6d4d310",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "332dc7fbe905b418ea72b64f7ee9ff0fcfd94e7d0b04ce782ba71b3c01e69e22",
+        "tile_count": 1468
+      }
+    },
+    "hillshade": {
+      "bytes": 2461696,
+      "path": "releases/st-cuthberts-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f7b4d8d009cfc36a28f756ccb9aa5f69f8b425a44a661156dfdf820c2f5d3345",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9b6a5b7f6258c3cf70d145cdf7b9b049e2aa46121e7d6295ff84f4e2eaf28a24",
+        "tile_count": 127
+      }
+    },
+    "topography": {
+      "bytes": 7565312,
+      "path": "releases/st-cuthberts-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2eea8d7d14a382570b14c9d5b39fc9a9d8302a367fbf7e9efddcd97726ba3e2c",
+      "validation": {
+        "empty_tile_count": 33026,
+        "logical_tiles_sha256": "1eba34ac449b64976b25c60943ac60c51a02aa77496f01ea6c0ae8f1da3467e2",
+        "tile_count": 36407
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8394752,
+    "path": "regions/st-cuthberts-way/garmin/dist/OpenBareMap-St-Cuthberts-Way.img",
+    "sha256": "57c02b5773ddc10a1b77c7353cf6abc7e4da7915c557f9cb7d21fe9495ed1da3"
+  },
+  "geometryReport": {
+    "path": "build/st-cuthberts-way-geometry/geometry-report.json",
+    "sha256": "4b74f863dca993752f293f6303f0733afd528b61de5cde24141cbe45179a1986"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 42722991,
+    "footprintSHA256": "dbe7436fbcc101af633d65233f0bb619611ed17233f1071e7fb95b2674154740",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/st-cuthberts-way/st-cuthberts-way-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "e30f29175400d1f5b377bd32994cbe1d3002454005ec008607dd72d0194fc901",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 37913831,
+        "path": "regions/st-cuthberts-way/android/OpenBareMap-Android.zip",
+        "sha256": "425b2628975406c746f1bd9ffcdf61d8355b1f1675fd8cec993994bafc23c4d0"
+      },
+      "checksumsSHA256": "64a869675d2f1ed5b951e986f6d7d031f8ecf0e6d4e6f2df35e5eacebd133ec6",
+      "manifestSHA256": "d4aaa80b91f245126c5c098af532dde33d50cade5a65a716f788e89c47c1cb95",
+      "path": "regions/st-cuthberts-way/android",
+      "validationSHA256": "0d049bac2d3c81d3ff794b0a9cc7f008f9bcdd5bad1d316bf5c829a50e0f1d62"
+    },
+    "ios": {
+      "checksumsSHA256": "d694bf65b5092fc8458d10ad40454313d785932756f0b8163598743f2f15b9ac",
+      "manifestSHA256": "a2d47500655a20468543fbe8e973c74bd501fd24670b4a8e28cbd1bd4f1a9ef2",
+      "path": "regions/st-cuthberts-way/ios",
+      "validationSHA256": "3631b938d5c4cf4428bef02f14783083be49c7c0979341dcfc431b9411cee960"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-cuthberts-way",
+  "styleSHA256": "0a92a536cf0a69737aae19a26d1205f4bd62d8f622a8d2cebca7710e76b9a875",
+  "terrainLockSHA256": "280a073ea740135a66351780c9d3df3e5ac6f297c800c3a8cbb82798468b0f05",
+  "validation": "validation.json"
+}

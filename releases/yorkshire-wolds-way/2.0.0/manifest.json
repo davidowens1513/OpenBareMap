@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Yorkshire Wolds Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26865664,
+      "path": "releases/yorkshire-wolds-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9e73d05943f7dda49ef20506a5888e2b4a67593f24722d381a4eaf185f5bffe9",
+      "validation": {
+        "empty_tile_count": 122,
+        "logical_tiles_sha256": "98fb509fbe76d90361727ed7cb0aad4b4c7df81c4e1de3118dabcaacd93b09c8",
+        "tile_count": 1587
+      }
+    },
+    "grid": {
+      "bytes": 479232,
+      "path": "releases/yorkshire-wolds-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "c457efad6af68e9fe5fbf19869da3d9750498f905c9dbda68f06fd26e5b141be",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f70a26f5fcbc1582f4b3e0b51eb3dc208aa03ab1c984f24da7a6d6f85499a730",
+        "tile_count": 1552
+      }
+    },
+    "hillshade": {
+      "bytes": 2338816,
+      "path": "releases/yorkshire-wolds-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "659d1989315c15bac54f9b7b8bae719e49d7bb5bdd7028367f34f3dbffee5310",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fa9962024b98f785af2e5b4164f3601bb3a55a3bae4f1e4eab04a5ebf722f6fc",
+        "tile_count": 144
+      }
+    },
+    "topography": {
+      "bytes": 5275648,
+      "path": "releases/yorkshire-wolds-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d6d8f558b967ad86b4e4aa43deaf69b66d1c9560776ff2fa6f6c122d32bab448",
+      "validation": {
+        "empty_tile_count": 31164,
+        "logical_tiles_sha256": "c177992ab25a3ce39f5b3e398edcf25261dc983905490f7653d970e1661f0e86",
+        "tile_count": 34391
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8873984,
+    "path": "regions/yorkshire-wolds-way/garmin/dist/OpenBareMap-Yorkshire-Wolds-Way.img",
+    "sha256": "18663f82240f0a1f3e8ca67c1c958effba5f880cc7b47cd4a7208ff4133d5dbf"
+  },
+  "geometryReport": {
+    "path": "build/yorkshire-wolds-way-geometry/geometry-report.json",
+    "sha256": "2705af541e22bbfc591cc60b1bcbd619cf6b69318a83de9c27c1a5cbedbdbe4f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39213771,
+    "footprintSHA256": "5cfa2b655b49097f67ef041329bc41cd01c65c5f3bb8b5bb1a19894112061187",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/yorkshire-wolds-way/england-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "6006aff79ea43a29dfac66a9e1e43b2efdfa4f910eeaf1c05986c87fdb04a2a3",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 40057496,
+        "path": "regions/yorkshire-wolds-way/android/OpenBareMap-Android.zip",
+        "sha256": "b17f701bc651dffbaac6f9666c843ce679e3c8f2dedac01e05f7765f6f446506"
+      },
+      "checksumsSHA256": "2ab07c25a895102bc4ec2fbbee73614ff5abca29a010a8b480eb2d23081ac171",
+      "manifestSHA256": "380dfe617b3ad26c5c5546366d9e979fcd351d07e548ef5bad30321f1c3c9e78",
+      "path": "regions/yorkshire-wolds-way/android",
+      "validationSHA256": "a377e586d65e7d7b8a7ff3668d6d7cacd610a33f41f08872865eecfbf6e66766"
+    },
+    "ios": {
+      "checksumsSHA256": "61f7ccca48bbc7b71499c9a9c2ef45a1d50721045af42244268df449e179e030",
+      "manifestSHA256": "1c1c16b1ff5a14ed1ebf3220d024c055089e69f2bc777927572a6fe7a25160cd",
+      "path": "regions/yorkshire-wolds-way/ios",
+      "validationSHA256": "e110adc3dcbb02585a5d7462f371a8953f56061914d88e4b466014b05eea59a5"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "yorkshire-wolds-way",
+  "styleSHA256": "af74eae97609c81b56e0b50ba16769df06652886c7bded9c765bc3ea6b957c42",
+  "terrainLockSHA256": "56deb6611234c42a3d2027df4a245037af78461f11794a08bf12b62330ac9f27",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete formally mapped 205 mi / 330 km Pennine Bridleway National Trail, including the Mary Towneley and Settle loops, with 10 km of offline topographic coverage on each side. The trail is designed for walkers, cyclists and horse riders.",
+  "datasets": {
+    "basemap": {
+      "bytes": 85549056,
+      "path": "releases/pennine-bridleway/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2921024db3d5be9e96323f1166bc28dd868959108fde81614a4900d37f862d4b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d671767af6cb64c2f4d47840e02bb2f0c4a991e27ec094827be00b04a0898026",
+        "tile_count": 3220
+      }
+    },
+    "grid": {
+      "bytes": 942080,
+      "path": "releases/pennine-bridleway/2.0.0/maps/grid.mbtiles",
+      "sha256": "5bf744e955384e00d84d93265405843521495673c0e81d3bce7500e6c0305602",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8d17aaa81651ba513af9b1839512f7fcbc07f71ebad70d1392da5e33816c4bb5",
+        "tile_count": 3158
+      }
+    },
+    "hillshade": {
+      "bytes": 6410240,
+      "path": "releases/pennine-bridleway/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1027e2c3356391b52bd7beee40794b273decdb5bfd8ab925e6ab48edc032c5a1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d3dca717e4313ac7b001db97507960640255a949d73ec1b52c60049b7aeeba90",
+        "tile_count": 261
+      }
+    },
+    "topography": {
+      "bytes": 21004288,
+      "path": "releases/pennine-bridleway/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1ee73b40f48f1eea1f5585ee5c7b7621c52d2565915c26e6571acb16adb8c615",
+      "validation": {
+        "empty_tile_count": 72175,
+        "logical_tiles_sha256": "1fda1268d04ce4921f954789001cd7dee43daf25f27eebcf13f7bcb034218ef6",
+        "tile_count": 80060
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27662336,
+    "path": "regions/pennine-bridleway/garmin/dist/OpenBareMap-Pennine-Bridleway.img",
+    "sha256": "3b4438f0e976ce4deba925230daaaca77fe3372191edc04024b5970a397027d9"
+  },
+  "geometryReport": {
+    "path": "build/pennine-bridleway-geometry/geometry-report.json",
+    "sha256": "25a4ade9a80f8613a89e2a5bb967f6c8c994ce31222fbb675e60c9e712685e10"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 80980606,
+    "footprintSHA256": "cd7a65fb606a38f55768ca94878af9d99d0e2a7475ae82318c0f719dddf105e4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pennine-bridleway/england-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "60730b7fbadb3ba353ae307f20bbe33876225351bfc8124c260df751aef5ce6b",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 120126883,
+        "path": "regions/pennine-bridleway/android/OpenBareMap-Android.zip",
+        "sha256": "e58fda00a0db57e9714bf4aa44610bbd6f901eed1c51aa23a9a3adabc6cc22df"
+      },
+      "checksumsSHA256": "30d995b264c6c82a13b9e0572034838d1811270df9ec49576117dca4468d2bd0",
+      "manifestSHA256": "b68583f66e7b235220a6e282b1d37d6f7deb1fe12aad38020d520f3b88b85a6c",
+      "path": "regions/pennine-bridleway/android",
+      "validationSHA256": "8471d9c1fd4c59901dac60489c733cdec2a9e0002395d2723d6d8b707e93486e"
+    },
+    "ios": {
+      "checksumsSHA256": "67bb3b1c29bdf79954e27c92be9c5dced50b34f3723bb81bc787622a7d00a452",
+      "manifestSHA256": "8e06847ae5b361635120231410b041ff5761e3e51b3ffd25581cbe6147e27bc5",
+      "path": "regions/pennine-bridleway/ios",
+      "validationSHA256": "5e401fdb3216204f710fb621062fd635fb3a39e332acc64209592841d2514826"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pennine-bridleway",
+  "styleSHA256": "1f761e457607bb087b3df47ff5d95249b3e2499ecf05e9f79953d8c87cdccd28",
+  "terrainLockSHA256": "186b27e44b86be676fb12a5505ca1a8365f3ff188dc9bf7fefe331a5100df5ed",
+  "validation": "validation.json"
+}

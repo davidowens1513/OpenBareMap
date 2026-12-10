@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped National Famine Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 66293760,
+      "path": "releases/national-famine-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "734af3a29936441380a3465608c2a1256a0371f205b127036a2f19cc93de8e2f",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "164b8ea4bc298dd94b5c57e1a688a2998a8592b4f763d98f57d1b3d9464de1b1",
+        "tile_count": 2396
+      }
+    },
+    "grid": {
+      "bytes": 712704,
+      "path": "releases/national-famine-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "dac0b3a2dede3e8d5ffdb374b5a2178dda70c21aef2d24c497a884bf3967b8fb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "74f93c5e598ce08ccf98f40ba86b1af18449cfe25c325409ad765f4cd27ac507",
+        "tile_count": 2357
+      }
+    },
+    "hillshade": {
+      "bytes": 3883008,
+      "path": "releases/national-famine-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cf7953db9509e085550956ac343cfef2422329cd9c9ba17940032bfa796a0d29",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "157ec5a9b136d8d2b1ade821d0d4d00fb009e31e5ed6720080f34c51630aaa98",
+        "tile_count": 205
+      }
+    },
+    "topography": {
+      "bytes": 8208384,
+      "path": "releases/national-famine-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a22605664dc971eab7f55b1e4a4df90f4051f3a31a384c4174689ba9ddcf9bdf",
+      "validation": {
+        "empty_tile_count": 49655,
+        "logical_tiles_sha256": "9a09036abe440b26fed5d16ebb46fcff397fbecae06f8faac964ba36b7fa97f2",
+        "tile_count": 54948
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21995520,
+    "path": "regions/national-famine-way/garmin/dist/OpenBareMap-National-Famine-Way.img",
+    "sha256": "72fd8ee3744bcf3862bd34e27ff019f07f394a4e0573ae32fa136c72995228c4"
+  },
+  "geometryReport": {
+    "path": "build/national-famine-way-geometry/geometry-report.json",
+    "sha256": "1fe9e84aa0ee3a5d5c58ab8ccf6512b5d197efa2f0871d0c361958125b7f2953"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 60469543,
+    "footprintSHA256": "72347d84e6690e90e890ede0c8370673ab92cfb4aa58002355f8bef1dcf7175f",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/national-famine-way/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "250772852070a3ecbee4363637bea71bf70ca7847648684bf66591aea9e6856f",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 85364219,
+        "path": "regions/national-famine-way/android/OpenBareMap-Android.zip",
+        "sha256": "697d3abb698bcdeafce67d028ea9e21e6819fbf4b9dfa7fd680d036d964dc98c"
+      },
+      "checksumsSHA256": "5e1e5883120c9e73162c921ef7a500d44814600aac57a764e85d98eb0104301c",
+      "manifestSHA256": "d4b30591e43a55922346313f99cd9f7fe9b90a804fca217e470db1ad911cac4e",
+      "path": "regions/national-famine-way/android",
+      "validationSHA256": "4ab22f01a18c297fd8198bd3debf41fe5ac157c12c4e4613ce0e4f4ac21bb3ff"
+    },
+    "ios": {
+      "checksumsSHA256": "86b2befe1be4ec6ea2fefb059915d72703d7f8179358f80a3452edd2a0f8becd",
+      "manifestSHA256": "1427e226983fd8b7a267405d2a1502a294b0edde4a98ba7386da6013c470e54d",
+      "path": "regions/national-famine-way/ios",
+      "validationSHA256": "0dfdd7b076c91343e02fa7780568de77216015d8dcd0ac28846b7c507dd0bcf8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "national-famine-way",
+  "styleSHA256": "6651fe841de0e56d6bb26d2363d5c3865ef5614d52e16a07a073f216e659774b",
+  "terrainLockSHA256": "5505013fbaa98d17ff8601296953369d2257160dd3f9137504c282f0df29018d",
+  "validation": "validation.json"
+}

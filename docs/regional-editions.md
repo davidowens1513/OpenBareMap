@@ -1934,6 +1934,45 @@ the Western Way set packages, rebuild both app catalogues, refresh the Ireland
 deploy both Pages sites, push all three repositories, and remove temporary
 build inputs only after verification.
 
+## Further UK and Ireland long-distance trails
+
+Eight route-corridor editions add Yorkshire Wolds Way, Pennine Bridleway, John
+Muir Way, Fife Coastal Path, Rob Roy Way, St Cuthbert’s Way, Mourne Way and the
+National Famine Way. Pennine Bridleway is explicitly described as a multi-use
+National Trail for walkers, cyclists and horse riders and retains its main line,
+Mary Towneley Loop and Settle Loop. St Cuthbert’s Way is built from both the
+England and Scotland extracts. Every edition is listed individually in the
+Long-distance walks collection.
+
+The seven British and Northern Irish routes expand pinned OpenStreetMap
+relation families. National Famine Way uses Sport Ireland’s official CC BY 4.0
+TrailID 1400 geometry. Formally mapped alternatives on Fife Coastal Path and
+Rob Roy Way are retained; real gaps are left unconnected. Each map uses a 10 km
+corridor around all retained linework and records route sources, checksums and
+measured length in `boundary-source.json`.
+
+All eight maps enable permanent-ice processing and require a locked-source
+audit that separately records glacier and permanent-snow counts, including
+explicit zero results. Named peaks and volcanoes inside each coverage polygon
+are audited and rendered; only the deliberately low-level National Famine Way
+waives the named-summit requirement. Tidal, diversion and mountain-navigation
+warnings remain attached to the relevant map metadata.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/build_uk_ireland_next_trails.py --sources-only --jobs 2
+python3 scripts/build_uk_ireland_next_trails.py --resume --jobs 2
+python3 scripts/stage_uk_ireland_next_trails.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+```
+
+The coordinated publication pass must upload and read back all 24 platform
+assets, rebuild both catalogues and the Long-distance walks collection, refresh
+the Ireland & British Isles group, coverage previews, sitemap and download
+statistics, deploy both Pages sites, push all three repositories, and clean
+temporary release inputs only after live verification.
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and

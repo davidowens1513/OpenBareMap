@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete Rob Roy Way from Drymen to Pitlochry, including its formally mapped wilderness alternative, with 10 km of offline topographic coverage on each side of every route line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15155200,
+      "path": "releases/rob-roy-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2cde178b2bb8c1ed3fbf0a06644a9873907e1e5727652f2ad0b9f97e08d5891a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "30b4a199172c5a2df7ce5019647e4fd1679cd9a886ceedb4ea679f36d0c3c7b8",
+        "tile_count": 2174
+      }
+    },
+    "grid": {
+      "bytes": 655360,
+      "path": "releases/rob-roy-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "52080af6e17da2f97f34c603a6f55e69de5a54ba734305eb5e5dc31cc0d4c4cd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8ae027a78b3e82a27eaa0f35b52c1e206d50e1e13c6788a19120baeb58029925",
+        "tile_count": 2140
+      }
+    },
+    "hillshade": {
+      "bytes": 4685824,
+      "path": "releases/rob-roy-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "999fd08e2ed2df0922d5c528d4c1cafafc82453a96bd568a68d6820de69238ac",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a88c6cd19b46d77462cd190209eb9f045455cdd49271f3066f993c887e160276",
+        "tile_count": 180
+      }
+    },
+    "topography": {
+      "bytes": 19177472,
+      "path": "releases/rob-roy-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7ceaa0ff733968c1acf3332229aa93f08dbeb12423fadf5d5b96c55fe3a8e611",
+      "validation": {
+        "empty_tile_count": 61330,
+        "logical_tiles_sha256": "050bf07e27c11af19f7bd1aa21cfc8f5e42c012ac7321d46a8a3385c9a631a8e",
+        "tile_count": 67563
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8595456,
+    "path": "regions/rob-roy-way/garmin/dist/OpenBareMap-Rob-Roy-Way.img",
+    "sha256": "a82e2c35f0a5f02440d1586c4cda8d8aa9114aa4236077105bc4664cc2fb149d"
+  },
+  "geometryReport": {
+    "path": "build/rob-roy-way-geometry/geometry-report.json",
+    "sha256": "ff6bc922131fe385317af1cbdb36e932ae3876ec2773a4081d95d432a34847e8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17505054,
+    "footprintSHA256": "0d8f8e0ad6e13ffd6d6132fc7d27d2fd01abbbd2f132b8d3d85d44681732cbd7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/rob-roy-way/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "2fce803f75d7e34cca697542de08205d4ac920edf940b9fb3ae55d4b4bd59a41",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47044876,
+        "path": "regions/rob-roy-way/android/OpenBareMap-Android.zip",
+        "sha256": "f6f5f2d507b2c12813088f117b8b286104f78b59ec1a8db8e93ff8d6e5202ab1"
+      },
+      "checksumsSHA256": "c9db6f11848165c20e94717ac1867e25246542a9b77734c65aa6870d1fc29262",
+      "manifestSHA256": "c9ce418deb24336d2e471cecc5d29261d0d55a726dd8b56be5aea174426278f5",
+      "path": "regions/rob-roy-way/android",
+      "validationSHA256": "703704c9331bc2ffc593be45db7b13600904501b31d5ae785763ff5cb9f431fa"
+    },
+    "ios": {
+      "checksumsSHA256": "49578d3b7ff284a52c7c3894854bd8b1594968c5559d946066ee3424acb1512f",
+      "manifestSHA256": "07c57495833bc0b115573e41916f821252be034ae2f7d0deb113a871f6c9befa",
+      "path": "regions/rob-roy-way/ios",
+      "validationSHA256": "e156f88b96fdcacfe3b41d794f2dd513bb58bea08bda452f67beb841f4bbb367"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "rob-roy-way",
+  "styleSHA256": "29a4be7b77728b0480ec7789d73902262655700e0161d2e5502b608376fa3a10",
+  "terrainLockSHA256": "78b2cff0d16c5adc5b67f28d27bb0dad5f71ea053d89bba940db52691b374d79",
+  "validation": "validation.json"
+}

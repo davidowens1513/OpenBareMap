@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -0.8910479383400887,
+    53.62273606362207,
+    -0.12339335754952012,
+    54.30838727990176
+  ],
+  "contextEnvelope": [
+    -0.8910479383400887,
+    53.62273606362207,
+    -0.12339335754952012,
+    54.30838727990176
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 31418,
+    "path": "regions/yorkshire-wolds-way/garmin/render-coverage.geojson",
+    "sha256": "2230a8760aef28e490ca3a27f5972aa7127cefc5cef58ae1bd0476e089ef9c25"
+  },
+  "inputs": [
+    {
+      "path": "regions/yorkshire-wolds-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "5cfa2b655b49097f67ef041329bc41cd01c65c5f3bb8b5bb1a19894112061187"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -0.4524733864631007,
+      53.71473079719956
+    ],
+    "route-2": [
+      -0.7146991172291,
+      54.03890511633029
+    ],
+    "route-3": [
+      -0.2767070861230531,
+      54.21831069763218
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "yorkshire-wolds-way",
+  "transparentNativeMap": true
+}

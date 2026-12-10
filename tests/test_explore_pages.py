@@ -10,7 +10,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from explore_pages import TOPICS, render_explore_pages, render_topic, topic_region_ids
 from catalogue_presentation import website_countries
-from regions import (IRELAND_UK_TRAIL_TRANCHE, REGIONS, WESTERN_WAY,
+from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
+                     REGIONS, WESTERN_WAY,
                      has_route_overlay, profile, region_path, route_overlay_id)
 
 
@@ -63,8 +64,10 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 74)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 203)
+        self.assertEqual(len(entries), 82)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 211)
+        self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
+                             topic_region_ids(topic))
         for entry in entries:
             for region in entry['regions']:
                 metadata = profile(region)

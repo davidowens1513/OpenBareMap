@@ -235,21 +235,26 @@ def prepare(slug, spec):
     west, south, east, north = corridor.bounds
     zone = 29 if west < -6 else 30
     bundle = '-'.join(part.capitalize() for part in slug.split('-'))
-    prepare_profile(slug, {
+    sources = list(spec.get('sources', (spec['source'],)))
+    base = spec.get('base', SOURCE_PROFILES[spec['source']])
+    edition_profile = {
         'label': spec['label'], 'bundle': bundle, 'family': spec['family'],
         'zone': zone, 'bounds': [west, south, east, north], 'date': SNAPSHOT,
-        'sources': [spec['source']], 'base': SOURCE_PROFILES[spec['source']],
-        'cache': 'ireland-uk-trail-tranche-inputs',
-        'terrain_cache': 'ireland-uk-trail-tranche-inputs',
+        'sources': sources, 'base': base,
+        'cache': spec.get('cache', 'ireland-uk-trail-tranche-inputs'),
+        'terrain_cache': spec.get('terrain_cache', 'ireland-uk-trail-tranche-inputs'),
         'language': 'en', 'glyphs': spec['glyphs'],
-        'coverage': (f'The complete mapped {spec["label"]}, with 10 km of '
-                     'offline topographic coverage on each side of every '
-                     'formally mapped line.'),
+        'coverage': spec.get('coverage', (
+            f'The complete mapped {spec["label"]}, with 10 km of offline '
+            'topographic coverage on each side of every formally mapped line.')),
         'destinations': snapped, 'inspection': [], 'ice': True,
         'ice_note': ('Glacier and permanent-snow polygons in the locked '
                      'OpenStreetMap source are enabled and audit-counted; '
                      'explicit zero results are retained.'),
-    })
+    }
+    if overrides := spec.get('overrides'):
+        edition_profile['overrides'] = overrides
+    prepare_profile(slug, edition_profile)
     profile_path = directory / 'region.json'
     profile = json.loads(profile_path.read_text())
     xmin, ymin, xmax, ymax = corridor_metric.bounds

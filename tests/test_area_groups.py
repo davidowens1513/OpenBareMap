@@ -19,7 +19,7 @@ class AreaGroupsTest(unittest.TestCase):
         self.assertEqual(
             [(group['title'], len(group['regions'])) for group in groups],
             [
-                ('Ireland & British Isles', 60),
+                ('Ireland & British Isles', 68),
                 ('Western Europe', 154),
                 ('European Alps', 30),
                 ('Eastern Europe', 20),

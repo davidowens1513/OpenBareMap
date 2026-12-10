@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -6.3399095638124345,
+    54.00754455032877,
+    -5.737506240598632,
+    54.31029660075754
+  ],
+  "contextEnvelope": [
+    -6.3399095638124345,
+    54.00754455032877,
+    -5.737506240598632,
+    54.31029660075754
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 18774,
+    "path": "regions/mourne-way/garmin/render-coverage.geojson",
+    "sha256": "809dfae9ed588e8037e726599a3446fe6ea56346c66cafe5b807bed656554a81"
+  },
+  "inputs": [
+    {
+      "path": "regions/mourne-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "58a1ffd803a681ba84ec3b405d209b0d63a1d5b3cad066294f8fc0064ae095cc"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -5.890688990208156,
+      54.21013059798853
+    ],
+    "route-2": [
+      -6.0799902903852905,
+      54.183244797972435
+    ],
+    "route-3": [
+      -6.187299690507016,
+      54.09752779789185
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "mourne-way",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -8.255906559081335,
+    53.2577667165714,
+    -6.090199368271591,
+    53.87931362476584
+  ],
+  "contextEnvelope": [
+    -8.255906559081335,
+    53.2577667165714,
+    -6.090199368271591,
+    53.87931362476584
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 57160,
+    "path": "regions/national-famine-way/garmin/render-coverage.geojson",
+    "sha256": "2e310b8c8eabd973029787129ecc3c40f9afcf873caa92c635c7d2a5227595b6"
+  },
+  "inputs": [
+    {
+      "path": "regions/national-famine-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "72347d84e6690e90e890ede0c8370673ab92cfb4aa58002355f8bef1dcf7175f"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -8.09853844449774,
+      53.776139271831
+    ],
+    "route-2": [
+      -7.908001061140549,
+      53.73323416337874
+    ],
+    "route-3": [
+      -7.332219180963251,
+      53.525123391858905
+    ],
+    "route-4": [
+      -6.250042460711381,
+      53.3480456119145
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "national-famine-way",
+  "transparentNativeMap": true
+}
