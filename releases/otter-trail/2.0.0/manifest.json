@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Otter Trail, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1761280,
+      "path": "releases/otter-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "19b56af82d57f32b1f41df9908dd6e6f720c8b946d6aa956e3006b8eedf3bf51",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "d4c6363f906c51abcf8fee8dbf8b64194c1efbb438fbdd53df47ff2884f75f2a",
+        "tile_count": 249
+      }
+    },
+    "grid": {
+      "bytes": 155648,
+      "path": "releases/otter-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "d43a465506cafda5ae4800092f0f45d4aa25099ca389f6fc4101a47b03c22998",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e2484ca7f5df53f133444dbada7b2e49494948dc4b305d9dd015b4e3830f0319",
+        "tile_count": 379
+      }
+    },
+    "hillshade": {
+      "bytes": 647168,
+      "path": "releases/otter-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ef8973d661222d4f6b549a97a83fd3d9f6649310e96635c2988e6a0112416c79",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "34e81444b3f1f1ef3006a94fedaa1edbaedea8f14bdaca15c06279554a71f173",
+        "tile_count": 40
+      }
+    },
+    "topography": {
+      "bytes": 4075520,
+      "path": "releases/otter-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "21fbefea235c24869aeb6585bef552692b8d49286e03cbca96ac99c365c35771",
+      "validation": {
+        "empty_tile_count": 20007,
+        "logical_tiles_sha256": "82e757f0a3b669340f91fbf4a15ca2bb391f23da78d14b09b1802783b61c3e84",
+        "tile_count": 21635
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 1537024,
+    "path": "regions/otter-trail/garmin/dist/OpenBareMap-Otter-Trail.img",
+    "sha256": "5e06d043654caf5782c0afc822920a0b606b0c43bc2f8e2be17fff48d4e22c74"
+  },
+  "geometryReport": {
+    "path": "build/otter-trail-geometry/geometry-report.json",
+    "sha256": "c5d23df5ef75e5e787c5b4777bcb4922353ccec6d3f1c4667d574d21e3bb8add"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3968769,
+    "footprintSHA256": "ba932fafc6b08a11f7be15c1ca8dbdaa94fa5e0cd7964556b7b6960c7138457a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/otter-trail/south-africa-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "17a9d1a318dd0bfa4ac8f9c66c6ef4e51354ff6f1d024a579d8ad4774cc650dc",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/africa/south-africa/south-africa-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 11179272,
+        "path": "regions/otter-trail/android/OpenBareMap-Android.zip",
+        "sha256": "24dd2b0f0bd1e6903bc87bd0a5f5e0643e70ef605a30c161fdb78c5d112b48c3"
+      },
+      "checksumsSHA256": "e2a6db1daa94d99a578569f51a5bed37dcda18ef2f1a65187711561750333674",
+      "manifestSHA256": "d93f958c07b4f9541a1f649e10c2e058953355191fd3a690fbb90a0f54bd4180",
+      "path": "regions/otter-trail/android",
+      "validationSHA256": "643cceb7093068242f7618b178b62981ead11e158fd85c1ea774a7623e4ec4fd"
+    },
+    "ios": {
+      "checksumsSHA256": "c2e199416551e9a61dede5f55c0806a379e6ab2c063e804e0d231b555a321c2b",
+      "manifestSHA256": "8813dbec60c6d5186213737f189a5dc71739a5c07dd376687445da114fa1ee1a",
+      "path": "regions/otter-trail/ios",
+      "validationSHA256": "183b7d9ca69e90b09844ad247c22f98756946a3c8aa0da7143924f8ca0c108d3"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "otter-trail",
+  "styleSHA256": "57eadcabff54eef2258c6c89e7a7241749529b13412a33841b3c73d319bf9094",
+  "terrainLockSHA256": "45eda058cfa342dd96839eaae258988abf10d90a6bb1012f97d57cc900123d2e",
+  "validation": "validation.json"
+}

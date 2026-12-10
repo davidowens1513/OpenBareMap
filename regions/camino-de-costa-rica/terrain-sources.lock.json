@@ -1,0 +1,241 @@
+{
+  "accessed_utc": "2026-12-10T15:05:38.120290+00:00",
+  "assets": [
+    {
+      "bytes": 5938468,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/camino-de-costa-rica/elevation/N09W085.hgt.gz",
+      "sha256": "7059b5582db7ded32b8c15df20b07d2c95611998c8e53b18ba580459d6d340c5",
+      "url": null
+    },
+    {
+      "bytes": 16295282,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/camino-de-costa-rica/elevation/N09W084.hgt.gz",
+      "sha256": "74bbc6d35831856776eb291094b8e0d3bf4f99dc664a52dba128b5d7a3400820",
+      "url": null
+    },
+    {
+      "bytes": 13088102,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/camino-de-costa-rica/elevation/N10W085.hgt.gz",
+      "sha256": "d8c03548e85da3c200b3d7e2590b57f9de8790371320b03c0f573b8e3d4ef210",
+      "url": null
+    },
+    {
+      "bytes": 6050594,
+      "operation": "Bilinear resampling of Copernicus GLO-30 to point-aligned Int16 HGT, EGM2008 heights",
+      "path": "data/regions/camino-de-costa-rica/elevation/N10W084.hgt.gz",
+      "sha256": "44f5498ac3a611c1d18259105761e8fd2522febdb64216d0c34178f76ef3462f",
+      "url": null
+    }
+  ],
+  "commands": [
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/source.vrt",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N09_00_W085_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N09_00_W084_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N10_00_W085_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N10_00_W084_00_DEM.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-85.00013888888888",
+      "8.99986111111111",
+      "-83.99986111111112",
+      "10.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N09W085.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N09W085.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N09W085.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-84.00013888888888",
+      "8.99986111111111",
+      "-82.99986111111112",
+      "10.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N09W084.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N09W084.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N09W084.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-85.00013888888888",
+      "9.99986111111111",
+      "-83.99986111111112",
+      "11.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N10W085.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N10W085.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N10W085.hgt"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "-q",
+      "-overwrite",
+      "-of",
+      "GTiff",
+      "-ot",
+      "Int16",
+      "-t_srs",
+      "EPSG:4326",
+      "-te",
+      "-84.00013888888888",
+      "9.99986111111111",
+      "-82.99986111111112",
+      "11.00013888888889",
+      "-ts",
+      "3601",
+      "3601",
+      "-r",
+      "bilinear",
+      "-dstnodata",
+      "0",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N10W084.hgt.tif"
+    ],
+    [
+      "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "-q",
+      "-of",
+      "SRTMHGT",
+      "-a_nodata",
+      "-32768",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N10W084.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-q7sqq2s8/N10W084.hgt"
+    ]
+  ],
+  "coverage": [
+    -85,
+    9,
+    -83,
+    11
+  ],
+  "dataset": "Copernicus DEM GLO-30 Public, AWS 2021 release",
+  "fallbackDocumentation": null,
+  "grid": "3601 by 3601 signed 16-bit point-aligned HGT cells; ocean cells zero",
+  "oceanCellReview": [],
+  "sourceAssets": [
+    {
+      "bytes": 1110900,
+      "path": "data/regions/global-gap-maps-inputs/copernicus/tileList.txt",
+      "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt"
+    },
+    {
+      "bytes": 18334025,
+      "path": "data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N09_00_W085_00_DEM.tif",
+      "sha256": "e14ba37032f1d593dbc06cf306a5af0e04bb225a1a4e03602af2b96c5a51f7ca",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N09_00_W085_00_DEM/Copernicus_DSM_COG_10_N09_00_W085_00_DEM.tif"
+    },
+    {
+      "bytes": 42012875,
+      "path": "data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N09_00_W084_00_DEM.tif",
+      "sha256": "068e212e279fe5361076ec3c0100a763472712ca7c2aa7bfb2083b8d5637ed41",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N09_00_W084_00_DEM/Copernicus_DSM_COG_10_N09_00_W084_00_DEM.tif"
+    },
+    {
+      "bytes": 47359511,
+      "path": "data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N10_00_W085_00_DEM.tif",
+      "sha256": "61ea3e7d85a0cfe48791ce0bdcbbf5827a0445fdea6cf50d8671fff494b61012",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N10_00_W085_00_DEM/Copernicus_DSM_COG_10_N10_00_W085_00_DEM.tif"
+    },
+    {
+      "bytes": 28217552,
+      "path": "data/regions/global-gap-maps-inputs/copernicus/Copernicus_DSM_COG_10_N10_00_W084_00_DEM.tif",
+      "sha256": "349f66a4506f6fddc0b2527ca0c2340bfe127566dd1f6cc1719708feae87fda2",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N10_00_W084_00_DEM/Copernicus_DSM_COG_10_N10_00_W084_00_DEM.tif"
+    }
+  ],
+  "sourceDocumentation": "https://registry.opendata.aws/copernicus-dem/",
+  "toolchain": {
+    "gdal_translate": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
+      "sha256": "20bee1aad39868f3aa506312cad8415bbe12fa004cbf75b27114f527178b632a"
+    },
+    "gdalbuildvrt": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
+      "sha256": "5694fb873506db8342bedbf18635fe6d3dbf97971dc25f2ea7f94ff4f6f77b30"
+    },
+    "gdalwarp": {
+      "path": "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
+      "sha256": "da68256b5787bd76d876a409fd452cc8290be13c6f28aece569242682a003057"
+    }
+  },
+  "verticalDatum": "EGM2008 orthometric metres"
+}

@@ -1,0 +1,68 @@
+{
+  "accessed_utc": "2026-12-10T15:08:12.247173+00:00",
+  "inputs": [
+    {
+      "bytes": 175685977,
+      "path": "data/regions/global-gap-maps-inputs/bolivia-261209.osm.pbf",
+      "replicationTimestamp": "2026-12-09T21:20:55Z",
+      "sha256": "fe6928f10de411ff2277c4f141db612913d1c57bab8955877294a4789f5fb35a",
+      "url": "https://download.geofabrik.de/south-america/bolivia/bolivia-261209.osm.pbf"
+    }
+  ],
+  "osm": {
+    "bytes": 2902613,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/cordillera-real-condoriri-huayna-potosi/bolivia-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "e450e4a749af14233f15f166fe758dd3357342154b8cc5896b3a0b6fb7a9986a",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/south-america/bolivia/bolivia-261209.osm.pbf"
+  },
+  "permanentIce": {
+    "citation": "Pacheco-Ferrada & Seehaus (2026), Multi-Temporal Glacier Inventory of the Peruvian and Bolivian Tropical Andes (2016\u20132024), doi:10.5281/zenodo.19735162",
+    "classes": [
+      "glacier"
+    ],
+    "conversion": [
+      "/Applications/QGIS.app/Contents/MacOS/ogr2ogr",
+      "-overwrite",
+      "-f",
+      "GeoJSON",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/work/global-gap-maps/cordillera-real-condoriri-huayna-potosi-official-ice-raw.geojson",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/cordillera-real-condoriri-huayna-potosi/official-ice-source/outlines_peru_bolivia_2016-2024.gpkg",
+      "outlines_peru_bolivia_2016-2024",
+      "-where",
+      "year = 2024",
+      "-t_srs",
+      "EPSG:4326",
+      "-spat",
+      "-68.43102276574",
+      "-16.471673543631802",
+      "-67.9199379464258",
+      "-15.858253701424037"
+    ],
+    "featureCount": 198,
+    "geometryRepairs": 1,
+    "inventoryYear": "2024",
+    "license": "CC BY 4.0",
+    "path": "regions/cordillera-real-condoriri-huayna-potosi/official-permanent-ice.geojson",
+    "sha256": "4ca9e0ef4116697b34511a06a62609a917072338f166e701e20dd73e462dad3b",
+    "source": "https://doi.org/10.5281/zenodo.19735162",
+    "sourceAssets": [
+      {
+        "bytes": 132612096,
+        "path": "data/regions/cordillera-real-condoriri-huayna-potosi/official-ice-source/outlines_peru_bolivia_2016-2024.gpkg",
+        "sha256": "f100435e545e13df7daf32ebc78a74130221e35360c956f1bea992b297ce7818",
+        "url": "https://zenodo.org/records/19735162/files/outlines_peru_bolivia_2016-2024.gpkg?download=1"
+      }
+    ]
+  },
+  "polygons": [
+    {
+      "bytes": 5328,
+      "path": "data/regions/cordillera-real-condoriri-huayna-potosi/bolivia.poly",
+      "sha256": "4abb86a6efecdb2a7a7e0d0578cd66eeeb2e1da32c2ad4c2cc369b6c3e3848c5",
+      "url": "https://download.geofabrik.de/south-america/bolivia/bolivia.poly"
+    }
+  ]
+}

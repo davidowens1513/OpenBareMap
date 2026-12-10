@@ -10,6 +10,7 @@ from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
 from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
+                     GLOBAL_GAP_MAPS,
                      GR_PRIORITY_ROUTES, NEXT_GR_ROUTES, SPANISH_GRS,
                      ITALIAN_ROUTE_TRAILS, SENTIERO_ITALIA,
                      NEXT_EUROPEAN_ROUTES,
@@ -989,6 +990,49 @@ for _region in NEXT_EUROPEAN_ROUTES:
         'route': f'regions/{_region}/trail-route.geojson',
         'route_label': _edition['routeOverlayLabel'],
     }
+
+for _region in GLOBAL_GAP_MAPS:
+    _edition = profile(_region)
+    _west, _south, _east, _north = _edition['bounds']
+    _width_km = ((_east - _west) * 111.32
+                 * math.cos(math.radians((_south + _north) / 2)))
+    _scale = min((5, 10, 20, 30, 50, 100),
+                 key=lambda value: abs(value - _width_km / 5))
+    if _edition.get('routeCorridor'):
+        _labels = [('start', 10, -18), ('middle', 10, 28),
+                   ('finish', -12, -18)]
+        _spec = {
+            'labels': _labels, 'road_refs': (), 'coast_only': True,
+            'scale': _scale,
+            'route': f'regions/{_region}/trail-route.geojson',
+            'route_label': _edition['routeOverlayLabel'],
+        }
+    else:
+        _labels = [
+            (key, 10 if index % 2 == 0 else -135,
+             -18 if index % 2 == 0 else 28)
+            for index, key in enumerate(
+                key for key in _edition['destinations'] if key != 'island')
+        ]
+        _spec = {'labels': _labels, 'road_refs': (), 'coast_only': True,
+                 'scale': _scale}
+    SPECS[_region] = _spec
+
+# The Dientes circuit starts and finishes in Puerto Williams; one label is
+# clearer than printing the same place twice.
+SPECS['dientes-de-navarino']['labels'] = [
+    ('start', 10, -18), ('middle', 10, 28),
+]
+
+# Separate close endpoints and landmarks so every label remains readable in
+# the compact coverage artwork.
+SPECS['shikoku-henro']['labels'] = [
+    ('start', 10, 28), ('middle', 10, 28), ('finish', -12, -18),
+]
+SPECS['cordillera-real-condoriri-huayna-potosi']['labels'] = [
+    ('condoriri', 10, -18), ('huayna-potosi', -135, 28),
+    ('laguna-tuni', 10, -18), ('zongo-pass', 12, 28),
+]
 
 # GR68 is a circuit returning to Villefort; do not print overlapping start and
 # finish labels or imply a linear endpoint that the formal route does not have.

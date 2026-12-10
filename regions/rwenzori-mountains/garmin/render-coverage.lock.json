@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    29.639083689956337,
+    -0.027223331528983073,
+    30.306722594168402,
+    0.8686811542310182
+  ],
+  "contextEnvelope": [
+    29.639083689956337,
+    -0.027223331528983073,
+    30.306722594168402,
+    0.8686811542310182
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 17300,
+    "path": "regions/rwenzori-mountains/garmin/render-coverage.geojson",
+    "sha256": "829737dcaf2d8e79a37eb0ee098965b552dbd49be7e60eb1dd2d0ab0b5f512d1"
+  },
+  "inputs": [
+    {
+      "path": "regions/rwenzori-mountains/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c2442380b25a26e996a654449beb64114f644f0f24aa7a63f40a9f098c9ad7cb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "kilembe": [
+      30.013,
+      0.199
+    ],
+    "margherita-peak": [
+      29.8733,
+      0.3861
+    ],
+    "nyakalengija": [
+      30.006,
+      0.339
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "rwenzori-mountains",
+  "transparentNativeMap": true
+}

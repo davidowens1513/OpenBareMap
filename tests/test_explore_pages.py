@@ -57,8 +57,8 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 61)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 189)
+        self.assertEqual(len(entries), 66)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 194)
         for entry in entries:
             for region in entry['regions']:
                 metadata = profile(region)
@@ -101,7 +101,7 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertIn('View all 19 maps in this set', parks)
         self.assertNotIn('href="/maps/mount-rainier/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 45)
+        self.assertEqual(len(linked), 47)
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:

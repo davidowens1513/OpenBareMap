@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Shikoku Henro, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 111243264,
+      "path": "releases/shikoku-henro/2.0.0/maps/basemap.mbtiles",
+      "sha256": "20de90b1fa26260d7f10eaa523b4e2bcb204a5b9c3e3f5e6bda7369bfeee58b5",
+      "validation": {
+        "empty_tile_count": 719,
+        "logical_tiles_sha256": "3a988d0040193ca219d18bb675a2a14bff6dfb0b1f9374b10443ae99d47b7d5b",
+        "tile_count": 5913
+      }
+    },
+    "grid": {
+      "bytes": 2166784,
+      "path": "releases/shikoku-henro/2.0.0/maps/grid.mbtiles",
+      "sha256": "cd66f76df84291c39b919fd70247d987e07d4c11d046198e2728b70402df31bf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0c79ee9878de4b86ae1a90ed5b3058e65cfbb7b1f30692e9b5245f19658bfb43",
+        "tile_count": 5861
+      }
+    },
+    "hillshade": {
+      "bytes": 14913536,
+      "path": "releases/shikoku-henro/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "37afc9d09bb746299bf3f3679328362debe70c01e708c0038c8ad9e6652dff87",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "630cf91b51f6b4c99da934cf80d6f5c28c66de8cf3f84d82048d5bc940622808",
+        "tile_count": 503
+      }
+    },
+    "topography": {
+      "bytes": 107032576,
+      "path": "releases/shikoku-henro/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a1d2f0be9b107dedb1acd2573d07bde6e0b0d89a09d2d4f4f6bca3e07eebad07",
+      "validation": {
+        "empty_tile_count": 36870,
+        "logical_tiles_sha256": "9327c725fa7d7c7e89c60679f633ecde27a5fa537c345f30157a901b10dd9f71",
+        "tile_count": 43421
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 76656640,
+    "path": "regions/shikoku-henro/garmin/dist/OpenBareMap-Shikoku-Henro.img",
+    "sha256": "fb6286a715bbf882a8ea516f3762aad0cd221738e95bb76aebd83cbfd437e840"
+  },
+  "geometryReport": {
+    "path": "build/shikoku-henro-geometry/geometry-report.json",
+    "sha256": "1f2cb87fc93df9f05c768e0103de8966d26a13c0d929c625bc48485f3a7121ea"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 74052181,
+    "footprintSHA256": "1e1a8ee355897e9ef63af22cf212d2b17e2f5246917c161bd1e03830ad9eec41",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/shikoku-henro/shikoku-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "ed056aafbd187149e090408af6b13430d053ab87315ba0ca89d82180d57a3b49",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/asia/japan/shikoku/shikoku-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 298109920,
+        "path": "regions/shikoku-henro/android/OpenBareMap-Android.zip",
+        "sha256": "7316ebd3bc10aa2c0099a134337a0f8ac85b96b729ba3f146decbf0bd623b5a6"
+      },
+      "checksumsSHA256": "71915611d85e0c92eea2df9a20362f73cc64d6b65d2b356db043b91b11b69534",
+      "manifestSHA256": "63671bbf4c2ee694a8bf22b30e8a0e7441a5a204837a3484268fe07963331268",
+      "path": "regions/shikoku-henro/android",
+      "validationSHA256": "d21c2ae2bfaabf9bdd679766d7cede3e8cbceaf169790f009780e95736286d10"
+    },
+    "ios": {
+      "checksumsSHA256": "72713b023e374b0deaf0ef36b986d74b36c7d0c89a5bf9c235b59ad72cd9ebae",
+      "manifestSHA256": "78a3a05d1c574cf0c12a6c4636efe85a6dc5187d36e501ea9cc7620721aa8aa4",
+      "path": "regions/shikoku-henro/ios",
+      "validationSHA256": "93bdb1880cc83229497cec168ea97695f33da260851a5f2f9b9fe50de355c87f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "shikoku-henro",
+  "styleSHA256": "29f334e1b7f8334b3f562b9dd988e02831bf82d344949f905e43cec3b4e4e28a",
+  "terrainLockSHA256": "2354d8e9fc25ece63d58e56f168ade230095a1ccad0f2b5c7e37c882ad247bab",
+  "validation": "validation.json"
+}

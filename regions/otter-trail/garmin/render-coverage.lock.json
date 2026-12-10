@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    23.452953037204562,
+    -34.11043191972449,
+    23.97712703153163,
+    -33.880507283771
+  ],
+  "contextEnvelope": [
+    23.452953037204562,
+    -34.11043191972449,
+    23.97712703153163,
+    -33.880507283771
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 23013,
+    "path": "regions/otter-trail/garmin/render-coverage.geojson",
+    "sha256": "8e3538b0ebc5f616a82581d524cf7807a5bc0b2b4c5f9076c4793aa4b50ab01e"
+  },
+  "inputs": [
+    {
+      "path": "regions/otter-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "ba932fafc6b08a11f7be15c1ca8dbdaa94fa5e0cd7964556b7b6960c7138457a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      23.565602608135496,
+      -33.98027659465848
+    ],
+    "middle": [
+      23.636072740375926,
+      -33.981818880888454
+    ],
+    "start": [
+      23.868254,
+      -34.018276000000014
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "otter-trail",
+  "transparentNativeMap": true
+}

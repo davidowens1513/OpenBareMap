@@ -48,6 +48,7 @@ MOUNTAIN_AREAS = {
     'san-juan-mountains', 'serra-da-estrela', 'southern-kungsleden',
     'tiger-leaping-gorge', 'trollaskagi', 'upper-svaneti',
     'via-dinarica-bosnia', 'vosges-hautes-chaumes', 'white-mountains',
+    'cordillera-real-condoriri-huayna-potosi',
 }
 
 WALKING_AREAS = {
@@ -86,13 +87,16 @@ COUNTRY_PRESENTATION = {
     'Azerbaijan': ('🇦🇿', 'Azerbaijan'),
     'Bosnia and Herzegovina': ('🇧🇦', 'Bosnia and Herzegovina'),
     'Brazil': ('🇧🇷', 'Brazil'),
+    'Bolivia': ('🇧🇴', 'Bolivia'),
     'Bulgaria': ('🇧🇬', 'Bulgaria'),
     'Canada': ('🇨🇦', 'Canada'),
     'Chile': ('🇨🇱', 'Chile'),
     'China': ('🇨🇳', 'China'),
     'Croatia': ('🇭🇷', 'Croatia'),
+    'Costa Rica': ('🇨🇷', 'Costa Rica'),
     'Cyprus': ('🇨🇾', 'Cyprus'),
     'Ecuador': ('🇪🇨', 'Ecuador'),
+    'Ethiopia': ('🇪🇹', 'Ethiopia'),
     'England': ('🇬🇧', 'England'),
     'England & Scotland': ('🇬🇧', 'England / Scotland'),
     'England & Wales': ('🇬🇧', 'England / Wales'),
@@ -152,6 +156,7 @@ COUNTRY_PRESENTATION = {
     'Switzerland, Liechtenstein & Italy': ('🇨🇭 🇱🇮 🇮🇹', 'Switzerland / Liechtenstein / Italy'),
     'Tanzania': ('🇹🇿', 'Tanzania'),
     'Türkiye': ('🇹🇷', 'Türkiye'),
+    'Uganda': ('🇺🇬', 'Uganda'),
     'United Kingdom & France': ('🇬🇧 🇫🇷', 'United Kingdom / France'),
     'United States': ('🇺🇸', 'United States'),
     'USA': ('🇺🇸', 'United States'),

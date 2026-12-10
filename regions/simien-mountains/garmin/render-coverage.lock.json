@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    37.69807666348277,
+    12.965723083870177,
+    38.649434809863926,
+    13.526125230605716
+  ],
+  "contextEnvelope": [
+    37.69807666348277,
+    12.965723083870177,
+    38.649434809863926,
+    13.526125230605716
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 22461,
+    "path": "regions/simien-mountains/garmin/render-coverage.geojson",
+    "sha256": "c44fa4f564ba52c8f03595df6a7969fe57ce9bf526258b948622246ba9e93d22"
+  },
+  "inputs": [
+    {
+      "path": "regions/simien-mountains/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6aa19911bdf9ae55564bfd09303cd549131886c52c47dc0de36dbf48da224b7a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "debark": [
+      37.899,
+      13.156
+    ],
+    "ras-dashen": [
+      38.372,
+      13.2365
+    ],
+    "sankaber": [
+      38.038,
+      13.233
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "simien-mountains",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Dientes de Navarino, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3252224,
+      "path": "releases/dientes-de-navarino/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d664cebbe032bf658d8d178c127ed6c0f9da522cec21f6cdfb4a49496a3bae37",
+      "validation": {
+        "empty_tile_count": 17,
+        "logical_tiles_sha256": "44bb12c80eec894587fa837d69ebf0f40ca1b795897ed84102b99263b4889c31",
+        "tile_count": 576
+      }
+    },
+    "grid": {
+      "bytes": 176128,
+      "path": "releases/dientes-de-navarino/2.0.0/maps/grid.mbtiles",
+      "sha256": "de8a4123cf8493fff1f56be089804d9310a0623e9b1d3f098afa0e69a90c4b6e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f66917dbf20eb96265cb0a0580e7f10773652577f44254f5d74f383d8a5a988d",
+        "tile_count": 547
+      }
+    },
+    "hillshade": {
+      "bytes": 1105920,
+      "path": "releases/dientes-de-navarino/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "dd8defbc47817cfd2d87ecae467994e60a7f5d27526fca7c606316efec2a8e91",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3df8a0ce0de2649b13ed1883c7977edd15157e5103cd932f43065bd37261f163",
+        "tile_count": 57
+      }
+    },
+    "topography": {
+      "bytes": 7053312,
+      "path": "releases/dientes-de-navarino/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a3b15e467c1db211ba7b25f392bf6f01c04ed2622eb29e07936bd05f940bd9e8",
+      "validation": {
+        "empty_tile_count": 25015,
+        "logical_tiles_sha256": "b40c59093afa787c99640636866ab1a02dd74be583d0162f7ff38dc800848a19",
+        "tile_count": 27204
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2160640,
+    "path": "regions/dientes-de-navarino/garmin/dist/OpenBareMap-Dientes-De-Navarino.img",
+    "sha256": "1e22eaa93f759bdb86d2201271ea992e4d954bafec685b41d94e92cac4aa7b1d"
+  },
+  "geometryReport": {
+    "path": "build/dientes-de-navarino-geometry/geometry-report.json",
+    "sha256": "ed1bdb5b9959bfa3a3774df5d19c8f4c23d8d1206ff9f76af235632536ade4e8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10716060,
+    "footprintSHA256": "72c3f8c8a540163263345a51ddba75e46178e9f6d33c79f9d540fe672d4e73dd",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/dientes-de-navarino/chile-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "ac8623ca8383599ee486efc6fee43dcad4fab05d5b22c62d7f05c0b1acd10e37",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/south-america/chile/chile-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 17550873,
+        "path": "regions/dientes-de-navarino/android/OpenBareMap-Android.zip",
+        "sha256": "83eb0d9720ce6171e059d86b8219ca8b9af35761f1d855d19e05e0a72ec07c31"
+      },
+      "checksumsSHA256": "c070f8003e9988214206bc6a710b991cb399a277cd2a665ff1aa5d35bed528bf",
+      "manifestSHA256": "5b814ef0ff53e8f9f3da7bfb8f95fbc9ed0fe9ada1f186dccb4a7b240c32045f",
+      "path": "regions/dientes-de-navarino/android",
+      "validationSHA256": "acbe59866ae99c36de6562ce1b6c652b09a75e695e186bf06395c1aab33c7da1"
+    },
+    "ios": {
+      "checksumsSHA256": "4168f19b8c81cb0799136d921bf7021866e25e5f6aaf7d8ce1659dc18b57ed9d",
+      "manifestSHA256": "dd5afc70b10cd0721174768d69d83c1526e3f28888850363d18e5374d3bac46c",
+      "path": "regions/dientes-de-navarino/ios",
+      "validationSHA256": "b438dbd5ec260b5ee5c8a15cbe45dc86275b96eda34a9a962fe58e1b6c6668f4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "dientes-de-navarino",
+  "styleSHA256": "d5ff462b986a76aee91508068be6be5c3be3b66a59909f56de3b42a241ef2603",
+  "terrainLockSHA256": "94b50e931c6ee606d5498fd3ab92cd4b5447b645d4fe017972b21283f1e5580f",
+  "validation": "validation.json"
+}

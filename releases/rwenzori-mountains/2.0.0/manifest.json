@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Rwenzori Mountains National Park and its principal approaches, including Nyakalengija, Kilembe, the Central Circuit and the glaciated Mount Stanley massif.",
+  "datasets": {
+    "basemap": {
+      "bytes": 24915968,
+      "path": "releases/rwenzori-mountains/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a1fdba47887e7d2c69d06bacbe1d3b513acf2d7642bd25241c057db6208d60e2",
+      "validation": {
+        "empty_tile_count": 43,
+        "logical_tiles_sha256": "4906def9e54b5da20e0286944b22c7795a07095d72a0b8cf79caafba722c0fe7",
+        "tile_count": 1436
+      }
+    },
+    "grid": {
+      "bytes": 671744,
+      "path": "releases/rwenzori-mountains/2.0.0/maps/grid.mbtiles",
+      "sha256": "c5138e608b5f0a378f061a374e4460aadef9270c21db8d4dd8fb2d95852a3cbd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cc2340f4ff05393cbc0ca358b20182eca064a335508a949aa7fa16f90efb041c",
+        "tile_count": 1810
+      }
+    },
+    "hillshade": {
+      "bytes": 5636096,
+      "path": "releases/rwenzori-mountains/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c0feaef30255568bea7f1f8cdf7fe61cb188cf32f448b93ecf389ae5f986906f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6c1e6d6dd074ee1769becfe345d3232b79797792b7a4db1225467cc7d26467c3",
+        "tile_count": 140
+      }
+    },
+    "topography": {
+      "bytes": 42852352,
+      "path": "releases/rwenzori-mountains/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fb58ab6c036d7ed22bbe9647d19740b9dbf59ddb7d6eb3f9d5694b305e81fa05",
+      "validation": {
+        "empty_tile_count": 40503,
+        "logical_tiles_sha256": "1249f07cf069d38d6dd6d4e881ca5bb0d8057e8d6273a7b31051f911f5ce7997",
+        "tile_count": 45101
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21094400,
+    "path": "regions/rwenzori-mountains/garmin/dist/OpenBareMap-Rwenzori-Mountains.img",
+    "sha256": "d76c0b6704ec4c05bb5f3a803ebc31b9346da0db616043da35d760c65d125166"
+  },
+  "geometryReport": {
+    "path": "build/rwenzori-mountains-geometry/geometry-report.json",
+    "sha256": "2cd50d66f773c9dd79e8be51f06a4f97fd83d624bd3920cbd303d8fe30e5fcc8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16960713,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/rwenzori-mountains/uganda-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "0e53a46582abe8b63e0a2d4d428437345fc40f4fcad86aa84d60e7f1a4dcc673",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/africa/uganda/uganda-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 78581064,
+        "path": "regions/rwenzori-mountains/android/OpenBareMap-Android.zip",
+        "sha256": "9fe07ec4f18d3a5541396db664a4b9ccf6a84f6a23008796730c4cf6a53e3178"
+      },
+      "checksumsSHA256": "676c241c59f05899b0929af18c1dfa2eea2a86d0432dd2e948c3493e3e508aac",
+      "manifestSHA256": "22e67b95eacdc9facb4780a94e8b4575714830957a126e8063b873b856440428",
+      "path": "regions/rwenzori-mountains/android",
+      "validationSHA256": "a82df48c0604668b2f1a623f14b71dec110a1d9aac4f7d3e2423c69779fbdaf2"
+    },
+    "ios": {
+      "checksumsSHA256": "b87d9f45a9d6882fb7ce648d943dc5cc5e138c03ed34589961c8662fb583e84a",
+      "manifestSHA256": "31858471613fd9a3ac72773e7851607b6a7ab79c1ed6c635d585b3b093c60b06",
+      "path": "regions/rwenzori-mountains/ios",
+      "validationSHA256": "8a9a1268c64eb2c7e4255c3ebc148e9c64942ae92c3b5b117c34938679b0a117"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "rwenzori-mountains",
+  "styleSHA256": "9700dd8bee69bfbd8112dad0a4d978f6aaabce1fde567f57fceb323f989e8f3e",
+  "terrainLockSHA256": "e5dabc3a36e6d81ab0b362c23b2593dd8c03e6fce76b0b89c551fc004316cc4d",
+  "validation": "validation.json"
+}

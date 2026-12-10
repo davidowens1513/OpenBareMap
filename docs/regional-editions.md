@@ -2279,3 +2279,43 @@ coordinated `--publish-release` pass must upload and read back the release,
 deploy the sites and statistics Worker, sync the Worldwide fallback, commit and
 push all three repositories, and finish with the normal R2, Git LFS and local
 intermediate-file cleanup.
+
+## Seven global gap projects
+
+This release adds eight editions across seven projects: Camino de Costa Rica,
+Shikoku Henro, Otter Trail, Dientes de Navarino, Hebridean Way, separate Simien
+and Rwenzori Mountains National Park maps, and a central Cordillera Real map for
+Condoriri and Huayna Potosí. The five route editions use 10 km corridors. The
+three mountain-area editions use protected-area or explicitly documented focus
+footprints with buffered approaches.
+
+Shikoku, Hebridean Way, Otter Trail and Dientes de Navarino use recursively
+pinned OpenStreetMap relation families. Camino de Costa Rica uses the official
+Asociación Mar a Mar GPX. Its Parismina boat transfer remains a separate line
+part; it must never be converted into a walkable straight connector. Simien and
+Rwenzori use pinned protected-area relation geometries. The Cordillera Real
+footprint is explicitly described as an illustrative named-mountain focus area,
+not a statutory boundary.
+
+All eight maps keep permanent-ice rendering enabled. The locked-source audit
+must record glacier and permanent-snow counts independently, including explicit
+zero results, and every detected polygon must be reviewed before the policy is
+accepted. Rwenzori and Cordillera Real are expected to require special scrutiny
+because their current glaciation is both important and rapidly changing. Every
+edition also receives a named-summit source audit and a rendered Garmin summit
+gate so mountains are not published as anonymous points.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/prepare_global_gap_maps.py
+python3 scripts/build_global_gap_maps.py --sources-only --resume --jobs 2
+python3 scripts/build_global_gap_maps.py --resume --jobs 2
+python3 scripts/stage_global_gap_maps.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+```
+
+Staging must refresh the eight detailed coverage graphics, both app catalogues,
+the Caminos, Long-distance Walks and National Parks Explore pages, map counts,
+statistics and the sitemap. Stop after local staging for review; upload and
+deployment require the separate coordinated `--publish-release` pass.

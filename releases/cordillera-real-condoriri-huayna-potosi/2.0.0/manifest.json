@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The central Cordillera Real around Condoriri and Huayna Potos\u00ed, including Laguna Tuni, the principal trekking approaches, high passes, named summits and mapped glaciers.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5414912,
+      "path": "releases/cordillera-real-condoriri-huayna-potosi/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ca502c48e29d6f2412ac54c0e7653d2ef48fe90306c2b318d31afb8c7824148f",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "32d56bc460575b2583ba3a35bf4402cfa978967d9200c8cd3bb53c920214d37c",
+        "tile_count": 1017
+      }
+    },
+    "grid": {
+      "bytes": 405504,
+      "path": "releases/cordillera-real-condoriri-huayna-potosi/2.0.0/maps/grid.mbtiles",
+      "sha256": "5fac2f2c1a9f88f485bdd6a27daaabbb031fefab45aa0adacf781c2b8cd4f909",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "12e18cc077976ae4376f190c5f5ae5e4821da87707a8dcda40ee3b87898697ba",
+        "tile_count": 1016
+      }
+    },
+    "hillshade": {
+      "bytes": 3428352,
+      "path": "releases/cordillera-real-condoriri-huayna-potosi/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "485d950f78d8393248389e5fba636a60b7011201773d6aad4d54a9ff378af231",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6e0cae7c1e17eeb27ad914bc83c64ac42dd38ac78301cde0812d5acc5b49d2ee",
+        "tile_count": 95
+      }
+    },
+    "topography": {
+      "bytes": 35831808,
+      "path": "releases/cordillera-real-condoriri-huayna-potosi/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "862d2bab15356526904723f12652a3571b874e624b175b5aceb41cb419dd3b44",
+      "validation": {
+        "empty_tile_count": 42859,
+        "logical_tiles_sha256": "985142f914ac4cf6d84a2ab1db1cdc15240505af3f91a3a7b0facfad7acb51f0",
+        "tile_count": 46934
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9225216,
+    "path": "regions/cordillera-real-condoriri-huayna-potosi/garmin/dist/OpenBareMap-Cordillera-Real-Condoriri-Huayna-Potosi.img",
+    "sha256": "2f93c6ea72f59c1cc4af58877dcf899de85a88b7e3e48111d1c094f71f72c2df"
+  },
+  "geometryReport": {
+    "path": "build/cordillera-real-condoriri-huayna-potosi-geometry/geometry-report.json",
+    "sha256": "dc3e737209f36e2e4f02cdb785a4284c06a8a7341dbaebc13fb7c946ebe8e10d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 2902613,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/cordillera-real-condoriri-huayna-potosi/bolivia-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "e450e4a749af14233f15f166fe758dd3357342154b8cc5896b3a0b6fb7a9986a",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/south-america/bolivia/bolivia-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49523395,
+        "path": "regions/cordillera-real-condoriri-huayna-potosi/android/OpenBareMap-Android.zip",
+        "sha256": "37b309423f5f1929c749d68942353b1818bfe3e67b0063feaa7c95441c91252f"
+      },
+      "checksumsSHA256": "ea68ef5eaf486e576eef7887bcadb7b2f4ab18891deda00bf4ad7643ba5c0ca4",
+      "manifestSHA256": "e241fd2411b5341a9a9210c980e205abe8d878b99d026f7d4c94727f9aaaaeb4",
+      "path": "regions/cordillera-real-condoriri-huayna-potosi/android",
+      "validationSHA256": "afd5dd138ad74a979365748151673c3949b46eb710e7cf5877992c288b2913ee"
+    },
+    "ios": {
+      "checksumsSHA256": "2a680c74d245c796423e82a5cd86ba555b909a43d844981bf825f6b191ac9446",
+      "manifestSHA256": "b15d62b5c74c93c179d836577c6480606650638ef06ed652e70f3f7155423f61",
+      "path": "regions/cordillera-real-condoriri-huayna-potosi/ios",
+      "validationSHA256": "30833fc83fdf274d511d806ed1baf21aa423adb91764e785802ca4420e8a0b0d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "cordillera-real-condoriri-huayna-potosi",
+  "styleSHA256": "83424acc9fd40ff33ed0aa1f63f771e7f11c7caef2854a33eaf935945a9e5400",
+  "terrainLockSHA256": "45e3be5304877d1c5d6c44c6d4475787ffef025c46512f9853f419f7520d1568",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Simien Mountains National Park and its approaches, including Debark, Sankaber, the escarpment and Ras Dashen.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3219456,
+      "path": "releases/simien-mountains/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2cde4e66c3714bec99aa00e48f2d54f969afd19d01fb454845e6073956626a64",
+      "validation": {
+        "empty_tile_count": 19,
+        "logical_tiles_sha256": "5c2330d851712790512be8b79989cd7c998ffd11ef53fbce4f83ad8b272ccb5f",
+        "tile_count": 1526
+      }
+    },
+    "grid": {
+      "bytes": 647168,
+      "path": "releases/simien-mountains/2.0.0/maps/grid.mbtiles",
+      "sha256": "78c8de82860605cf1e8cd18d703445c31c7de5ce1ad9df2a026d158f5c4b5d24",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "35a2456036edd44b77a5204717e4438f4beeca8f4d61a7856a7c08f9347b176d",
+        "tile_count": 1636
+      }
+    },
+    "hillshade": {
+      "bytes": 6017024,
+      "path": "releases/simien-mountains/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5e75bc7cdcc06538d569e710252cf7d248f42d1896b3258db83d80ff140af4cf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "10862bec4c622209501e4c6390b5377c99ad43fdeb56b5dff784240511e22bf1",
+        "tile_count": 133
+      }
+    },
+    "topography": {
+      "bytes": 61198336,
+      "path": "releases/simien-mountains/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f41e104d9e3676a9eabdeee3589cd4484e7777e8e012bf9d06dc0ed87bcd2dea",
+      "validation": {
+        "empty_tile_count": 41634,
+        "logical_tiles_sha256": "3de8bde1657fa224dec4e58523a75eea394662a923cef3471cd232ccbda39874",
+        "tile_count": 46230
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16015360,
+    "path": "regions/simien-mountains/garmin/dist/OpenBareMap-Simien-Mountains.img",
+    "sha256": "56fb117d89912df9aba0e0f294634e0eee207ca59a8a5236ee84cd2e64ee2591"
+  },
+  "geometryReport": {
+    "path": "build/simien-mountains-geometry/geometry-report.json",
+    "sha256": "1d1c369cb01b0fc0c3bc159266098b4d621708602df307f87ad6881f7fd20e36"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 2086572,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/simien-mountains/ethiopia-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "96dfb55c009781e439337f2134f080df121965a1a325f0cd92db11045ef5de54",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/africa/ethiopia/ethiopia-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 76283739,
+        "path": "regions/simien-mountains/android/OpenBareMap-Android.zip",
+        "sha256": "40d2d9f02062ff4d3fe421838708553a2697221bc7102b9ef26cacd13f124efd"
+      },
+      "checksumsSHA256": "4e99fd0386ee6c978bbaa9dc1380f0d902443ae122c2d18b04f90a74637ab063",
+      "manifestSHA256": "d99a286a6e1d8b074dfd74a630233815f2fe51eec154217dc06a2b18cf1b4531",
+      "path": "regions/simien-mountains/android",
+      "validationSHA256": "642c37b7f82c7ad82435652ed45156c6d64720c0e5c170a7d097fb1fcc3aba28"
+    },
+    "ios": {
+      "checksumsSHA256": "80b891eae9308f1b2558e897b85a2ea2f273a7e5102c5fc205b617556b272326",
+      "manifestSHA256": "000917715d7c301f075970d2f47ff65e777a85460bc60c1bd424499b2d3384b2",
+      "path": "regions/simien-mountains/ios",
+      "validationSHA256": "709abae20b0be985ab1b4a559bb1d20e2712863d5f7165b90a0be49c01b28410"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "simien-mountains",
+  "styleSHA256": "0ae52d1da7f0664d33439626dcf486d293d6987571abedb2f1d3567c349f9aff",
+  "terrainLockSHA256": "dd5f115e6109e37ef30e8474ba0c0ec948541083bf05b7adf4703f73b8b5e7fd",
+  "validation": "validation.json"
+}

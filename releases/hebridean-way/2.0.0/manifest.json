@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Hebridean Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 20426752,
+      "path": "releases/hebridean-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e7656f2077286460572517fa5666a3ba8ea9ce528d5707558962e75eb43946d5",
+      "validation": {
+        "empty_tile_count": 431,
+        "logical_tiles_sha256": "112bc9fc49f6690749e712caf75df14344942642324f5398931e011e68d3f2e8",
+        "tile_count": 2989
+      }
+    },
+    "grid": {
+      "bytes": 1126400,
+      "path": "releases/hebridean-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "5ad4f1befb3acb826523a3e2445d599057a460fc4dd757e30dfa4046c8611a41",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2ddadb8db1eea470e7d9caef23aeb8730545999a39e2f07f43c11bebc5e81db0",
+        "tile_count": 3754
+      }
+    },
+    "hillshade": {
+      "bytes": 3960832,
+      "path": "releases/hebridean-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4560c35a4a5e2dc46cf70572239216537b49bd8323fc6f512ad4ad6964ea26b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "146303d3b2e40be56e28428d4df57f0411ae4f9b34b8fe398bcc0a4a5ac98bd3",
+        "tile_count": 315
+      }
+    },
+    "topography": {
+      "bytes": 12206080,
+      "path": "releases/hebridean-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "780ce5d398fbf5f3b19bf8cb29fdeb137d3ae75bde7069ee9985e26a3c5711fd",
+      "validation": {
+        "empty_tile_count": 24501,
+        "logical_tiles_sha256": "8a15e4b93503be643f46b55b2d852152b7bc230a27a8ca377871032f81d4f5c3",
+        "tile_count": 28254
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9390080,
+    "path": "regions/hebridean-way/garmin/dist/OpenBareMap-Hebridean-Way.img",
+    "sha256": "246dc382b9689c3181a1f2ca589f98d08ae7ed23eb539afa756061654a729ba1"
+  },
+  "geometryReport": {
+    "path": "build/hebridean-way-geometry/geometry-report.json",
+    "sha256": "6cab927f04d85ef8e80de44c23c5713dc7aed2193b47336cb21e56ac6878d874"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 20760587,
+    "footprintSHA256": "b48699955179fd390e3aa2c816d9f8920a46c9d7dac58863f5ef96b3d3031d9d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/hebridean-way/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "1047aa81c97dec94036a90c43867493127d4a360856a3364aace389e77c19b76",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47278449,
+        "path": "regions/hebridean-way/android/OpenBareMap-Android.zip",
+        "sha256": "e9107bf3f5b325bc9148d2177f06c02c8e1e4418857277ceaec50f4523d9ad4d"
+      },
+      "checksumsSHA256": "b443c12eaa8b80cb0e94dd82ea2e6d3a8ab28e81dc47a4264673ebf968c441dc",
+      "manifestSHA256": "733abd203ea53c03b022da70aef61da67961b2153d13c8bdead019f7a46d4785",
+      "path": "regions/hebridean-way/android",
+      "validationSHA256": "593954b55e29499a9c1f3e4427781f3dd4e798eacfd7b303fbfe8a4e6c6fc979"
+    },
+    "ios": {
+      "checksumsSHA256": "0334bb870778fb4167d1d562fc77adec05b1a93ab96504f853550da1ce8d044b",
+      "manifestSHA256": "9dff643f1e4a2e376e48de73c65763ccb8d848382f51f858e7e196ee135a3d00",
+      "path": "regions/hebridean-way/ios",
+      "validationSHA256": "c0b168703e68c920d029ea31e163cd52d2f655e6b49b61e68853e46981561d03"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "hebridean-way",
+  "styleSHA256": "35d498f15364beb880c237b60dd833635f039a54958632460b6fa4f5c97efedb",
+  "terrainLockSHA256": "99b40ab7390812ba262bf4207999fa6b8882618735df824f0e246628dafb0a4a",
+  "validation": "validation.json"
+}

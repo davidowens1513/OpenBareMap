@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    132.38930423542973,
+    32.634082098558,
+    134.71408715315738,
+    34.4499645530004
+  ],
+  "contextEnvelope": [
+    132.38930423542973,
+    32.634082098558,
+    134.71408715315738,
+    34.4499645530004
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 238896,
+    "path": "regions/shikoku-henro/garmin/render-coverage.geojson",
+    "sha256": "8bad2617d0c46f45e9fb151afc5fc68b2889f2ac5c21928a3265f21c72f83ab6"
+  },
+  "inputs": [
+    {
+      "path": "regions/shikoku-henro/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "1e1a8ee355897e9ef63af22cf212d2b17e2f5246917c161bd1e03830ad9eec41"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      134.1960199,
+      34.201928499999994
+    ],
+    "middle": [
+      134.3021615759425,
+      33.549374071329964
+    ],
+    "start": [
+      134.483371,
+      34.149211
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "shikoku-henro",
+  "transparentNativeMap": true
+}

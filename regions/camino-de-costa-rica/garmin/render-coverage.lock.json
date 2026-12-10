@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -84.25779313069334,
+    9.34161763872808,
+    -83.17782316006274,
+    10.3982425285691
+  ],
+  "contextEnvelope": [
+    -84.25779313069334,
+    9.34161763872808,
+    -83.17782316006274,
+    10.3982425285691
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 58539,
+    "path": "regions/camino-de-costa-rica/garmin/render-coverage.geojson",
+    "sha256": "26ef59d3ea0d981a569bb9969f9e684cdb5410a13e2b8d7b26b8772d06e61779"
+  },
+  "inputs": [
+    {
+      "path": "regions/camino-de-costa-rica/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "0d5f368e43d656fa4ede040db1323017b9d6bba8604a04adc4fcb4d0a41919b4"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -84.16515285676513,
+      9.432021591797694
+    ],
+    "middle": [
+      -83.82762689113017,
+      9.764779166381526
+    ],
+    "start": [
+      -83.35230389193079,
+      10.303224191527617
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "camino-de-costa-rica",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -67.95367511872215,
+    -55.112318765354935,
+    -67.46746009565832,
+    -54.85239248741855
+  ],
+  "contextEnvelope": [
+    -67.95367511872215,
+    -55.112318765354935,
+    -67.46746009565832,
+    -54.85239248741855
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 14047,
+    "path": "regions/dientes-de-navarino/garmin/render-coverage.geojson",
+    "sha256": "295a9075ca6add681207cf2725eed1fb54092c8efcd4c0cd0c78947d3cf5dedd"
+  },
+  "inputs": [
+    {
+      "path": "regions/dientes-de-navarino/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "72c3f8c8a540163263345a51ddba75e46178e9f6d33c79f9d540fe672d4e73dd"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -67.6400703,
+      -54.948242099999995
+    ],
+    "middle": [
+      -67.73076606010291,
+      -55.01918215725785
+    ],
+    "start": [
+      -67.6400703,
+      -54.948242099999995
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "dientes-de-navarino",
+  "transparentNativeMap": true
+}

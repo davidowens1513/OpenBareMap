@@ -1,0 +1,77 @@
+{
+  "accessed_utc": "2026-12-10T14:57:43.715441+00:00",
+  "inputs": [
+    {
+      "bytes": 372397361,
+      "path": "data/regions/global-gap-maps-inputs/uganda-261209.osm.pbf",
+      "replicationTimestamp": "2026-12-09T21:20:55Z",
+      "sha256": "5af8aac74786c86bf5101a1f86a104863046210df2c22b5fab0d87936ca2bdc0",
+      "url": "https://download.geofabrik.de/africa/uganda/uganda-261209.osm.pbf"
+    }
+  ],
+  "osm": {
+    "bytes": 16960713,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/rwenzori-mountains/uganda-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "0e53a46582abe8b63e0a2d4d428437345fc40f4fcad86aa84d60e7f1a4dcc673",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/africa/uganda/uganda-261209.osm.pbf"
+  },
+  "permanentIce": {
+    "citation": "Hinzmann et al. (2024), Manual detection of glacier extents on Kilimanjaro, Mount Kenya, and in the Rwenzori Range in 2021/2022, PANGAEA, doi:10.1594/PANGAEA.963210",
+    "classes": [
+      "glacier"
+    ],
+    "conversion": [
+      "/Applications/QGIS.app/Contents/MacOS/ogr2ogr",
+      "-overwrite",
+      "-f",
+      "GeoJSON",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/work/global-gap-maps/rwenzori-mountains-official-ice-raw.geojson",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/rwenzori-mountains/official-ice-source/Rwenzori_Glacier_Extents.shp",
+      "-t_srs",
+      "EPSG:4326"
+    ],
+    "featureCount": 53,
+    "inventoryYear": "2021/2022",
+    "license": "CC BY 4.0",
+    "path": "regions/rwenzori-mountains/official-permanent-ice.geojson",
+    "sha256": "c2d53cd42d935fb1594995a1127faa111e0070b4e7649d9e6d9a092394a31ea5",
+    "source": "https://doi.org/10.1594/PANGAEA.963210",
+    "sourceAssets": [
+      {
+        "bytes": 68344,
+        "path": "data/regions/rwenzori-mountains/official-ice-source/Rwenzori_Glacier_Extents.shp",
+        "sha256": "7beb9c9d900374d9e0c141fdda7a991a0229541f509d39399b429fc428188875",
+        "url": "https://download.pangaea.de/dataset/963210/files/Rwenzori_Glacier_Extents.shp"
+      },
+      {
+        "bytes": 524,
+        "path": "data/regions/rwenzori-mountains/official-ice-source/Rwenzori_Glacier_Extents.shx",
+        "sha256": "3616186a259a61cb0e8ef959a2ad06ca5d01c048958e02ff4100d9fe1d379793",
+        "url": "https://download.pangaea.de/dataset/963210/files/Rwenzori_Glacier_Extents.shx"
+      },
+      {
+        "bytes": 9491,
+        "path": "data/regions/rwenzori-mountains/official-ice-source/Rwenzori_Glacier_Extents.dbf",
+        "sha256": "75cfbec57dfe0342d827da07a382c5dfd8dbf9d91c49add99b4fc2b4a6b6699a",
+        "url": "https://download.pangaea.de/dataset/963210/files/Rwenzori_Glacier_Extents.dbf"
+      },
+      {
+        "bytes": 145,
+        "path": "data/regions/rwenzori-mountains/official-ice-source/Rwenzori_Glacier_Extents.prj",
+        "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+        "url": "https://download.pangaea.de/dataset/963210/files/Rwenzori_Glacier_Extents.prj"
+      }
+    ]
+  },
+  "polygons": [
+    {
+      "bytes": 8141,
+      "path": "data/regions/rwenzori-mountains/uganda.poly",
+      "sha256": "fcce14943d593da2fdb44ff9c80d020f31bb914bb2470c628daf5c58548cd981",
+      "url": "https://download.geofabrik.de/africa/uganda/uganda.poly"
+    }
+  ]
+}

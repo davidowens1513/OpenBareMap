@@ -367,6 +367,12 @@ NEXT_EUROPEAN_SUMMIT_REQUIRED = {
     *SLOVENIAN_MOUNTAIN_TRAIL, *MAIN_BESKID_TRAIL,
     *GR4[1:], *GR6[2:], *GR7_FRANCE, *GR9,
 }
+GLOBAL_GAP_MAPS = (
+    'camino-de-costa-rica', 'shikoku-henro', 'otter-trail',
+    'dientes-de-navarino', 'hebridean-way', 'simien-mountains',
+    'rwenzori-mountains', 'cordillera-real-condoriri-huayna-potosi',
+)
+GLOBAL_GAP_SUMMIT_REQUIRED = set(GLOBAL_GAP_MAPS)
 ALTA_VIA_VIA_DEGLI_DEI_HRP = ITALIAN_ROUTE_TRAILS + ('gr10-gr11-pyrenees',)
 # BareGPS Worldwide 2.0.2 was released on 8 December 2026; no completed map is
 # now held out of the app catalogues. Jeju Olle is not registered in REGIONS.
@@ -402,7 +408,35 @@ PERMANENT_ICE_POLICIES = {
             'Glacier and permanent-snow polygons in the locked OpenStreetMap '
             'source are included; the mandatory edition audit was run on '
             '10 December 2026, including explicit zero-feature results.'),
+    } for region in GLOBAL_GAP_MAPS},
+    **{region: {
+        'permanentIce': True,
+        'requiredPermanentIce': [],
+        'permanentIceSourceNote': (
+            'Glacier and permanent-snow polygons in the locked OpenStreetMap '
+            'source are included; the mandatory edition audit was run on '
+            '10 December 2026, including explicit zero-feature results.'),
     } for region in NEXT_EUROPEAN_ROUTES},
+    'rwenzori-mountains': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The audited map includes fifty-three glacier polygons from the '
+            'CC BY 4.0 Hinzmann et al. '
+            '2021/2022 high-resolution Rwenzori inventory are included. This '
+            'scientific inventory replaces stale OpenStreetMap outlines for '
+            'vanished glaciers on Mounts Speke, Gessi and Emin.'),
+    },
+    'cordillera-real-condoriri-huayna-potosi': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The audited map includes one hundred ninety-eight glacier '
+            'polygons intersecting this map from the CC BY 4.0 '
+            'Pacheco-Ferrada and Seehaus '
+            'Bolivian Tropical Andes inventory for 2024. The scientific '
+            'inventory replaces older OpenStreetMap glacier outlines.'),
+    },
     'lechweg': {
         'permanentIce': True,
         'requiredPermanentIce': ['glacier', 'permanent_snow'],
@@ -560,7 +594,7 @@ PERMANENT_ICE_POLICIES = {
             'Sambuco polygon (OSM way 1066223941) was excluded.'),
     },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS
 
 
 def clips_to_coverage(edition):
@@ -574,6 +608,9 @@ def profile(region='ireland'):
     if region in NEXT_EUROPEAN_ROUTES:
         edition['requireSummitFeatures'] = (
             region in NEXT_EUROPEAN_SUMMIT_REQUIRED)
+    if region in GLOBAL_GAP_MAPS:
+        edition['requireSummitFeatures'] = (
+            region in GLOBAL_GAP_SUMMIT_REQUIRED)
     if region in PIETERPAD:
         # The very flat northern section can legitimately contain no 100 m
         # index contour even though ordinary contours and DEM are present.

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -7.708084969823344,
+    56.82897800257199,
+    -6.220295162862778,
+    58.30818176293706
+  ],
+  "contextEnvelope": [
+    -7.708084969823344,
+    56.82897800257199,
+    -6.220295162862778,
+    58.30818176293706
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 60159,
+    "path": "regions/hebridean-way/garmin/render-coverage.geojson",
+    "sha256": "b8e7ba7012d1d40bc26c912c552298eddf854e63f223ab1fe05ece064d918457"
+  },
+  "inputs": [
+    {
+      "path": "regions/hebridean-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "b48699955179fd390e3aa2c816d9f8920a46c9d7dac58863f5ef96b3d3031d9d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -6.3902802,
+      58.2118553
+    ],
+    "middle": [
+      -6.830249827899574,
+      57.826742929554555
+    ],
+    "start": [
+      -7.5352172,
+      56.9274216
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "hebridean-way",
+  "transparentNativeMap": true
+}

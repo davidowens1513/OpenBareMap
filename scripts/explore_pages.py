@@ -70,6 +70,8 @@ CAMINOS = (
         item('via-di-francesco'),
         item('camino-ignaciano'),
         item('fatima-ways'),
+        item('camino-de-costa-rica'),
+        item('shikoku-henro'),
     )),
     ('Other routes', (
         item('rota-vicentina'),
@@ -165,6 +167,13 @@ LONG_DISTANCE_WALKS = (
         item('rakiura-stewart-island'),
         item('queen-charlotte-track'),
     )),
+    ('Global additions', (
+        item('camino-de-costa-rica'),
+        item('shikoku-henro'),
+        item('otter-trail'),
+        item('dientes-de-navarino'),
+        item('hebridean-way'),
+    )),
 )
 LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
 
@@ -195,7 +204,8 @@ NATIONAL_PARKS = (
     ))),
     ('Africa & Asia', tuple(item(region) for region in (
         'high-atlas-toubkal', 'kilimanjaro', 'cape-peninsula', 'mount-kenya',
-        'nepal-everest', 'mount-fuji-five-lakes',
+        'nepal-everest', 'mount-fuji-five-lakes', 'simien-mountains',
+        'rwenzori-mountains',
     ))),
     ('Oceania', tuple(item(region) for region in (
         'fiordland', 'aoraki-mount-cook-westland',

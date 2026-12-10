@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Camino de Costa Rica, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8581120,
+      "path": "releases/camino-de-costa-rica/2.0.0/maps/basemap.mbtiles",
+      "sha256": "541e4e144458b4cb39ec2f8341e9259a508e9225563317429c4b612cd87ecffe",
+      "validation": {
+        "empty_tile_count": 27,
+        "logical_tiles_sha256": "a2fb57254722c2b8e2a1df366ca1e3cce0a83602fa8b0251d7845eea994191e7",
+        "tile_count": 1036
+      }
+    },
+    "grid": {
+      "bytes": 434176,
+      "path": "releases/camino-de-costa-rica/2.0.0/maps/grid.mbtiles",
+      "sha256": "7b19c5abbf77efcbe656f5ca8664eced51517f572bc94274e4bbb72d3e5bcc65",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "38f08b9fa0ae0ae60001310361af8f80b9dff2050cb49d9554354ea4961c04d8",
+        "tile_count": 1077
+      }
+    },
+    "hillshade": {
+      "bytes": 3149824,
+      "path": "releases/camino-de-costa-rica/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cb812433ee72af54cc81f45f1ceca58d1ad58f809fdbf74ed6cc67add8ec145d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "90ed7a940ab321558c4b954696c1dfddcb9bcba0cb66a27ea6cec2bb3655d23f",
+        "tile_count": 109
+      }
+    },
+    "topography": {
+      "bytes": 24637440,
+      "path": "releases/camino-de-costa-rica/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2f5e65ca83162b0b8eefc6486b79b918af0c5dc7c9b44a3dd37f43652241a388",
+      "validation": {
+        "empty_tile_count": 25021,
+        "logical_tiles_sha256": "5338d159c27797cbdbcdcc254189b0540900bc18e42f3933f34ebc3bb75aa1aa",
+        "tile_count": 27496
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11847680,
+    "path": "regions/camino-de-costa-rica/garmin/dist/OpenBareMap-Camino-De-Costa-Rica.img",
+    "sha256": "ae59a21f8f54740e17d8ad0202ca47165b48357da4e899f1ae9d7f4848223b36"
+  },
+  "geometryReport": {
+    "path": "build/camino-de-costa-rica-geometry/geometry-report.json",
+    "sha256": "7869e20aa5060c2c5cd487a812b7758e9538ba5997f81906f42a84935bbff950"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4274287,
+    "footprintSHA256": "0d5f368e43d656fa4ede040db1323017b9d6bba8604a04adc4fcb4d0a41919b4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-de-costa-rica/costa-rica-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "4a142682ba6dd74926f3d06e82a8f8164930210c79b8903d0b8aa27f56dc9492",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/central-america/costa-rica/costa-rica-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 42766490,
+        "path": "regions/camino-de-costa-rica/android/OpenBareMap-Android.zip",
+        "sha256": "3951efa8683f26489278fb067ed66a6b1b50ee7946ffa4d54756ea5158e5413f"
+      },
+      "checksumsSHA256": "c3889b7cb4d5548098ed943bd012e24922abb9c986a7d04431275077de78be49",
+      "manifestSHA256": "37c1d8198f9626a91dc31b79f044f2b0d44700c12da9f793001e71f88663213d",
+      "path": "regions/camino-de-costa-rica/android",
+      "validationSHA256": "af18b93c8989e05815871b9f1e4e9946eea6b22812b41172a0e22afc4b4ca664"
+    },
+    "ios": {
+      "checksumsSHA256": "065635dbb64d3bca3dcdc9cb831fe20bd68db683384780cd9a7892013b7e7148",
+      "manifestSHA256": "81547973ef6da362165375efa0036642858d62867739409be17b87e819ef2582",
+      "path": "regions/camino-de-costa-rica/ios",
+      "validationSHA256": "06bbdff7cc5d6f3041a3295e93326c59f15c8b95784000f9d71debc8367e1c1b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "camino-de-costa-rica",
+  "styleSHA256": "21513b5fc03612b8f0fd0eb4be65b61a2a6bc182fa3c3dff0d57e9ede6af0ddb",
+  "terrainLockSHA256": "7bd1a19180740d83cb58ee95e8683720c570bdc008a35ebb79e04dd55aa32431",
+  "validation": "validation.json"
+}
