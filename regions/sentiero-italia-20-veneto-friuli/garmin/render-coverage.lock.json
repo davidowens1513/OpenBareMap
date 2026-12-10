@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    11.732122176426163,
+    46.371049876808094,
+    12.861452874144879,
+    46.76263053946843
+  ],
+  "contextEnvelope": [
+    11.732122176426163,
+    46.371049876808094,
+    12.861452874144879,
+    46.76263053946843
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 41565,
+    "path": "regions/sentiero-italia-20-veneto-friuli/garmin/render-coverage.geojson",
+    "sha256": "7d0eedd23c92b1629cd9234f78bbb9c88597ab9131c2783c26879502285749ed"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-20-veneto-friuli/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "ff443394b4d1a4c922630dbd2e817923dd52ad357400996e2170138fa043f6c7"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      12.727424011,
+      46.628293361999994
+    ],
+    "middle": [
+      12.67363114005954,
+      46.64000189333507
+    ],
+    "start": [
+      12.588658554000002,
+      46.64597301499998
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-20-veneto-friuli",
+  "transparentNativeMap": true
+}

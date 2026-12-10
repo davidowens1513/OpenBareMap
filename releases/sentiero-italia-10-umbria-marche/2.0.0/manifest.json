@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from San Martino to Bocca Trabaria, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39301120,
+      "path": "releases/sentiero-italia-10-umbria-marche/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b70f44936e19f6d06793142234f69c86d05e0b1f7a51f0b0e0bdaac2c1680827",
+      "validation": {
+        "empty_tile_count": 4,
+        "logical_tiles_sha256": "55ce4ae7ddfa52340ea156063a3e9215ff704ee590e969c00652588135d64130",
+        "tile_count": 1971
+      }
+    },
+    "grid": {
+      "bytes": 684032,
+      "path": "releases/sentiero-italia-10-umbria-marche/2.0.0/maps/grid.mbtiles",
+      "sha256": "6a27de0e5bffd450967e0824b80a30961f3faa311c6df237fa46983dce85e6ee",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "29e3721a5d6b730cb13e070eab0c164c6186031f6c66849893559c6891dd7310",
+        "tile_count": 1934
+      }
+    },
+    "hillshade": {
+      "bytes": 6180864,
+      "path": "releases/sentiero-italia-10-umbria-marche/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "790e65be041f14c5b2ac4181a0d92e2704c58025a5fa4036969ff3533731f626",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "420191c1c75296665015e4b8cbcda56fa0278557d396328a0296c539f9f98ba7",
+        "tile_count": 181
+      }
+    },
+    "topography": {
+      "bytes": 36691968,
+      "path": "releases/sentiero-italia-10-umbria-marche/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "028ff21adea269213c34b6d61075146117b681087683765ef0280fadf9a025cd",
+      "validation": {
+        "empty_tile_count": 39308,
+        "logical_tiles_sha256": "7976faa0562b50511e017bedf8210726bc029f592be914ca947717f5f1b89e0f",
+        "tile_count": 43624
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22589440,
+    "path": "regions/sentiero-italia-10-umbria-marche/garmin/dist/OpenBareMap-Sentiero-Italia-10-21-San-Martino-Bocca-Trabaria.img",
+    "sha256": "22851e0edabe4a61ce2709b88ff51573f6ad63cfcb36fc94d9264280c30d6a36"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-10-umbria-marche-geometry/geometry-report.json",
+    "sha256": "0cc49447fd7cc10dd9a95a74d7a9b81fd05d383d7d55bbc66b7b19f01a0ddcbd"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 22136280,
+    "footprintSHA256": "9a31b1dcaaeb4906aa0dedddc575daf954c691e58cb10756b4311ec1f527d0a9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-10-umbria-marche/centro-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "d9085d2fdbb47639203ad8f0a9ecfd6095053a5e391992edf9627cd236ce7e70",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/centro-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 89108630,
+        "path": "regions/sentiero-italia-10-umbria-marche/android/OpenBareMap-Android.zip",
+        "sha256": "26d6586b6cc3f076c26c30a2c00ebb4835a7163c8385274b240bec3c44b5e63f"
+      },
+      "checksumsSHA256": "a1cc8f26e5dbdbc7e509363e36b71bc46e9950e14521c6ac4e3d237d884c1241",
+      "manifestSHA256": "0edd34e9160095eeac42869ac606d825e21f9e4b01f29e6146416c0cd2f3744e",
+      "path": "regions/sentiero-italia-10-umbria-marche/android",
+      "validationSHA256": "998d14cdccc5ce5f94dc4858d7ec142cef0162909b99977613ae5f87a58d3915"
+    },
+    "ios": {
+      "checksumsSHA256": "04d8bd1125a638d19c98ff784379f9dd157cdf7b43f4e54dfb07703494557729",
+      "manifestSHA256": "c8a00a75010b7d8fabe7ad21b9f9f8ad289e5cd996c5b3081ccbf72f1f8482ca",
+      "path": "regions/sentiero-italia-10-umbria-marche/ios",
+      "validationSHA256": "eaf7caa37182640f092312883c7d6060d1fa5fed3aa2eb602e11941c60f5b306"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-10-umbria-marche",
+  "styleSHA256": "76dd47f82d3000ad4da167f072546e0586d5a5a99369991877449e6d1d1de856",
+  "terrainLockSHA256": "dad34a2c8211fb2a824160174ea473d83e5296c3b149401529b257b7a432c092",
+  "validation": "validation.json"
+}

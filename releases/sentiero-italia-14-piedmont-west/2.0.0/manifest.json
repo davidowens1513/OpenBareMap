@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Garessio to Susa, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 66244608,
+      "path": "releases/sentiero-italia-14-piedmont-west/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0f45ee846df19056b868229f95d44fd01e458427795f98a1c346fea40177e31b",
+      "validation": {
+        "empty_tile_count": 13,
+        "logical_tiles_sha256": "bcf261257b2d2603aad2e09527f088175e1bdbbfe93dae8784711026c19ea24f",
+        "tile_count": 2335
+      }
+    },
+    "grid": {
+      "bytes": 827392,
+      "path": "releases/sentiero-italia-14-piedmont-west/2.0.0/maps/grid.mbtiles",
+      "sha256": "5c670e15e4bcbce6a84d0f6e0bdbffed4fe0aa46e44b6183556a15dcf130e814",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "daa04ef85d1a70999b6b1ca9893b48e8034ea09d7753023b669be2adef95bdcc",
+        "tile_count": 2391
+      }
+    },
+    "hillshade": {
+      "bytes": 8011776,
+      "path": "releases/sentiero-italia-14-piedmont-west/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b5cd1d114ac4a9bb56d2299b1ed11985cdd3f59ba897dd0d0dd9ddb9b789590f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8ae15ce5f545a871c0b9ecd06e3a725ffac6c84fabaaf6e52b70654a67f5b45b",
+        "tile_count": 216
+      }
+    },
+    "topography": {
+      "bytes": 62443520,
+      "path": "releases/sentiero-italia-14-piedmont-west/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "85e8514b9c544cd38507b1ce44bfadc8edc716a0ce606bed7cb6b18cac38cf97",
+      "validation": {
+        "empty_tile_count": 62886,
+        "logical_tiles_sha256": "beb740142f9e9ee6ee06cb226a4ba37cd24a50ae18f9ddd4cb2f13990f357ec2",
+        "tile_count": 69437
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 36372480,
+    "path": "regions/sentiero-italia-14-piedmont-west/garmin/dist/OpenBareMap-Sentiero-Italia-14-21-Garessio-Susa.img",
+    "sha256": "b6b42e33838dcfc0bbfc7959e3071683144f1725a715d8997f6ba6bb24669111"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-14-piedmont-west-geometry/geometry-report.json",
+    "sha256": "12aaf52a205e9ae64bc5df769e43ad7e7b7b90f4fe4ee27f394c05340a7fa792"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 37348293,
+    "footprintSHA256": "2ee26706605fb0b63886f6df63c853a01698936d1a4a21ed3b8b6a4bf63df47c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-14-piedmont-west/nord-ovest-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "63219b6d93bad5a736953d3cea6772fc0b0707ed02a57947b169146b04d19312",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/nord-ovest-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 144660848,
+        "path": "regions/sentiero-italia-14-piedmont-west/android/OpenBareMap-Android.zip",
+        "sha256": "37c651557868670868734891372bef685b2ee180a6a4dc028840e66636f3c5ed"
+      },
+      "checksumsSHA256": "c9e1b691630cd5492a9b40d194909cb663b81b052d0bb5ee256222a513ee763b",
+      "manifestSHA256": "8e745fb46842e2406f8e14649985e648682d9f2412a6015af3bba312c6a965f7",
+      "path": "regions/sentiero-italia-14-piedmont-west/android",
+      "validationSHA256": "ec587861708f4ff442f0ab579c0b00f9acfa87b51acc809a00bff022bc407d82"
+    },
+    "ios": {
+      "checksumsSHA256": "60dc3b1b8896595123856672edcf4a811ea30a326ebcf88a58e6f3a6d1cfca8f",
+      "manifestSHA256": "c65fa49834b3c5eb1b615b87c4f6a72525962f50e37d0f3ef2ae46845d6f3849",
+      "path": "regions/sentiero-italia-14-piedmont-west/ios",
+      "validationSHA256": "3eea28ef96cdc27371e34c4031798aa37d3dcae16849195f04804f83cd0183da"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-14-piedmont-west",
+  "styleSHA256": "e7fe1f5d22077012f8b47561d17313664ad12b57073ffba91fd68c47eafb9a7c",
+  "terrainLockSHA256": "08bc2d5169bc8a9bc15d82ae28bbd817829b2516d22386e24a74075e4e37bf4c",
+  "validation": "validation.json"
+}

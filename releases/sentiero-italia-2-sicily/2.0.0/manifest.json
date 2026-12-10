@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Trapani to Annunziata, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 51494912,
+      "path": "releases/sentiero-italia-2-sicily/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4f0c25f28ff675b4310a33a1c0a245aea41661a5777d0cf6ffa9f742b7ecd1a2",
+      "validation": {
+        "empty_tile_count": 177,
+        "logical_tiles_sha256": "3cd7172b95e82312066c8a43c371dd01e872fc51806012408f6f9d2928f89d0f",
+        "tile_count": 3340
+      }
+    },
+    "grid": {
+      "bytes": 1171456,
+      "path": "releases/sentiero-italia-2-sicily/2.0.0/maps/grid.mbtiles",
+      "sha256": "1476ee96b6a74b2a0224ac120145752e9b50d521d6cac2c5a10414a792e04466",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cb4d3e3cb47297952a736691aa7ccff140d3e401485a9c85db7e747228c16a54",
+        "tile_count": 3294
+      }
+    },
+    "hillshade": {
+      "bytes": 8896512,
+      "path": "releases/sentiero-italia-2-sicily/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c57a572d79189dfa34eaab06ef7db3e71e5e54c138cd663e5c52dd25cb3de7b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b8656b6da1d99412ac3b79c8970b18de684b62e20a7f2c6f7d33c949e54b9d17",
+        "tile_count": 285
+      }
+    },
+    "topography": {
+      "bytes": 45453312,
+      "path": "releases/sentiero-italia-2-sicily/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6a41b41e7e9d381e87d72157bef94184fda4e6ef83f6169325a2aaa91726de45",
+      "validation": {
+        "empty_tile_count": 18510,
+        "logical_tiles_sha256": "7ded732c3058e3a123f477e4141ce4b7be48ebac966158e17bad9dda3381f97f",
+        "tile_count": 22530
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28989440,
+    "path": "regions/sentiero-italia-2-sicily/garmin/dist/OpenBareMap-Sentiero-Italia-2-21-Trapani-Annunziata.img",
+    "sha256": "50edf6dfffb53e52d58ccb73e4f9bb72930c757c429b65b38eb77a10171d9c55"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-2-sicily-geometry/geometry-report.json",
+    "sha256": "88d5ff784d6e3bc220209822f6b2bd1632721d51d4303d90b5637db041b69aaf"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 32356156,
+    "footprintSHA256": "31a27359f3ac547843944619e9607881826a15f8df1ddcd03f8c1e6e54f79f66",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-2-sicily/isole-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "4cad525e53e8d5e57239cc4d88a7d2e5080f6d8a23b69b114f810ecff6715e65",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/isole-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 114431678,
+        "path": "regions/sentiero-italia-2-sicily/android/OpenBareMap-Android.zip",
+        "sha256": "a822403077b0cb56cd28000893e236a65a9220fa66bb2f5ee4715b20a8a071b8"
+      },
+      "checksumsSHA256": "ac81d9ecdbac80fed86c950c175d756824871f713d1a84030b1723a990efb2cd",
+      "manifestSHA256": "f15fbbfa601edb77e253d5ae886b82a8ca6e8d150779e6ddec9575079d3406d7",
+      "path": "regions/sentiero-italia-2-sicily/android",
+      "validationSHA256": "b01a1d536f83b3b9fdb0414f3719633dd85225bc859d10f6a5012b2e7a19a4ca"
+    },
+    "ios": {
+      "checksumsSHA256": "890cc0b016e8581ac71d7d3098a7bb7d137e7af1715f19ac8b4777310af15539",
+      "manifestSHA256": "d1c294d919adaaa63acf2dddf66ca898c4be1ef637906d9b947d8fd7bccbf083",
+      "path": "regions/sentiero-italia-2-sicily/ios",
+      "validationSHA256": "c9b5170d0089392bf8af2eb6869810f646eb11c4c1bc1cc881d6e0be7281b252"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-2-sicily",
+  "styleSHA256": "2cacca571d800c3620c17df7784dc1a153e7935bbcce0578e001af1709b6b2b6",
+  "terrainLockSHA256": "13b7060f7abe1c0aef740eda2528e93ca0f404dc1c6ea8db5f752dd018b6ad2e",
+  "validation": "validation.json"
+}

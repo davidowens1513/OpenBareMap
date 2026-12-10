@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    9.627091844390659,
+    43.50359328889789,
+    12.359238591103676,
+    44.56292287570851
+  ],
+  "contextEnvelope": [
+    9.627091844390659,
+    43.50359328889789,
+    12.359238591103676,
+    44.56292287570851
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 113727,
+    "path": "regions/sentiero-italia-11-tuscany-emilia/garmin/render-coverage.geojson",
+    "sha256": "8e4f20ef6e98dbb2abc990a46507e5b94572a0626d04f15b87657dc2bc953791"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-11-tuscany-emilia/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6d95dbf1a932983d5647b813107d81004a59b7c91a50776dec91ecf4a63df286"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      9.75260911,
+      44.389006195
+    ],
+    "middle": [
+      9.827209650152875,
+      44.46175553059807
+    ],
+    "start": [
+      9.929389832,
+      44.47202291799999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-11-tuscany-emilia",
+  "transparentNativeMap": true
+}

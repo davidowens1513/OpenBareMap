@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Grottaglie to San Marco La Catola, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 47484928,
+      "path": "releases/sentiero-italia-6-apulia-molise/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1013547515aa796421a4a23a55dbc58be8280412632b20c98bf3a7d5ba303f5e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d85766d19a06caffb7cda99a380b4a987fa2c65e4bc8c991fefd0a00d22e407c",
+        "tile_count": 3123
+      }
+    },
+    "grid": {
+      "bytes": 1064960,
+      "path": "releases/sentiero-italia-6-apulia-molise/2.0.0/maps/grid.mbtiles",
+      "sha256": "1e9c79e8856515d3518f0af7b391fce3052fa78aacadd1c30ec90acb863891ce",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21234db268bcadfb376e7b1b219f229159a6c5133da73281aeeccbef4cc64e82",
+        "tile_count": 3048
+      }
+    },
+    "hillshade": {
+      "bytes": 7032832,
+      "path": "releases/sentiero-italia-6-apulia-molise/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8d97f2fbf23e09ae50d8a102773799e9b0b149b02cbfeb0ce1f96fb70384c5f5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2d79ed3a15d45838fa604d1bf14c8f58cb62d5f375ec35226d49d5147fa1b9f0",
+        "tile_count": 278
+      }
+    },
+    "topography": {
+      "bytes": 21024768,
+      "path": "releases/sentiero-italia-6-apulia-molise/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "da901691e4d552f94ca9202fa39802a6e7f5eaca2d30b265e6b4e67a4d654f4a",
+      "validation": {
+        "empty_tile_count": 38861,
+        "logical_tiles_sha256": "849c71152e6384e60d5512dc91ee3e5b0a73e8cf23e9447579e181d09b973f4a",
+        "tile_count": 44198
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 24506368,
+    "path": "regions/sentiero-italia-6-apulia-molise/garmin/dist/OpenBareMap-Sentiero-Italia-6-21-Grottaglie-San-Marco-La-Catola.img",
+    "sha256": "b6df580b9df5e76ff7f4cffb073faacfcd845f1b10fffd78c128d058d246b9d6"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-6-apulia-molise-geometry/geometry-report.json",
+    "sha256": "044ffa45cd535a4f30350d656984b70037e1a6c2d7354f6fb94198c53c3a4039"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39918484,
+    "footprintSHA256": "12a43da788ea9e96c8157bd5ee987c7d501de8b8edc16988d500d5ba5c751b29",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-6-apulia-molise/sud-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "5ad940162f1e2532c981bbf619e03d1a2318856ed23bc8f2fe13314cf1f396ad",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/sud-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 83083840,
+        "path": "regions/sentiero-italia-6-apulia-molise/android/OpenBareMap-Android.zip",
+        "sha256": "e6d06defe993885877f04a8d583443665bc06f3169121101cbe698e9d03d2f89"
+      },
+      "checksumsSHA256": "73c1c523b889818c5fb85d99dc144536c410794227545b6c9aaf784894610425",
+      "manifestSHA256": "fa4511d6d9581bbacccd29da7117a81fc287b36e989f81508ab0fe848a451974",
+      "path": "regions/sentiero-italia-6-apulia-molise/android",
+      "validationSHA256": "c95bb92c61b1b1a6843fe1156639fe52e28fda400397fe9e67ad13b480ddfd02"
+    },
+    "ios": {
+      "checksumsSHA256": "d2e92be7f48757b753817864c425102a57a1dcdab4664a3349037875d896a49d",
+      "manifestSHA256": "c9a1c676ceacfc1a5dbe3ade78ce55ba44b9ba0347c5d7673f0ef8153c2cd62a",
+      "path": "regions/sentiero-italia-6-apulia-molise/ios",
+      "validationSHA256": "04a6bbd2a759319afc0c13c498fdaee6a5e537bda08da0d213f76d6182a19487"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-6-apulia-molise",
+  "styleSHA256": "f62cb6b8e65e0d5fe7ea506985d9f4db3f6c68e135fd9ffa92470a3d13f6e7a7",
+  "terrainLockSHA256": "94edc2b5d9cce0f75d06d08d71c4c1c170900a72fbbc87af39e7b2033fce88c1",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    12.395339396791696,
+    37.60348119685523,
+    15.680296577077838,
+    38.33072931804896
+  ],
+  "contextEnvelope": [
+    12.395339396791696,
+    37.60348119685523,
+    15.680296577077838,
+    38.33072931804896
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 150135,
+    "path": "regions/sentiero-italia-2-sicily/garmin/render-coverage.geojson",
+    "sha256": "b56b5d38bcfc89ce27609b79bb1bfc6aba75047ce53bfbde6abe02d09aec9a20"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-2-sicily/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "31a27359f3ac547843944619e9607881826a15f8df1ddcd03f8c1e6e54f79f66"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      13.5595915,
+      37.89626629999999
+    ],
+    "middle": [
+      13.663413872623236,
+      37.86152082056794
+    ],
+    "start": [
+      13.761977886637371,
+      37.84797036422263
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-2-sicily",
+  "transparentNativeMap": true
+}

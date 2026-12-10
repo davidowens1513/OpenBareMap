@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    15.534995103937165,
+    38.0290636490141,
+    16.759047547677607,
+    39.93597895903868
+  ],
+  "contextEnvelope": [
+    15.534995103937165,
+    38.0290636490141,
+    16.759047547677607,
+    39.93597895903868
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 111731,
+    "path": "regions/sentiero-italia-3-calabria/garmin/render-coverage.geojson",
+    "sha256": "cc8a0f4d9724952dbb3b129411816aea120416e62f6edd57af114931256ddab0"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-3-calabria/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "2c8b5ba2f401b86db2328dcdcf723185c4bfd3aef44761203df085f346e04d6a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      16.319178696991347,
+      38.513613796635994
+    ],
+    "middle": [
+      16.263463869819457,
+      38.44348441988366
+    ],
+    "start": [
+      16.188340700000005,
+      38.39309819999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-3-calabria",
+  "transparentNativeMap": true
+}

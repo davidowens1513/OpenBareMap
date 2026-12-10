@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Fortino to Termini, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 63995904,
+      "path": "releases/sentiero-italia-5-campania/2.0.0/maps/basemap.mbtiles",
+      "sha256": "21e40a9e7f27071b849533e3be86f5fd9ad0dea255183e137d2690a11cfc9002",
+      "validation": {
+        "empty_tile_count": 10,
+        "logical_tiles_sha256": "45ca04477d87b19beac63e7f6dbb3f19a98894d9733528047c04bec1e319a046",
+        "tile_count": 2586
+      }
+    },
+    "grid": {
+      "bytes": 917504,
+      "path": "releases/sentiero-italia-5-campania/2.0.0/maps/grid.mbtiles",
+      "sha256": "a4aca6c176960ebfa947e5c519ffcc61aa282ba9b78c7284fa1c1e1dddf7e0dc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "49e593f49383b9919dd2df9c90ce157d04f88119778d8c0e74402b70a8023715",
+        "tile_count": 2641
+      }
+    },
+    "hillshade": {
+      "bytes": 7241728,
+      "path": "releases/sentiero-italia-5-campania/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "92c3659c8b8c98f0c15cd7a0157c5b535760ddf3573a7f0fc062c4c4d7608137",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3aa916668b83a1caf09cdafdfea589b56f3d9d3354a942e2017c6a547c32a2e8",
+        "tile_count": 237
+      }
+    },
+    "topography": {
+      "bytes": 38285312,
+      "path": "releases/sentiero-italia-5-campania/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e460732e476cf4171c413990db66bd1e08a5914f04926a034f1243cebf4551a1",
+      "validation": {
+        "empty_tile_count": 29994,
+        "logical_tiles_sha256": "7c172c69f8ad9fea46fa2a30ab9943c88c1e8672129669ed4110ef00d15b68b6",
+        "tile_count": 34245
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 32006144,
+    "path": "regions/sentiero-italia-5-campania/garmin/dist/OpenBareMap-Sentiero-Italia-5-21-Fortino-Termini.img",
+    "sha256": "ad0f5b0acf17035253a6b9af5b66b1d00d328a40a6fa71e5a85de30644470f04"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-5-campania-geometry/geometry-report.json",
+    "sha256": "e2542cf32f24297fa592e05f61815bcdb18c43836b0f191f798a0b9349c7555f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 37819869,
+    "footprintSHA256": "a8e3284d89cd6a3dc1b0c53edf304b68eb8924d8ce0509c645625606b07cc24a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-5-campania/sud-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "c997bf17a986e04ec15afbb33b014c8b9c7ce5cc747fcc743f74ad3545a5bb1a",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/sud-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 117248804,
+        "path": "regions/sentiero-italia-5-campania/android/OpenBareMap-Android.zip",
+        "sha256": "ccf27b6940e2f72b209612c9d9bc247399f289a7d09583ca5b62103bead9a8a4"
+      },
+      "checksumsSHA256": "def6582ba0e83c10e29343cef906f1b69c5aa10601f6cb484f299af222f45fa7",
+      "manifestSHA256": "9be7a54b177b174933e198466c24af494f62afaf43ab2fae806de83ea06dc98b",
+      "path": "regions/sentiero-italia-5-campania/android",
+      "validationSHA256": "05c4878744d694fc8121d9c3ba72fec2d788a70babd9b0df4750ff8f73d10d8d"
+    },
+    "ios": {
+      "checksumsSHA256": "7536a8162c37afbacdac667f33f9d16c2a0867466ab945f62cf688dfc295dbc9",
+      "manifestSHA256": "d44d930e7a339c930713444ba72e86c6acab1ee0dc93d82948c1dacc58b81de9",
+      "path": "regions/sentiero-italia-5-campania/ios",
+      "validationSHA256": "7e54c3e0bd0133e37d7f8214b770030b2f0ea9a0e41ccc26cf29b8fc17fedd1c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-5-campania",
+  "styleSHA256": "2cee0506492b460b4fe0adca14156abbb8fd7524f6c06aad28fb3743ca85a591",
+  "terrainLockSHA256": "1b552c3e096a9abe428cb060b9a38b5018f7ed8628c54b5ee5d89d8529aed256",
+  "validation": "validation.json"
+}

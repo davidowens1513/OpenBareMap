@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    14.206747138811668,
+    40.06298367436992,
+    15.818986377789953,
+    41.55202842688441
+  ],
+  "contextEnvelope": [
+    14.206747138811668,
+    40.06298367436992,
+    15.818986377789953,
+    41.55202842688441
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 108740,
+    "path": "regions/sentiero-italia-5-campania/garmin/render-coverage.geojson",
+    "sha256": "ade11473fee52ddfc531d511329d6a4e328eaae522b5fc055f0b01885b3b6599"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-5-campania/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a8e3284d89cd6a3dc1b0c53edf304b68eb8924d8ce0509c645625606b07cc24a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      15.384136665999998,
+      40.500808113
+    ],
+    "middle": [
+      15.436576417876307,
+      40.41641786364486
+    ],
+    "start": [
+      15.378162510000001,
+      40.344502759
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-5-campania",
+  "transparentNativeMap": true
+}

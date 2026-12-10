@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Chiesa della Madonna del Buon Cammino to Castadias, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 33533952,
+      "path": "releases/sentiero-italia-1-sardinia/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5b7b0f4545595933fcdf004c328b2f5a01cb74599e7a06b2eb6c64927a3081b4",
+      "validation": {
+        "empty_tile_count": 126,
+        "logical_tiles_sha256": "6cb6111a053cd1e9a4c1396dba4ad68e036f1c2b2c73a694da911398b101f448",
+        "tile_count": 3031
+      }
+    },
+    "grid": {
+      "bytes": 1044480,
+      "path": "releases/sentiero-italia-1-sardinia/2.0.0/maps/grid.mbtiles",
+      "sha256": "a67f78a8b217c7b19f824c100b6376806b0af4c2fd817101f98f338a3f1f358c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6e2f3e177a6e6ff29a276df1e5627bf5333846b8d8f869790c08f12b2c5de494",
+        "tile_count": 2967
+      }
+    },
+    "hillshade": {
+      "bytes": 8568832,
+      "path": "releases/sentiero-italia-1-sardinia/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a8e6c7c35eef8b4afb168f79fbad6745a4b36ee2e1e71eaea38d64cfe6d23b75",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8b53b3efcaf171e9fdc098c71723896a688af59c705e19fb1258305a09555ce5",
+        "tile_count": 263
+      }
+    },
+    "topography": {
+      "bytes": 43687936,
+      "path": "releases/sentiero-italia-1-sardinia/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "aab380663949e77cb4290697c1594ad542a285ed901f0823ea00707bf1a5956e",
+      "validation": {
+        "empty_tile_count": 15208,
+        "logical_tiles_sha256": "724f2eaff62549b790c37021532d52ec0a9576fd4cdd5a453f316d0814b3aae4",
+        "tile_count": 18937
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25937920,
+    "path": "regions/sentiero-italia-1-sardinia/garmin/dist/OpenBareMap-Sentiero-Italia-1-21-Chiesa-della-Madonna-del-Buon-Cammino-Castadias.img",
+    "sha256": "92ff0d7e6f6de7b59e9ab7deb090342a87832eb3c11bc273fc94d06cc285843c"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-1-sardinia-geometry/geometry-report.json",
+    "sha256": "ffe08a15ac5f5d576b6cf93256d876d1c18628375256e47da491a4afde6c709d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 20719541,
+    "footprintSHA256": "abc29f32763a5ef3041f314007c0c07399061307cef46cf263c8aae2af753895",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-1-sardinia/isole-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "4068a2b0ababeef462683cf6439962f8ca396bc5c9de0c986893a3c8e8f53c5c",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/isole-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 94572375,
+        "path": "regions/sentiero-italia-1-sardinia/android/OpenBareMap-Android.zip",
+        "sha256": "03bcecce57e7858af1fd3125cbb71e787de2b290d12c847a9916317f773c9138"
+      },
+      "checksumsSHA256": "57da6153a6fa3fdd67a532b2514980dfd6782863c64c5c39af867c4f31507cc8",
+      "manifestSHA256": "afd37149d9e63b4237104a18ceba7aac1c2d153058a34dd5f11d3fa1523d1c12",
+      "path": "regions/sentiero-italia-1-sardinia/android",
+      "validationSHA256": "a9353dd8c0330b8bbd7f2fbff6bd3d7a3e1ad1d33981b9215a58312e76a108a1"
+    },
+    "ios": {
+      "checksumsSHA256": "adb4cb428f5aa770fa605988afe4c2dd4e1ce6dd830673d3b96f4fd35293ddca",
+      "manifestSHA256": "9d9b6565eb85a37cb98ea9a36b89e5f4b50f7bde5bac1326844131a18efe7daf",
+      "path": "regions/sentiero-italia-1-sardinia/ios",
+      "validationSHA256": "4a19f5d982d134a5393e0c1b7681963520de2109616d63b62187913aadabd83a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-1-sardinia",
+  "styleSHA256": "24052466b926a39a26bf17637cd1a98109a7a1a4699e2ec6e7f2b4fae8e077fc",
+  "terrainLockSHA256": "f1384ceae23079b68362a7ce28c45b9925ad23c82b4d23992b3befb79354f38c",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    8.571391837381398,
+    45.72288133014278,
+    10.089565448890706,
+    46.329064032977804
+  ],
+  "contextEnvelope": [
+    8.571391837381398,
+    45.72288133014278,
+    10.089565448890706,
+    46.329064032977804
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 68496,
+    "path": "regions/sentiero-italia-17-lombardy-east/garmin/render-coverage.geojson",
+    "sha256": "1a0178011b71a82c3929be12d7e8701b4ebdbf91319333ebbc7f8295024231a6"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-17-lombardy-east/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "fb24ba46bddbaf21f374cb9cb4171509ba1110cfeb6084aa6bd0fc035e74382a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      8.7564285,
+      46.082193396
+    ],
+    "middle": [
+      8.752131107967742,
+      46.03214681865861
+    ],
+    "start": [
+      8.700615,
+      46.063489996
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-17-lombardy-east",
+  "transparentNativeMap": true
+}

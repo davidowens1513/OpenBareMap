@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    12.111787692282464,
+    42.602936734328495,
+    13.572305887389932,
+    43.6884321858865
+  ],
+  "contextEnvelope": [
+    12.111787692282464,
+    42.602936734328495,
+    13.572305887389932,
+    43.6884321858865
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 75578,
+    "path": "regions/sentiero-italia-10-umbria-marche/garmin/render-coverage.geojson",
+    "sha256": "4dd8af64cc72275b5a874301e3ce8af8b62e360f6288f0fc1e6ec30c98af9dde"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-10-umbria-marche/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "9a31b1dcaaeb4906aa0dedddc575daf954c691e58cb10756b4311ec1f527d0a9"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      13.2055893,
+      42.82906479999999
+    ],
+    "middle": [
+      13.184930134813555,
+      42.75946747375293
+    ],
+    "start": [
+      13.2315535,
+      42.703758199999996
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-10-umbria-marche",
+  "transparentNativeMap": true
+}

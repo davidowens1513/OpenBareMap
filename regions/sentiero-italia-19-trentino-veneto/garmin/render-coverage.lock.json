@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    10.43956827217663,
+    46.07351305815125,
+    12.003682471316454,
+    46.679464760332344
+  ],
+  "contextEnvelope": [
+    10.43956827217663,
+    46.07351305815125,
+    12.003682471316454,
+    46.679464760332344
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 73583,
+    "path": "regions/sentiero-italia-19-trentino-veneto/garmin/render-coverage.geojson",
+    "sha256": "3fbee8781985cb3e2ada23e2ec9c6b0db75001338ce05358525b2da3a1fbaa48"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-19-trentino-veneto/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "32c3f08b93668a92de065fae503ccc08a17fdc0d599ead5c745e45cacb9e4de1"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      11.252142825150983,
+      46.23434356945438
+    ],
+    "middle": [
+      11.215506650275502,
+      46.22697865227767
+    ],
+    "start": [
+      11.212779551,
+      46.23894185900001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-19-trentino-veneto",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Bocca Trabaria to Passo dei due Santi, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 104157184,
+      "path": "releases/sentiero-italia-11-tuscany-emilia/2.0.0/maps/basemap.mbtiles",
+      "sha256": "995f71ea9cf04ed136d6412dbb7ed352b68daec8712c0bfb55aaf9f65261b9b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "92749cd5a163b2596050cb89f5b9819bf08f38b50ac84dbfd38a0a84ac4d75c3",
+        "tile_count": 3359
+      }
+    },
+    "grid": {
+      "bytes": 1146880,
+      "path": "releases/sentiero-italia-11-tuscany-emilia/2.0.0/maps/grid.mbtiles",
+      "sha256": "b074467bb1bd46b726d314c7d6c77cc8d4caca3c57f428a3d3f3e824657857d6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7e59652b8eecdae6ee927730e17dda51912a320de74f4a687d892771a4d878b5",
+        "tile_count": 3303
+      }
+    },
+    "hillshade": {
+      "bytes": 10772480,
+      "path": "releases/sentiero-italia-11-tuscany-emilia/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "57691ce62e12e4e4a57f58fb5462be13de7b2d25be9ad5ec8a6471ec1358a5ce",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d4cb0382864882868141aec413305f2afeff331f519bee7f2cb5fe38064fcaa7",
+        "tile_count": 293
+      }
+    },
+    "topography": {
+      "bytes": 68435968,
+      "path": "releases/sentiero-italia-11-tuscany-emilia/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "723871a6664f4f5233a92a01ced28299a6b3881e75640c54ff953af29a28d3ab",
+      "validation": {
+        "empty_tile_count": 65492,
+        "logical_tiles_sha256": "702b8b3521280fff0ebe411bbad7f2605820f79379e5e4c7e4118db663f671b5",
+        "tile_count": 72786
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 46239744,
+    "path": "regions/sentiero-italia-11-tuscany-emilia/garmin/dist/OpenBareMap-Sentiero-Italia-11-21-Bocca-Trabaria-Passo-dei-due-Santi.img",
+    "sha256": "351b93b0e1c71936aa9ee7c5b152e025638ca0bfeefeb996814390067e5e07cb"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-11-tuscany-emilia-geometry/geometry-report.json",
+    "sha256": "05147564cf3548c8799da03acf97ef19f16c79dd6dc0d30eb01c99b3f7e5ce29"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 75472076,
+    "footprintSHA256": "6d95dbf1a932983d5647b813107d81004a59b7c91a50776dec91ecf4a63df286",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/sentiero-italia-11-tuscany-emilia/sentiero-italia-11-tuscany-emilia-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "2b4a1741aff746bccfbae6472589415d0dc742c23532c5ff9df04b9ad5d9494b",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 192142401,
+        "path": "regions/sentiero-italia-11-tuscany-emilia/android/OpenBareMap-Android.zip",
+        "sha256": "0d63f62520fa0ccd537f76987e5abe3c82b86651a6170ccdc243ee29657e1736"
+      },
+      "checksumsSHA256": "3c2db1fa0fa751a0e95c99cbd66f5fab2389c16e9be1e5efe3a8fa266ac04a12",
+      "manifestSHA256": "af6009714b84ed27a20c2489d45c1bf06562497f2abc2819440e3953f1949d86",
+      "path": "regions/sentiero-italia-11-tuscany-emilia/android",
+      "validationSHA256": "c05e56ebcd4bc32696b66eb5580e43a39e30907bf5e531a62c2c1a406fb766c2"
+    },
+    "ios": {
+      "checksumsSHA256": "8553730afcf8ecc2bf2ceb06c5e1a6c19ad4cf28418b356da604ae4c89a770f5",
+      "manifestSHA256": "032399901fdb0a234d29e913728368c2dedd260fff49cc771f8735288bb12c68",
+      "path": "regions/sentiero-italia-11-tuscany-emilia/ios",
+      "validationSHA256": "bdaf477ca569dd6398e36369282b6112963d0e9a807ddea17c7b8061e1fa6a14"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-11-tuscany-emilia",
+  "styleSHA256": "a999674d483c88601b57fddd1354a4fc228ba35c84fc507efaad52570521f00c",
+  "terrainLockSHA256": "0dc01b7b3817968df1ae14da3e9d5885a5a61a1d5e7d2eaf45cbe5b07b4d7182",
+  "validation": "validation.json"
+}

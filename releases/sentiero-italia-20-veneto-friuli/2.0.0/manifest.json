@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Rifugio Marmolada Pian di Fedaia to Bivio Rifugio Calvi, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 24633344,
+      "path": "releases/sentiero-italia-20-veneto-friuli/2.0.0/maps/basemap.mbtiles",
+      "sha256": "90fbc8e21b7454ce32e3f232e3096caf3af319503b639985a563bac5d8d916e6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1cbb7e5129c6ec9d63d5e89983f8d3ab45f043efc34280d0bafb95692fa9b402",
+        "tile_count": 1095
+      }
+    },
+    "grid": {
+      "bytes": 393216,
+      "path": "releases/sentiero-italia-20-veneto-friuli/2.0.0/maps/grid.mbtiles",
+      "sha256": "ffa9bb2f55be736cd36146f69d76b845bbf635efcff4cc7cb19f9c949170013b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2baf2d95c70c8dad307143c2a894418bf3b8ee668c39644ad3630493cabe159f",
+        "tile_count": 1110
+      }
+    },
+    "hillshade": {
+      "bytes": 3596288,
+      "path": "releases/sentiero-italia-20-veneto-friuli/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "36ac99acc9fc7d0b5bb6d510433f8e36d5361fc745f9c57dff2c429d6ed433f0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "48a80b3b0fb441c92a3f32de2f454715471d46431d9bc01c2ad66bd6438efe98",
+        "tile_count": 110
+      }
+    },
+    "topography": {
+      "bytes": 27312128,
+      "path": "releases/sentiero-italia-20-veneto-friuli/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a0a10d3f1d3974461dd5b4033188a53e2092c2e932406552c4aeac0468ab4caf",
+      "validation": {
+        "empty_tile_count": 44746,
+        "logical_tiles_sha256": "04ee7562bdb49d89f530443c1b7fc5a18cb512cf0b6013b9c180cecf9a0b4973",
+        "tile_count": 48882
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12518400,
+    "path": "regions/sentiero-italia-20-veneto-friuli/garmin/dist/OpenBareMap-Sentiero-Italia-20-21-Rifugio-Marmolada-Pian-di-Fedaia-Bivio-Rifugio-Calvi.img",
+    "sha256": "1c6299df2511492332a35feec5ec856e3fe31906c57688705c35e9ff0b9adf4b"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-20-veneto-friuli-geometry/geometry-report.json",
+    "sha256": "7f194f7e310304b32f27ce90659f3c5089132439517ed0e0c046becdf0080f03"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 19963546,
+    "footprintSHA256": "ff443394b4d1a4c922630dbd2e817923dd52ad357400996e2170138fa043f6c7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-20-veneto-friuli/nord-est-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "e77af112265c98ae2fbb2faa48d1794fdf026545328060de76476872d03d6bc4",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/nord-est-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 61251718,
+        "path": "regions/sentiero-italia-20-veneto-friuli/android/OpenBareMap-Android.zip",
+        "sha256": "060d2294ca4d16187f72b1f5f79495af690b32aa2324256e8b0f87cb77bb3371"
+      },
+      "checksumsSHA256": "f229de828f13859de64385c94a85e5a78b18ba892893cd2868b1423a4e3fe027",
+      "manifestSHA256": "0411aabc86302f8d5de2213a81f1e88b84404bdc93c54977b43adfdad9266677",
+      "path": "regions/sentiero-italia-20-veneto-friuli/android",
+      "validationSHA256": "d32b9a66e88cecd6a2cb0b6fb07a9da646f23c5cbbb621d2181ac53c23074522"
+    },
+    "ios": {
+      "checksumsSHA256": "e87b38aae80e52225b09054bd70eef5a40b51a4617d01e38ef6792f615464907",
+      "manifestSHA256": "e67b754d9047657ceb4271bd23212b613eab6b6fc1b7d4a89a52b60d0f916a93",
+      "path": "regions/sentiero-italia-20-veneto-friuli/ios",
+      "validationSHA256": "c9cccd122b08c4686365a1d3e2909107afdeaa25c4acbc103b0b3724587bc1df"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-20-veneto-friuli",
+  "styleSHA256": "3e8476b3bf0bbaf7a05be842b8473137e156e17fb7dd37d979f1c0f7ea6707ac",
+  "terrainLockSHA256": "bc5526a6d29abaf17a60ceeb8bf9c223a81498e29d8fe2b8bd1885d9d11143f7",
+  "validation": "validation.json"
+}

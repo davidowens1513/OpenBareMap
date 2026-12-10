@@ -291,6 +291,17 @@ NEXT_GR_ROUTES = GR5 + (
     'gr93-sierras-de-la-rioja',
 )
 ITALIAN_ROUTE_TRAILS = ('alta-via-1', 'alta-via-2', 'via-degli-dei')
+SENTIERO_ITALIA = tuple(
+    f'sentiero-italia-{index}-{section}'
+    for index, section in enumerate((
+        'sardinia', 'sicily', 'calabria', 'basilicata', 'campania',
+        'apulia-molise', 'molise-abruzzo', 'abruzzo-lazio',
+        'lazio-abruzzo', 'umbria-marche', 'tuscany-emilia',
+        'liguria-piedmont', 'aosta-piedmont', 'piedmont-west',
+        'piedmont-lombardy', 'lombardy-west', 'lombardy-east',
+        'trentino', 'trentino-veneto', 'veneto-friuli', 'friuli-julian',
+    ), 1)
+)
 ALTA_VIA_VIA_DEGLI_DEI_HRP = ITALIAN_ROUTE_TRAILS + ('gr10-gr11-pyrenees',)
 # BareGPS Worldwide 2.0.2 was released on 8 December 2026; no completed map is
 # now held out of the app catalogues. Jeju Olle is not registered in REGIONS.
@@ -326,7 +337,23 @@ PERMANENT_ICE_POLICIES = {
         'gr5-1-saint-gingolph-les-houches', 'gr5-2-les-houches-tignes',
         'gr5-3-tignes-briancon', 'gr5-4-briancon-saint-etienne-de-tinee',
         'gr5-5-saint-etienne-de-tinee-nice',
+        'sentiero-italia-13-aosta-piedmont',
+        'sentiero-italia-14-piedmont-west',
+        'sentiero-italia-15-piedmont-lombardy',
+        'sentiero-italia-16-lombardy-west',
+        'sentiero-italia-17-lombardy-east',
+        'sentiero-italia-18-trentino',
+        'sentiero-italia-19-trentino-veneto',
+        'sentiero-italia-20-veneto-friuli',
+        'sentiero-italia-21-friuli-julian',
     )},
+    **{region: {
+        **_ALPINE_ICE, 'requiredPermanentIce': ['glacier', 'permanent_snow']}
+       for region in (
+           'sentiero-italia-16-lombardy-west',
+           'sentiero-italia-17-lombardy-east',
+           'sentiero-italia-18-trentino',
+       )},
     **{region: dict(_NORTH_AMERICAN_ICE) for region in (
         'john-muir-trail',
         'pacific-crest-trail-3-walker-tuolumne',
@@ -391,8 +418,36 @@ PERMANENT_ICE_POLICIES = {
             'and excluded: it represents remnant seasonal ice patches rather '
             'than a confirmed perennial glacier or permanent snowfield.'),
     },
+    'sentiero-italia-5-campania': {
+        'permanentIce': False,
+        'permanentIceExcludedOSMIds': [655776299, 1063690197],
+        'permanentIceSourceNote': (
+            'The 9 December 2026 source audit excluded Nevaio di Costa di '
+            'Salvagnolo and Neviere: the former is a seasonal snow hollow '
+            'rather than a confirmed present-day glacier, while the latter '
+            'is an historic snow-storage locality in the Monti Picentini.'),
+    },
+    'sentiero-italia-10-umbria-marche': {
+        'permanentIce': False,
+        'permanentIceExcludedOSMIds': [1237574444],
+        'permanentIceSourceNote': (
+            'The unlabelled OSM glacier polygon near Monte Nerone was '
+            'excluded in the 9 December 2026 audit. The Italian Glacier '
+            'Inventory and current glaciological surveys identify Calderone '
+            'in Abruzzo as the only surviving Apennine glacier.'),
+    },
+    'sentiero-italia-8-abruzzo-lazio': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceExcludedOSMIds': [1066223941],
+        'permanentIceSourceNote': (
+            'The Calderone glacial body is retained from the locked source '
+            'after comparison with the Italian Glacier Inventory and the '
+            '2025 national glaciological survey. The unrelated Conca del '
+            'Sambuco polygon (OSM way 1066223941) was excluded.'),
+    },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA
 
 
 def clips_to_coverage(edition):

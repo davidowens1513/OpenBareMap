@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from San Marco La Catola to Rivisondoli, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22880256,
+      "path": "releases/sentiero-italia-7-molise-abruzzo/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3c9d89f454c846cd047d70550362e539efd8dee73b95faf1302401e0b546faae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e2793c8be2c26e73d84cd81d278026411f9179062c1971d60d43b2a6ab9f3e5a",
+        "tile_count": 1334
+      }
+    },
+    "grid": {
+      "bytes": 450560,
+      "path": "releases/sentiero-italia-7-molise-abruzzo/2.0.0/maps/grid.mbtiles",
+      "sha256": "7a4fba6a06c2291dcf47bc0bd841520e2131c6251b1fdd049587a444642098eb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e48779b8ea7b9428195a50b3cd8f9edc5302cc9383241169e8d00a3cae251cb8",
+        "tile_count": 1305
+      }
+    },
+    "hillshade": {
+      "bytes": 3706880,
+      "path": "releases/sentiero-italia-7-molise-abruzzo/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3c169636704f9db668b1c915c8d95effe9dacc0f7844b74dd1d7a25a53f73fcc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9ea655098fe72bb275147c0f338ee5fff9308035ac697ba802d92c980d804b29",
+        "tile_count": 127
+      }
+    },
+    "topography": {
+      "bytes": 17895424,
+      "path": "releases/sentiero-italia-7-molise-abruzzo/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3aeea4bb25e6c2c942a372a4121c4b68d525751a7061138d9d4fc78fb46c7e7f",
+      "validation": {
+        "empty_tile_count": 32890,
+        "logical_tiles_sha256": "bc5b80e2af2907453937502cd87a1a0d8c6826571491277bb223285641840309",
+        "tile_count": 36200
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12371968,
+    "path": "regions/sentiero-italia-7-molise-abruzzo/garmin/dist/OpenBareMap-Sentiero-Italia-7-21-San-Marco-La-Catola-Rivisondoli.img",
+    "sha256": "592766f38fb8c6c7a7c223e9b0fc3f963c90645d1b9468353f1e260110b3d73b"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-7-molise-abruzzo-geometry/geometry-report.json",
+    "sha256": "a90239d3a22260250cf093f2b105c0c2ed4e41df0dea6d180967c95c0c41996f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14730827,
+    "footprintSHA256": "69005d4bc87d54bdda9bf6f93fac02a8b934e1189c8dbacdaa040e22858b6f6d",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/sentiero-italia-7-molise-abruzzo/sentiero-italia-7-molise-abruzzo-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "63dad64f5327731e023e0a1223edb960a80b1a98d6e0e940af05c80476e0cf30",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 50320609,
+        "path": "regions/sentiero-italia-7-molise-abruzzo/android/OpenBareMap-Android.zip",
+        "sha256": "0ac51e0d34d037b0835add0960a5f393166a5afb16ca4e2bdd38bd2abc0d4b10"
+      },
+      "checksumsSHA256": "bbbc9272a90ccdffe5f2b764e1db76baa11fe3120f8354123d96d4991156e736",
+      "manifestSHA256": "d1fdf50639f9d2ef74948448d24a12981f9d5c0d08663a5b11accbf989149598",
+      "path": "regions/sentiero-italia-7-molise-abruzzo/android",
+      "validationSHA256": "9ead43984d30712ae4c763f0c0a4038701162042e8c90d4a31a3da19cb39170a"
+    },
+    "ios": {
+      "checksumsSHA256": "2f3517ac819de16203f78ae9d1b81ede4bdc3ced338afb0aa36cd2fb3ae5c2c0",
+      "manifestSHA256": "23aea8a3cf261e2a090a45bb4195ef8e4cee52baa0c768113af3455e4d5dd5a3",
+      "path": "regions/sentiero-italia-7-molise-abruzzo/ios",
+      "validationSHA256": "5c7b04b9b3f4396c825302ff7f4773810c1fee771f3c5feb6e652bd1d67c2fe4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-7-molise-abruzzo",
+  "styleSHA256": "f7f1649382e268c6e2ea5c742832a3b07b91f95a8d862290e15a2ea87cab471a",
+  "terrainLockSHA256": "957241caad6f46ed4147a1774a4426756e76f46c037ce5e6ee170d0b96802644",
+  "validation": "validation.json"
+}

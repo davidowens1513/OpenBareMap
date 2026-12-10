@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Passo dei Due Santi to Tetti delle Donzelle, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 47828992,
+      "path": "releases/sentiero-italia-12-liguria-piedmont/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7cbb09624cf33b86d4a64fe459f63e8a69d7663769e23a35a3f96f7e5e9aabc7",
+      "validation": {
+        "empty_tile_count": 12,
+        "logical_tiles_sha256": "9da229404026c5839f358f77f94cfd9027cb26d3e809b63f74ad6ee91cae50da",
+        "tile_count": 1607
+      }
+    },
+    "grid": {
+      "bytes": 557056,
+      "path": "releases/sentiero-italia-12-liguria-piedmont/2.0.0/maps/grid.mbtiles",
+      "sha256": "6176ca09a46d73e5c42727e27477f73ea87e955479e33c3bdd76bed47b08e6c5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c42ffe1fdc15811c89ef9078eb7ae45c9b173d62d640f35ff0098ae53727f22e",
+        "tile_count": 1654
+      }
+    },
+    "hillshade": {
+      "bytes": 5160960,
+      "path": "releases/sentiero-italia-12-liguria-piedmont/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e8f4ef79e321730021229277e049aa2069dbda5777a9d23224ce24bd9f4a2614",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "19d876964ff7b5f944efe7a05406e74af2a28a3a4d932e7bc940f00a93a5f29b",
+        "tile_count": 162
+      }
+    },
+    "topography": {
+      "bytes": 35119104,
+      "path": "releases/sentiero-italia-12-liguria-piedmont/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "891ed321a03d987298811e9dcda029261df4ec06e994a2e15f60e511723a2142",
+      "validation": {
+        "empty_tile_count": 48525,
+        "logical_tiles_sha256": "b94e980ed8365e86dbd7694515f4360daf16faa60553d5c6a45843adaa40b7b7",
+        "tile_count": 53305
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23035904,
+    "path": "regions/sentiero-italia-12-liguria-piedmont/garmin/dist/OpenBareMap-Sentiero-Italia-12-21-Passo-dei-Due-Santi-Tetti-delle-Donzelle.img",
+    "sha256": "57650e769cbe874a2fa94203175281e590de2a07b45241b2ebc10acfe286534e"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-12-liguria-piedmont-geometry/geometry-report.json",
+    "sha256": "1438981f320cecbb14be2b5009febcf8b54434cc2a4d5eacfb506f472aed474c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 37718033,
+    "footprintSHA256": "5f549bef66e6aa97f5d6b4eebf0ee78533b41af445edbfc08400322645b71acc",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-12-liguria-piedmont/nord-ovest-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "bf0669f6b578f64c3416f4bbf8a73eaacddb73e57a84ca51073f80acbf89b34a",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/nord-ovest-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 94502550,
+        "path": "regions/sentiero-italia-12-liguria-piedmont/android/OpenBareMap-Android.zip",
+        "sha256": "5bef9446c3c0c97eb7386370fc64357748f5fab7b56e4626012ce177ebeaecad"
+      },
+      "checksumsSHA256": "b84c1f255744a7fdeb95bdae368979f1db12c82d86ded1967cd9cc0aa4a900e4",
+      "manifestSHA256": "f59062523031a6415e8b58cfdb6ccf389da85a55b78ea2dd52a0705eb58283bb",
+      "path": "regions/sentiero-italia-12-liguria-piedmont/android",
+      "validationSHA256": "554c0056315c64eac201683299c4619de674237059e1e657276087253bca5437"
+    },
+    "ios": {
+      "checksumsSHA256": "d0ae98ec4af91ba1e43da95debee099b7d3db02717f4f0173670dc69c76cd3b6",
+      "manifestSHA256": "c74c7403481ce9780d73ab165c59712905c90089d04c7c528d978a51fa8c470a",
+      "path": "regions/sentiero-italia-12-liguria-piedmont/ios",
+      "validationSHA256": "76dea5095c519499a6698ad7fd6f3f311ca6b724c510cfb33bdfcf2c66c9bf06"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-12-liguria-piedmont",
+  "styleSHA256": "fa9f205141edee094250cd0954427d83ab0b80f24e0fc95f728d5d2e5d2491b3",
+  "terrainLockSHA256": "aeb5500b9257d3f7c58d933145c703f572f5ca0b661bfc20296108fa6987c7b6",
+  "validation": "validation.json"
+}

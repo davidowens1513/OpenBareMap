@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    6.906607475918852,
+    45.05230386118453,
+    8.178077892080772,
+    45.99974589282216
+  ],
+  "contextEnvelope": [
+    6.906607475918852,
+    45.05230386118453,
+    8.178077892080772,
+    45.99974589282216
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 68279,
+    "path": "regions/sentiero-italia-15-piedmont-lombardy/garmin/render-coverage.geojson",
+    "sha256": "bb355b192186f74c229c67b44dbe8d51c933b8e655b3faca9fbe80cbe8b7ef07"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-15-piedmont-lombardy/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "0a2a354b867f913c6d2c80825d870f40ed122dcbd6bcab55c16de76afaac95af"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      7.739699400000001,
+      45.51347159999999
+    ],
+    "middle": [
+      7.659042696582022,
+      45.54150267629851
+    ],
+    "start": [
+      7.5742624,
+      45.55545539999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-15-piedmont-lombardy",
+  "transparentNativeMap": true
+}

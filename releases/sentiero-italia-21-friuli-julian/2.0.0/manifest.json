@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Bivio Rifugio Calvi to San Bartolomeo, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 60162048,
+      "path": "releases/sentiero-italia-21-friuli-julian/2.0.0/maps/basemap.mbtiles",
+      "sha256": "23381da4945c7a8c7b164c3baa19de708e32e5450b7a02e5289eb55127705207",
+      "validation": {
+        "empty_tile_count": 32,
+        "logical_tiles_sha256": "7543dae012c2f152d78916c700aa83a74b93dc356391fd11bb8ce9d04a6fd2ab",
+        "tile_count": 2146
+      }
+    },
+    "grid": {
+      "bytes": 897024,
+      "path": "releases/sentiero-italia-21-friuli-julian/2.0.0/maps/grid.mbtiles",
+      "sha256": "909a910a8fdc378e131da72eb314351bd9f6a6f69489e9a8e13a0c2f4d0a85bf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "326f05a8cdfc97895d90b7f8d4fb60640de3c772974abb9ae1a0ab0625383dbc",
+        "tile_count": 2639
+      }
+    },
+    "hillshade": {
+      "bytes": 7577600,
+      "path": "releases/sentiero-italia-21-friuli-julian/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4bc7c9fe6861e371d2470c2ce3f3570298d719dd426b520ef684b1d383dc6481",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "96eafa79ddecae0473c09a423c0bb2317e26a1420140179410c0da9b3a5d64db",
+        "tile_count": 233
+      }
+    },
+    "topography": {
+      "bytes": 47894528,
+      "path": "releases/sentiero-italia-21-friuli-julian/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6a9f0dfd97c4f003d6eb5f9f9c3c871bde277e81db5165e168ad65f001eba994",
+      "validation": {
+        "empty_tile_count": 66683,
+        "logical_tiles_sha256": "80f60a09693b9b8ef4cc26d90f37d95082309c83f049172c5616acad0db49703",
+        "tile_count": 73664
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 29974528,
+    "path": "regions/sentiero-italia-21-friuli-julian/garmin/dist/OpenBareMap-Sentiero-Italia-21-21-Bivio-Rifugio-Calvi-San-Bartolomeo.img",
+    "sha256": "b64f5cb20cef58cd0d6f38d0221bb218e8750d967539c3ac5a07ac4a0f18e8f4"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-21-friuli-julian-geometry/geometry-report.json",
+    "sha256": "84e5c09b453a7d6464479c3c98c5c3d02fd5f42a4863222608342da614f0aa40"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 43525072,
+    "footprintSHA256": "580e8b6eb525338e3db34030e91a220f4f2cb2de0b16cb348e0ef8b9fba50883",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-21-friuli-julian/nord-est-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "8648f351143d4efad0723d8b810b794de7ad8a095416e18db8ba23e42abe141f",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/nord-est-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 123697762,
+        "path": "regions/sentiero-italia-21-friuli-julian/android/OpenBareMap-Android.zip",
+        "sha256": "7a059f67f63b1fd47ae96e392d001b6bf5001a96b1cef7efbeda75733f840e16"
+      },
+      "checksumsSHA256": "207f926f5b1e7900ba9a1efadf3c219165ea77f8d0f4468d3c7ea4f4caadcff2",
+      "manifestSHA256": "a0c58f44a6cc4e7d95d17cd6a31221294169ad57066580a543b1edcfd54feade",
+      "path": "regions/sentiero-italia-21-friuli-julian/android",
+      "validationSHA256": "7ae1fd3639702e9316d0a6e8cb65d903b3a81035970927b7c561a027c3e71653"
+    },
+    "ios": {
+      "checksumsSHA256": "4a9e1fa3208898118bfa6618badd0ea58faeb9d101ac5f23018fa558bf2bd2b7",
+      "manifestSHA256": "e3e632f4a68bf39d1dbefe6d08a25cba1ca2131a60ba9795db390b046ad484b6",
+      "path": "regions/sentiero-italia-21-friuli-julian/ios",
+      "validationSHA256": "f3075c82d5e76514f914661d4fee9e973e7a8bbc6d7b2a6ad0e21e5c32065d34"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-21-friuli-julian",
+  "styleSHA256": "543a55360b1047d990874c51d19ee0d1b0bf0a99b54e62a40a2b1c227888dfde",
+  "terrainLockSHA256": "f170fa4b89b2331c769215caf88f152e4fe70af6e9c9022fdebaff02ffa332c1",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Susa to Carcoforo, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 57315328,
+      "path": "releases/sentiero-italia-15-piedmont-lombardy/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f90e22c0f77e0927855925451bd4c4ef1216a36b90bbfd047f0b5ab7a26382fd",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "cfbcf6ee936416b46db4b6430a2d600d3ea04d71b8f2e5f9fda25c31044b32bf",
+        "tile_count": 1945
+      }
+    },
+    "grid": {
+      "bytes": 651264,
+      "path": "releases/sentiero-italia-15-piedmont-lombardy/2.0.0/maps/grid.mbtiles",
+      "sha256": "c4e8d3b4e874682147421bcab094763b3edda918796fbb9a15961164aa8f2f34",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cb86e1bc8dcf9055e57ea2587c08bc667a77f8e58631b366f2c62c10794f7fc4",
+        "tile_count": 1905
+      }
+    },
+    "hillshade": {
+      "bytes": 6201344,
+      "path": "releases/sentiero-italia-15-piedmont-lombardy/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c0f4e2f5a5de876b0cafaa6e5433fcb2629791500df8d1b7d67e895c39e10d1f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ed13bfd2602431ec99abd6f6159b6a2449e7222b8ef770f2285a18a89ba4aec",
+        "tile_count": 175
+      }
+    },
+    "topography": {
+      "bytes": 48517120,
+      "path": "releases/sentiero-italia-15-piedmont-lombardy/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1305104030f73dd76fb3872fb66c794931ebc829d95b80ad2f2272c2cef36a54",
+      "validation": {
+        "empty_tile_count": 54369,
+        "logical_tiles_sha256": "997651123488384198a151a220a7621e9c2c9f03aeb6e8dc7ba56749ebe05468",
+        "tile_count": 59939
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27291648,
+    "path": "regions/sentiero-italia-15-piedmont-lombardy/garmin/dist/OpenBareMap-Sentiero-Italia-15-21-Susa-Carcoforo.img",
+    "sha256": "9a2cc507a945a1909cfeb16bf674272cfea319d84e471bd3801b63e725f06b29"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-15-piedmont-lombardy-geometry/geometry-report.json",
+    "sha256": "05c716b394cf75760986cc8f23f6c386bfc842f51db0922ccdc38749dac92c61"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 38544709,
+    "footprintSHA256": "0a2a354b867f913c6d2c80825d870f40ed122dcbd6bcab55c16de76afaac95af",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-15-piedmont-lombardy/nord-ovest-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "94d469413b4962a5da7286fb897fe935a7c9105c5e995e56b187cf030dce5b2d",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/nord-ovest-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 119029445,
+        "path": "regions/sentiero-italia-15-piedmont-lombardy/android/OpenBareMap-Android.zip",
+        "sha256": "e0ef1e32a3ba156475c7b50f65442b97c9a53b7a707008db7e26a4f701b274b1"
+      },
+      "checksumsSHA256": "d35d3b23263b0d5bd8326092c2070aad9cac2d58a31cfc1082aac00ca43fc00d",
+      "manifestSHA256": "3e28ad26931252c9eaf305a376ab64bad65234744691a8b9cc46a4ab83f7155e",
+      "path": "regions/sentiero-italia-15-piedmont-lombardy/android",
+      "validationSHA256": "f41c05b30525366d9d1304db26d0fa74bdfa073e39f1f4276f3233d402f56d99"
+    },
+    "ios": {
+      "checksumsSHA256": "f48e595dea466f2442cf788363781e0243c0f5b1661f68b9185614a55af953de",
+      "manifestSHA256": "06f45a157feecf2a7a5680aa6000fe12f2327094ca90da7e567bd37417ec6a9e",
+      "path": "regions/sentiero-italia-15-piedmont-lombardy/ios",
+      "validationSHA256": "651cb61a23e609dafa286523f9fefad1c02ad0295bb4393eeefb70d17c6fc977"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-15-piedmont-lombardy",
+  "styleSHA256": "991184a5bf1f28a359700aa979669e05d48c5f8f6fa5c555a8a349f151e4eb9d",
+  "terrainLockSHA256": "3bd4c979d24bb8680beacccb13a06326cbe86948d92fd816329be31ce93982dd",
+  "validation": "validation.json"
+}

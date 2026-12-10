@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Pescasseroli to San Martino, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 62947328,
+      "path": "releases/sentiero-italia-8-abruzzo-lazio/2.0.0/maps/basemap.mbtiles",
+      "sha256": "25a71f91db80ed92fc65bbd9f9bc05368d69aa152e5b68fe35ea2de9ba936e3a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fe31743f7306ab2cdb50b21c855ad419c3800dd61358879b0106ccd6c88f63f0",
+        "tile_count": 1955
+      }
+    },
+    "grid": {
+      "bytes": 675840,
+      "path": "releases/sentiero-italia-8-abruzzo-lazio/2.0.0/maps/grid.mbtiles",
+      "sha256": "e6065e889c270e87c9018989c0819045aade686642e69d3b370aed37c5c42563",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "26fe11cdac3b837d8ba4334cde6990876b3c69d4fa6d233071f672b63096e641",
+        "tile_count": 1918
+      }
+    },
+    "hillshade": {
+      "bytes": 5922816,
+      "path": "releases/sentiero-italia-8-abruzzo-lazio/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "44128628c48ce563ec58ba30a69805e30990a773b87d2b871f562cee0b3b3e3f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7942a4dc67ad65eb570f586b077ad285f24295942a12701dac15a128cfc398af",
+        "tile_count": 175
+      }
+    },
+    "topography": {
+      "bytes": 34422784,
+      "path": "releases/sentiero-italia-8-abruzzo-lazio/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "94a60d9149ee790da2c04bc50af73c701263a73ac95eb65c4e173fcd209f2938",
+      "validation": {
+        "empty_tile_count": 34855,
+        "logical_tiles_sha256": "fc7cbdd11ee4b8a1391c953554f1acf18b7dafc52b9ff9b4f6bee8f5967b1db9",
+        "tile_count": 38934
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28676096,
+    "path": "regions/sentiero-italia-8-abruzzo-lazio/garmin/dist/OpenBareMap-Sentiero-Italia-8-21-Pescasseroli-San-Martino.img",
+    "sha256": "92d6ac522869c7b0d9737eef2bb8beaa778a539d1a431c424a7e7f0d938b6944"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-8-abruzzo-lazio-geometry/geometry-report.json",
+    "sha256": "43103ea45a00f3779a53c0e95a14947618e078a601d2521eb4e2867667acdff8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 34937229,
+    "footprintSHA256": "b66991190e9b3121f056d0456040d7049b3893c43e019cdee58747d6be5d045a",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/sentiero-italia-8-abruzzo-lazio/sentiero-italia-8-abruzzo-lazio-261208.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "94440906eaede2078a3d62289f69fa5a63c9300f786640196ea7631103b1fe2b",
+    "snapshot_date": "2026-12-08",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 110211294,
+        "path": "regions/sentiero-italia-8-abruzzo-lazio/android/OpenBareMap-Android.zip",
+        "sha256": "079c8778cc3703dc1162e84dc57d5a7b7c8244d79602a9384d6dffa0bc47e43a"
+      },
+      "checksumsSHA256": "fa043280718d28a2b164c3427e8ce085e411464ae33435869b42774bbd05a90c",
+      "manifestSHA256": "7a3f7dea5bccd459287fb502483958699ddfd4ff3ffc3746be6e7ac3ce71869d",
+      "path": "regions/sentiero-italia-8-abruzzo-lazio/android",
+      "validationSHA256": "5f8e44a5f9ffd59c979519a9b2058e5945c805808dfe445a24a5fddfb8acf574"
+    },
+    "ios": {
+      "checksumsSHA256": "2102578707f1416e16c3649f87d919c419effe2b2c238465cc2e1be6833ac666",
+      "manifestSHA256": "3f72d27eba778389f10836c6a2b88986f11c909199846af8756f66106f645cf0",
+      "path": "regions/sentiero-italia-8-abruzzo-lazio/ios",
+      "validationSHA256": "9357b9695c8208932bdb830fe349a0f7df4cabd0ef14084dfdba8537f4d87562"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-8-abruzzo-lazio",
+  "styleSHA256": "889ccdd676d7113bcc40867ac2655fdf69b5065e8f47dd4c0e4402da8290b5f8",
+  "terrainLockSHA256": "de01aed3179ff140d20648e6daa8152c8356bb1ee7b72edaeaa4998bee9c4eee",
+  "validation": "validation.json"
+}

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
-from regions import UK_IRELAND_TRAILS, profile
+from regions import SENTIERO_ITALIA, UK_IRELAND_TRAILS, profile
 from site_rails import openbaremap_footer, openbaremap_header
 
 
@@ -20,12 +20,12 @@ def item(region, *, title=None, description=None):
     }
 
 
-def set_entry(slug):
-    item = map_set(slug)
+def set_entry(slug, *, regions=None, title=None, description=None):
+    set_metadata = map_set(slug)
     return {
-        'regions': item['members'],
-        'title': item['title'],
-        'description': item['description'],
+        'regions': tuple(regions or set_metadata['members']),
+        'title': title or set_metadata['title'],
+        'description': description or set_metadata['description'],
         'set': slug,
     }
 
@@ -142,6 +142,12 @@ LONG_DISTANCE_WALKS = (
         set_entry('via-alpina-red-trail'),
         item('tour-du-mont-blanc'),
         set_entry('st-olav-ways'),
+        set_entry('sentiero-italia', regions=SENTIERO_ITALIA[:2],
+                  title='Sentiero Italia · islands'),
+        set_entry('sentiero-italia', regions=SENTIERO_ITALIA[2:12],
+                  title='Sentiero Italia · Apennines'),
+        set_entry('sentiero-italia', regions=SENTIERO_ITALIA[12:],
+                  title='Sentiero Italia · Alps'),
         item('laugavegur-fimmvorduhals'),
         item('lycian-way'),
         item('via-transilvanica-terra-saxonum'),

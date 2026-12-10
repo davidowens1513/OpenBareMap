@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The official Sentiero Italia CAI stages from Reggio Calabria to Morano Calabro, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 46178304,
+      "path": "releases/sentiero-italia-3-calabria/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c088d3838af533d970e91941361fbfa8c5066c61f5aa674df1b61a7cea9dfe03",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "db9edc1970d0a90e39ece878bfb0c85c23ddbfdfd387f7431fa284d83b11e4aa",
+        "tile_count": 2946
+      }
+    },
+    "grid": {
+      "bytes": 1060864,
+      "path": "releases/sentiero-italia-3-calabria/2.0.0/maps/grid.mbtiles",
+      "sha256": "fe29e9c1666f3c2cd0029fe3f2dcddfc395fe05c1263794ff85dfeb6c5399451",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "530ebb3e65d992e74e46925f040b387f5b5be5eb2b7c38ecfa2466f3c08aae37",
+        "tile_count": 2970
+      }
+    },
+    "hillshade": {
+      "bytes": 9474048,
+      "path": "releases/sentiero-italia-3-calabria/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0b4df1fe6bfd186e497c7283674e6dbd220ddb85da6e94b32125f45e5da47352",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d29a74cb8e4a07cfcbe2677161577422120acf6c4217100a1ca1ae8ed5b31fc7",
+        "tile_count": 266
+      }
+    },
+    "topography": {
+      "bytes": 54923264,
+      "path": "releases/sentiero-italia-3-calabria/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d8285c1fa2cce79adac3e8a7f2db40bbab3a8c0af8730299f3ee072c7bc1a3f5",
+      "validation": {
+        "empty_tile_count": 25162,
+        "logical_tiles_sha256": "78dbe6665b5375672e81031d6941a29f5c0198cf2cd288406ff9d044055f181e",
+        "tile_count": 29454
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 33026048,
+    "path": "regions/sentiero-italia-3-calabria/garmin/dist/OpenBareMap-Sentiero-Italia-3-21-Reggio-Calabria-Morano-Calabro.img",
+    "sha256": "7c5863098c8d86742264766b4d0d58d499ebf8bcd8564f41c84e9a4d85dba25f"
+  },
+  "geometryReport": {
+    "path": "build/sentiero-italia-3-calabria-geometry/geometry-report.json",
+    "sha256": "97aac094a904492330ac5a0af30cc7c7389b7db3fa2edaf4e9a8c0269165b46d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28816062,
+    "footprintSHA256": "2c8b5ba2f401b86db2328dcdcf723185c4bfd3aef44761203df085f346e04d6a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sentiero-italia-3-calabria/sud-261208.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-08T21:21:32Z",
+    "sha256": "2b9af2d9e0530c2e293ab2d3de08c34f5151c8b5bc04c2b91c7196f3d6ec48c5",
+    "snapshot_date": "2026-12-08",
+    "url": "https://download.geofabrik.de/europe/italy/sud-261208.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 118830016,
+        "path": "regions/sentiero-italia-3-calabria/android/OpenBareMap-Android.zip",
+        "sha256": "44a2602531f16228ddbd76a1ce15c5f48ef217951443196cab1c5a3258935136"
+      },
+      "checksumsSHA256": "c7c1d203aea66f420dd8005308b9aa8b38df591002285ec81d747ff79022c184",
+      "manifestSHA256": "e5d659a5be67509000a073c82438b4e5a8bda98ffbb6fb22e569f2cbe5ea88df",
+      "path": "regions/sentiero-italia-3-calabria/android",
+      "validationSHA256": "dfcac6cc2e523bb5293f60f49029f0df5de982315364c61578662ea29e2f50fe"
+    },
+    "ios": {
+      "checksumsSHA256": "ded5c645f9dd1dad1318e117cdbb109f11a7f7df5464adc585974b1531a51a54",
+      "manifestSHA256": "247c0d7731daad9e09f601ce0616527519bc5e7361e5bd836c7eac1bb5858c76",
+      "path": "regions/sentiero-italia-3-calabria/ios",
+      "validationSHA256": "a11ac8ab14fc154495759758f6a362e9185a538d79334cc6310b17719718e2af"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sentiero-italia-3-calabria",
+  "styleSHA256": "9d18be87257bc5168d99c0f112eb1b7266af038cfbdb36df1d4e9a0fdb3ab003",
+  "terrainLockSHA256": "57e4380db8ada2764e46e95d0a96e57e68f3a00e56b9aa508997bdaf4bb109c0",
+  "validation": "validation.json"
+}

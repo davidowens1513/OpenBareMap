@@ -2175,3 +2175,52 @@ Check that `mapVersion`, `storageRevision`, `garminPackageRevision` and preview
 them. Preview origins must be generated from `profile(region)['mapVersion']`,
 never from a hard-coded version. Final staging must update the unique catalogue
 count, sitemap, website statistics catalogue and all affected download URLs.
+
+## Sentiero Italia CAI
+
+Sentiero Italia is one 21-map route set. Its member labels use the exact sortable
+form `Sentiero Italia N/21 From–To`; the number follows the common route name and
+no square brackets are used. The complete iOS, Android and Garmin packages must
+contain all 21 members in walking order. The first two maps are catalogued under
+Mediterranean Islands, maps 3–12 under Western Europe and maps 13–21 under
+European Alps. The Long-distance Walks page therefore presents three regional
+entry cards that all link to the same complete set page. A route set may cross
+canonical website areas; never duplicate or divide its aggregate downloads just
+to match those area headings.
+
+The route overlay is assembled from the 499 distinct stage geometries published
+on the [official CAI stage sheets](https://sentieroitalia.cai.it/en/the-trail/stage-sheets/).
+Keep every official line and genuine gap exactly as published. Do not invent
+connectors between disconnected components. Split an oversized official letter
+group only at an official stage boundary, and verify that every acquired stage
+is assigned exactly once. Place catalogue and preview centres on an actual route
+component; a polygon or multi-line centroid can fall in the sea or between
+disconnected variants. Add a contextual detailed-coverage specification for
+every new route member before website staging.
+
+Every member receives the normal permanent-ice audit, including explicit zero
+results. The current reviewed policy retains Calderone and Alpine glaciers and
+permanent snow, while recording researched false-positive OSM IDs in the region
+profile. Re-run the audit whenever the locked OpenStreetMap source changes.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/prepare_sentiero_italia.py
+python3 scripts/build_sentiero_italia.py --sources-only
+python3 scripts/build_sentiero_italia.py
+python3 scripts/stage_sentiero_italia.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+python3 scripts/stage_sentiero_italia.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide \
+  --publish-release
+```
+
+The normal staging and publication gates still apply: validate the 21 individual
+pages and downloads, the single complete map-set page and its three aggregate
+packages, both app catalogues, all regional Explore entries, the 399-map sitemap
+and statistics catalogue, and all three Git repositories. After live readback,
+remove acquired HTML, raw source extracts, build databases and temporary
+publication folders while retaining the committed official route geometry,
+source locks, checksums, manifests and reproducibility records.

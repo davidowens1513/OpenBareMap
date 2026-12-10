@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    12.842390586614354,
+    41.629296175784006,
+    13.848370101369582,
+    42.79377250014438
+  ],
+  "contextEnvelope": [
+    12.842390586614354,
+    41.629296175784006,
+    13.848370101369582,
+    42.79377250014438
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 77641,
+    "path": "regions/sentiero-italia-9-lazio-abruzzo/garmin/render-coverage.geojson",
+    "sha256": "1fae41dfd0eab6035f5af4c244cef05fc38761c9873e788ab9c258f4a0eb1d23"
+  },
+  "inputs": [
+    {
+      "path": "regions/sentiero-italia-9-lazio-abruzzo/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "59ac30706294f470212b4279930d864e14f81c051b5419ddf17af9cf247e2f2d"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      13.08453443,
+      42.097674979
+    ],
+    "middle": [
+      13.084517980065305,
+      42.04750720804362
+    ],
+    "start": [
+      13.076663032000003,
+      42.004225403
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sentiero-italia-9-lazio-abruzzo",
+  "transparentNativeMap": true
+}
