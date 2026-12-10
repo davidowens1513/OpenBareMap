@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR7 France from Reulle-Vergy to Villechen\u00e8ve, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 78245888,
+      "path": "releases/gr7-france-2-reulle-vergy-villecheneve/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c785cf0adcf957183ea6ec5dc28608b8c6b1e38567d7eec08efded439cf4db4c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6d2fd92fa05f63d928ed8eb5d9d23475096b2702f1ec233a2407353cc403551e",
+        "tile_count": 2191
+      }
+    },
+    "grid": {
+      "bytes": 720896,
+      "path": "releases/gr7-france-2-reulle-vergy-villecheneve/2.0.0/maps/grid.mbtiles",
+      "sha256": "d1e9ce0132aab83f2c3e8529610eac5c94c9d84b04f8490a037fd4543fdd58a8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b6378ff55a12273d4574058f667f4f78ca353f1f1a33759887775c240d60d8b4",
+        "tile_count": 2144
+      }
+    },
+    "hillshade": {
+      "bytes": 5607424,
+      "path": "releases/gr7-france-2-reulle-vergy-villecheneve/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f47c7cd5b7552b8b058b75a4caac59c6daab92d8c2f4810ae87c7f2c32f77155",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2b30ba24cc68aca627627e5031409a27f731cc53b50a18bd5b2f2aaedc1c4007",
+        "tile_count": 196
+      }
+    },
+    "topography": {
+      "bytes": 21327872,
+      "path": "releases/gr7-france-2-reulle-vergy-villecheneve/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ce39e4e7752d68ab92dc811938f54c91854df9c14f182f9460a803b2f370678b",
+      "validation": {
+        "empty_tile_count": 74057,
+        "logical_tiles_sha256": "a6e46564b3b33dea9da25155bc46ccfb0ed7efca426d37a162c8010c57f52a0b",
+        "tile_count": 81232
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 27303936,
+    "path": "regions/gr7-france-2-reulle-vergy-villecheneve/garmin/dist/OpenBareMap-Gr7-France-2-Reulle-Vergy-Villecheneve.img",
+    "sha256": "dc4a7b3a85b92c73feec080a84bb9b3f09d565efebe86ab2c9fd0d932d3db5c9"
+  },
+  "geometryReport": {
+    "path": "build/gr7-france-2-reulle-vergy-villecheneve-geometry/geometry-report.json",
+    "sha256": "a3f1613ceb477305029232f0229b143184a7dc46fc3b7a694cb9335ead2d64a7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 57564320,
+    "footprintSHA256": "b6217d63c5e3b1aac60e9a9856da594aa279670ca0fd754d32d34d7bb8998879",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr7-france-2-reulle-vergy-villecheneve/gr7-france-2-reulle-vergy-villecheneve-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "311102602bb1d1a0c62b7833695bc4997601c61a9410d31175f38df24fda4b34",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 111208619,
+        "path": "regions/gr7-france-2-reulle-vergy-villecheneve/android/OpenBareMap-Android.zip",
+        "sha256": "7d9e6b7f1729cbcf008a48545085c7f5c7996cb3fff0499eb608714f7305de34"
+      },
+      "checksumsSHA256": "99cfdaf1f501bf2d4ed0181949e4282f2cbd165d63c8ea581b9673827b40ac69",
+      "manifestSHA256": "0bc0adcaaa73836c241f01c2c1726b649a5c642a4a2fa8643453f5a51f23e377",
+      "path": "regions/gr7-france-2-reulle-vergy-villecheneve/android",
+      "validationSHA256": "c5121519a6ec6161c0c1a3f149d05507939d3d1dff278d7af5bf3c027fba92af"
+    },
+    "ios": {
+      "checksumsSHA256": "98132d105fe38e3260de106c58417b7d86a13c539ea130c5176d23638466598c",
+      "manifestSHA256": "c210381e463bc5abfb44fd2e01e0a886d70ad89062f4a60bb0d04123f2347e4e",
+      "path": "regions/gr7-france-2-reulle-vergy-villecheneve/ios",
+      "validationSHA256": "8b9f362140dc71e1cda767b00c52cc82e7454111b2dd0c969746f70b21914d9b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr7-france-2-reulle-vergy-villecheneve",
+  "styleSHA256": "588915657c8c61b6e624eb6c74e08c99b2a55ae6e1fb92ea16f9247ee45c6729",
+  "terrainLockSHA256": "8972e728fe4cf4281b4e0b071b9b92b3985a797a4666bbd16ff3c1595d1ee9d6",
+  "validation": "validation.json"
+}

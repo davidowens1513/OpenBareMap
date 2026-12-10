@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR7 France from Courniou to Andorra la Vella, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 47304704,
+      "path": "releases/gr7-france-5-courniou-andorra-la-vella/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9e81698c014323b9f0ab373e6d2784b5b0db2dd05952bbe823675a085af5fef9",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "7316af0cae0b90584e3ac71342a20cd85bb87aa3a70cb614e3c492c60de2fc5b",
+        "tile_count": 2332
+      }
+    },
+    "grid": {
+      "bytes": 798720,
+      "path": "releases/gr7-france-5-courniou-andorra-la-vella/2.0.0/maps/grid.mbtiles",
+      "sha256": "0a59a8f729337138233cf0bd652c76d34749b45cb31bcf70974f4d736669ddaf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "872e85a21c53974c2dddd1a76d460e542e5bbd7f2f75c112f84d4ab1f000b871",
+        "tile_count": 2318
+      }
+    },
+    "hillshade": {
+      "bytes": 6598656,
+      "path": "releases/gr7-france-5-courniou-andorra-la-vella/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c19c1087dff754a7855275fc12a6e3db55bfdb63bb2757238c8a3e62f0445deb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ce98f960e33c7bd57f882b026ec8380b929110b01c92e6d0aec69814929685df",
+        "tile_count": 199
+      }
+    },
+    "topography": {
+      "bytes": 32190464,
+      "path": "releases/gr7-france-5-courniou-andorra-la-vella/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "35fa9ed7ddac91a062a2766567117e6a59a40c32d76a81fb8309a2d979a020fa",
+      "validation": {
+        "empty_tile_count": 48699,
+        "logical_tiles_sha256": "6359086bfe6efe56dc7ac2f13d4623fde094ae4d24de5481e887c92ec9a0851f",
+        "tile_count": 54113
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22493184,
+    "path": "regions/gr7-france-5-courniou-andorra-la-vella/garmin/dist/OpenBareMap-Gr7-France-5-Courniou-Andorra-La-Vella.img",
+    "sha256": "d8b2a3234c0e62447e929688af0a2e2a8663a5571da2657f31103ee8ba204d5e"
+  },
+  "geometryReport": {
+    "path": "build/gr7-france-5-courniou-andorra-la-vella-geometry/geometry-report.json",
+    "sha256": "27e82181a7b33037d44d6785adda37dfedfbab00486361fca7afa9a8012fd5e9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 36042434,
+    "footprintSHA256": "5eb10afff7f7c0371deef17687cd1560f9e01ff5a6c3dd3afafd2999ec57153b",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr7-france-5-courniou-andorra-la-vella/gr7-france-5-courniou-andorra-la-vella-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "695e6c850b89a759a0f86ee05be4bdffdd65049bad8922aa0f575984ec899cb5",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 92929744,
+        "path": "regions/gr7-france-5-courniou-andorra-la-vella/android/OpenBareMap-Android.zip",
+        "sha256": "d580a03a577435e816d104c03324053542bcc5b922933df6554d320bf7b909fa"
+      },
+      "checksumsSHA256": "58a3f04ecec4ae3010123cd84920e918a11a3b1e4cd3032a63d690335dc58d50",
+      "manifestSHA256": "6b90bc296c5eae126c3fa586c54fecd742c02dc1586e9387e5e668a9b845a837",
+      "path": "regions/gr7-france-5-courniou-andorra-la-vella/android",
+      "validationSHA256": "33189558411437df2daf1e6c07e8f7eac4fdd53ae4437de982b13ff607560868"
+    },
+    "ios": {
+      "checksumsSHA256": "af63a0c2ec2f24d9e3ecc5778d449cc71b7e0eb2225a42abfa6bd85c297ff0e7",
+      "manifestSHA256": "7c6688006eda689ee94fe78a7d20f3f825e9f0ce42242f6a934d8df1490cdc75",
+      "path": "regions/gr7-france-5-courniou-andorra-la-vella/ios",
+      "validationSHA256": "f1e66e0fee82a313488983894ac6a594d09d16219d3fc37b3068a14951463086"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr7-france-5-courniou-andorra-la-vella",
+  "styleSHA256": "745fcc50e72dd357091547b002305ff7e1364de614c331b8b10337c63304a765",
+  "terrainLockSHA256": "c4c3726fd29bf6b1f5da8182c5fef7a215b3441716e109b01977aa60f41e112e",
+  "validation": "validation.json"
+}

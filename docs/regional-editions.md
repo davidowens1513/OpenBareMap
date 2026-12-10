@@ -2224,3 +2224,54 @@ and statistics catalogue, and all three Git repositories. After live readback,
 remove acquired HTML, raw source extracts, build databases and temporary
 publication folders while retaining the committed official route geometry,
 source locks, checksums, manifests and reproducibility records.
+
+## Next European long-distance routes
+
+This batch adds 42 formal route-corridor editions. Ten are independent maps:
+GR53 Vosges du Nord, GR68 Tour du Mont Lozère, GR91 Traversée du Vercors,
+Lechweg, Beara Way, Cotswold Way, Cleveland Way, Thames Path, The Ridgeway and
+South Downs Way. The remaining 32 editions form eight complete numbered route
+sets: Pieterpad (2), Slovenian Mountain Trail (3), Main Beskid Trail (3), GR99
+Camino Natural del Ebro (4), GR4 (5), GR6 (6), GR7 France (5) and GR9 (4).
+Independent routes must not receive batch numbering or a combined batch
+download. Each route set must have complete iOS, Android and Garmin aggregate
+packages and a set-page backlink on every member page.
+
+The route overlays are pinned OpenStreetMap relation families and preserve
+formal alternatives and genuine gaps without invented connectors. Each edition
+uses the strict `Route name N/X From–To` form when it belongs to a multi-map
+route. The German, Austrian, Irish, British, Dutch, Slovenian, Polish, Spanish,
+Andorran and French source extracts needed by each corridor are listed
+explicitly in its profile. French routes use the intersecting regional
+Geofabrik extracts rather than the whole-country archive.
+
+Glacier and permanent-snow handling is a mandatory release gate for all 42
+editions, including routes that appear low or non-mountainous. Keep
+`permanentIce` enabled, run the catalogue audit against the locked source, and
+record both positive and zero counts. Research every detected feature before
+publication; a false positive must be identified explicitly in
+`permanentIceExcludedOSMIds` with a source note. Do not stage or publish while
+an audit finding is unresolved.
+
+```sh
+export PYTHONPATH=scripts:work/python
+.venv/bin/python scripts/prepare_next_european_routes.py
+.venv/bin/python scripts/build_next_european_routes.py --sources-only --resume --jobs 2
+.venv/bin/python scripts/build_next_european_routes.py --resume --jobs 2
+regions=$(.venv/bin/python -c \
+  'from regions import NEXT_EUROPEAN_ROUTES; print(" ".join(NEXT_EUROPEAN_ROUTES))')
+.venv/bin/python scripts/audit_catalogue_permanent_ice.py \
+  --regions $regions \
+  --output maintenance/permanent-ice-audit-YYYY-MM-DD.json
+.venv/bin/python scripts/stage_next_european_routes.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+```
+
+Before publication, validate all 42 pages and packages, the eight set pages and
+all 24 aggregate set downloads, both app catalogues, Explore groups, sitemap,
+statistics catalogue, responsive layouts and all three Git repositories. The
+coordinated `--publish-release` pass must upload and read back the release,
+deploy the sites and statistics Worker, sync the Worldwide fallback, commit and
+push all three repositories, and finish with the normal R2, Git LFS and local
+intermediate-file cleanup.

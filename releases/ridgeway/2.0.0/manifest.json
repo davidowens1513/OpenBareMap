@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The Ridgeway from Overton Hill to Ivinghoe Beacon, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 53727232,
+      "path": "releases/ridgeway/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e724e33de7a72ddc1d0d263790dea5143ca980a4acee43dfa85d3a67a2f8737b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6072b3b89a4a451d475aa17ead69fed38cc25961609dca21fe46291f09308642",
+        "tile_count": 1791
+      }
+    },
+    "grid": {
+      "bytes": 565248,
+      "path": "releases/ridgeway/2.0.0/maps/grid.mbtiles",
+      "sha256": "3bd4971fc32b536c84e52486bc88782a2c4c1a4b756f3f268bf400dab2b071b2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "970da1213bf7d970004a18b074062abc980a4fd0d50821545b026a5009465859",
+        "tile_count": 1745
+      }
+    },
+    "hillshade": {
+      "bytes": 3424256,
+      "path": "releases/ridgeway/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c51263a796b0226bdceacbe2fc3505f0ea7ab1d5a854cbd233d1c794da992e06",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "135d27f9bbb3f12d4deed0c577afd490e4b400ac21e8b6258efef82282a75b17",
+        "tile_count": 158
+      }
+    },
+    "topography": {
+      "bytes": 8794112,
+      "path": "releases/ridgeway/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "41d44926119fe50ae9387d78c5ac5216661539e79e376816e4fef9a2a886820a",
+      "validation": {
+        "empty_tile_count": 38480,
+        "logical_tiles_sha256": "015ab3bfa5445eda5a030f17066fdd83cee8405f6108758a3d8cee2c4fc2e870",
+        "tile_count": 42782
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16185344,
+    "path": "regions/ridgeway/garmin/dist/OpenBareMap-Ridgeway.img",
+    "sha256": "43bb3353c51d624c5be2699aa032aab76a92d226c6473c45c65a207c905f9058"
+  },
+  "geometryReport": {
+    "path": "build/ridgeway-geometry/geometry-report.json",
+    "sha256": "db842eef723a4a8daf57b62d97c26fc20f6776be0a67def3fb8d34110cf54031"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 57478208,
+    "footprintSHA256": "01b1f2fbc81d605663270d896292402d56cb0871622fbc457d722a0f161711c6",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ridgeway/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "c317d83e0746819c16bd54828a5171f46525d8196cb63386a90b15831ed9998c",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 72189319,
+        "path": "regions/ridgeway/android/OpenBareMap-Android.zip",
+        "sha256": "9b2a9df65ab42eef902835fec74a4e5dcd92e7854ac0082a31611912618b3401"
+      },
+      "checksumsSHA256": "7a72517d8baebd841e291d2d872187cc2d62fde398bee24c42a10fd34828373b",
+      "manifestSHA256": "5262903340093d9d31af082af7a05b8669650b5849dd4478136bb8262609694e",
+      "path": "regions/ridgeway/android",
+      "validationSHA256": "318234b6e53b8caae0310a3f39a42983c4103a40b1c7a42587dd3034b49149f5"
+    },
+    "ios": {
+      "checksumsSHA256": "0fd13a458961636a024761c40cc2cda59732333af92769db138e321f2cf65393",
+      "manifestSHA256": "f30cca70364b96183a43e64c780db18a6706d67aeb07ce86aa1fd728017b218f",
+      "path": "regions/ridgeway/ios",
+      "validationSHA256": "8f82b88fd6af98846672020a414d86fa5670dae412b8581c48796f794d967236"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ridgeway",
+  "styleSHA256": "4601edfc585dbdcbea7d9c16dc3c0f33914f80071cedfd7918a15195f2aafefd",
+  "terrainLockSHA256": "1358882e2903093d32859e42c822d4cc61ab310bf519b8ebd947050b1a1573bc",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    5.242948593202994,
+    43.150483355535435,
+    6.702645234613726,
+    43.97227002841388
+  ],
+  "contextEnvelope": [
+    5.242948593202994,
+    43.150483355535435,
+    6.702645234613726,
+    43.97227002841388
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 56856,
+    "path": "regions/gr9-4-apt-port-grimaud/garmin/render-coverage.geojson",
+    "sha256": "28c88a15dc7cbf0298d766f2ffc2d75d5e1a07c57fa05831634fc0edfddeb62a"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr9-4-apt-port-grimaud/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c12574e281dfec910b14bc0f9c28627583966270ea9d47f196a8cba9c0d99cbe"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      6.578075069182272,
+      43.27505714011167
+    ],
+    "middle": [
+      5.676618803642357,
+      43.45148519538363
+    ],
+    "start": [
+      5.400365313115237,
+      43.88236996712203
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr9-4-apt-port-grimaud",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR6 from Arcachon to Esclottes, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 33714176,
+      "path": "releases/gr6-1-arcachon-esclottes/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3d5eaabb9ceefd0c04ebe22bcdd11a884188805ad1082973fcf2f46eeb14a7b1",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "628109120c6ae65aec4ca1b9cad06c0999ef260d5a0c40cc4da863c824dd3ef8",
+        "tile_count": 1730
+      }
+    },
+    "grid": {
+      "bytes": 598016,
+      "path": "releases/gr6-1-arcachon-esclottes/2.0.0/maps/grid.mbtiles",
+      "sha256": "8ba52e58833afc525fe797cb5c66cc7f2767c21cee4e0c837968b0897f5fe391",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1eb2cc2c80307c01874075f9196d044526c8da616604b197a0694e96226f7683",
+        "tile_count": 1708
+      }
+    },
+    "hillshade": {
+      "bytes": 3649536,
+      "path": "releases/gr6-1-arcachon-esclottes/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2ae9ad355765d35acfdc50746728b96c95105609e80ca1df7cbe43520716f985",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "316e4f169b09953218ee06f7bb9dd88ffb236be804ab8aea477391390b57f6be",
+        "tile_count": 159
+      }
+    },
+    "topography": {
+      "bytes": 8220672,
+      "path": "releases/gr6-1-arcachon-esclottes/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ad86aff4595812e6c9ce3fba10aeca3afa5ca93bb2d2a31a3d5bbcd9a43293c0",
+      "validation": {
+        "empty_tile_count": 39696,
+        "logical_tiles_sha256": "f62805542c7ba1df562e74eb70353048143eb21b997f981e3a3cad3c8414c6b0",
+        "tile_count": 43857
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12574720,
+    "path": "regions/gr6-1-arcachon-esclottes/garmin/dist/OpenBareMap-Gr6-1-Arcachon-Esclottes.img",
+    "sha256": "22f1fd3cb74c4890ed96808c580944489fdb557cf552cd4d4d41e745c46a7e00"
+  },
+  "geometryReport": {
+    "path": "build/gr6-1-arcachon-esclottes-geometry/geometry-report.json",
+    "sha256": "6db7a742461504ee2ef1333524f92082e776df3ff4a8437d24f8be7db1410ea6"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 29475537,
+    "footprintSHA256": "71054bc8794945b8e45f786e7238fdaa806dcb16641d4d050fbc3f152b836056",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr6-1-arcachon-esclottes/aquitaine-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "84a319ae3d76e15eeeac47818ab6039b7c303c844cf26685e9b7fd3536acc758",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/france/aquitaine-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 51417761,
+        "path": "regions/gr6-1-arcachon-esclottes/android/OpenBareMap-Android.zip",
+        "sha256": "a3d474fab7dc67587f7cde4132bb1549be6170480a4932a61dc0bfd07b845790"
+      },
+      "checksumsSHA256": "e851f75a76cfaa6b6fe256ee8a3f6cfb2c13948b35ced55027181e10b05a1d79",
+      "manifestSHA256": "61e8b1249a942bffb1bc107e9d70b85aa2acb3c07d4083df03daf5a359560e37",
+      "path": "regions/gr6-1-arcachon-esclottes/android",
+      "validationSHA256": "ead7a1a98322eb7895a150c93513bcf6240abfb260e7c81e3e2149886907e89f"
+    },
+    "ios": {
+      "checksumsSHA256": "cc5af068844b72023af89af65f34599cc47c7b2539e2228e30c2556838992081",
+      "manifestSHA256": "11520d62c003f1672a286e61441896ff225c594cb608eccbe246b0ea11bfea4b",
+      "path": "regions/gr6-1-arcachon-esclottes/ios",
+      "validationSHA256": "6b266c91f11babfa25c786dbbe48d7f8381c78bf32c224d60584f911e23e5afe"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr6-1-arcachon-esclottes",
+  "styleSHA256": "a13fa0ecf6a828eb5bcdb951e2cdd7496b7cf6515dd88dd3cb5896eb284346cf",
+  "terrainLockSHA256": "a54d697eacf2b73a81bcf2a76af11f3df272863462588ea2f7b6c5d71903b066",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR68 Tour du Mont Loz\u00e8re from Villefort to Villefort, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13905920,
+      "path": "releases/gr68-tour-du-mont-lozere/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9b45497e3050d72b3e495c6d277b8e12aa9f68c70f50231aa99c012d4df2b5a3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "64997f75b0e7d408f663a3b100b633e116ff6ea9f5fd2d8d30f1e9fc20843b41",
+        "tile_count": 790
+      }
+    },
+    "grid": {
+      "bytes": 274432,
+      "path": "releases/gr68-tour-du-mont-lozere/2.0.0/maps/grid.mbtiles",
+      "sha256": "06bc4ef3ef89263346cefd98b948a5c407ab5b6e4b099d93345719a535a5ad39",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dcbff28a3d98e1e19511dc1c7fba3df68aec485fd139c3805fb5f4da3d61bc8a",
+        "tile_count": 776
+      }
+    },
+    "hillshade": {
+      "bytes": 2244608,
+      "path": "releases/gr68-tour-du-mont-lozere/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7701335a2b484939041c35f8f91180e39a49db279c7e685089d655e338bf60aa",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6730c773d86c089c10fd8460dde678544a4439dbd25f517e47cd23d9aed1e9e6",
+        "tile_count": 68
+      }
+    },
+    "topography": {
+      "bytes": 13565952,
+      "path": "releases/gr68-tour-du-mont-lozere/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "295186f42801511df204b8f9484525147f850207aeaee95d996a9fffea04d4d2",
+      "validation": {
+        "empty_tile_count": 42312,
+        "logical_tiles_sha256": "e0d2f4326047614c949827fd635190a67a8f1dc71d501eb7e6d107259f09a4c7",
+        "tile_count": 45958
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6155264,
+    "path": "regions/gr68-tour-du-mont-lozere/garmin/dist/OpenBareMap-Gr68-Tour-Du-Mont-Lozere.img",
+    "sha256": "7512f03063f8526a64a02ad85a9a1bddb1f765d608d9ded73dddacb8a9b8db5e"
+  },
+  "geometryReport": {
+    "path": "build/gr68-tour-du-mont-lozere-geometry/geometry-report.json",
+    "sha256": "56dc79466247a5b9f5271b22602e68834e5483b34cd8df2908ae3c9b5bd6b0a1"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16521755,
+    "footprintSHA256": "ee159b0761d27a1ca5702786392e1d84ff13434e93f805a96cdb3f0d1d5fc46b",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr68-tour-du-mont-lozere/gr68-tour-du-mont-lozere-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "b6553b0ecc83fb9551485562bf808425c8d79801eb5458ed46aee4babd9d3a52",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 34948805,
+        "path": "regions/gr68-tour-du-mont-lozere/android/OpenBareMap-Android.zip",
+        "sha256": "6ea95be76ba613809035aba37a487d7a1a4c7453c268ea5631a37b9f0e0bb57f"
+      },
+      "checksumsSHA256": "3094f040219b721b6d150f5d728ace844bef1d28b447bc25cc007488abbaa5cf",
+      "manifestSHA256": "03f06aa743b67a65c5b8a1ca70d8ea56535755948b2ee1276d5f393b96922842",
+      "path": "regions/gr68-tour-du-mont-lozere/android",
+      "validationSHA256": "3e5dd8d64e1af0e8bb5ee42a2783d795b29da7751f3bbf293e5c60f6b0bfb4e5"
+    },
+    "ios": {
+      "checksumsSHA256": "10372695a3d54d3339fdd4e2af200e9069046e9bc7ae7ce779b5d407b3e5d6c0",
+      "manifestSHA256": "54ad8904e39064e62f9e6ac8702a4183f409af2f652e8dbbd2a3a749b006eec2",
+      "path": "regions/gr68-tour-du-mont-lozere/ios",
+      "validationSHA256": "f8641a3ab26fc1f43ed0b3c7515e89982a831ae8ff00759972bda1c1c484c32c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr68-tour-du-mont-lozere",
+  "styleSHA256": "9b09b514623df10d3f69d602ed7eb95b4b7d90a6e2dc0f92cb6a27b6b9cdf406",
+  "terrainLockSHA256": "1a8aef22c9322e49f4e6659138dee60901b0a9527125ca23fdbda20d79eac58d",
+  "validation": "validation.json"
+}

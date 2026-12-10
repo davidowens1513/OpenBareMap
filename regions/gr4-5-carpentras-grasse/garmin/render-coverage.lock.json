@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    5.249368765282036,
+    43.5773127253596,
+    7.081689717712869,
+    44.187228818449796
+  ],
+  "contextEnvelope": [
+    5.249368765282036,
+    43.5773127253596,
+    7.081689717712869,
+    44.187228818449796
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 62986,
+    "path": "regions/gr4-5-carpentras-grasse/garmin/render-coverage.geojson",
+    "sha256": "ff87ea85eb3410e452dbc253224585d2b791910064417f8f97335dbcdf040021"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr4-5-carpentras-grasse/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d7926d5e9f74ebe0cf9ff2251c4464547ac932ea8eadd35dde32604fa520f6e3"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      6.9211787,
+      43.667318300000005
+    ],
+    "middle": [
+      5.8698881889058105,
+      43.77980933066572
+    ],
+    "start": [
+      5.3741531,
+      44.09730179999998
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr4-5-carpentras-grasse",
+  "transparentNativeMap": true
+}

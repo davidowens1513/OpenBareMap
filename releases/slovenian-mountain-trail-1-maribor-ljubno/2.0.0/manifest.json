@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Slovenian Mountain Trail from Maribor to Ljubno, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 34697216,
+      "path": "releases/slovenian-mountain-trail-1-maribor-ljubno/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a191d5a4ffa625ed9e4b2fdb1a88a8bea6ee5a85c111f1c487a7b6ef855779a9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "323cfadfbd575be108c8c62515e5303117826381b7483338468eb239d20f6d40",
+        "tile_count": 1001
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/slovenian-mountain-trail-1-maribor-ljubno/2.0.0/maps/grid.mbtiles",
+      "sha256": "23f914a25191fc900fdb3b64f8dd37fc93b7df71c1429ab49cd990ce9c227ba8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9826a5b932e5466639e485f7b7b191d730083a5fb20d6b44ef02d68c9fa7f9f9",
+        "tile_count": 975
+      }
+    },
+    "hillshade": {
+      "bytes": 2965504,
+      "path": "releases/slovenian-mountain-trail-1-maribor-ljubno/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8e33ff51f80ced256edfe69720f8f8c3ea84c574089bda38497d1ed0badd97b0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6a9668263f71878be748fd117e6da0939be7ea6d18f14b262ae28e105bb6e19d",
+        "tile_count": 91
+      }
+    },
+    "topography": {
+      "bytes": 18726912,
+      "path": "releases/slovenian-mountain-trail-1-maribor-ljubno/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b707054f225692ea9572e76f976aa1c072df76b34afb0cb7eb7b15d8e13deb40",
+      "validation": {
+        "empty_tile_count": 44817,
+        "logical_tiles_sha256": "8e62e08f7307509726c240e7344e7fd54453d48ba7d5d4f7099bc23a04fa7897",
+        "tile_count": 48911
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13853696,
+    "path": "regions/slovenian-mountain-trail-1-maribor-ljubno/garmin/dist/OpenBareMap-Slovenian-Mountain-Trail-1-Maribor-Ljubno.img",
+    "sha256": "0e6d81e25d29f7e0d4e486ea09e03efee2cffb6eb3e28015c9fd817e2baf0767"
+  },
+  "geometryReport": {
+    "path": "build/slovenian-mountain-trail-1-maribor-ljubno-geometry/geometry-report.json",
+    "sha256": "070d05cc7146401f86383a9c55fcccfe6fab40519736e4bfba51cdd5b182923d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23193902,
+    "footprintSHA256": "003b27fde0301d6fb07f1793a6bf3d086e612dcbaf215964d41a5e12895c9f38",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/slovenian-mountain-trail-1-maribor-ljubno/slovenia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "bc0cd9e15d413c236f56382bb474f5b6f908220511af72aacfb115ce94fa8c9d",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/slovenia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 61782785,
+        "path": "regions/slovenian-mountain-trail-1-maribor-ljubno/android/OpenBareMap-Android.zip",
+        "sha256": "891ed0066c2b56c8026023195b481708c1aa394ffbb990ebbb86588a429414f0"
+      },
+      "checksumsSHA256": "502dcc6384d5c49d03a5a0999f95ff656520f760d891dfc65fa65ee6ffeaaf2b",
+      "manifestSHA256": "3434d45e32397dc4b50ef400349cef6769db9249074e70e16ff7e40eb9d4b0c8",
+      "path": "regions/slovenian-mountain-trail-1-maribor-ljubno/android",
+      "validationSHA256": "c5efab7cfc0b303ff8a66a5b22b6335b05ca0b2db05a7fc31ff018ec763b31f5"
+    },
+    "ios": {
+      "checksumsSHA256": "0d57e3759bffdef48768f15dac44798e5b3fa32cfbc647e3cb4b2e5f4bc26bee",
+      "manifestSHA256": "baf4fed3a672d08d2726bf06e2468f2fe5f5865c24fc9b1ddef88fd21235643f",
+      "path": "regions/slovenian-mountain-trail-1-maribor-ljubno/ios",
+      "validationSHA256": "5911234c98e20cf221ba11f495cb27ff7d9d1bf03de0e9767be014e25b41e54b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "slovenian-mountain-trail-1-maribor-ljubno",
+  "styleSHA256": "25d669b2cc0a7f683b04aa1f55591d16aceb7e4488c66712d7b96cca1f9cc93b",
+  "terrainLockSHA256": "55070d4009b8193acc0efae370144e8ab26a624a1fe255a3845de6dd2f90b198",
+  "validation": "validation.json"
+}

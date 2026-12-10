@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR4 from Royan to Abjat-sur-Bandiat, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 75558912,
+      "path": "releases/gr4-1-royan-abjat-sur-bandiat/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2f9a44e569a3b568ed4ed866c7db2544d1d5e7356d733a3c2eb882e8e70acd5a",
+      "validation": {
+        "empty_tile_count": 22,
+        "logical_tiles_sha256": "6fccb59c72f9fc982097d9ea03a80a508c735532750dd1e5eb78222aedb21264",
+        "tile_count": 2431
+      }
+    },
+    "grid": {
+      "bytes": 864256,
+      "path": "releases/gr4-1-royan-abjat-sur-bandiat/2.0.0/maps/grid.mbtiles",
+      "sha256": "bd3f9494fd955f378eec0a587e6b8e228a99f54df205fe0640355d0019a5faaf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e1f6545ddd0f94dd4c40bfb7164fbb40b18136efbe32e510b3b055e2d3977021",
+        "tile_count": 2477
+      }
+    },
+    "hillshade": {
+      "bytes": 5136384,
+      "path": "releases/gr4-1-royan-abjat-sur-bandiat/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a68e27b316133e11d70b816a40813f014efc6726ac9dedec036cc3255ae32698",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "97f27e79752ed72b58cfea0c2e7cde5bd5662ce2cf5c7894482a70fcf00e73f2",
+        "tile_count": 216
+      }
+    },
+    "topography": {
+      "bytes": 11116544,
+      "path": "releases/gr4-1-royan-abjat-sur-bandiat/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "643889069afce90dbbab5cb1018954c723b50352b36a787231caa75e8131eabd",
+      "validation": {
+        "empty_tile_count": 38360,
+        "logical_tiles_sha256": "01edafc3d93bd9216c53286e6ec12e449a2d6b108f179db7e859f9d2b1f2d6a5",
+        "tile_count": 42972
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25018368,
+    "path": "regions/gr4-1-royan-abjat-sur-bandiat/garmin/dist/OpenBareMap-Gr4-1-Royan-Abjat-Sur-Bandiat.img",
+    "sha256": "190621534d9fd9e5f831e054906a917647a9dcf771337fca1cf8cf3702c35cd7"
+  },
+  "geometryReport": {
+    "path": "build/gr4-1-royan-abjat-sur-bandiat-geometry/geometry-report.json",
+    "sha256": "9cf6b37321ec704230e8f26f07ddbebbc64070cd0055364a27db8ce332b4ac14"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 64968525,
+    "footprintSHA256": "101e9db8af15cbf30b9e6acbc5e758fb9d33463be19d1a7e48b9467d670cd872",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr4-1-royan-abjat-sur-bandiat/gr4-1-royan-abjat-sur-bandiat-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "f1f11ac6bdd963e563b7aac4cd23439f42a8fce5a5585fdbce87173868d8cc4e",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 98407242,
+        "path": "regions/gr4-1-royan-abjat-sur-bandiat/android/OpenBareMap-Android.zip",
+        "sha256": "8929aefa88f5509ebfc4821199ac162123af29c44126a2a389834153bb38c610"
+      },
+      "checksumsSHA256": "947f8502ce255d3a39d8d772ae197270bafe5d0f24e6386c0f92d090e0b60e6e",
+      "manifestSHA256": "419ed6c15bc97f69ae528475d75a61b1f9a3d3c1d116ecbd5b2ae3c26297dbed",
+      "path": "regions/gr4-1-royan-abjat-sur-bandiat/android",
+      "validationSHA256": "60135c543164b0256059847ebaaf0554377fcf4abe83a751c1cd165db3faafb1"
+    },
+    "ios": {
+      "checksumsSHA256": "357d3795c6cb2cd6fc5c2b75e71d8e384ee6398efea79d99244fac2a194bcd96",
+      "manifestSHA256": "ed1bfb4b5ea44cf9245ed7d17bdfe62c26e04f61320baa59d2dcf22a5023ab85",
+      "path": "regions/gr4-1-royan-abjat-sur-bandiat/ios",
+      "validationSHA256": "cd90e0e6753f8adc28da3155e851d7836da5e2d99f4e5edcfcd5061cd9dd3ce6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr4-1-royan-abjat-sur-bandiat",
+  "styleSHA256": "ddcfd62160f07bef5d8895dc3649bac602371ef4de0e4ba9884cc05fa15d1584",
+  "terrainLockSHA256": "e40c15d0b1bad7e118c27a24ce7ef2d587cf90242df9557a407867e3bd62cbec",
+  "validation": "validation.json"
+}

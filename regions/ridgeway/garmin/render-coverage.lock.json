@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -1.9742802751511883,
+    51.32163873627245,
+    -0.46175222253219145,
+    51.93191255254187
+  ],
+  "contextEnvelope": [
+    -1.9742802751511883,
+    51.32163873627245,
+    -0.46175222253219145,
+    51.93191255254187
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 43144,
+    "path": "regions/ridgeway/garmin/render-coverage.geojson",
+    "sha256": "f9b8deca923566e3946e630d55f93ce27cd267f9704c5bb52852edcef2a7e382"
+  },
+  "inputs": [
+    {
+      "path": "regions/ridgeway/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "01b1f2fbc81d605663270d896292402d56cb0871622fbc457d722a0f161711c6"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -0.6084033000000022,
+      51.8421339
+    ],
+    "middle": [
+      -1.419139683147793,
+      51.556102068243696
+    ],
+    "start": [
+      -1.8305932999999996,
+      51.41148809999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ridgeway",
+  "transparentNativeMap": true
+}

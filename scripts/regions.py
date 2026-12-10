@@ -302,6 +302,71 @@ SENTIERO_ITALIA = tuple(
         'trentino', 'trentino-veneto', 'veneto-friuli', 'friuli-julian',
     ), 1)
 )
+PIETERPAD = (
+    'pieterpad-1-pieterburen-vorden',
+    'pieterpad-2-vorden-sint-pietersberg',
+)
+SLOVENIAN_MOUNTAIN_TRAIL = (
+    'slovenian-mountain-trail-1-maribor-ljubno',
+    'slovenian-mountain-trail-2-ljubno-kranjska-gora',
+    'slovenian-mountain-trail-3-kranjska-gora-debeli-rtic',
+)
+MAIN_BESKID_TRAIL = (
+    'main-beskid-trail-1-ustron-lopuszna',
+    'main-beskid-trail-2-lopuszna-krempna',
+    'main-beskid-trail-3-krempna-wolosate',
+)
+GR99 = tuple(
+    f'gr99-{index}-{section}'
+    for index, section in enumerate((
+        'fontibre-briones', 'briones-ribaforada',
+        'ribaforada-sastago', 'sastago-riumar',
+    ), 1)
+)
+GR4 = tuple(
+    f'gr4-{index}-{section}'
+    for index, section in enumerate((
+        'royan-abjat-sur-bandiat', 'abjat-sur-bandiat-pontaumur',
+        'pontaumur-saint-alban-en-montagne',
+        'saint-alban-en-montagne-carpentras', 'carpentras-grasse',
+    ), 1)
+)
+GR6 = tuple(
+    f'gr6-{index}-{section}'
+    for index, section in enumerate((
+        'arcachon-esclottes', 'esclottes-souillac', 'souillac-espalion',
+        'espalion-cardet', 'cardet-saint-saturnin-les-apt',
+        'saint-saturnin-les-apt-saint-paul-sur-ubaye',
+    ), 1)
+)
+GR7_FRANCE = tuple(
+    f'gr7-france-{index}-{section}'
+    for index, section in enumerate((
+        'ballon-alsace-reulle-vergy', 'reulle-vergy-villecheneve',
+        'villecheneve-mende', 'mende-courniou',
+        'courniou-andorra-la-vella',
+    ), 1)
+)
+GR9 = tuple(
+    f'gr9-{index}-{section}'
+    for index, section in enumerate((
+        'saint-amour-loisieux', 'loisieux-saillans',
+        'saillans-apt', 'apt-port-grimaud',
+    ), 1)
+)
+NEXT_EUROPEAN_ROUTES = (
+    'gr53-vosges-du-nord', 'gr68-tour-du-mont-lozere',
+    'gr91-traversee-du-vercors', 'lechweg', 'beara-way',
+    'cotswold-way', 'cleveland-way', 'thames-path', 'ridgeway',
+    'south-downs-way', *PIETERPAD, *SLOVENIAN_MOUNTAIN_TRAIL,
+    *MAIN_BESKID_TRAIL, *GR99, *GR4, *GR6, *GR7_FRANCE, *GR9,
+)
+NEXT_EUROPEAN_SUMMIT_REQUIRED = {
+    'gr53-vosges-du-nord', 'gr68-tour-du-mont-lozere',
+    'gr91-traversee-du-vercors', 'lechweg', 'beara-way',
+    *SLOVENIAN_MOUNTAIN_TRAIL, *MAIN_BESKID_TRAIL,
+    *GR4[1:], *GR6[2:], *GR7_FRANCE, *GR9,
+}
 ALTA_VIA_VIA_DEGLI_DEI_HRP = ITALIAN_ROUTE_TRAILS + ('gr10-gr11-pyrenees',)
 # BareGPS Worldwide 2.0.2 was released on 8 December 2026; no completed map is
 # now held out of the app catalogues. Jeju Olle is not registered in REGIONS.
@@ -330,6 +395,54 @@ _NORTH_AMERICAN_ICE = {
         'catalogue-audited on 9 December 2026 and are included.'),
 }
 PERMANENT_ICE_POLICIES = {
+    **{region: {
+        'permanentIce': True,
+        'requiredPermanentIce': [],
+        'permanentIceSourceNote': (
+            'Glacier and permanent-snow polygons in the locked OpenStreetMap '
+            'source are included; the mandatory edition audit was run on '
+            '10 December 2026, including explicit zero-feature results.'),
+    } for region in NEXT_EUROPEAN_ROUTES},
+    'lechweg': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier', 'permanent_snow'],
+        'permanentIceSourceNote': (
+            'The 10 December 2026 locked-source audit includes nine glacier '
+            'polygons and one permanent snowfield: Vorderseeferner, Rote Wand '
+            'Gletscher, Trittferner, Pazielferner, Hochgletscher, '
+            'Braunarlspitz Gletscher and unnamed OSM ways 98885319, '
+            '256612690, 627791458 and 1490249739.'),
+    },
+    'slovenian-mountain-trail-2-ljubno-kranjska-gora': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceExcludedOSMIds': [454008114],
+        'permanentIceSourceNote': (
+            'The 10 December 2026 locked-source audit includes Ledenik pod '
+            'Skuto (OSM way 172825625). It excludes the stale Triglavski '
+            'ledenik polygon (OSM way 454008114): the last visible ice '
+            'melted in October 2026 after 80 years of monitoring.'),
+    },
+    'slovenian-mountain-trail-3-kranjska-gora-debeli-rtic': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceExcludedOSMIds': [454008114],
+        'permanentIceSourceNote': (
+            'The 10 December 2026 locked-source audit includes the unnamed '
+            'permanent-ice polygon below Vevnica in the Fusine-Mangart group '
+            '(OSM way 30339742), sourced from Regione Friuli Venezia Giulia. '
+            'It excludes the stale Triglavski ledenik polygon (OSM way '
+            '454008114), whose last visible ice melted in October 2026.'),
+    },
+    'gr6-6-saint-saturnin-les-apt-saint-paul-sur-ubaye': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The 10 December 2026 locked-source audit includes three named '
+            'Ubaye glacier polygons: Glaciers de Marinet (OSM way '
+            '251512013), Glaciers de Chauvet (OSM way 251512016) and the '
+            'rock glacier Glacier de la Blanche (OSM way 1320343962).'),
+    },
     **{region: dict(_ALPINE_ICE) for region in (
         'alta-via-1', 'alta-via-2', 'gr10-gr11-pyrenees',
         'gr15-sendero-prepirenaico', 'gr52-traversee-du-mercantour',
@@ -447,7 +560,7 @@ PERMANENT_ICE_POLICIES = {
             'Sambuco polygon (OSM way 1066223941) was excluded.'),
     },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES
 
 
 def clips_to_coverage(edition):
@@ -458,6 +571,13 @@ def profile(region='ireland'):
         raise ValueError('Unknown region: ' + region)
     edition = json.loads((ROOT/'regions'/region/'region.json').read_text())
     edition.update(copy.deepcopy(PERMANENT_ICE_POLICIES.get(region, {})))
+    if region in NEXT_EUROPEAN_ROUTES:
+        edition['requireSummitFeatures'] = (
+            region in NEXT_EUROPEAN_SUMMIT_REQUIRED)
+    if region in PIETERPAD:
+        # The very flat northern section can legitimately contain no 100 m
+        # index contour even though ordinary contours and DEM are present.
+        edition['requireIndexContours'] = False
     return edition
 
 def region_path(region, name):

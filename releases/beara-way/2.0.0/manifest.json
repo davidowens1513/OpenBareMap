@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Beara Way from Glengarriff to Kenmare, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8224768,
+      "path": "releases/beara-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "784d34eebdaac8e89c9bb78751ffd6fb8c0796e7d87c78ecc5ca8cebb7b958b7",
+      "validation": {
+        "empty_tile_count": 386,
+        "logical_tiles_sha256": "dedb9fcbf79b2675d7d6060932846fa4749ccb5877105ae126450c1f67b90d8f",
+        "tile_count": 1358
+      }
+    },
+    "grid": {
+      "bytes": 425984,
+      "path": "releases/beara-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "459baeacfcee64b04ca5338fa50d25e5070aaf07867738513cbfd8474cfb76ae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ba44346248ea347aa980e31863fc77e446e471b13cf4bcf9e83615f7eef00878",
+        "tile_count": 1328
+      }
+    },
+    "hillshade": {
+      "bytes": 1904640,
+      "path": "releases/beara-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "21aa109b49f81d99af1415bb396fc24f006b267e3518542f4638364b2f9751f0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bceb6e8ae77a745f4300636581c8c90ff6dd9c844e5ad6a805f062fdbc1896fb",
+        "tile_count": 121
+      }
+    },
+    "topography": {
+      "bytes": 6807552,
+      "path": "releases/beara-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5a90c25d54f4f5ebba01311244de83c5e011f2b5faae64e601e133994916afe8",
+      "validation": {
+        "empty_tile_count": 13375,
+        "logical_tiles_sha256": "3a868abf491ebdcdc82ca395b8d0c6df07b49ce57d842b01ac3f9fea4c171898",
+        "tile_count": 15129
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4025856,
+    "path": "regions/beara-way/garmin/dist/OpenBareMap-Beara-Way.img",
+    "sha256": "e44d3f27e2a5e03e3e96102eda03d78696d583111861842a0857e951fdb1b57f"
+  },
+  "geometryReport": {
+    "path": "build/beara-way-geometry/geometry-report.json",
+    "sha256": "c3a00c9a59f12b40eef539a6bea10c0498e3ef778eab6d58db55a646748a2537"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9717302,
+    "footprintSHA256": "322b0cff8b40f0c3d91823bb304e5ea6f9ce5a247e91b616b1d17b68a1b66061",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/beara-way/ireland-and-northern-ireland-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "428c56e2fab91a8c6f723e68502d68cc11d1f1047ced700c76747be8d22b475c",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22962568,
+        "path": "regions/beara-way/android/OpenBareMap-Android.zip",
+        "sha256": "19a09a2a8333fa7feb3cf09a8d2c375bd83e1f6bfc0f69335883bf30f43507f2"
+      },
+      "checksumsSHA256": "a4677b279040ef9bdcf1d500894bcc817983f6418e762abe1da67a998e0708c1",
+      "manifestSHA256": "5723f2a4b9a05e3f2db891240d1892c8c3e561c79d6e1c05cd7e0478c96dc96f",
+      "path": "regions/beara-way/android",
+      "validationSHA256": "a12f85852674a4e08291a8e20b0f3cf6c2cc50f671f89340bd0ff2af90931f40"
+    },
+    "ios": {
+      "checksumsSHA256": "965f3364490b7032f97ed442eccc9900a1dcf8cf0121e504a63d9c50eb506400",
+      "manifestSHA256": "05f9ff3cbe8efac043ebc072a096886374183ca863848e116d5579988c4123fd",
+      "path": "regions/beara-way/ios",
+      "validationSHA256": "598a3863ac6ff3333384241546a28755812ab0d5e35dc767ae65b5a336f4d3bb"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "beara-way",
+  "styleSHA256": "6270d99b233e2d300ee90e8a8f208603e257603a1fdd907c58e6ffa51414c87c",
+  "terrainLockSHA256": "981c20d3665cba20ece8fbf6dacbe25b61f8c597a5d4d2da41ea9daaf8c223e8",
+  "validation": "validation.json"
+}

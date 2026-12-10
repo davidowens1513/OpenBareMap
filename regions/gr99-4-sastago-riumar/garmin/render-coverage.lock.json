@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -0.5136026428849968,
+    40.61359924109265,
+    0.9789522576431032,
+    41.46657668816122
+  ],
+  "contextEnvelope": [
+    -0.5136026428849968,
+    40.61359924109265,
+    0.9789522576431032,
+    41.46657668816122
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 69073,
+    "path": "regions/gr99-4-sastago-riumar/garmin/render-coverage.geojson",
+    "sha256": "456c1ec706d78d6b14e7986dc898c9dfaa149a01e57b7701c11926919d97c099"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr99-4-sastago-riumar/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "aa870864d1d0d5689c8ad974f8dd73265372bde799b1b67fb42beaa6e3c14b33"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      0.8423745000000008,
+      40.7289787
+    ],
+    "middle": [
+      0.19516509100208992,
+      41.35135183798941
+    ],
+    "start": [
+      -0.35715599999999675,
+      41.322161599999994
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr99-4-sastago-riumar",
+  "transparentNativeMap": true
+}

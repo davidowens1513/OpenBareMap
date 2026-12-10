@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR9 from Saillans to Apt, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 35844096,
+      "path": "releases/gr9-3-saillans-apt/2.0.0/maps/basemap.mbtiles",
+      "sha256": "09cda60280e52e2fe60d3d0da74e3c1ce78ca599e69aaf96f6b4e07e79797f85",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "793ab1e4ddf72397ea3a3e5514399013480a44921e3bf5b085c032be85c1fcbd",
+        "tile_count": 1315
+      }
+    },
+    "grid": {
+      "bytes": 450560,
+      "path": "releases/gr9-3-saillans-apt/2.0.0/maps/grid.mbtiles",
+      "sha256": "5c3672761735b94f9082ebf2b65de9d13916d08c7900f8224b1be91cf0b72ed5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9d58ad232c346b44df1532d48d21624386ffb08f105b9fb780a9f8903d3d97c9",
+        "tile_count": 1283
+      }
+    },
+    "hillshade": {
+      "bytes": 3751936,
+      "path": "releases/gr9-3-saillans-apt/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6561600f0e4773ba1600b0d149cdf28b4cbab2bb52472d662c5b6899e6257ea3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fca3b0454da90195b8f2af3704991b45b2eeaf14f609cc1103b0282c192ec963",
+        "tile_count": 121
+      }
+    },
+    "topography": {
+      "bytes": 19025920,
+      "path": "releases/gr9-3-saillans-apt/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7339c7242f3415e303971bb77b4aea9ddd496225db36f57001e2bceeadcb217e",
+      "validation": {
+        "empty_tile_count": 43063,
+        "logical_tiles_sha256": "2b87374a0b1e58e06b869cb418f1a82a1d5526fb74fedfa5d6c93aca92b88230",
+        "tile_count": 47098
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14458880,
+    "path": "regions/gr9-3-saillans-apt/garmin/dist/OpenBareMap-Gr9-3-Saillans-Apt.img",
+    "sha256": "86f53f4bf16e12ce15936f41e6d3aec82baf17d9f91af751db23149eb62a7ec6"
+  },
+  "geometryReport": {
+    "path": "build/gr9-3-saillans-apt-geometry/geometry-report.json",
+    "sha256": "86868b26504d107d4c30998902acfa83d55efadbdc37c84e962a143f47c441d0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 36940271,
+    "footprintSHA256": "25954e109e686bc21d1d01220e13fb60e2ecadc07fac35025b90905ec647d621",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr9-3-saillans-apt/gr9-3-saillans-apt-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "e0ab485743fecbbdd0410054a073c30a2ae3cb2e56db0ce2b4772b9e74153314",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64592387,
+        "path": "regions/gr9-3-saillans-apt/android/OpenBareMap-Android.zip",
+        "sha256": "a4f9737cf3e2170c9fdaf2e960fe58bb4e2e427922cecb0b3b6ee35171d01a71"
+      },
+      "checksumsSHA256": "19887441dadf6baf981c854f13b7f9f4722c0b552f4d822c55462486071a60d8",
+      "manifestSHA256": "6771598d7f4ffe3c832aa70288ccb5faf5decca1301a0ab3baf6feeac748dd45",
+      "path": "regions/gr9-3-saillans-apt/android",
+      "validationSHA256": "e16295be2a09804d83b077c1b340f2432b2f4ab587037c434d65fc8c4a232cbc"
+    },
+    "ios": {
+      "checksumsSHA256": "e6146b52ded040762581e87da862dfa08c329c5bcac4a6dda9f7117fdbba70b1",
+      "manifestSHA256": "ded026752dae5e1aebd07070750cda26226ce25a334b42dbb3e59c1f99ea8844",
+      "path": "regions/gr9-3-saillans-apt/ios",
+      "validationSHA256": "272aee1b8ceb919626dfd35a765a94ac7a0c98b056c38ff2fb4c9f9a5c42e1ba"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr9-3-saillans-apt",
+  "styleSHA256": "45041a536b54865e7a2808ab825b4c382c94d109731aff4c2f414c508b1dddfa",
+  "terrainLockSHA256": "91f9a35a94471cb59164d5044e2f444dbd27dd73a433f417cbfbdbc1d591046e",
+  "validation": "validation.json"
+}

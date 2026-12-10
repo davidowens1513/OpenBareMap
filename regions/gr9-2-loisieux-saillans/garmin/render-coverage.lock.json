@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    5.01679963753789,
+    44.60667799574621,
+    5.982833901239168,
+    45.747348320008925
+  ],
+  "contextEnvelope": [
+    5.01679963753789,
+    44.60667799574621,
+    5.982833901239168,
+    45.747348320008925
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 50886,
+    "path": "regions/gr9-2-loisieux-saillans/garmin/render-coverage.geojson",
+    "sha256": "651f1cd2a7d66ab9680462857ad939d0afa37e9faac4796420ed129772bc9753"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr9-2-loisieux-saillans/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f341958de7ae1f3d0fd344fd0be7e95a2cc01e10acbe384487003d03975200fa"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      5.1951727,
+      44.696661600000006
+    ],
+    "middle": [
+      5.60994020973943,
+      45.18660953638934
+    ],
+    "start": [
+      5.709021599999999,
+      45.657407000000006
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr9-2-loisieux-saillans",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    5.002163382528596,
+    43.823863993710845,
+    5.7664737208627255,
+    45.26187850559409
+  ],
+  "contextEnvelope": [
+    5.002163382528596,
+    43.823863993710845,
+    5.7664737208627255,
+    45.26187850559409
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 60119,
+    "path": "regions/gr91-traversee-du-vercors/garmin/render-coverage.geojson",
+    "sha256": "95e484507b62fb07894e1f49c829dc83e16f595ac1bf0364f406ece6888ea67a"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr91-traversee-du-vercors/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "58311d9a95f36c07c6bf7c77eadca3e5b50f424507db58059eb9ea331a7beac8"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      5.4851351295598745,
+      44.695011870380746
+    ],
+    "middle": [
+      5.514367123941614,
+      44.42242873059065
+    ],
+    "start": [
+      5.630828804525424,
+      45.17171204271216
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr91-traversee-du-vercors",
+  "transparentNativeMap": true
+}

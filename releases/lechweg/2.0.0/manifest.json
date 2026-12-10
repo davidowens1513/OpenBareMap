@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Lechweg from Formarinsee to F\u00fcssen, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 29945856,
+      "path": "releases/lechweg/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b482fd2ad5e4af15d17463d39d558ffdfad350378ee389ce9663b2b0f0512fad",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bd4bc5211793cc0bdeb988f339fccfe8be93617cf2ffa408c9c16f404715bd96",
+        "tile_count": 1133
+      }
+    },
+    "grid": {
+      "bytes": 376832,
+      "path": "releases/lechweg/2.0.0/maps/grid.mbtiles",
+      "sha256": "b72e1db66d1ff5ee5dfdbf31e5d08d94033903a23ca9c52b021964f22ce044da",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "568eaa82fe63655583c6be8a72354b949c1583896838ae824f428e4bda1d5048",
+        "tile_count": 1095
+      }
+    },
+    "hillshade": {
+      "bytes": 3358720,
+      "path": "releases/lechweg/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f94000bd04c87c5a60c643a881dacdc8340650b0f2c29b7dbd0df3b0fba41637",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "66a566da78fb351b481352213f4f44025c2e9f558007d02def85820f26dad79e",
+        "tile_count": 99
+      }
+    },
+    "topography": {
+      "bytes": 25804800,
+      "path": "releases/lechweg/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d8807c498d2eba07a82bc7a0d17577d3bd85cfaa604759875faf3e4e859f8fbd",
+      "validation": {
+        "empty_tile_count": 45507,
+        "logical_tiles_sha256": "87b8ec6a83004c6aa4d833ff656f15ac2dd0dbeddafb8f10c08bffc0e776e8ae",
+        "tile_count": 49825
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13876224,
+    "path": "regions/lechweg/garmin/dist/OpenBareMap-Lechweg.img",
+    "sha256": "881d5d44a090a833b027e6a3ebd3c42f12ad3825b2cde6f7c8190fb0dc798bf8"
+  },
+  "geometryReport": {
+    "path": "build/lechweg-geometry/geometry-report.json",
+    "sha256": "4819f45e3b5679e3ae6047513fcac76254c074a4313dab378a5a6729135cc49d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 48420528,
+    "footprintSHA256": "f73d32ee77f0a4169f2f7a1025d3cf99df8b1c8983d1a5a00383f60c13c7360c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/lechweg/lechweg-261207.osm.pbf",
+    "replicationTimestamp": "2026-12-07T21:21:35Z",
+    "sha256": "690cbf01591f536f814ed5b798e9226b4fa839e0e328be5cd1d246515804546e",
+    "snapshot_date": "2026-12-07",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64411906,
+        "path": "regions/lechweg/android/OpenBareMap-Android.zip",
+        "sha256": "6a52e2ac6ec801babddf229d3101c01201ec472603e090a0a6a46bdf50e25875"
+      },
+      "checksumsSHA256": "d0ce6b7c9cba4436bf5415d59bde949d9614d6a73d0491c011cf6d93eb2fcf9a",
+      "manifestSHA256": "4ac416ddc592d71fd76988751a552389f3f8a6f73ef814612b0c0fea3dcf914b",
+      "path": "regions/lechweg/android",
+      "validationSHA256": "f616927ebce10b847ed1536f3919b7aa9bed7c3a45ca723a3a0b9be010aa77f8"
+    },
+    "ios": {
+      "checksumsSHA256": "6af0c41dc2307fe27bef286e336e58a6718707819dffcc4890e6cb1b00b6f65d",
+      "manifestSHA256": "7b482423901f1326baced58b3d155a2f278ca7f097b9a6f8d92752cefac485f8",
+      "path": "regions/lechweg/ios",
+      "validationSHA256": "773171034fdd7714892b2aa0f4d32283844c13f32a52c4f9c26dcd3a0ca3ea63"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "lechweg",
+  "styleSHA256": "51b762d95e002c9f1c18e8e8db708b303b0adf91d8da0e62152df9aed56a3c54",
+  "terrainLockSHA256": "b40918177b311848c6cec5b27fb7fca47bf6323cdb5d433bdbee1257b34c3a41",
+  "validation": "validation.json"
+}

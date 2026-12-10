@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -10.378536785968425,
+    51.49054842880773,
+    -9.364261427012776,
+    51.964073058749584
+  ],
+  "contextEnvelope": [
+    -10.378536785968425,
+    51.49054842880773,
+    -9.364261427012776,
+    51.964073058749584
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 31021,
+    "path": "regions/beara-way/garmin/render-coverage.geojson",
+    "sha256": "356520ae849726dd34ff9dd25526ae07d628b72983c13147bd56a0a4d8ac9a32"
+  },
+  "inputs": [
+    {
+      "path": "regions/beara-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "322b0cff8b40f0c3d91823bb304e5ea6f9ce5a247e91b616b1d17b68a1b66061"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -9.5849155,
+      51.87025759999999
+    ],
+    "middle": [
+      -9.919227925407199,
+      51.732610274966895
+    ],
+    "start": [
+      -9.5522887,
+      51.750020199999994
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "beara-way",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pieterpad from Pieterburen to Vorden, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 135614464,
+      "path": "releases/pieterpad-1-pieterburen-vorden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4bead3016eab1cb74c81a3b01a5a4721aefce31061233be0a701c203b0091ac8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f058f7c8abfa5748c2a665622081b51c1669d47b9c61fcab85281cebf594cec9",
+        "tile_count": 2659
+      }
+    },
+    "grid": {
+      "bytes": 843776,
+      "path": "releases/pieterpad-1-pieterburen-vorden/2.0.0/maps/grid.mbtiles",
+      "sha256": "842950576326e7343dc30f0be881f41e71b7b9c3ee558af14d09afae4fe148a6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "85a08fcca8ba0beed5a3d4e29c948d36de10090c5ec0ae8b6bd8d51d117da1df",
+        "tile_count": 2621
+      }
+    },
+    "hillshade": {
+      "bytes": 4505600,
+      "path": "releases/pieterpad-1-pieterburen-vorden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ba3a91b8453672da3cd34b6a5409b59361eec940ea864c84304e57d6e06d0e1d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2018abaa86a3be78d6e9dd15506c68866b94df785180d129889c5cdbd33f6d4e",
+        "tile_count": 232
+      }
+    },
+    "topography": {
+      "bytes": 4923392,
+      "path": "releases/pieterpad-1-pieterburen-vorden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fa9513bebb3540a2f38082ee660b161c1a90aa48020038d18b1a465425e9da59",
+      "validation": {
+        "empty_tile_count": 31383,
+        "logical_tiles_sha256": "77afea0a7f9001ae59c4292f6b0211323af6c46a8e1b0690fc18cd47870393a1",
+        "tile_count": 35349
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 36456448,
+    "path": "regions/pieterpad-1-pieterburen-vorden/garmin/dist/OpenBareMap-Pieterpad-1-Pieterburen-Vorden.img",
+    "sha256": "30bb58028264bce6d06c98de2200bbaab30b6bd08f3378e884bb549a845f12e6"
+  },
+  "geometryReport": {
+    "path": "build/pieterpad-1-pieterburen-vorden-geometry/geometry-report.json",
+    "sha256": "cf7a77f2877be15cdb438b53bfc753091552a57f970f67062932c257cd8284ab"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 137118623,
+    "footprintSHA256": "7476d551e7015639f23a514d153cee9562dd3dc6ff932370a76af15895e514ec",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pieterpad-1-pieterburen-vorden/netherlands-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "d9d6d2041d8cd536057c6fab4784e5fa06d72b5b5e018620527d115040f69d2c",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/netherlands-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 150965988,
+        "path": "regions/pieterpad-1-pieterburen-vorden/android/OpenBareMap-Android.zip",
+        "sha256": "2e8b00db1232c6d5b7aa196ea6652003955e7e8be136e0ea27b57d416e429a7d"
+      },
+      "checksumsSHA256": "ec4b37db2a46e419a7bed8a86d6bd78472d6c5d682cdac6973d8953bec0d5447",
+      "manifestSHA256": "e622b26b366b76f163e87b3932af947b2c8ce831a9559a94f8c1a87c8e41d87b",
+      "path": "regions/pieterpad-1-pieterburen-vorden/android",
+      "validationSHA256": "2b0b653ca7604ad4e778e060aa3e319f61c83786806ec93cc226c1bf8673d633"
+    },
+    "ios": {
+      "checksumsSHA256": "1959833c3ce328d650c47f559c58c485338a2e3af6cc5cabc433b14e93f02886",
+      "manifestSHA256": "681c404897af5ae35bfc8ce59ac0b83e429b98e58fc9028a7544755ec2279ec1",
+      "path": "regions/pieterpad-1-pieterburen-vorden/ios",
+      "validationSHA256": "7d62d147190f190ac4477e521c52bfc24f11d3ed85a0523a64d45fd6db054966"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pieterpad-1-pieterburen-vorden",
+  "styleSHA256": "e9f5a17c2192f171938db4da536079fadcafe4d9b58c5cb7ceb337bd87a6b269",
+  "terrainLockSHA256": "ed053e9ffef24a8de4bf86ecd781d8d540c4a49b6e0cb8ee39e115c628e37ff0",
+  "validation": "validation.json"
+}

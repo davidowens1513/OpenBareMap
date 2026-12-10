@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Main Beskid Trail from \u0141opuszna to Krempna, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 44343296,
+      "path": "releases/main-beskid-trail-2-lopuszna-krempna/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2be5364cd686fad86d1013d16793af9a960f2cf411da396465d0913d16022902",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "c0712c9147689ea6b79cbd598da00f3c7725d594fa20cc4c995dbe5924c708e7",
+        "tile_count": 1691
+      }
+    },
+    "grid": {
+      "bytes": 532480,
+      "path": "releases/main-beskid-trail-2-lopuszna-krempna/2.0.0/maps/grid.mbtiles",
+      "sha256": "748aec657480633092460b4543335c4869292e4c68633749e00480dfd4ba1848",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6399ce91825f56c6b9e966dc34e6638ef1a2506791cab5d40312b406c0733842",
+        "tile_count": 1643
+      }
+    },
+    "hillshade": {
+      "bytes": 4288512,
+      "path": "releases/main-beskid-trail-2-lopuszna-krempna/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3a9764fcbe79118112c1713e5cbaff9cfae53a5ff76a3e5070db4f03da156327",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ef694d73737c80760fa1b999292b321818dffe7c2e70535a01508b60c598398b",
+        "tile_count": 157
+      }
+    },
+    "topography": {
+      "bytes": 20717568,
+      "path": "releases/main-beskid-trail-2-lopuszna-krempna/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b2ce202f4d6d284f31975e6884752dc3c6c7328d143bc8c38bed3ad02be0d671",
+      "validation": {
+        "empty_tile_count": 59001,
+        "logical_tiles_sha256": "ae01ede653eb7d7fbe07d0dddad3036757c57414d7cccdf8fe0fc21297012351",
+        "tile_count": 64688
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17404928,
+    "path": "regions/main-beskid-trail-2-lopuszna-krempna/garmin/dist/OpenBareMap-Main-Beskid-Trail-2-Lopuszna-Krempna.img",
+    "sha256": "5efee5de67e714daa5c564b379bd71f0cfc87ed3ff8156cfb6c1b7d80496bfa0"
+  },
+  "geometryReport": {
+    "path": "build/main-beskid-trail-2-lopuszna-krempna-geometry/geometry-report.json",
+    "sha256": "1008ab84e945665219f8bed749ae86e8feb8e1b827857f9ba9c53b7bd85429b4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 60326566,
+    "footprintSHA256": "df4cacb4043852cf1a62ace137df9c6e0b4fda0c7702f5f1d0b4aebf7497533d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/main-beskid-trail-2-lopuszna-krempna/poland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "c76c3e0d1fd60481370a567ba2a113dd7c9f17b89a5b62a4a3ddd78b4321f41a",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/poland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 74832662,
+        "path": "regions/main-beskid-trail-2-lopuszna-krempna/android/OpenBareMap-Android.zip",
+        "sha256": "2c4aac271d950717a744bfedda4d7db894bae294a042e1369ed123b1250dfd36"
+      },
+      "checksumsSHA256": "05a11712a317704798006d52724f62ab62980d248120028876c7bb2186480b69",
+      "manifestSHA256": "5c95fad1db0d9fb60e80250cdcbc11ad068af515ea3d7429652a56b7538828db",
+      "path": "regions/main-beskid-trail-2-lopuszna-krempna/android",
+      "validationSHA256": "43dc084b8e70393a546844ad77da7184717c57f662c373756421c94cac3b381a"
+    },
+    "ios": {
+      "checksumsSHA256": "78d1a64855702106202a64090584ee79d2511e5db0243cc6b8cff23377f9028e",
+      "manifestSHA256": "63cddef375285ca1f99cfabfd61dc18e9e7ae871d40ac0341a7ee0978987b75e",
+      "path": "regions/main-beskid-trail-2-lopuszna-krempna/ios",
+      "validationSHA256": "0792870d8eea2172c6fcae0457c6469b8bef5cb1aba5b430a469330f9d9f829e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "main-beskid-trail-2-lopuszna-krempna",
+  "styleSHA256": "0cdbf66fbf037489ed3c47dba23ccd6231356d385803885be89a723300ee70ed",
+  "terrainLockSHA256": "e2ccb764896497c13eb7e910672083a3854a6d4446b23e74068820bd9d00fec2",
+  "validation": "validation.json"
+}

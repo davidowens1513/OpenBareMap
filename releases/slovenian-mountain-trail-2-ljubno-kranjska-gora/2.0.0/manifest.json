@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Slovenian Mountain Trail from Ljubno to Kranjska Gora, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 43589632,
+      "path": "releases/slovenian-mountain-trail-2-ljubno-kranjska-gora/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e05ba79b2218e24d1223225077be992b34fc9c7eb71c028c395aaac5a04b6cdf",
+      "validation": {
+        "empty_tile_count": 17,
+        "logical_tiles_sha256": "cb18df3c1bb28a6c65d74ef4e7a72b96c23d41caec1a64d96ed3fa2e05521dec",
+        "tile_count": 1180
+      }
+    },
+    "grid": {
+      "bytes": 409600,
+      "path": "releases/slovenian-mountain-trail-2-ljubno-kranjska-gora/2.0.0/maps/grid.mbtiles",
+      "sha256": "c753dc2f3ceed3b48c4b1eacc37e4bb9a194121162f17637b03558016e0367a5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ae7adab2a21899cb62297a4e7a94c0e2dba944c6e888df569a4bbe6bcffa14d9",
+        "tile_count": 1206
+      }
+    },
+    "hillshade": {
+      "bytes": 3764224,
+      "path": "releases/slovenian-mountain-trail-2-ljubno-kranjska-gora/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "eda4ce1748f975c328ddf02afc13cd8f8b826c18a7efd54a334a8076b532d026",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "767af67ed7528d932bc016816726be29e2707ea6f226dec459d2abe896ce9789",
+        "tile_count": 115
+      }
+    },
+    "topography": {
+      "bytes": 27967488,
+      "path": "releases/slovenian-mountain-trail-2-ljubno-kranjska-gora/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e6ce5e9893a3e4e71a08f6c66d957b42ef7ed7d89839f03100010a2758248042",
+      "validation": {
+        "empty_tile_count": 44657,
+        "logical_tiles_sha256": "4da972218cfb702ffbb2d5f77fc1593e7c00b780d33b6661c9c1a85d5a79fd0e",
+        "tile_count": 48884
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19124224,
+    "path": "regions/slovenian-mountain-trail-2-ljubno-kranjska-gora/garmin/dist/OpenBareMap-Slovenian-Mountain-Trail-2-Ljubno-Kranjska-Gora.img",
+    "sha256": "292709b6eb06f35b704091a75ad9601723a9471fb4b12308143ed6353529419d"
+  },
+  "geometryReport": {
+    "path": "build/slovenian-mountain-trail-2-ljubno-kranjska-gora-geometry/geometry-report.json",
+    "sha256": "487b0dbc0d8aca9953ca07885b2370ff050fe4e3407f3c10b0b3b14e41d0faf0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28695297,
+    "footprintSHA256": "ca3ce5046f519892f256f273a3bddb9e60f68303c1a5afe5caa0f421cb29f67a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/slovenian-mountain-trail-2-ljubno-kranjska-gora/slovenia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "301765ad0a08af0239b02646e79a94ae2884026a97bd93b3097dd3b39a5c900e",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/slovenia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 81140960,
+        "path": "regions/slovenian-mountain-trail-2-ljubno-kranjska-gora/android/OpenBareMap-Android.zip",
+        "sha256": "16f85eee8f37ae8282acca9017921770f8f9775b36af204339652ee761ef51f6"
+      },
+      "checksumsSHA256": "6a34afbfb73361bfb23ce67e4ff0f226777dcc38a7177e2b290e909b06d831fc",
+      "manifestSHA256": "e09e8d557dbee058fb51eae607af0b17db870d8c4d40aa365d359a33b734ed29",
+      "path": "regions/slovenian-mountain-trail-2-ljubno-kranjska-gora/android",
+      "validationSHA256": "18cc396c1b4342a2e7b3bd91ef1b90f1349419cb73bf7036e9461107d5982581"
+    },
+    "ios": {
+      "checksumsSHA256": "974cc2e21af84b04457299f0419891b6a5025c5145ffe880a5ac396e7e96e222",
+      "manifestSHA256": "8056af6873f5a25aad19fe7da735b96958d5fa6fa390803e91bab88949db29b5",
+      "path": "regions/slovenian-mountain-trail-2-ljubno-kranjska-gora/ios",
+      "validationSHA256": "ed306043c0408277751e09838e33ed3eeac8713be8d76ceef454c71c72ee45d6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "slovenian-mountain-trail-2-ljubno-kranjska-gora",
+  "styleSHA256": "04c61c086ff45ba68db8fa8bef64d205014eae57efffd585e09b989de3e8886a",
+  "terrainLockSHA256": "d4f14c7d2200a1c02fa8af1d9a305ca5ce7ce7c35a2f7df07549dbed0c07fd50",
+  "validation": "validation.json"
+}

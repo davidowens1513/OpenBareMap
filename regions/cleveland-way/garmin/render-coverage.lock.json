@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -1.4590018221915733,
+    54.128814021593065,
+    -0.12340229824831245,
+    54.67835838882884
+  ],
+  "contextEnvelope": [
+    -1.4590018221915733,
+    54.128814021593065,
+    -0.12340229824831245,
+    54.67835838882884
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 43958,
+    "path": "regions/cleveland-way/garmin/render-coverage.geojson",
+    "sha256": "d8825e3d0bdc8d748b033a76fbcab59aa20f74ef57a06328e71726b3ab6f9cec"
+  },
+  "inputs": [
+    {
+      "path": "regions/cleveland-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a92639728c1cb20c137b9f3ee96fd1ebd60d69d6a7daf91ab9cbb95d7c07292e"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -0.27659100000000125,
+      54.21859889999999
+    ],
+    "middle": [
+      -0.6339092129213991,
+      54.494145954185704
+    ],
+    "start": [
+      -1.0652705000000002,
+      54.2468001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "cleveland-way",
+  "transparentNativeMap": true
+}

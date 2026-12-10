@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR99 Camino Natural del Ebro from Ribaforada to S\u00e1stago, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 25665536,
+      "path": "releases/gr99-3-ribaforada-sastago/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f3649ec15b28a79ed1b50b74ec435595c8ab6a9e4f48204d8fb0e1366ff56aba",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "37e13bde5bf0f5d498a0fb28b6d1c844f5faf3dccfb2821efe9b80291f939c95",
+        "tile_count": 1489
+      }
+    },
+    "grid": {
+      "bytes": 524288,
+      "path": "releases/gr99-3-ribaforada-sastago/2.0.0/maps/grid.mbtiles",
+      "sha256": "7c4b973c71e6ba07c4f35804ce2cd60687518e07e66fd879c1d82357710ee23b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0149341059db6b069cf832067ea0a872a53f9b10186ea40f495699f5afe25a91",
+        "tile_count": 1452
+      }
+    },
+    "hillshade": {
+      "bytes": 3346432,
+      "path": "releases/gr99-3-ribaforada-sastago/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0e6458396d0d85aaf889362d6804636ad7be4c63a5230bed2bcfb07fc242dbe7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a3ebc61a8168ca0652b64e0744faeae7f0084b70f1862adf89b84d51dea128c6",
+        "tile_count": 144
+      }
+    },
+    "topography": {
+      "bytes": 10428416,
+      "path": "releases/gr99-3-ribaforada-sastago/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8a437969bbfc347fd4e2cd79b2b5de370b8aa69aab11471e10111fef46aa99ea",
+      "validation": {
+        "empty_tile_count": 53178,
+        "logical_tiles_sha256": "e73a712ec208404a9d0013c936374697f5db7e01914550dde78f550496567fd5",
+        "tile_count": 58118
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9438208,
+    "path": "regions/gr99-3-ribaforada-sastago/garmin/dist/OpenBareMap-Gr99-3-Ribaforada-Sastago.img",
+    "sha256": "9352d1434358ba91a9e22773eaa90f12ef9e39f6335ea70413d2addc5e0b61da"
+  },
+  "geometryReport": {
+    "path": "build/gr99-3-ribaforada-sastago-geometry/geometry-report.json",
+    "sha256": "55146dfbe8cbd56c966313f9e456273701c3098458579cf180950c4d1fa5d17e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 32315340,
+    "footprintSHA256": "9461fb56af90ddf64031f1fbacc642030abcb41cc88cf084b0ca14052a12d63c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr99-3-ribaforada-sastago/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "935fe93509e4f24e33c8863eb4b96502cb0343b3b2010e4061ca421e055603b4",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 45158687,
+        "path": "regions/gr99-3-ribaforada-sastago/android/OpenBareMap-Android.zip",
+        "sha256": "3b328d6456382377ec51b35a87a246d9ab6b745b29868556357345b5d6e0fcce"
+      },
+      "checksumsSHA256": "9f68b5ef52c72b0a044c633fa1bf9c2cf4de8b60d9ec2106d23d8a6a55fd9d9b",
+      "manifestSHA256": "9b17b907aebff467990549f60b1dfb61466382fa73876f06c63dbe4fc6cdf958",
+      "path": "regions/gr99-3-ribaforada-sastago/android",
+      "validationSHA256": "07d0165d30048afc55610d83c13c12c7cbc0ac151c7495f1637afbf3dd8f60e4"
+    },
+    "ios": {
+      "checksumsSHA256": "b2fc362944bc70baf100afd3ce66cf56e4448906fad39cb3ae5fdfe961ccef07",
+      "manifestSHA256": "96902e933dc812c4f13f867bb72b3ac04a67a7d0f7ac7232d89419dfd04f783f",
+      "path": "regions/gr99-3-ribaforada-sastago/ios",
+      "validationSHA256": "483fac0d2461ded4683c4492212be31ebe053e42684935b2925e60e59e293255"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr99-3-ribaforada-sastago",
+  "styleSHA256": "b7990cb0673ee317044f56d44a3bd102aee4bb23b8429a82e7421e5c76a862bc",
+  "terrainLockSHA256": "d9ae491a69b1f007aab51b6d06c087bffc2f5af97d3748ce7b20ea38d7ceeed8",
+  "validation": "validation.json"
+}

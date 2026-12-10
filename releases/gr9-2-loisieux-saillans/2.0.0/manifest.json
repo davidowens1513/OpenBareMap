@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR9 from Loisieux to Saillans, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 75436032,
+      "path": "releases/gr9-2-loisieux-saillans/2.0.0/maps/basemap.mbtiles",
+      "sha256": "20f83c02b4138fdfd443bca7667b511e9193b81b0544110d0db8754ddfa2f224",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "79f4a22b9aab91696b31bff92487d7c942ea391ae6c99e569664d408e353b89b",
+        "tile_count": 1807
+      }
+    },
+    "grid": {
+      "bytes": 614400,
+      "path": "releases/gr9-2-loisieux-saillans/2.0.0/maps/grid.mbtiles",
+      "sha256": "106abb98466b15cd7000571a1e1fc0a9770756a17a52ed0128be6fba3429d1b8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d1b418947593a4790d0506795274241d9d28440d5eab54a12ad72c94a386dc2e",
+        "tile_count": 1768
+      }
+    },
+    "hillshade": {
+      "bytes": 5185536,
+      "path": "releases/gr9-2-loisieux-saillans/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5e66fedca9f63d35426adf6055f4b5bc44b2401bf4559a85475a17459028c10b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a2322a63f265bf7b5fae437d0856a74579950decc31ccbd06a9e51a8adb98a0e",
+        "tile_count": 167
+      }
+    },
+    "topography": {
+      "bytes": 26222592,
+      "path": "releases/gr9-2-loisieux-saillans/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d679d1834a234ede766133e4769f5c4544ee03b8ad5ee88ceb5f19fb8711bf24",
+      "validation": {
+        "empty_tile_count": 41459,
+        "logical_tiles_sha256": "b17a5db5f24f9e22b411f6d0112bf56a09b010efdbb013c868cc898f40e275d4",
+        "tile_count": 46010
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25634816,
+    "path": "regions/gr9-2-loisieux-saillans/garmin/dist/OpenBareMap-Gr9-2-Loisieux-Saillans.img",
+    "sha256": "1ca16a57967a81306fe9d6e3488cb6853491d8666a459777845b62825352d123"
+  },
+  "geometryReport": {
+    "path": "build/gr9-2-loisieux-saillans-geometry/geometry-report.json",
+    "sha256": "a1eac6684d101faca3dd357740f518bdc68c7824eefc4473dc9e927e1bcd2b52"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 65629449,
+    "footprintSHA256": "f341958de7ae1f3d0fd344fd0be7e95a2cc01e10acbe384487003d03975200fa",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr9-2-loisieux-saillans/rhone-alpes-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "be05fbf83211fa66a20d865f82b8f77af7918ea23e1f70ffa869fc7b2f1af522",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/france/rhone-alpes-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 113094632,
+        "path": "regions/gr9-2-loisieux-saillans/android/OpenBareMap-Android.zip",
+        "sha256": "5fed290a427c73333d3ac3e212a75727742f55fa7afc8ec64e8d577b1dd2b3bf"
+      },
+      "checksumsSHA256": "dc0e20dea0368cc4d5c7a3677aa7c5c55e19ef5e0d31c6c6562660d857ea01d3",
+      "manifestSHA256": "ea57077f519721a84253c83df1bde698adf40b9eaeabebe4a2f7a2f3d7180997",
+      "path": "regions/gr9-2-loisieux-saillans/android",
+      "validationSHA256": "18626614f73a2933f67badd1931cab67c4e3c795c586d978f4e438835410f027"
+    },
+    "ios": {
+      "checksumsSHA256": "0102cb29fb6e2aa7faa246f8519f0d6923cf9c6627488bc89e0a0e689d05b5c8",
+      "manifestSHA256": "e1cc27f784f150bb4096b42c418e9a13c494dd4aa045d22be06fdd09b014a082",
+      "path": "regions/gr9-2-loisieux-saillans/ios",
+      "validationSHA256": "21d8499a3f1f6be49d6c24679b16cb1f36b514ab8211ea07b3aa6ebb7b281def"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr9-2-loisieux-saillans",
+  "styleSHA256": "b35f7612c0aa2eccfc6c3f738e0e0cc9097e39ca5e85c012edfbd2a48ac2683b",
+  "terrainLockSHA256": "0f23e2565fcdd0708be4bffb63d93233904427078d74d4c2260acb0b9b750290",
+  "validation": "validation.json"
+}

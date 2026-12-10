@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Thames Path from Thames Head to Woolwich, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 218300416,
+      "path": "releases/thames-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5758de86d941984cec30c8dd962ad62897364e5f0475dc9496eeefcfd919b76b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "31442b5069e7af9873b5006b427cb1aef9fad3714d3cd83651fe9f3a6eca4d37",
+        "tile_count": 3119
+      }
+    },
+    "grid": {
+      "bytes": 991232,
+      "path": "releases/thames-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "4a61b41f5a4d5f2c4b115e580b7d9e4533785d6fcf1f8de91c85a3dd1d219574",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b7d1e649615a5082e431443e277887287063eddac3446140d76ce48304e42c50",
+        "tile_count": 3037
+      }
+    },
+    "hillshade": {
+      "bytes": 6098944,
+      "path": "releases/thames-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a14372bcefc13ef4df0cb1c418babc7ab7197e886c9cbe17756f12f1c42d6069",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5e4717eff64df3cd4fa10ae682abfbe8cb6db4ee660ff8751b56911fd5dd6d5f",
+        "tile_count": 268
+      }
+    },
+    "topography": {
+      "bytes": 12980224,
+      "path": "releases/thames-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "36f397f41bcf512dbcb429e47a336e8ccf7346e2680bcc3d86dde12a123e0665",
+      "validation": {
+        "empty_tile_count": 56477,
+        "logical_tiles_sha256": "299492d4113003ca7cb5bd42017f20bf280ad0c809b9625ba8056b91c294303e",
+        "tile_count": 62958
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 56032256,
+    "path": "regions/thames-path/garmin/dist/OpenBareMap-Thames-Path.img",
+    "sha256": "7d52e4a8672d765377e2efa3e3a62e76a590c1fcc3f92d1e89ec0edbf5f0d914"
+  },
+  "geometryReport": {
+    "path": "build/thames-path-geometry/geometry-report.json",
+    "sha256": "db77f98f0214e443e3cf9dfe9579e183542d945868f0aa659f0b4f5e048ff891"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 211729783,
+    "footprintSHA256": "88a8ef7b43d0b7d3bbc466a4c5950b87b337822cc3ca2e95cc168748b56b2557",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/thames-path/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "c00ee9f8dec8fdc5390707e7804e72786a885e940c74ab1677479f4774bca259",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 245616745,
+        "path": "regions/thames-path/android/OpenBareMap-Android.zip",
+        "sha256": "44725b5f6a8f34220e370c3dc13223e8bbade8f7aaf2163af54daf4275dcf8ed"
+      },
+      "checksumsSHA256": "580c17038e0e69199f1ec5cecfba9d1eb2fa28e717d4edfa8ddbe58961bd1a81",
+      "manifestSHA256": "2b8da3dac5340ac66b9ed2da479be77b6bd7fcc23d27c6a09daddb39f1fee736",
+      "path": "regions/thames-path/android",
+      "validationSHA256": "9c6e2f5b0128ffc1744547e3377c234f00fbfbd55dc2ec8a6d469bf871781859"
+    },
+    "ios": {
+      "checksumsSHA256": "731f0f6dc08378add6028037450ab9fb8302ce6186ddd0c03eb02501a0b483a7",
+      "manifestSHA256": "c0dc56c3c0034338fd6481d61469dde5de57780924f084071f943ce9ac671279",
+      "path": "regions/thames-path/ios",
+      "validationSHA256": "79b749ec47148c1dc6412f843f1bd8b2bfece5ad1b9974526c736703ea26035d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "thames-path",
+  "styleSHA256": "20b9085d5f84c6f4fb4691f92cbb3bdbe08cb8645a4ab02943401856e8bcbe88",
+  "terrainLockSHA256": "c332cd991a64426693f02ff1cb97090e5b3e52443ffa6413e41b7541c097bb9d",
+  "validation": "validation.json"
+}

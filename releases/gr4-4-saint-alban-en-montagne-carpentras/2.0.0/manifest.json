@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR4 from Saint-Alban-en-Montagne to Carpentras, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 54779904,
+      "path": "releases/gr4-4-saint-alban-en-montagne-carpentras/2.0.0/maps/basemap.mbtiles",
+      "sha256": "06935bec2b518303ec31b3555a5b955abe61a56ee8fd7709a4faa6ff4fe7181d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9bee08170b8d924df6ca1c174c6dadbc81470862137e1e406770e389f27786ee",
+        "tile_count": 1862
+      }
+    },
+    "grid": {
+      "bytes": 634880,
+      "path": "releases/gr4-4-saint-alban-en-montagne-carpentras/2.0.0/maps/grid.mbtiles",
+      "sha256": "113690c4ffb21f3ce305ac7e292da12541f91c0e9f42a79e6056ebffb11718a6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "72cf492ae7dd0f04a89e415a242eab1762808ec799224aed6062085dc01ccfe9",
+        "tile_count": 1821
+      }
+    },
+    "hillshade": {
+      "bytes": 4972544,
+      "path": "releases/gr4-4-saint-alban-en-montagne-carpentras/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "1e046f08d0609a5fdbb3658e2f540d97120323ab3738010719087279fecfebd0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8255564f64079ec63d7a0df778d1aa5812ec85d8d65ed3070f0132b9d41da09f",
+        "tile_count": 161
+      }
+    },
+    "topography": {
+      "bytes": 21655552,
+      "path": "releases/gr4-4-saint-alban-en-montagne-carpentras/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "947c408a5744d93892d95889c52735cc9716e1a3f9421063eb51318b3eb4913b",
+      "validation": {
+        "empty_tile_count": 52216,
+        "logical_tiles_sha256": "67f2ff1ae61479cc391d6c826a383b4e1f370e45be9184c0499c5ce7393f4bab",
+        "tile_count": 57479
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20240384,
+    "path": "regions/gr4-4-saint-alban-en-montagne-carpentras/garmin/dist/OpenBareMap-Gr4-4-Saint-Alban-En-Montagne-Carpentras.img",
+    "sha256": "b45975aead9fcf415f7f63975ab4cf1fb8ad840e5d6bb1e87608abf463f055f8"
+  },
+  "geometryReport": {
+    "path": "build/gr4-4-saint-alban-en-montagne-carpentras-geometry/geometry-report.json",
+    "sha256": "83dfbb0d308e310ab2c36bb9bcc700a60ff773e17e4b276600ccb3aa825f5f42"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 61575993,
+    "footprintSHA256": "c45e37a4510b6728374e01a7467cc6c496609648636c774bb0ae8653db0e4990",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr4-4-saint-alban-en-montagne-carpentras/gr4-4-saint-alban-en-montagne-carpentras-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "a74a6953b8f7dc67a19181872853405da262bd2b231bee8126dac783874bf7af",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87677514,
+        "path": "regions/gr4-4-saint-alban-en-montagne-carpentras/android/OpenBareMap-Android.zip",
+        "sha256": "cc30b37f03877df0a7efacf07b0adadfbdf9bd949476f6a5afdcb67772890065"
+      },
+      "checksumsSHA256": "1f7279cd98753c9c98dc45daa545f82d7f3b833546e372a119a1876270b20658",
+      "manifestSHA256": "aadc7f8161f75b04eff306ae9e55de36545ec77fa0978d88185fdce6f341597d",
+      "path": "regions/gr4-4-saint-alban-en-montagne-carpentras/android",
+      "validationSHA256": "efa1c4ed9e4394dcfd2e2803a679d174debd6cc4db166e6c6436142905ce8194"
+    },
+    "ios": {
+      "checksumsSHA256": "12ecf5b872e1ad8f11fa8b0b37f2e721c2370b88192b9c280d96cce5fbda8cda",
+      "manifestSHA256": "2e8a5b3cbccd17cccb654ecadd46e9898d37aaa82ed4c317399ed36781b54426",
+      "path": "regions/gr4-4-saint-alban-en-montagne-carpentras/ios",
+      "validationSHA256": "d33880222a13e74e1641b5e71c91ce7a862252b14552a4134189f709f8cd35e1"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr4-4-saint-alban-en-montagne-carpentras",
+  "styleSHA256": "91116d048d22179b9da278742dd4ff137951e08b5db17f34236dc918fa5635d3",
+  "terrainLockSHA256": "c4912962ae9f294378046f2a60350fe069f49acb536cb0dcbf6052edaec7e123",
+  "validation": "validation.json"
+}

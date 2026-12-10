@@ -1,0 +1,34 @@
+{
+  "areaSquareDegrees": 0.41725451010811915,
+  "bounds": [
+    7.032430527710589,
+    48.43762760181581,
+    8.087212718665938,
+    49.144429123269305
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/gr53-vosges-du-nord/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 21994,
+      "path": "data/regions/gr53-vosges-du-nord/lorraine.poly",
+      "sha256": "067a3322b69f57a7c6d2f517bfc26d62a93fa9dcac30e34c2b427069ca265ed9",
+      "url": "https://download.geofabrik.de/europe/france/lorraine.poly"
+    },
+    {
+      "bytes": 9377,
+      "path": "data/regions/gr53-vosges-du-nord/alsace.poly",
+      "sha256": "6ecf690f0b640a855254f20450ea07456cb23248dedbb1f257302b70d29f1dc9",
+      "url": "https://download.geofabrik.de/europe/france/alsace.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "finish",
+    "island",
+    "middle",
+    "start"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "135aabcd00a1fb82ae08774d1b4f8bedaa27a07d5ee50bdfdc8316b8fcfc6031"
+}

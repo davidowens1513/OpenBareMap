@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -2.5664084447518185,
+    51.291390847775354,
+    -1.6351729398595003,
+    52.14744778430085
+  ],
+  "contextEnvelope": [
+    -2.5664084447518185,
+    51.291390847775354,
+    -1.6351729398595003,
+    52.14744778430085
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 34310,
+    "path": "regions/cotswold-way/garmin/render-coverage.geojson",
+    "sha256": "226374584d48aa70d696b19e2d6daa2578b9fd32c0382372ed6577b3ec3ad170"
+  },
+  "inputs": [
+    {
+      "path": "regions/cotswold-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "045ce0a440212c11e0cc0a160b911155862b2c4886bb61472bafe72c4ebc8719"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -2.3594749,
+      51.38136840000001
+    ],
+    "middle": [
+      -2.3587373840867367,
+      51.64128365948344
+    ],
+    "start": [
+      -1.780850700000001,
+      52.0506673
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "cotswold-way",
+  "transparentNativeMap": true
+}

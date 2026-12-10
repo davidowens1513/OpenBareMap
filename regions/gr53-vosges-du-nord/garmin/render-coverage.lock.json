@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    7.032430527710589,
+    48.43762760181581,
+    8.087212718665938,
+    49.144429123269305
+  ],
+  "contextEnvelope": [
+    7.032430527710589,
+    48.43762760181581,
+    8.087212718665938,
+    49.144429123269305
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 35360,
+    "path": "regions/gr53-vosges-du-nord/garmin/render-coverage.geojson",
+    "sha256": "9e22c9af8cee74a59587422b27a2709b72f8313bb88b52ff11c9790b5a9f54e5"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr53-vosges-du-nord/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f69fe80236ffc0f8f038b833a430dbc6dc8aa0e57deada3bf8f9b0d19c64dce1"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      7.1678354,
+      48.527571300000005
+    ],
+    "middle": [
+      7.3440719691361895,
+      48.72995062956927
+    ],
+    "start": [
+      7.945018800000001,
+      49.03381050000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr53-vosges-du-nord",
+  "transparentNativeMap": true
+}

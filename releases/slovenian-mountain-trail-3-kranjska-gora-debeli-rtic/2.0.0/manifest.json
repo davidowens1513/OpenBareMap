@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Slovenian Mountain Trail from Kranjska Gora to Debeli Rti\u010d, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 108716032,
+      "path": "releases/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5947d5dba4916c084da57567880b97a82a6b0851ec4ad2e848b92005cc3b56cd",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "19c8923abfa118afce1535e33da961a991f3f7822bd5c8eb58bc5269785bef94",
+        "tile_count": 2050
+      }
+    },
+    "grid": {
+      "bytes": 700416,
+      "path": "releases/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/2.0.0/maps/grid.mbtiles",
+      "sha256": "5e698608f21707e365171e82f3a05557b15dd403ec593240c68084de77f7015d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c12d214519806d41066ceee188191ad9c78f2e40cede4a08576892ebf7d78838",
+        "tile_count": 2060
+      }
+    },
+    "hillshade": {
+      "bytes": 6074368,
+      "path": "releases/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2fd3d521699a46cd9a0d457851da7ee41f0bec47e12bb76fe32d90e4e3224fd7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6565d18cdff5cba42529730990cae1e3d645680858812b2bfc83465dee7b83d6",
+        "tile_count": 174
+      }
+    },
+    "topography": {
+      "bytes": 37175296,
+      "path": "releases/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "61b571e0699d933ac93fb31ef75bf466ded141ff72509c531d67de12e8dc5af1",
+      "validation": {
+        "empty_tile_count": 52005,
+        "logical_tiles_sha256": "4c2a65a7aa8029c172a1e1e9caf279597d2f0682fe4a37f1950f76f83baffd96",
+        "tile_count": 57501
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 41728000,
+    "path": "regions/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/garmin/dist/OpenBareMap-Slovenian-Mountain-Trail-3-Kranjska-Gora-Debeli-Rtic.img",
+    "sha256": "5f0d92ff6dac1679570112d75bdfff0814ba5327e2e5d4d5d5f4f8f7e0ac82a0"
+  },
+  "geometryReport": {
+    "path": "build/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic-geometry/geometry-report.json",
+    "sha256": "3e505cee927429a2b976416e9dbd1f6485ec58a2679663495892c5a6aceb2116"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 62523958,
+    "footprintSHA256": "2c28f9bc00fa7c72e9c48706927fd84dc59a39bc39a2371a8105a71fad6a06e3",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/slovenia-261206.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-06T21:21:20Z",
+    "sha256": "15e820ab9fc5a1a11f1384acf5feda6c070262807f37f7ccc98fff22bb850f75",
+    "snapshot_date": "2026-12-06",
+    "url": "https://download.geofabrik.de/europe/slovenia-261206.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 159406385,
+        "path": "regions/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/android/OpenBareMap-Android.zip",
+        "sha256": "a8e27e795c5355cfffa2fbecc03247d185f86f2c372e7a1c1eaf4b53ed52b311"
+      },
+      "checksumsSHA256": "854ff4eedf19dc52df34c57719c8bc5095b63e27f53d7044f543c8aa5389c3b4",
+      "manifestSHA256": "aea94694437ad78194e66a5d43bfb1a35ae0285a165c17635e1d318cc4654f89",
+      "path": "regions/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/android",
+      "validationSHA256": "a55023b94cf10a108f36694298ab49041cf8ca3f347ac0f12b5291258fdb8ac3"
+    },
+    "ios": {
+      "checksumsSHA256": "8dba22f9d35bf26174e8222692b8c1aec243b36651f9f315f5e040d5fe7632c0",
+      "manifestSHA256": "ebf5b52d5b65c14c33bf273ffaa5ea3fe122e213528fb5201afe6a908f40605f",
+      "path": "regions/slovenian-mountain-trail-3-kranjska-gora-debeli-rtic/ios",
+      "validationSHA256": "6ecd6775bf768ee207c5d7db444c0cf56ec09f9eb77494daa73baa262bc87318"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "slovenian-mountain-trail-3-kranjska-gora-debeli-rtic",
+  "styleSHA256": "6af8c1d60484c97f4d67b3b68b8e1016f0f59c494643ddd888870b759bf585ae",
+  "terrainLockSHA256": "02464cbc74d1526cc91f87e13d3131011daaee95d7ee4b95658bfb04ef0afd3d",
+  "validation": "validation.json"
+}

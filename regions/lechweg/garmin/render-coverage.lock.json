@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    9.867427058548449,
+    47.081428369967426,
+    10.863204452229146,
+    47.65322119249113
+  ],
+  "contextEnvelope": [
+    9.867427058548449,
+    47.081428369967426,
+    10.863204452229146,
+    47.65322119249113
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 35602,
+    "path": "regions/lechweg/garmin/render-coverage.geojson",
+    "sha256": "1a9865ce10e8bcb4556ed46eeb1b77b84d1489455f1a864a0aa11bb42476f7b4"
+  },
+  "inputs": [
+    {
+      "path": "regions/lechweg/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f73d32ee77f0a4169f2f7a1025d3cf99df8b1c8983d1a5a00383f60c13c7360c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      10.7000289,
+      47.563324400000006
+    ],
+    "middle": [
+      10.270826938240777,
+      47.24595606930457
+    ],
+    "start": [
+      10.0038612,
+      47.1732416
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "lechweg",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    2.55060364671721,
+    43.4200532655185,
+    3.9636711820591626,
+    44.65142850584862
+  ],
+  "contextEnvelope": [
+    2.55060364671721,
+    43.4200532655185,
+    3.9636711820591626,
+    44.65142850584862
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 62626,
+    "path": "regions/gr7-france-4-mende-courniou/garmin/render-coverage.geojson",
+    "sha256": "8df2974b1ac8a909df1e6030da937e2c68dc24c7194c55a70967c79550ca9aed"
+  },
+  "inputs": [
+    {
+      "path": "regions/gr7-france-4-mende-courniou/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "17bedb2f19bdc5507a54ce5b5dd11b18b630eba8c671ae3830d6659310d66942"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      2.6742643,
+      43.51006139999999
+    ],
+    "middle": [
+      3.5164278071232937,
+      43.88675833065899
+    ],
+    "start": [
+      3.7409727,
+      44.56143899999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "gr7-france-4-mende-courniou",
+  "transparentNativeMap": true
+}

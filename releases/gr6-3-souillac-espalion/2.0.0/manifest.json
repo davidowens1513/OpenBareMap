@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR6 from Souillac to Espalion, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 43286528,
+      "path": "releases/gr6-3-souillac-espalion/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2f1910bffbb5b063b464f42e69e9a470156f645f856e86c378a732e299e92382",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d52ebb555770835b2b81c87d7a989d9402e0ee66c476b4fcec3f65106d62587e",
+        "tile_count": 1533
+      }
+    },
+    "grid": {
+      "bytes": 507904,
+      "path": "releases/gr6-3-souillac-espalion/2.0.0/maps/grid.mbtiles",
+      "sha256": "5fabc475106d7f5d4e62d343bcae58d25005193650800196a876850afecb70d2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d65414032d4711ac23cd7122a70ce89ac2189fd015451064e1d2021f3fe32c9d",
+        "tile_count": 1484
+      }
+    },
+    "hillshade": {
+      "bytes": 4218880,
+      "path": "releases/gr6-3-souillac-espalion/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4e86b05e3948688d1273818c04c3fbf545185a88566d936f7fe81281ff135dc4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "12dec40ebddeb91f1d927e37640548e5a1075f0476d269fcffde1f2724b8f36d",
+        "tile_count": 143
+      }
+    },
+    "topography": {
+      "bytes": 17514496,
+      "path": "releases/gr6-3-souillac-espalion/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5252d8400f91345bf48a0a1b16acbf3f9a511ea555c9bfd11a0f0d2a6d7e9ccf",
+      "validation": {
+        "empty_tile_count": 42941,
+        "logical_tiles_sha256": "05eb812e5a8ef50e1eb40cc7c82035bd511bc7eec2d804f6574b9bd0f4b66d29",
+        "tile_count": 47292
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17313792,
+    "path": "regions/gr6-3-souillac-espalion/garmin/dist/OpenBareMap-Gr6-3-Souillac-Espalion.img",
+    "sha256": "4caecce6a13977a15a134293d7100f59ecd334ba5cdbc048743dcde467506d61"
+  },
+  "geometryReport": {
+    "path": "build/gr6-3-souillac-espalion-geometry/geometry-report.json",
+    "sha256": "ca9122ce3082b0b2dc63d08232bd22b7b365a76f53a6d5d27a6c28b2060f5503"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 34447775,
+    "footprintSHA256": "2e6c6cab8b795f9492f8f3eec4df4c7d81538616a1b774942326afa793f7dbe8",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr6-3-souillac-espalion/gr6-3-souillac-espalion-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "2cac37705024e20f8051616f2fd0f9c31a5403e4292adc4cc1efd43acea0c99f",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 70619464,
+        "path": "regions/gr6-3-souillac-espalion/android/OpenBareMap-Android.zip",
+        "sha256": "686852dc6df757797592698faad77b77181fe6c7266e9344c05aac48110b771f"
+      },
+      "checksumsSHA256": "526d65dd69b15841e150e443ecc069c1dcd6d7064e110a1331ab64b385f58dcb",
+      "manifestSHA256": "435d5194b661396a6230b4cfc7df5512550b2e4acb34dc3405f875c98620d08b",
+      "path": "regions/gr6-3-souillac-espalion/android",
+      "validationSHA256": "fe44608980757bc0e95b08094e62ad53bc01c0ff9cfb208abeeefc62ea27801e"
+    },
+    "ios": {
+      "checksumsSHA256": "ce6073185b3e6dbb280463b1bf4c2bfc3abc6fc05cdb3172a324bb0e6de62d6c",
+      "manifestSHA256": "6a423c89333d280a0d0d3c862fe0db3376def9172747fdf8bbbec55a4b5d1c98",
+      "path": "regions/gr6-3-souillac-espalion/ios",
+      "validationSHA256": "dc7ad60f2284afd175cef7c3de3687ff6be58d2e33307ca0b4e8724435a65f49"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr6-3-souillac-espalion",
+  "styleSHA256": "4397048db4bbdb27137b365ee7f8da871eaf8394399ccd858b2e3a23cbba255c",
+  "terrainLockSHA256": "7d2f8045d97091baa68d54aa199c22f3845bae72e93c4e7826008d83dae358fc",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR99 Camino Natural del Ebro from Fontibre to Briones, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 42852352,
+      "path": "releases/gr99-1-fontibre-briones/2.0.0/maps/basemap.mbtiles",
+      "sha256": "397f7a70a6e6a7fcf859b29589be4dc594d6d1154bac53ef033425b4a6ff6965",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "951d7dd667c9ab8ec40ac1977e36d5c2a2796d12cc7c89e85a335fcf6aee83b7",
+        "tile_count": 1823
+      }
+    },
+    "grid": {
+      "bytes": 618496,
+      "path": "releases/gr99-1-fontibre-briones/2.0.0/maps/grid.mbtiles",
+      "sha256": "b6dc7c4538fe5b5fe9b8cb9e5b0165d9a267726b99f80bbbf19866649a0959ed",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5717907b1654fb64cb9ec1b7a9936f1c1569f329f53c88dc60175d416d4fdba6",
+        "tile_count": 1789
+      }
+    },
+    "hillshade": {
+      "bytes": 4759552,
+      "path": "releases/gr99-1-fontibre-briones/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5d44c8cf77164aa0e4af9980149c8b533b6540061873a2733dd51f51c8b760e0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1d5fbcee8ae9610d0ae60b0b1cadacecef202a583b41c6ebdcc3621db546fa62",
+        "tile_count": 171
+      }
+    },
+    "topography": {
+      "bytes": 19746816,
+      "path": "releases/gr99-1-fontibre-briones/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e10234996f03be5afe54a97099df350db047d32c172fc0eecc497c8ce15d9d9f",
+      "validation": {
+        "empty_tile_count": 46444,
+        "logical_tiles_sha256": "eacf867cfc38e69ade0a884c5af207de13959c090c6a87874a390416cd8db88a",
+        "tile_count": 51309
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17913856,
+    "path": "regions/gr99-1-fontibre-briones/garmin/dist/OpenBareMap-Gr99-1-Fontibre-Briones.img",
+    "sha256": "d6b8fb7dab8776d6e3c740464b1f00ca5e468ea3e38ee4470a89d3209ce79a57"
+  },
+  "geometryReport": {
+    "path": "build/gr99-1-fontibre-briones-geometry/geometry-report.json",
+    "sha256": "ae7883064f30a134b08ea07407fe0065fceb8c762005e1fb83bcce6540372873"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39057761,
+    "footprintSHA256": "3e1a1c5c74cfd6f85ef387c1010706c290b138233ed6c928a59889564eb40126",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/gr99-1-fontibre-briones/spain-261122.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-11-22T21:20:48Z",
+    "sha256": "74af31c30061ace4fa080e500cf505e5e358ee77230bdd0dfa732dbbf8a77476",
+    "snapshot_date": "2026-11-22",
+    "url": "https://download.geofabrik.de/europe/spain-261122.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 73667561,
+        "path": "regions/gr99-1-fontibre-briones/android/OpenBareMap-Android.zip",
+        "sha256": "02d2a62b13982313814a685549ea0ac72a5e768b850f329bcb85bfbd07caca92"
+      },
+      "checksumsSHA256": "80644fce42cf77242eed4e5116d3cf6054b27397f6b19724b0e886146b1ee06e",
+      "manifestSHA256": "c2f54e132ce12e936a2d40389a56aa59c4810e3cae20551e4ab31e2be41e8d22",
+      "path": "regions/gr99-1-fontibre-briones/android",
+      "validationSHA256": "28427bb3de118efd4df214e1e8c1e8b13a166064c52407b98694e2d6e95b88ac"
+    },
+    "ios": {
+      "checksumsSHA256": "07b1d5174fdb70f168bd38d5f0526acd814a328570f76a999e4c1d8c5df4fafe",
+      "manifestSHA256": "1253376bb2b28e8a31b4abdd3e57281cb90fd8e07081ad2112c1400c0d90a9e7",
+      "path": "regions/gr99-1-fontibre-briones/ios",
+      "validationSHA256": "34527681c14da6c7ad17389e4f5bf1e5a17068739ae7a1cc40ec413c18a49a3a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr99-1-fontibre-briones",
+  "styleSHA256": "0b6ba8386acc68cbfe52e6ab4d854b5f6fec6aef727f2ccc2dc9c74613dc685f",
+  "terrainLockSHA256": "37666ff7ac16a5ee64f50fe50b2ca2e96117f84acf8d0d07f1d5a0fc4eab28c2",
+  "validation": "validation.json"
+}

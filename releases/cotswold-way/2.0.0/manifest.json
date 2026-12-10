@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Cotswold Way from Chipping Campden to Bath, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 54071296,
+      "path": "releases/cotswold-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1403ac7f97dddc36428af18d00e5c30789856accc4d8e1a587c9d8cf9c43f4d7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d73133c1691bc1a4066ce784a9e6686fd594c6244762b62e570229284a8ad182",
+        "tile_count": 1633
+      }
+    },
+    "grid": {
+      "bytes": 503808,
+      "path": "releases/cotswold-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "9caff43cccfacf2fcacfa46ebdf15a07c3ae23071a79814c3932811cd31f9a7d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bd4b0c2768a5fc40e3907d87df190f1a852c1f6515eda81e92a020135b12d503",
+        "tile_count": 1585
+      }
+    },
+    "hillshade": {
+      "bytes": 3104768,
+      "path": "releases/cotswold-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0a278d7c4d1fe9b3555ddba9969df1485610b040468257b1d7ed1cbf03ca599c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "890cdc6f714d9609a52de046931a838bdc238bb84ae76e28abd4e6dc364ef37a",
+        "tile_count": 142
+      }
+    },
+    "topography": {
+      "bytes": 9752576,
+      "path": "releases/cotswold-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ecc2c2a2df99107d49a495c230c87f2190bd419f448759287362653b58d52ab9",
+      "validation": {
+        "empty_tile_count": 55773,
+        "logical_tiles_sha256": "5bbb7e9af18a110d5813d8834a2096359bcbb9fa97f7da6756ca8dac4fe1d1b7",
+        "tile_count": 60945
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16304128,
+    "path": "regions/cotswold-way/garmin/dist/OpenBareMap-Cotswold-Way.img",
+    "sha256": "997f1653064132b0da1466a2315c9d397600410f73b8db1089586096c4b6fc43"
+  },
+  "geometryReport": {
+    "path": "build/cotswold-way-geometry/geometry-report.json",
+    "sha256": "56b4f5da768548e016cabb51aa6ebad4984e35309c27e9049aeb281155eb8997"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 61905019,
+    "footprintSHA256": "045ce0a440212c11e0cc0a160b911155862b2c4886bb61472bafe72c4ebc8719",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/cotswold-way/england-261205.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-05T21:22:02Z",
+    "sha256": "e3c2520eb304b8c71fa96733cf664705d0e49848e13015469c8a68f00d7b3eb9",
+    "snapshot_date": "2026-12-05",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england-261205.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 73062744,
+        "path": "regions/cotswold-way/android/OpenBareMap-Android.zip",
+        "sha256": "5dd61f7c8b6350fc4e80213ebb89a61945bbc419e5803f62d365663322472a72"
+      },
+      "checksumsSHA256": "bcf0f627b6d08ee40b2cf0d4eaf1276569e3d2b151ce8bd20f808eb681895240",
+      "manifestSHA256": "4281d5594a03cb4335afe349d707c2a0cd50172843114162b1f8c6f662a66cd0",
+      "path": "regions/cotswold-way/android",
+      "validationSHA256": "1a0ba01b0e98c5bbdc90578f79f2c87e10793ea62179a61750a144c2eadc6d92"
+    },
+    "ios": {
+      "checksumsSHA256": "b7522419f427974666eb32b6be7ee22740b3e576d8e6589fa8988397207ba9bc",
+      "manifestSHA256": "bb6e14f9ce5247a6c321d3ae7794eabb4671742a8d6449f3e93918ea165afa3d",
+      "path": "regions/cotswold-way/ios",
+      "validationSHA256": "89dfc5aa9065651bda7f063d4027fada62134d7831d672f33c8b28063f89ea5a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "cotswold-way",
+  "styleSHA256": "7f63dfcae31e865c1cd5383e2c83ad1e177c85e55653658cab713bb688e36b08",
+  "terrainLockSHA256": "2ba9994984121e9634461c7292549d911fd3879796c7bad70f493d48d306a908",
+  "validation": "validation.json"
+}

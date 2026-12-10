@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "GR4 from Abjat-sur-Bandiat to Pontaumur, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 53219328,
+      "path": "releases/gr4-2-abjat-sur-bandiat-pontaumur/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0613cda9a667607e6044879bc6e0f6e79d48ffa8e37552a3a5700374c2b4c433",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9f36e797973883de6715544f4782ed435b00375bf574d5434fc8242dd25a69cc",
+        "tile_count": 2321
+      }
+    },
+    "grid": {
+      "bytes": 770048,
+      "path": "releases/gr4-2-abjat-sur-bandiat-pontaumur/2.0.0/maps/grid.mbtiles",
+      "sha256": "69ba492a1f7afeee1781102b3979a95c976647a19922778d5c2790772cd32760",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a96c200c1ea8d632867362f6fbc1139747496daba87ebfb52ed8d00f6ff028e7",
+        "tile_count": 2263
+      }
+    },
+    "hillshade": {
+      "bytes": 6373376,
+      "path": "releases/gr4-2-abjat-sur-bandiat-pontaumur/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "831d96b18f8b897de7ff4b3a1a3a60f7783d5c7f3448ae4ff0b17d741f26ea97",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21948b7c1cec3bd88077ad6f6b8734a4e0c6d0fbcabfba47bf9a3a4feb34d2bb",
+        "tile_count": 201
+      }
+    },
+    "topography": {
+      "bytes": 21852160,
+      "path": "releases/gr4-2-abjat-sur-bandiat-pontaumur/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b8a9393d73ed47bfbf1c1954e2cb24997d54cce4dafc3d268275d4645dbc5b12",
+      "validation": {
+        "empty_tile_count": 73298,
+        "logical_tiles_sha256": "a64742d38d3811eee8c819fa66e797462a9b665114b9bd25e03b5b2a49cc12dc",
+        "tile_count": 80670
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 24530944,
+    "path": "regions/gr4-2-abjat-sur-bandiat-pontaumur/garmin/dist/OpenBareMap-Gr4-2-Abjat-Sur-Bandiat-Pontaumur.img",
+    "sha256": "d417dc780b8de8c14848a9bd5a4c098e8a470ce26b8161cdf1e0226664744a60"
+  },
+  "geometryReport": {
+    "path": "build/gr4-2-abjat-sur-bandiat-pontaumur-geometry/geometry-report.json",
+    "sha256": "a816ab9aad937869038b8ecedf4cfed2e7d0c8fcc3d21984179d953187493ed5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 41852323,
+    "footprintSHA256": "b44856be6d809660030d257e14578139338975ce3768e63d924627d9a3459f6c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/gr4-2-abjat-sur-bandiat-pontaumur/gr4-2-abjat-sur-bandiat-pontaumur-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "e9574799d3342dbfc19d21dbf5d5ecb7cf76bf8a442b4269c424dfc50561b395",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87829167,
+        "path": "regions/gr4-2-abjat-sur-bandiat-pontaumur/android/OpenBareMap-Android.zip",
+        "sha256": "bcf43bdf0135c515bef64f3f67f11f0645bff90f95cdecca39806a422fe9182a"
+      },
+      "checksumsSHA256": "380e4fc7d90f4e1950ed29f5c08fa96347dd941de91eeb72d1dd6390c164e577",
+      "manifestSHA256": "980f7b4dad5cb6d19b669be488c63ef80e0a42121f786467ead804cb9c968af3",
+      "path": "regions/gr4-2-abjat-sur-bandiat-pontaumur/android",
+      "validationSHA256": "be0a5c1078c6a8ce7fb94ace80b44d2f2cb1a089f690c398ba4954a55a8b9e06"
+    },
+    "ios": {
+      "checksumsSHA256": "5a3add475efb2212906a97a01ddb6537fcd5d6971e24770da84a23bb838cb2b5",
+      "manifestSHA256": "3ba274b22d785a1b137b838e7a34d4e81fa34ee4da97af362ece2e83778ff29f",
+      "path": "regions/gr4-2-abjat-sur-bandiat-pontaumur/ios",
+      "validationSHA256": "1f912301eb5aa086fca255167ef1a34f1c274bbd475abcef4cb6ba157bbb06b3"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "gr4-2-abjat-sur-bandiat-pontaumur",
+  "styleSHA256": "a913a9f47a08f23147b519cb6ba51dcc787a639adfc98f494bda69f73ad8f440",
+  "terrainLockSHA256": "acd20a065c23acd1627d042673e69278e4de3c93f9c298aae95a26ef3c69c67c",
+  "validation": "validation.json"
+}
