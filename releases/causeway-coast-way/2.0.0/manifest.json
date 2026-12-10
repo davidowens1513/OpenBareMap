@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Causeway Coast Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5836800,
+      "path": "releases/causeway-coast-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1344d499ef94eeac60bebe5f8f1f945a5baba15acbbb917008312b8a71ecf513",
+      "validation": {
+        "empty_tile_count": 266,
+        "logical_tiles_sha256": "1f6259e895c890911d64cd3bc5c5e4962cc88eea32da3d2eb2f0c63611fdaa11",
+        "tile_count": 839
+      }
+    },
+    "grid": {
+      "bytes": 270336,
+      "path": "releases/causeway-coast-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "e6ea78587bbd13ac591ef62e1ca7a7fc3be10623df7c5337b3bb06bd6c742a0f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d114df875f274690658d235157dbaa8b01adfe6903b29d1c32c17e6943b22a4e",
+        "tile_count": 820
+      }
+    },
+    "hillshade": {
+      "bytes": 921600,
+      "path": "releases/causeway-coast-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5c6294c04752d3afe440bcb9e73b57776a44d0d6e4ea541f8189b153faa1cdcb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f29d366ec440e3cb48c6b07e41bec92cd75bfa3b77c60658d9408075b0fbed5d",
+        "tile_count": 77
+      }
+    },
+    "topography": {
+      "bytes": 4673536,
+      "path": "releases/causeway-coast-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "daf5fb2b7902289736f74af403cd138a5a96398c36db51ef969ebfa6e43917b7",
+      "validation": {
+        "empty_tile_count": 24407,
+        "logical_tiles_sha256": "1264cfc669f6719836db7e5d4e364e242dbfa5decf864de3689220873b492f16",
+        "tile_count": 26640
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2160128,
+    "path": "regions/causeway-coast-way/garmin/dist/OpenBareMap-Causeway-Coast-Way.img",
+    "sha256": "b3ddbcecc378d92c14b2e1d288c5cadf243247417549d717d4868b5dabf957a2"
+  },
+  "geometryReport": {
+    "path": "build/causeway-coast-way-geometry/geometry-report.json",
+    "sha256": "aa7bedf4d1f8d01a25ba04bfe41f11b9c5bae2956cedff5f487ca6dca269f4aa"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8594274,
+    "footprintSHA256": "184463267e60837ba6798507db7dfdb1aa39eca207d749741da41f34d84a3b75",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/causeway-coast-way/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "9d08b01dcbbd7066093759639bfb06383a54076122b53379e7ea31d8b67e6fae",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 18188352,
+        "path": "regions/causeway-coast-way/android/OpenBareMap-Android.zip",
+        "sha256": "3b812a0854fe85202e4db017cdecb651b1c009d30851cf570b1746b280780c31"
+      },
+      "checksumsSHA256": "33ea619c8b1421dfeb3c7dfcc5b968d7c59912145735eae3bcc68c1334d1c8b9",
+      "manifestSHA256": "0b6ef0c1fd70b82967e8839e9bdf581025baf9ba3f9473d3e15d3013629c59d2",
+      "path": "regions/causeway-coast-way/android",
+      "validationSHA256": "78aaf332775c95c9576569c9748ca99207334c5dc4d1407f7e394547369f9ea9"
+    },
+    "ios": {
+      "checksumsSHA256": "afdfd0ba03198178b671acc695eb6cffda4018f0a1eff0ba8bb6ca270c4423f9",
+      "manifestSHA256": "fcef880f5a3163996982c691e6959f8ead38a322e4d32486e174f8f3b488d6fb",
+      "path": "regions/causeway-coast-way/ios",
+      "validationSHA256": "9079b66a9f45fe0f9af5430b1758026e47630c3941a0c189774701b778ec3a8c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "causeway-coast-way",
+  "styleSHA256": "f6d7a8a839cd1f5276af015d261e1d7761af9321f6b592dc4822db5a8d652f4a",
+  "terrainLockSHA256": "4e36b901d087639bba812713b75956d230733711afa2b340e9615bb45981f7ac",
+  "validation": "validation.json"
+}

@@ -16,7 +16,7 @@ from regions import (APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      SOUTHERN_UPLAND_WAY, ST_OLAV_WAYS, TE_ARAROA,
                      TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      US_PARK_REGIONS, VIA_ALPINA_RED_TRAIL, VIA_FRANCIGENA,
-                     WALES_COAST_PATH, profile)
+                     WALES_COAST_PATH, WESTERN_WAY, profile)
 
 
 VIA_DE_LA_PLATA = (
@@ -352,6 +352,18 @@ MAP_SETS = (
         'packageName': 'Southern-Upland-Way',
         'packageVersion': '1.0.0',
         'packages': package_urls('southern-upland-way', 'Southern-Upland-Way'),
+    },
+    {
+        'slug': 'western-way',
+        'title': 'Western Way',
+        'kind': 'Route set',
+        'flags': '🇮🇪',
+        'country': 'Ireland',
+        'description': 'The Western Way from Oughterard through Connemara and County Mayo, presented as separate Galway and Mayo route editions.',
+        'members': WESTERN_WAY,
+        'packageName': 'Western-Way',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('western-way', 'Western-Way'),
     },
     {
         'slug': 'uk-national-parks',

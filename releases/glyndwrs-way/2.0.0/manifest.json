@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Glynd\u0175r\u2019s Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 20750336,
+      "path": "releases/glyndwrs-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c4fa8fb7bda6ac309298086ab194408647ca03d42ef3031a64d864fb8176dea5",
+      "validation": {
+        "empty_tile_count": 74,
+        "logical_tiles_sha256": "060f509e91eff7002e8cd281143672a8ad908e66809327cba3ab00fd3d8471f5",
+        "tile_count": 2060
+      }
+    },
+    "grid": {
+      "bytes": 630784,
+      "path": "releases/glyndwrs-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "220c5f4129bd2f2b497b272a0491e9b23bb80da54139d12a24472057af358110",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6be38d0cbfff4d4e7b8b2eb93e31ba4b38c7dd5f84f7f81bc5776cad91bfb0a0",
+        "tile_count": 2028
+      }
+    },
+    "hillshade": {
+      "bytes": 4837376,
+      "path": "releases/glyndwrs-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d6869fcfe2b5bc51b05edb86eb9ddec26ba949fa6b7569572eae56804ef10092",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d140fa1c18f5f36ab1fe9f840f4861291b8ee68580394bae6d04901d9291fcdc",
+        "tile_count": 168
+      }
+    },
+    "topography": {
+      "bytes": 17149952,
+      "path": "releases/glyndwrs-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "efbba81822727ec0a9e0aac5e0a04aaf0d629a3ee7a02b9914aa4efae2d9cf11",
+      "validation": {
+        "empty_tile_count": 41519,
+        "logical_tiles_sha256": "2ecedbd0382989004ea46c3795007319ac375643321a76c6b597717dbc95d932",
+        "tile_count": 46300
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10649600,
+    "path": "regions/glyndwrs-way/garmin/dist/OpenBareMap-Glyndwrs-Way.img",
+    "sha256": "22bd64b709489da0168b12083386f64c48eb9e68ad554da3598fc5e230de2454"
+  },
+  "geometryReport": {
+    "path": "build/glyndwrs-way-geometry/geometry-report.json",
+    "sha256": "84943d82082552f15d815a32dab3d9104997254c93dd4970dc99905fb8a2094d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16300999,
+    "footprintSHA256": "98508471dada4641ea98a1601dca45e9913dd5d4650cc670621127f2a50cd27b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/glyndwrs-way/wales-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "17296374cd1bf69f0f8917e77349b478f18729389f10fd46a0aa65694d050e63",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49313992,
+        "path": "regions/glyndwrs-way/android/OpenBareMap-Android.zip",
+        "sha256": "33b22e7fa63dee41cb430354de100924f1aefa457e4407fb87b3373b28933838"
+      },
+      "checksumsSHA256": "6ae8f358f4fe6c5df3d9bbf43a8d4ce03d4980189fb4e6fc96453c339e6d3c96",
+      "manifestSHA256": "ec422ca5da4869a8796864518d72da9523c6730036d999d14d3f2b3ddb532a0f",
+      "path": "regions/glyndwrs-way/android",
+      "validationSHA256": "f4e26f231ed0c37efc2e0395a6ef42dbf727f3ecf7dd52efd061ff5af5cdb0f9"
+    },
+    "ios": {
+      "checksumsSHA256": "3cd8d1f33a0843c9bc70be48d0fa2565a6487060af88a91cdee099cef6fe5410",
+      "manifestSHA256": "87355573ab0608b0446b7c274db912e6a254e6347d9e933dffc41ed4faedfa1a",
+      "path": "regions/glyndwrs-way/ios",
+      "validationSHA256": "727bf283313f6658bb7edddf5f51eab00b9f66ff412d65e610369ca2e5caf34f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "glyndwrs-way",
+  "styleSHA256": "c944abc4d3cc19df21f90ce959ee7de8cbc48e4d2f41fa280289248ca01a7179",
+  "terrainLockSHA256": "5af272862546fcd1f912de57e3bc2354e880fc25cf55f53a49f85c36dd60ad7f",
+  "validation": "validation.json"
+}

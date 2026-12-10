@@ -12,6 +12,7 @@ from openbaremap import ROOT, digest
 from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      GLOBAL_GAP_MAPS,
                      GR_PRIORITY_ROUTES, NEXT_GR_ROUTES, SPANISH_GRS,
+                     IRELAND_UK_TRAIL_TRANCHE,
                      ITALIAN_ROUTE_TRAILS, SENTIERO_ITALIA,
                      NEXT_EUROPEAN_ROUTES,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
@@ -875,6 +876,19 @@ for _region in BRITISH_LONG_ROUTES:
     SPECS[_region] = {
         'labels': _labels, 'road_refs': (), 'coast_only': True, 'scale': 20,
         'route': f'regions/{_region}/camino-route.geojson',
+        'route_label': _edition['routeOverlayLabel'],
+    }
+
+for _region in IRELAND_UK_TRAIL_TRANCHE:
+    _edition = profile(_region)
+    _labels = [(key, 10 if index % 2 == 0 else -150, -12 if index % 2 == 0 else 24)
+               for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]
+    _west, _south, _east, _north = _edition['bounds']
+    _width_km = (_east - _west) * 111.32 * math.cos(math.radians((_south + _north) / 2))
+    _scale = min((5, 10, 20, 30, 50, 100), key=lambda value: abs(value - _width_km / 5))
+    SPECS[_region] = {
+        'labels': _labels, 'road_refs': (), 'coast_only': True, 'scale': _scale,
+        'route': f'regions/{_region}/trail-route.geojson',
         'route_label': _edition['routeOverlayLabel'],
     }
 

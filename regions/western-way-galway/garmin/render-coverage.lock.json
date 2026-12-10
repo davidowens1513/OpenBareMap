@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -9.92961508191605,
+    53.33758031340383,
+    -9.166699956631017,
+    53.703266280837404
+  ],
+  "contextEnvelope": [
+    -9.92961508191605,
+    53.33758031340383,
+    -9.166699956631017,
+    53.703266280837404
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 21508,
+    "path": "regions/western-way-galway/garmin/render-coverage.geojson",
+    "sha256": "fb3c437ac4adb2a0d1a5443eebd38a1243b17c429df7d87bc7dfcecf8fce0feb"
+  },
+  "inputs": [
+    {
+      "path": "regions/western-way-galway/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f96259e3b2bb92be92307267a39b0dceb813470f1aee25ddceb2686d38bad678"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -9.3192407,
+      53.4285661
+    ],
+    "route-2": [
+      -9.5640481,
+      53.511292700000006
+    ],
+    "route-3": [
+      -9.6941091445622,
+      53.59602845577364
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "western-way-galway",
+  "transparentNativeMap": true
+}

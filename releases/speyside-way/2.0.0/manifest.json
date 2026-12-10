@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Speyside Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16207872,
+      "path": "releases/speyside-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b5b5a057242bfbe7b94cef15176feb18d3d77cd2ad6e21376c687fe0f8b2a748",
+      "validation": {
+        "empty_tile_count": 163,
+        "logical_tiles_sha256": "853e4dbe5143337e3f34c38da65455c479d5d790b20a7b6bd0f2b1407e9d90a1",
+        "tile_count": 2433
+      }
+    },
+    "grid": {
+      "bytes": 696320,
+      "path": "releases/speyside-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "7dba0346c7a7ba19944fdcc6c143dc6de7280675d58c69c8980d5d436d5ce129",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "43fd306d957e3fdd9ac0346cfb35608e6cf42cbf8e886973dee4a23a330cdaec",
+        "tile_count": 2376
+      }
+    },
+    "hillshade": {
+      "bytes": 4329472,
+      "path": "releases/speyside-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6b41b9f9dfb36e49cb72e11374a1eb3591887acdfc750f5d7c29b93f5445a544",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fa6192d3fb0848a25dc9b959e71a684787f9fd755e7818beedfb296071fb80fc",
+        "tile_count": 213
+      }
+    },
+    "topography": {
+      "bytes": 16121856,
+      "path": "releases/speyside-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fa3adc63a75971d93552d7f977ccdb5e9fd9e8026b57d010a75ff7374d16024f",
+      "validation": {
+        "empty_tile_count": 59454,
+        "logical_tiles_sha256": "c6f16e32ca4ef90f99b9abf6c2984af4ab0e22c0af6f96b5210665b4838bcd40",
+        "tile_count": 65545
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8792064,
+    "path": "regions/speyside-way/garmin/dist/OpenBareMap-Speyside-Way.img",
+    "sha256": "3bd04115f49cbe4af072a9d31212c90c169d4b659b32ab4284cef7193ce9548a"
+  },
+  "geometryReport": {
+    "path": "build/speyside-way-geometry/geometry-report.json",
+    "sha256": "49bd494d4c47d0ffcc249ffaa43a6e36f41d8d8fac3efc69fc0d7c2bca5f73cc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 20348884,
+    "footprintSHA256": "a6a19be560345da484ce061512ed12d07d480fa2c757ca6dc14cf2efef5aa6d9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/speyside-way/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "9ef2c15eedfec0f41a2e1dd34ba4ca05b5cfa1eaf6aa3bf99df48993fd3d355a",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 44871129,
+        "path": "regions/speyside-way/android/OpenBareMap-Android.zip",
+        "sha256": "4bc56608f349008e49366e95a857d0c69d1319e75b98926dd1312cb2be78bd19"
+      },
+      "checksumsSHA256": "d2680be73eb64f6c42e65a06292e45141bf36dfa31ed853a3b645ecda18a1ea8",
+      "manifestSHA256": "fbab732cef7f77436c6e4bf2852d4c14e0d05b6355740cdd45ea43863fd7087d",
+      "path": "regions/speyside-way/android",
+      "validationSHA256": "983aa15123a3b07433617f744dbedaf6ac2af9e8d8b96d7aae23d8e5f900abfb"
+    },
+    "ios": {
+      "checksumsSHA256": "fa0240918afb4fb51039cbbcf983f90e11f64a677d9384e157cee61037d4b873",
+      "manifestSHA256": "857f2832daf13485d8c7ebd30e881af03babe8347340aac829ade6245a79c030",
+      "path": "regions/speyside-way/ios",
+      "validationSHA256": "87f13b1bb1ac44ac37b737268e98aa4ae5300ffcbc7153ce149ec0618a210e07"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "speyside-way",
+  "styleSHA256": "72a1c096470862ab2dfc49ad49ad7c9aa029c50311cacbc6bed093b6e522c657",
+  "terrainLockSHA256": "996dcb5dfd8d44172070cffd26fb9995278ed56c8a82315bdb01dd91ee50fbb5",
+  "validation": "validation.json"
+}

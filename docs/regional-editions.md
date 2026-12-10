@@ -1893,6 +1893,47 @@ catalogue, canonical regional grouping, Explore pages, map-set pages and
 packages, OpenBareMap sitemap, download statistics, Pages deployments and all
 three Git repositories. These are required release outputs.
 
+## Ireland and UK priority trail tranche
+
+Nine route-corridor editions add North Downs Way, Speyside Way, Burren Way,
+Sheep’s Head Way, Glyndŵr’s Way, Peddars Way & Norfolk Coast Path, the Galway
+and Mayo sections of the Western Way, and Causeway Coast Way. Western Way is a
+two-map route set with combined iOS, Android and Garmin downloads. Every map
+uses a 10 km corridor around the complete formally mapped linework and leaves
+real source gaps unconnected.
+
+The British, Northern Irish and Western Way Galway routes expand recursively
+pinned OpenStreetMap relation families. Burren Way, Sheep’s Head Way and
+Western Way Mayo use Sport Ireland’s official CC BY 4.0 trail geometry. Current
+official closure or reroute notices are recorded in route provenance; the
+offline map does not replace live safety information.
+
+All nine maps enable permanent-ice processing and require a locked-source audit
+that records glacier and permanent-snow counts independently, including zero
+results. A named-summit audit records every named peak and volcano inside each
+map; the Garmin gate requires rendered summit points except on the deliberately
+flat Peddars Way & Norfolk Coast Path and Causeway Coast Way editions.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/build_ireland_uk_trail_tranche.py --sources-only --jobs 2
+python3 scripts/build_ireland_uk_trail_tranche.py --resume --jobs 2
+python3 scripts/stage_ireland_uk_trail_tranche.py \
+  --website-repo work/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+python3 scripts/build_map_set_packages.py \
+  --sets western-way \
+  --catalog work/ireland-uk-trail-tranche-publication/app-bundles-catalog.json \
+  --garmin-manifests work/ireland-uk-trail-tranche-publication/garmin-manifests \
+  --upload
+```
+
+The coordinated publication pass must upload and read back all map assets and
+the Western Way set packages, rebuild both app catalogues, refresh the Ireland
+& British Isles Explore group, coverage previews, sitemap and download stats,
+deploy both Pages sites, push all three repositories, and remove temporary
+build inputs only after verification.
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and

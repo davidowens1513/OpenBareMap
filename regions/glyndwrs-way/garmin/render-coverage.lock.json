@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -4.009107491713213,
+    52.24074443161084,
+    -2.9030756969543963,
+    52.84980048214104
+  ],
+  "contextEnvelope": [
+    -4.009107491713213,
+    52.24074443161084,
+    -2.9030756969543963,
+    52.84980048214104
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 39826,
+    "path": "regions/glyndwrs-way/garmin/render-coverage.geojson",
+    "sha256": "7e1431fdb4824749598f78dcf7554f39517b04cf255ebffc72ed5362d4812030"
+  },
+  "inputs": [
+    {
+      "path": "regions/glyndwrs-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "98508471dada4641ea98a1601dca45e9913dd5d4650cc670621127f2a50cd27b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -3.0498548886845525,
+      52.34447399609451
+    ],
+    "route-2": [
+      -3.8494446774804945,
+      52.58991565033485
+    ],
+    "route-3": [
+      -3.1474458938802923,
+      52.65970138534667
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "glyndwrs-way",
+  "transparentNativeMap": true
+}

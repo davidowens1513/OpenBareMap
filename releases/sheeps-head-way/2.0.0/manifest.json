@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sheep\u2019s Head Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7663616,
+      "path": "releases/sheeps-head-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e9090358117932fba421c7d93ffdcb854c99d162660de25ad2c89b1fc7e0c234",
+      "validation": {
+        "empty_tile_count": 159,
+        "logical_tiles_sha256": "f8f9039c00d0d9a253926ed46f20408097b54bfc12ea8f0611f00de5e2ee1f06",
+        "tile_count": 1068
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/sheeps-head-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "00abe8c555c40a256fadf5450308337fa11979db531cecfc9af55476bc42b362",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8cebc0f694eb055bd234771743708b62ce0b440421c2c6814bea4da1bd3ebe08",
+        "tile_count": 1040
+      }
+    },
+    "hillshade": {
+      "bytes": 1810432,
+      "path": "releases/sheeps-head-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "476d908006e91434bdbd26812c6199313bb6866eb2a00b050417eac3109ab3ab",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aaec647427154fc942c523b22d5d1cd3036eb59329fe821f0285f431d21698e5",
+        "tile_count": 101
+      }
+    },
+    "topography": {
+      "bytes": 5713920,
+      "path": "releases/sheeps-head-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "cee80733ade57a71c6793d2dd48b82a1c0db04c01891752dfba1875017194802",
+      "validation": {
+        "empty_tile_count": 13416,
+        "logical_tiles_sha256": "cbeaa89bfe226aa0f5748e57add5aeae94eddf011bf13e1341edc32cb7348242",
+        "tile_count": 15129
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3639808,
+    "path": "regions/sheeps-head-way/garmin/dist/OpenBareMap-Sheeps-Head-Way.img",
+    "sha256": "5440b6f4622d2fd19311ca79fa1338da7bf826b543b564842aff6e1f1fda0834"
+  },
+  "geometryReport": {
+    "path": "build/sheeps-head-way-geometry/geometry-report.json",
+    "sha256": "d4382d82dd32dec0dbe0f6fc0112c3163c093a46a7fd845fdbb828653eba517e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9745022,
+    "footprintSHA256": "91988446bc79042c1853c2bc73343e3601f72b72017afc7c684d00d4fcf54644",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sheeps-head-way/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "eda5d2c3369835e70fc9548602d1f14c66421a85104dabeb43071889bee22236",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 21049032,
+        "path": "regions/sheeps-head-way/android/OpenBareMap-Android.zip",
+        "sha256": "87293617b430b04b62c3819a7c0218f7d84b9f19a586b86a83511a9da00fdc9b"
+      },
+      "checksumsSHA256": "0675cc471d30f250daa57aac232ad84e73c586b14f198fd169a4193ee8a501eb",
+      "manifestSHA256": "6d4b32cf3d8db6bc6f7d1fd4de75cfaec6b5b24e5da867a0edc1b8649e3f1e02",
+      "path": "regions/sheeps-head-way/android",
+      "validationSHA256": "9a604a2b07bf37ed51b854b47aa4f167e03aefb112a4a389ea8b6679cfa3a594"
+    },
+    "ios": {
+      "checksumsSHA256": "a51b5d35ed6a446cee1a37ff6dc874f1fd72d56f7aeb4358b8e409cbdd371c54",
+      "manifestSHA256": "911860c40df8890c236de4fc0ff294f1dc6d9267c9dcf8f19d61757c30c7f6ae",
+      "path": "regions/sheeps-head-way/ios",
+      "validationSHA256": "7830041a380cf8dd5bf86f3187da51eaa61738177be58d1d498c380d02b3a043"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sheeps-head-way",
+  "styleSHA256": "35d6dcab6cb6368f0c56e9d137ec6466b1e3e68e98daff640f541a2e4d3b8512",
+  "terrainLockSHA256": "5d9a60899b4da9f1891aa32e28de32b287904ca11ee731cbd63d9cddd4cdf845",
+  "validation": "validation.json"
+}

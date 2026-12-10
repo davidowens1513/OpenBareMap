@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Western Way 2/2 Mayo, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12681216,
+      "path": "releases/western-way-mayo/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d5322787f65f47d7d421fc185909edcf82d3b1d92ccd88abe1112b67001dafe2",
+      "validation": {
+        "empty_tile_count": 94,
+        "logical_tiles_sha256": "12039fc5efd22ef9d91c1c8137afb0a4b8b5df0f8abd73a33f136bc272803a98",
+        "tile_count": 1693
+      }
+    },
+    "grid": {
+      "bytes": 507904,
+      "path": "releases/western-way-mayo/2.0.0/maps/grid.mbtiles",
+      "sha256": "9a47c83735b03cae82a6c79e9899483a9e4d6f346fa1f315f8db9d2fb60edd6d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8c66d125aa7323ff57b8775925c1782177ae28a8975b0483bfff6f97aa767e5a",
+        "tile_count": 1652
+      }
+    },
+    "hillshade": {
+      "bytes": 2936832,
+      "path": "releases/western-way-mayo/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8ee7166ab6a9160bb335abbddadff56aca97d6721d607e523077e9423cc43a5b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5251c170ae79657a403eac992bfef8d834678a6304db402979fb4d19c4020080",
+        "tile_count": 149
+      }
+    },
+    "topography": {
+      "bytes": 9146368,
+      "path": "releases/western-way-mayo/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c473f507ec9da71992f5fc883d17a30375a43d642a5c00516de3ed4b7be14aef",
+      "validation": {
+        "empty_tile_count": 23332,
+        "logical_tiles_sha256": "d23a39db65f7e04c02a9938d8936f9e2fb6ecc6db472990c2711eb9505476142",
+        "tile_count": 26377
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6335488,
+    "path": "regions/western-way-mayo/garmin/dist/OpenBareMap-Western-Way-Mayo.img",
+    "sha256": "085c5ba7ed9a9c8b8716ec5223c914bdeb90484829c4a69d3bd04665ccc185e7"
+  },
+  "geometryReport": {
+    "path": "build/western-way-mayo-geometry/geometry-report.json",
+    "sha256": "38d650499603ba642622015d91669d7adbeb61dcea7c6399339f628dec7a8174"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12231706,
+    "footprintSHA256": "5dd43ca7c0e47fded2c81f1c5fe55c0a24358070b65d6ba9e39ec4adcf27fc44",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/western-way-mayo/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "43786a824aad22644f2d4225de169c86a011e65d5207698f7491913814a321fe",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 31277265,
+        "path": "regions/western-way-mayo/android/OpenBareMap-Android.zip",
+        "sha256": "a30e07fca18d27cf1689129a313bc6bc68bd703417673eaacb88f41fcbc2f02c"
+      },
+      "checksumsSHA256": "2fee0ce6255c95ae262d8b6379c490361952f9d67f1205178b41b7609fc284a1",
+      "manifestSHA256": "ea323b368161abd365e98f2152c379ff07c6bedd36eff304880ca37c5e0377c8",
+      "path": "regions/western-way-mayo/android",
+      "validationSHA256": "a1dd8bd744e4a7a3c7cfa499f487503057a7fae15bbbae4632a32b198e0d8422"
+    },
+    "ios": {
+      "checksumsSHA256": "2d794c91fbc9ef63bfe90e4901da8afab5c0103aba10cdd254b3d255376e1426",
+      "manifestSHA256": "f6c82110829b981d1268575a72ca2ad9f5e93f80f6113622a56e09d86d64b903",
+      "path": "regions/western-way-mayo/ios",
+      "validationSHA256": "34a5f8f2ba3087f62e5006b04899a151e36f76e04ee6a90cacf2de21ac2364ae"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "western-way-mayo",
+  "styleSHA256": "36598761950b81d2052cc292e379f89b280ef9d4e1f2fd0e27813011bde8265d",
+  "terrainLockSHA256": "37868e94f1d8bd4962e1a7ac9655d7770ec1e47de456b94e235087b1541aef00",
+  "validation": "validation.json"
+}

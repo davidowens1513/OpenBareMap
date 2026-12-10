@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -0.9369119454688272,
+    51.00556430385254,
+    1.462328564473228,
+    51.47224478454327
+  ],
+  "contextEnvelope": [
+    -0.9369119454688272,
+    51.00556430385254,
+    1.462328564473228,
+    51.47224478454327
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 65213,
+    "path": "regions/north-downs-way/garmin/render-coverage.geojson",
+    "sha256": "151904e94d686ed7e6cd8986b4eba68a5ee5bfaae065c6598e2fbebbd0627327"
+  },
+  "inputs": [
+    {
+      "path": "regions/north-downs-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "1d403a80009f5f6ce7d9e120363a4e138535a68597cd9db5b2ff792bac8cf979"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -0.793759287968229,
+      51.21287489516512
+    ],
+    "route-2": [
+      -0.5694536878565252,
+      51.225533495178794
+    ],
+    "route-3": [
+      1.3126077076246263,
+      51.12588582580296
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "north-downs-way",
+  "transparentNativeMap": true
+}

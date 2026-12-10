@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -4.283868504084263,
+    56.97586404323532,
+    -2.797781062162168,
+    57.76848114191355
+  ],
+  "contextEnvelope": [
+    -4.283868504084263,
+    56.97586404323532,
+    -2.797781062162168,
+    57.76848114191355
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 41287,
+    "path": "regions/speyside-way/garmin/render-coverage.geojson",
+    "sha256": "d170ad2bca226355e82c6121cf1bf20f1d04f1e5064a9388fd606402f64e1c02"
+  },
+  "inputs": [
+    {
+      "path": "regions/speyside-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a6a19be560345da484ce061512ed12d07d480fa2c757ca6dc14cf2efef5aa6d9"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -2.9654188866854905,
+      57.67687040118903
+    ],
+    "route-2": [
+      -3.829106689739769,
+      57.19499414542807
+    ],
+    "route-3": [
+      -4.1190194878245165,
+      57.06567200072975
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "speyside-way",
+  "transparentNativeMap": true
+}

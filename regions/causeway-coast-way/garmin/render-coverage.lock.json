@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -6.883103832032952,
+    55.0819175626796,
+    -6.082815469468195,
+    55.340898387423834
+  ],
+  "contextEnvelope": [
+    -6.883103832032952,
+    55.0819175626796,
+    -6.082815469468195,
+    55.340898387423834
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 18208,
+    "path": "regions/causeway-coast-way/garmin/render-coverage.geojson",
+    "sha256": "5b38d4db005b336a6921e5ba17bf7d4366cfb8eea40c810583063eab66d46297"
+  },
+  "inputs": [
+    {
+      "path": "regions/causeway-coast-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "184463267e60837ba6798507db7dfdb1aa39eca207d749741da41f34d84a3b75"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -6.7192028907055805,
+      55.18347399904139
+    ],
+    "route-2": [
+      -6.510547390492357,
+      55.2391912990844
+    ],
+    "route-3": [
+      -6.239650290245625,
+      55.204977199029216
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "causeway-coast-way",
+  "transparentNativeMap": true
+}

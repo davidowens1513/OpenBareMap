@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped North Downs Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 109252608,
+      "path": "releases/north-downs-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a871baf0090e8b5f62d9b0d4b236bae8b9edad14ff7200b2793cbf22759e389f",
+      "validation": {
+        "empty_tile_count": 136,
+        "logical_tiles_sha256": "629293367673fb36c95025b8fb9d5cb907208f6c16e6d12b84dc914452a5998b",
+        "tile_count": 2666
+      }
+    },
+    "grid": {
+      "bytes": 839680,
+      "path": "releases/north-downs-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "85d658e83fe186c2230df8908bd8cdb3da571ce0cdef6255293f110c5bcd1985",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "50a92697f45502de7ca3472d79bf2e004e9fb6d42eb5d2d5c2f1f611f7283bf6",
+        "tile_count": 2614
+      }
+    },
+    "hillshade": {
+      "bytes": 5345280,
+      "path": "releases/north-downs-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9286ae86f901c1392b57e3c32ac2d7568d2691037c31b7678fc4c1260c9c576e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f08c9aca5034063e48df6f67a68d4a8044af7b2670458c1f959d769a73f655ab",
+        "tile_count": 234
+      }
+    },
+    "topography": {
+      "bytes": 13033472,
+      "path": "releases/north-downs-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ed75b1154550513cdfe9b6b8ff58bc191a25046e922bd945badc5761c1d80304",
+      "validation": {
+        "empty_tile_count": 40218,
+        "logical_tiles_sha256": "0701f43bafd64b01733099baf5fa05e5415346082258e5fcfc88c65fa88ea633",
+        "tile_count": 45153
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 33213440,
+    "path": "regions/north-downs-way/garmin/dist/OpenBareMap-North-Downs-Way.img",
+    "sha256": "8fd87b8d5d384552fd179f655d2c52ed47fd0f643c58b4d3783ade96571479e7"
+  },
+  "geometryReport": {
+    "path": "build/north-downs-way-geometry/geometry-report.json",
+    "sha256": "fc58d8a8a5130ff9b62967c1dc2bd7fde505ad0d1d7bfef75e7c1e00ee2752ad"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 108181677,
+    "footprintSHA256": "1d403a80009f5f6ce7d9e120363a4e138535a68597cd9db5b2ff792bac8cf979",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-downs-way/england-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "744f18ee3ba004dd2c72cfd2cfc6574c14b754f1edc56916aaabcd7ab9951b45",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 135095946,
+        "path": "regions/north-downs-way/android/OpenBareMap-Android.zip",
+        "sha256": "65bc9ad1b012af4e4756c333b4782a2b6b2f1b3ad6f5a312f00be58c71860598"
+      },
+      "checksumsSHA256": "3b7365ba462faee6e9640cb1032e8217dddcdff2250454ebbb653dccfb433a11",
+      "manifestSHA256": "95352ffb2eb27e29fb228da3dbf34c6479b955967a7097999f57d5dcc751c39f",
+      "path": "regions/north-downs-way/android",
+      "validationSHA256": "f138ba507df5e90e87cccfad097d2e5926c6e03ec97498a644b099881d885945"
+    },
+    "ios": {
+      "checksumsSHA256": "ab0fc6e8c2fd4bfc8acf7387a35ac0c835885223f8f606cb9b1f8ac1dd07f17b",
+      "manifestSHA256": "81b3dcd308c777a55d604fd30078bb4639992a05bf4bb441c37718ddc9a79544",
+      "path": "regions/north-downs-way/ios",
+      "validationSHA256": "b57198f6bd814c4c5ad50e2fa5d3a50bb22f4c1c1c94d962435128dfc27d34a0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-downs-way",
+  "styleSHA256": "7e0c0b542a2f6a06a9a1f55672d27afb954d769b21164e742d8e0c7c45c9d5c8",
+  "terrainLockSHA256": "077eef06479250edbc504e957e242ddfe382d69ee07737699ee483664189d411",
+  "validation": "validation.json"
+}

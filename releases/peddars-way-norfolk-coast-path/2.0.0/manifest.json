@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Peddars Way & Norfolk Coast Path, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 37507072,
+      "path": "releases/peddars-way-norfolk-coast-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "59afcacb15a4f80cab2a53c2bbb6ae3b0357ad44e8b6179a737ebbb10be784b9",
+      "validation": {
+        "empty_tile_count": 694,
+        "logical_tiles_sha256": "3b5dd1e7487d29c25ef8e6908d70fe4dbd785897f4500c62f0318d1986225b5f",
+        "tile_count": 2938
+      }
+    },
+    "grid": {
+      "bytes": 978944,
+      "path": "releases/peddars-way-norfolk-coast-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "560f3fa0744174d0be048851b0427d3f490e1528e376cd281bc1868d0d46b747",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "354ca43d64f0624c4e230e456df6ea48813e97d5f22c6828b871500185044e96",
+        "tile_count": 3037
+      }
+    },
+    "hillshade": {
+      "bytes": 3694592,
+      "path": "releases/peddars-way-norfolk-coast-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c6d192229b0113188400399f292e438666654aef6c46ca029f45c55055b914f9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7223cf1b427d5d9971eec1cdd8ee2cf5a741ad1bdf9b4c89b1dbd445482c4c05",
+        "tile_count": 263
+      }
+    },
+    "topography": {
+      "bytes": 6180864,
+      "path": "releases/peddars-way-norfolk-coast-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bc00cb1e2474da27bfd6486b30dd67ff5de6ecb84c5ced050344257598255314",
+      "validation": {
+        "empty_tile_count": 29128,
+        "logical_tiles_sha256": "5c1a3c0ea718b5225b5624e81cfc5e0e274c6a6bc329084d9afa9dcf210b6f84",
+        "tile_count": 32617
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13789184,
+    "path": "regions/peddars-way-norfolk-coast-path/garmin/dist/OpenBareMap-Peddars-Way-Norfolk-Coast-Path.img",
+    "sha256": "8718cd279672620d1143501bca157a4de8f6c1cb97e1637cff2bc3f5670be609"
+  },
+  "geometryReport": {
+    "path": "build/peddars-way-norfolk-coast-path-geometry/geometry-report.json",
+    "sha256": "dba1cdc96a5846a48f0d0f2eb86a74df1c4486dac5ccc91691d43ceb2b94f7cc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 46005643,
+    "footprintSHA256": "35ed0051c8a825e9975ce767b8634dc432c4a03962c53e1a7ccd0867dbbb9193",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/peddars-way-norfolk-coast-path/england-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "0b07561ec67a251d5b870ef5e9d8de1586eac296d7d992cacbd1acc6493294eb",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/england/england-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54767050,
+        "path": "regions/peddars-way-norfolk-coast-path/android/OpenBareMap-Android.zip",
+        "sha256": "e239b34632384dbb0ce24966f48ad7411727d854b1d28b92e7b787c82e53dd3a"
+      },
+      "checksumsSHA256": "d97fb89231247bd96667e2e47a2f5dbe2f37d682ef304bbfb329e49cdebe42d8",
+      "manifestSHA256": "b9e91f89f986c91b0c514f9f7815c00492b1e123d98c56a0155aa36d0babff51",
+      "path": "regions/peddars-way-norfolk-coast-path/android",
+      "validationSHA256": "2cfd0c737b46ec31cf4405c9b92729c52b45a22df44bcb9f56dc23f3985bcfb2"
+    },
+    "ios": {
+      "checksumsSHA256": "c9d4bc38d34c44d616b968d3e2ebcaa9630e933ef1356dac9f74f414ca5493f2",
+      "manifestSHA256": "668a97e8cd069ce41699f6372c972aba77205abe7d4eb0f8aea1c2d9339bdaa6",
+      "path": "regions/peddars-way-norfolk-coast-path/ios",
+      "validationSHA256": "3abcb02840f577062bacddee09732ea6e3fe05463379a620f1586598e2740d6f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "peddars-way-norfolk-coast-path",
+  "styleSHA256": "b6cf43a858b2fcdaadb791a0b1b8a519c78e1d16345ea833f1a9dc509193ddda",
+  "terrainLockSHA256": "c1e4677cf844da603b6739098c644902fe69dd11ac43f0816740d2b64f2d45cf",
+  "validation": "validation.json"
+}

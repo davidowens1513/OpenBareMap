@@ -137,6 +137,7 @@ COUNTRY_PRESENTATION = {
     'New Zealand': ('🇳🇿', 'New Zealand'),
     'Norway': ('🇳🇴', 'Norway'),
     'Norway & Sweden': ('🇳🇴 🇸🇪', 'Norway / Sweden'),
+    'Northern Ireland': ('🇬🇧', 'Northern Ireland'),
     'Peru': ('🇵🇪', 'Peru'),
     'Poland & Slovakia': ('🇵🇱 🇸🇰', 'Poland / Slovakia'),
     'Poland': ('🇵🇱', 'Poland'),

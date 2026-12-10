@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Western Way 1/2 Galway, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6819840,
+      "path": "releases/western-way-galway/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4bd7a5159c270157b93c45cf1ec84108bcf19475e871d304424300e7d9f00ebc",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "d9bf3fc8c15b06bb321b9528594d1db66cdc3daf5f5255dbadaf0e198a2e6070",
+        "tile_count": 917
+      }
+    },
+    "grid": {
+      "bytes": 286720,
+      "path": "releases/western-way-galway/2.0.0/maps/grid.mbtiles",
+      "sha256": "2bdfbab7963a43f9a3331d094ea48eece4a09f989bf5181ab11903b8ed8937f8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c8c8687c05fc1a29ab34403e9b9ef893d8ddd57885af6134e12708155556d434",
+        "tile_count": 893
+      }
+    },
+    "hillshade": {
+      "bytes": 1794048,
+      "path": "releases/western-way-galway/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "451868c95ade399da275e5b283ef6e7521c36c836906369862ae51589bc32c24",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0b2abb286502372d28971a4d0c43312197cfa5beac62c6218cb54d02795b08c",
+        "tile_count": 78
+      }
+    },
+    "topography": {
+      "bytes": 7585792,
+      "path": "releases/western-way-galway/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d8e43e8bd40cc6fb99e0e78db84cc1480b3f5a2f3e15eb471936c2257021bae3",
+      "validation": {
+        "empty_tile_count": 23434,
+        "logical_tiles_sha256": "a027fd0a89e1f3e3cc4694875071b085312a144556f3363e60d6ea9312979ec3",
+        "tile_count": 25842
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3542528,
+    "path": "regions/western-way-galway/garmin/dist/OpenBareMap-Western-Way-Galway.img",
+    "sha256": "d57abce874c81f9d792720bdc8f985c50255b55f1e224bc39a3badff724d4159"
+  },
+  "geometryReport": {
+    "path": "build/western-way-galway-geometry/geometry-report.json",
+    "sha256": "754f76c5fa1f8d8a97aa024897b04aa60cb77ce398dc47ae759255d3c2b989b9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10017431,
+    "footprintSHA256": "f96259e3b2bb92be92307267a39b0dceb813470f1aee25ddceb2686d38bad678",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/western-way-galway/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "f3aa335f27977ea60961886f496eb750ea33377b1907a2a8bacd2ae28d10f6df",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 22240323,
+        "path": "regions/western-way-galway/android/OpenBareMap-Android.zip",
+        "sha256": "9e56c3776fb48d58d280f56007eb676e0873487c5259a76f25d8e40c16f57fe4"
+      },
+      "checksumsSHA256": "790ecf09a93fd4dfe848a1d1e6a9c10ce50b7bd56b0a9e3d8496f494436a04a6",
+      "manifestSHA256": "a53bbdb2e41cb8d36b461ebee9b3dc4de5c9f143bac530d76d91d889bac20920",
+      "path": "regions/western-way-galway/android",
+      "validationSHA256": "5a4babe894208616b3b8a6358958c24f5c8b52d4c2ebac719d088f119640d7a9"
+    },
+    "ios": {
+      "checksumsSHA256": "ce303969473f8e93c4234b56c885df9854b55f60bf5ba5d79ebad98c11c808d2",
+      "manifestSHA256": "b07239838b254883b11ac14b8b01d7a0889bb9bc227729988bd1d03b0949b994",
+      "path": "regions/western-way-galway/ios",
+      "validationSHA256": "48272b572058301a519587ee2a83c7a91f4e07c843ef89c4be83310ed4a36030"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "western-way-galway",
+  "styleSHA256": "dd6f9889651d2f89aa99dc0fbedc61c0b2981345ec7c5cdf029a466528ce9d2d",
+  "terrainLockSHA256": "4585c30968befc12496d287a1a9abde66de4d5981b02720bd59c0175316542b0",
+  "validation": "validation.json"
+}
