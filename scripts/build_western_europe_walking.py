@@ -70,10 +70,16 @@ def build(region, log):
         run(log, 'scripts/build_app_distribution.py', '--regions', region, '--output', output / 'kits',
             '--catalog', output / 'catalog.json')
     if not (output / 'preview/manifest.json').is_file():
-        run(log, 'scripts/build_web_previews.py', '--regions', region, '--output', output / 'preview',
-            '--cached-preview', ROOT / 'work/camino-primitivo-release/preview',
+        arguments = [
+            'scripts/build_web_previews.py', '--regions', region,
+            '--output', output / 'preview',
             '--origin', (f'https://downloads.appsbyonzy.dev/OpenBareMap/{region}/'
-                         f'{profile(region)["mapVersion"]}/preview'))
+                         f'{profile(region)["mapVersion"]}/preview'),
+        ]
+        cached = ROOT / 'work/camino-primitivo-release/preview'
+        if (cached / 'manifest.json').is_file():
+            arguments.extend(['--cached-preview', cached])
+        run(log, *arguments)
 
 
 def main():
