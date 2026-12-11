@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ice Age Trail 4/6 Portage\u2013South Central, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 51720192,
+      "path": "releases/ice-age-trail-4-portage-south-central/2.0.0/maps/basemap.mbtiles",
+      "sha256": "03ffcf743fe4a1eb4d5166a3f95a4c687596cc41a654aa2e92a6e6a82fc8be08",
+      "validation": {
+        "empty_tile_count": 2,
+        "logical_tiles_sha256": "05c6b6fb5fc2c8c431be0c72914d717d447fbce6e6cafd2650ef310b24fd5f57",
+        "tile_count": 5761
+      }
+    },
+    "grid": {
+      "bytes": 1978368,
+      "path": "releases/ice-age-trail-4-portage-south-central/2.0.0/maps/grid.mbtiles",
+      "sha256": "e459015e667e30c05a9988bba2834adfe7c04b03a75d0cb2bb9f46a66da7b3d3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4da1c77c90c29841d1c6b93ca61e8677f743dfc8922d8d1b142020f78428186c",
+        "tile_count": 5679
+      }
+    },
+    "hillshade": {
+      "bytes": 14069760,
+      "path": "releases/ice-age-trail-4-portage-south-central/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8ffa4375569191cc3d2e21bea543015ba608c67973511763c5bb9e43756d0203",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fe96dd4c499dbcc997d13df267aa0fa4fc97fffda0cd7bed60856a991c3a6f30",
+        "tile_count": 491
+      }
+    },
+    "topography": {
+      "bytes": 30285824,
+      "path": "releases/ice-age-trail-4-portage-south-central/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bf82e01fd9ca5ad9b78a97b189f3b90597ddf4eeb07d1ae35c51d7e2cb2664d9",
+      "validation": {
+        "empty_tile_count": 82154,
+        "logical_tiles_sha256": "d2bd5bf626957faedcf6d22039709393c62618c37f3dee5b33bbb3eb2c2ebc9a",
+        "tile_count": 93372
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 41709568,
+    "path": "regions/ice-age-trail-4-portage-south-central/garmin/dist/OpenBareMap-Ice-Age-Trail-4-Portage-South-Central.img",
+    "sha256": "682315fea59039c058ce86ec7b495350c9290f329570a48b20337463ed306dd3"
+  },
+  "geometryReport": {
+    "path": "build/ice-age-trail-4-portage-south-central-geometry/geometry-report.json",
+    "sha256": "cb57f151eb1a87c6a3c5e8c6593a3ec8c27d65668e90a89f4f5c8dd808390ed5"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28607725,
+    "footprintSHA256": "e380888eb8efe98cc5f740c654a2083b489a934ade53d301656476e7ec6d03cf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ice-age-trail-4-portage-south-central/wisconsin-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "9c6bd1872d97bc121f4f666e3d3e3984236ee0842d4a6f9bb709a536283ee360",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 104908560,
+        "path": "regions/ice-age-trail-4-portage-south-central/android/OpenBareMap-Android.zip",
+        "sha256": "6f0b304fd80a75f25624630642aa9cd3c3e0627609062716a4d7b7056113c7c6"
+      },
+      "checksumsSHA256": "14b419098b344d24185699ba418c8e08a44f03ef81899cb6aee5bace2731a879",
+      "manifestSHA256": "0652d2301dedae05e820d4b2b83935d0135e3b4c80e0a139cafaa61c546f0a69",
+      "path": "regions/ice-age-trail-4-portage-south-central/android",
+      "validationSHA256": "50cfcab0428dd3e3b514e6b8e5cafef0546ea4ae518e42972574c074f67c13ab"
+    },
+    "ios": {
+      "checksumsSHA256": "cea0dcbd8956f895f625b154b7f98e9dce7c9fa7d5d287d587c5bc1586c5bb20",
+      "manifestSHA256": "6de28f83d920137fcac2c793131ea9177489063b5b50675fa0a741f01218e33d",
+      "path": "regions/ice-age-trail-4-portage-south-central/ios",
+      "validationSHA256": "b944b8119d51535e5ce57499704943283a02727f41771c6ba2e370dadfef0084"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ice-age-trail-4-portage-south-central",
+  "styleSHA256": "ccb5f47848c928232fd0a8fbd0ff7aa100da9e3a7f8f1a647bca3e22f3856c4f",
+  "terrainLockSHA256": "634051ea81d5cd2e6c93b260e56176d8604eb93fafa75a38d4f44353a7a58f04",
+  "validation": "validation.json"
+}

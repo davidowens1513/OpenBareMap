@@ -128,6 +128,8 @@ LONG_DISTANCE_WALKS = (
         item('east-coast-trail-newfoundland'),
         set_entry('long-trail'),
         item('tahoe-rim-trail'),
+        set_entry('florida-trail'),
+        set_entry('ice-age-trail'),
     )),
     ('European routes', (
         item('gr20'),

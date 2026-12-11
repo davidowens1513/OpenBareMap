@@ -216,6 +216,21 @@ FAMOUS_COMPLEX_NINE_GLACIER_REQUIRED = {
     'e5-alpine-crossing-oberstdorf-meran', 'salkantay-trek',
     'choquequirao-trek', 'ausangate-circuit',
 }
+FLORIDA_TRAIL = tuple(
+    f'florida-trail-{index}-{name}'
+    for index, name in enumerate((
+        'western-panhandle', 'eastern-panhandle', 'north-florida-west',
+        'north-florida-east', 'central-florida-north',
+        'central-florida-south', 'south-florida-north', 'big-cypress'), 1)
+)
+ICE_AGE_TRAIL = tuple(
+    f'ice-age-trail-{index}-{name}'
+    for index, name in enumerate((
+        'western-terminus-st-croix', 'blue-hills-chippewa',
+        'rib-lake-central-wisconsin', 'portage-south-central',
+        'kettle-moraine-janesville', 'eastern-terminus-door-county'), 1)
+)
+FLORIDA_ICE_AGE_TRAILS = FLORIDA_TRAIL + ICE_AGE_TRAIL
 TRANSCAUCASIAN_TRAIL = (
     'transcaucasian-dilijan', 'transcaucasian-gegham-mountains',
     'transcaucasian-vayots-dzor', 'transcaucasian-upper-svaneti',
@@ -553,6 +568,14 @@ PERMANENT_ICE_POLICIES = {
             'Glacier and permanent-snow polygons in the locked OpenStreetMap '
             'source were catalogue-audited on 11 December 2026 and are included.'),
     },
+    **{region: {
+        'permanentIce': True,
+        'requiredPermanentIce': [],
+        'permanentIceSourceNote': (
+            'Glacier and permanent-snow polygons in the locked OpenStreetMap '
+            'source are included; the mandatory edition audit was run on '
+            '11 December 2026, including explicit zero-feature results.'),
+    } for region in FLORIDA_ICE_AGE_TRAILS},
     'tour-monte-rosa': {
         'permanentIce': True,
         'requiredPermanentIce': ['glacier', 'permanent_snow'],
@@ -744,7 +767,7 @@ PERMANENT_ICE_POLICIES = {
             'Sambuco polygon (OSM way 1066223941) was excluded.'),
     },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + FLORIDA_ICE_AGE_TRAILS + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS
 
 
 def clips_to_coverage(edition):
@@ -908,7 +931,20 @@ def region_style(region='ireland'):
     if has_route_overlay(p):
         overlay = route_overlay_id(p)
         style['sources'][overlay]={'type':'geojson','data':json.loads(region_path(region,overlay+'.geojson').read_text()),'attribution':p['boundaryAttribution']}
-        style['layers'].append({'id':overlay,'type':'line','source':overlay,'paint':{'line-color':'#743b83','line-width':['interpolate',['linear'],['zoom'],6,1.2,14,3.3],'line-opacity':0.88}})
+        route_layer={'id':overlay,'type':'line','source':overlay,'paint':{'line-color':'#743b83','line-width':['interpolate',['linear'],['zoom'],6,1.2,14,3.3],'line-opacity':0.88}}
+        if p.get('routeConnectionStyle'):
+            route_layer['filter']=['!=',['get','class'],'connection']
+        style['layers'].append(route_layer)
+        if p.get('routeConnectionStyle'):
+            style['layers'].append({
+                'id': overlay + '-connections', 'type': 'line', 'source': overlay,
+                'filter': ['==', ['get','class'], 'connection'],
+                'paint': {
+                    'line-color': '#c05a32',
+                    'line-width': ['interpolate',['linear'],['zoom'],6,1.0,14,3.0],
+                    'line-opacity': 0.9, 'line-dasharray': [2, 2],
+                },
+            })
     return style
 
 def provenance_files(region='ireland'):

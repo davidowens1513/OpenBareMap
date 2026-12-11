@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Florida Trail 6/8 Central Florida South, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 75218944,
+      "path": "releases/florida-trail-6-central-florida-south/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ab26feca9e204e7aef108b944a5ba9f2e01308d677a33103791958e9a69d405e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1b522dd83766f918fa78115c90fd97f0c0834004b7b67aa80e676a4180bcf841",
+        "tile_count": 2609
+      }
+    },
+    "grid": {
+      "bytes": 970752,
+      "path": "releases/florida-trail-6-central-florida-south/2.0.0/maps/grid.mbtiles",
+      "sha256": "a52430b2520a7861cf63a312a5275199a1bc63387529b6c78117c62921b5ac60",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e0799d3983efac91a367ad6ef367b272d264de66db26b0a87cecd2aab632e842",
+        "tile_count": 2569
+      }
+    },
+    "hillshade": {
+      "bytes": 5611520,
+      "path": "releases/florida-trail-6-central-florida-south/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cdc4f8e6609441e464e338380cea78682ce8a055f011abee73a2f3e598228926",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "238eed5e7c6b6fa2e96298e77df778706a4f99b6db0e36cecaf542c951588940",
+        "tile_count": 228
+      }
+    },
+    "topography": {
+      "bytes": 11857920,
+      "path": "releases/florida-trail-6-central-florida-south/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "232caf8f49eb287dcaa30b4d1337d8b8b084a488ad2e29c6d9f6ee7fc4783b45",
+      "validation": {
+        "empty_tile_count": 27635,
+        "logical_tiles_sha256": "3b90a3805a82883748c00f8212874a82a50541807e310639c36f2f700a5fbc69",
+        "tile_count": 31512
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 34324480,
+    "path": "regions/florida-trail-6-central-florida-south/garmin/dist/OpenBareMap-Florida-Trail-6-Central-Florida-South.img",
+    "sha256": "91092589f728fe84c3eee16b7b38e47b591fd451a6594f69fb1f7c617c9d47ad"
+  },
+  "geometryReport": {
+    "path": "build/florida-trail-6-central-florida-south-geometry/geometry-report.json",
+    "sha256": "e54aa574af6e398326925b095c06d1eb22fa961fc982555214f8ceaf0f9469d3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39584500,
+    "footprintSHA256": "b6553c706849a76db1cef594dce3352241d949e0bf4a368d821d938db57eb3c9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/florida-trail-6-central-florida-south/florida-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "87c106208a678dc3642a49b4dd704a1987beb5cd795cd33b1e5be27c3213a8e3",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/florida/florida-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 101378886,
+        "path": "regions/florida-trail-6-central-florida-south/android/OpenBareMap-Android.zip",
+        "sha256": "c76080da79cee85705e892a18c210b27d5d38c7e554a13c281741a233899a086"
+      },
+      "checksumsSHA256": "8fb8d0abaad9c504fe28a678a4211aa19c0fa8d05ff363bb6dfc579563e4a497",
+      "manifestSHA256": "ab91b9b88e48323a2e60c9b1865a73111752195e24f50cfbbc1c128f5110d138",
+      "path": "regions/florida-trail-6-central-florida-south/android",
+      "validationSHA256": "05200c3d1ed0b1a005234280b21295d96ef662b7fa8d62833f98ae4d7a7800f1"
+    },
+    "ios": {
+      "checksumsSHA256": "9a0d47099bbb54dca83465d68f505ffe43be338a7f67e71dfc8744ad5495e741",
+      "manifestSHA256": "48e5c23c6c2d8464d7a176fd1a9d465526759d1a7c88eae75c16ab18bd4dec6d",
+      "path": "regions/florida-trail-6-central-florida-south/ios",
+      "validationSHA256": "e6cf9f2477d45a62d3b8b4a4e4ca626b1ab923fd1c13c04889ed6b3437cf02e6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "florida-trail-6-central-florida-south",
+  "styleSHA256": "550afe9b442c288ab0e7e0ecbd63fc43af50e9495083264bb9f696eed7128934",
+  "terrainLockSHA256": "2caf5a5cf24e510445f88a44fc0e6df5b27d08d248f7992a7816e1c6b8794c28",
+  "validation": "validation.json"
+}

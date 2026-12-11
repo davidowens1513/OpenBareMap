@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ice Age Trail 2/6 Blue Hills\u2013Chippewa, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6541312,
+      "path": "releases/ice-age-trail-2-blue-hills-chippewa/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b19aa1d663b903e5c97f68e5d550915657201a762788fecd26a2f255a81fa4c7",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "e93bbbad148f34f4c46a0bdaae9365e776ebfa0c8671651e86f6a75f0b6560a9",
+        "tile_count": 1609
+      }
+    },
+    "grid": {
+      "bytes": 548864,
+      "path": "releases/ice-age-trail-2-blue-hills-chippewa/2.0.0/maps/grid.mbtiles",
+      "sha256": "3bce9861c46565694a4981402cecd12e801ffbda59436c8f52064398fe8754e1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a6a516034e930c10909f0fe9818634ccbc8886c49936d7df8c45e97cf30fc47f",
+        "tile_count": 1577
+      }
+    },
+    "hillshade": {
+      "bytes": 3829760,
+      "path": "releases/ice-age-trail-2-blue-hills-chippewa/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "366ec311c33c54a5ebf001da90cd8404ecc82163be74ec3d9bce4d50a3229c67",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "191ebef798a424c68c27f9dd0296537097533183033dd3e5dd37cc82313d3af6",
+        "tile_count": 144
+      }
+    },
+    "topography": {
+      "bytes": 9973760,
+      "path": "releases/ice-age-trail-2-blue-hills-chippewa/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c8842aa873f07554ff34a554812d92e74b5688e7a42584f3e20640a95703c3f5",
+      "validation": {
+        "empty_tile_count": 57921,
+        "logical_tiles_sha256": "5912e97608f465db823b4690b2ee2b534bcf10a008a02922c602e87160f6aa9f",
+        "tile_count": 63555
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6975488,
+    "path": "regions/ice-age-trail-2-blue-hills-chippewa/garmin/dist/OpenBareMap-Ice-Age-Trail-2-Blue-Hills-Chippewa.img",
+    "sha256": "a7cbeaa0b21c63057c8220f6884f070d97762ce60db60e3b10cd10d31bbbd49e"
+  },
+  "geometryReport": {
+    "path": "build/ice-age-trail-2-blue-hills-chippewa-geometry/geometry-report.json",
+    "sha256": "5f8c3fb3400d550901c37ddede03bf374a01817862edf385cf88735262281b0e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4015735,
+    "footprintSHA256": "91ad7081425e081ce5d8225c49d6d40069232e7f97743f4f77acda56b4af7b79",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ice-age-trail-2-blue-hills-chippewa/wisconsin-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "ad7074d367ab33684597a0b6b8facf7f06cd3697b6301c9ca99ba1b841ce7e1d",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 25889217,
+        "path": "regions/ice-age-trail-2-blue-hills-chippewa/android/OpenBareMap-Android.zip",
+        "sha256": "bc0d666d0e3c5d073b0457ee9c3607be041ba5b64d491252591dab2b9cf3709c"
+      },
+      "checksumsSHA256": "152cfe2edd1d37b0188a9275b7b7c10fbb90ab27312db22b6b1d424985e44daa",
+      "manifestSHA256": "4b81697f918328253e8dd29ab979d9cdf515f6172fec128f113edb1342bd9ecb",
+      "path": "regions/ice-age-trail-2-blue-hills-chippewa/android",
+      "validationSHA256": "a0002439e7c32226a6bb94dd7d0c7d1471c2bc78c8a77095377881158058fd86"
+    },
+    "ios": {
+      "checksumsSHA256": "06a7e79f3c39a6458836fb27c6d164af207dce96f434e717727fb6526d598423",
+      "manifestSHA256": "e3df8e2aeb8408229869a60e70ece0c447d90eed86bd704f348d64ed0ace7b47",
+      "path": "regions/ice-age-trail-2-blue-hills-chippewa/ios",
+      "validationSHA256": "03a769d6b7c67ae6ccb4c16d20bf2cfa6ae4a5457beb6a977be12969d3c03d2d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ice-age-trail-2-blue-hills-chippewa",
+  "styleSHA256": "0f2117ee879cbe80073eeb93c04d14b04e8cbac5e10a0b69318d835cdc65a35f",
+  "terrainLockSHA256": "5d2da28a71c21a8f18458fb29c658d8f5770417a94d0c34695c4f3ba889aa45b",
+  "validation": "validation.json"
+}

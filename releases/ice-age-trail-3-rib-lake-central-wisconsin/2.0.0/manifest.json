@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ice Age Trail 3/6 Rib Lake\u2013Central Wisconsin, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11071488,
+      "path": "releases/ice-age-trail-3-rib-lake-central-wisconsin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0d249ff3e74a6531e01a664f8f8df3a3d616aa151e3a9c66f7cba4343732da69",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "62d42593b6956693a9cc3d1e727ec4402e2810e910f1a5f675cc1c2fdb1e9428",
+        "tile_count": 2038
+      }
+    },
+    "grid": {
+      "bytes": 704512,
+      "path": "releases/ice-age-trail-3-rib-lake-central-wisconsin/2.0.0/maps/grid.mbtiles",
+      "sha256": "fad501bc7c8b0c680e7dbe41bf621c969be4dc8f54432020da8b23fbc9267e6d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6dc801c143e13d3d4e3c2217210eaaa879f63944b32355518014a616486600e0",
+        "tile_count": 1997
+      }
+    },
+    "hillshade": {
+      "bytes": 5140480,
+      "path": "releases/ice-age-trail-3-rib-lake-central-wisconsin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "79d65e0ac071d68363c389fbd1f9baf409202e8c7d95caeadd6f5391540ed0ea",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3a399685d5ce468539e43f010a5d440358ce7828c43ff4a2b5a89e697781ef8b",
+        "tile_count": 195
+      }
+    },
+    "topography": {
+      "bytes": 13774848,
+      "path": "releases/ice-age-trail-3-rib-lake-central-wisconsin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "21d45865d8bf53bf661ea1af0468e60921d93936a82d2cf3cb9c32b93075df3a",
+      "validation": {
+        "empty_tile_count": 72070,
+        "logical_tiles_sha256": "b73575380eb7985ea53e50533bf461d50c9abb22b08854504d895d9527ad467c",
+        "tile_count": 78942
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17020928,
+    "path": "regions/ice-age-trail-3-rib-lake-central-wisconsin/garmin/dist/OpenBareMap-Ice-Age-Trail-3-Rib-Lake-Central-Wisconsin.img",
+    "sha256": "d9ecce70ae4da0ca5674e2160fcd0a0c924ebaea9f710db284a035a55075d9f8"
+  },
+  "geometryReport": {
+    "path": "build/ice-age-trail-3-rib-lake-central-wisconsin-geometry/geometry-report.json",
+    "sha256": "322df25b60f0858bc2704aa1281ff1ced7765306ebf9e33ab2a0efff2c73acee"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6785106,
+    "footprintSHA256": "546e94e4bd46162fff0ff1baa4f48410f8dbcd3a2d25fc9cf733b404c9ff75a4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ice-age-trail-3-rib-lake-central-wisconsin/wisconsin-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "d93ac3001718f1e4cf48c5ab0fc800bf80afdfc7c903f242d129418e6264cab4",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 36060812,
+        "path": "regions/ice-age-trail-3-rib-lake-central-wisconsin/android/OpenBareMap-Android.zip",
+        "sha256": "8f7b1434c4cf4ec1fd4803689c83fb0c063b92db14518a50760a2cc90f805b3e"
+      },
+      "checksumsSHA256": "6cbc9fdef4420da937f1b5c7ef52b12dde93e2da472e13f8706191fd94ce0a41",
+      "manifestSHA256": "ae62288a27da8217f802de3cee4d831fd22ffac90078979940daeee356792d78",
+      "path": "regions/ice-age-trail-3-rib-lake-central-wisconsin/android",
+      "validationSHA256": "6d044841502790ac932c04fb0cd9e0bf0cc2e8eba71474108bb5d1a3eeb6fb03"
+    },
+    "ios": {
+      "checksumsSHA256": "0d6fe494229c772bda9768f5d9d9dbb789a468f13f3936f928e0f3ec9caeb404",
+      "manifestSHA256": "f2027361fbe9acfb18531dcfaff902cf24e78901aa4ad31cfcca3e91e4cd4d2d",
+      "path": "regions/ice-age-trail-3-rib-lake-central-wisconsin/ios",
+      "validationSHA256": "0b646276685977d83765ca1ec6475b9fe618ff7dac390183807ab3aca3c7a1c2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ice-age-trail-3-rib-lake-central-wisconsin",
+  "styleSHA256": "de7cd72445f3e917c9d8fad6918bf4b56490fdebffc3b84af27e35144d2c948c",
+  "terrainLockSHA256": "c04be6f3bfd41f76a1c60ff956ad84fd293271329ead4bad6af0cafe047b7c62",
+  "validation": "validation.json"
+}

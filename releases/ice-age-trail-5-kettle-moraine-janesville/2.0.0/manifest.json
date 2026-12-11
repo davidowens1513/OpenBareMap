@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ice Age Trail 5/6 Kettle Moraine\u2013Janesville, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 24211456,
+      "path": "releases/ice-age-trail-5-kettle-moraine-janesville/2.0.0/maps/basemap.mbtiles",
+      "sha256": "36aeb0788f2fe5b84b79d1c8d683d29483c634a77a2b842487f3d3ff48996a69",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6b60f7defd3c4709b4d9a62d37d9081b3ef72c6f4fc80e2b3186235d56cd125c",
+        "tile_count": 1989
+      }
+    },
+    "grid": {
+      "bytes": 667648,
+      "path": "releases/ice-age-trail-5-kettle-moraine-janesville/2.0.0/maps/grid.mbtiles",
+      "sha256": "64d9bb6e2448a60f1065f33d9ff899dc36e70698abdf20e78146830bc034b8f8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ffed546ac8888027fee834c93285b4c451044d0396322d3754e0f94aeab15fbd",
+        "tile_count": 1938
+      }
+    },
+    "hillshade": {
+      "bytes": 4554752,
+      "path": "releases/ice-age-trail-5-kettle-moraine-janesville/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "00a280bd9611400b4aa41724be809215d5a8b7a9fa2435f097bd451524a67b22",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8f6bec6b11f424abb71fea1f82069efcf36094151612c32ab6f0d1d133ae54e8",
+        "tile_count": 193
+      }
+    },
+    "topography": {
+      "bytes": 12886016,
+      "path": "releases/ice-age-trail-5-kettle-moraine-janesville/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "02cbf6ec53907fe84d1d795a723798b8330d1de198c2818d06ad394b6bc6fb8d",
+      "validation": {
+        "empty_tile_count": 85558,
+        "logical_tiles_sha256": "e6ff213fa883acbd9301aa1a06195b66bbaba9d80775be1a786eaf7fad7416e9",
+        "tile_count": 93372
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22749184,
+    "path": "regions/ice-age-trail-5-kettle-moraine-janesville/garmin/dist/OpenBareMap-Ice-Age-Trail-5-Kettle-Moraine-Janesville.img",
+    "sha256": "d3716a36568c1a61cdfac045a89c922c28a5d64636ec844f8b19a11a6a722c04"
+  },
+  "geometryReport": {
+    "path": "build/ice-age-trail-5-kettle-moraine-janesville-geometry/geometry-report.json",
+    "sha256": "202ee01ff5c80492ce58d224168ed66b3826b40a4f459fbb23045f4c94f00ef0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15528182,
+    "footprintSHA256": "596d9da4c26dca88c1be8a91dec77883351750a6be9b54bc15416b7536e60b5d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ice-age-trail-5-kettle-moraine-janesville/wisconsin-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "436437a2a6f8e5ba1582bac49663c871695875ec69da0c5e6525d89a16da7118",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47925800,
+        "path": "regions/ice-age-trail-5-kettle-moraine-janesville/android/OpenBareMap-Android.zip",
+        "sha256": "0ab83f860f0f66c3118ea64f1aec00a660be8029bf2086a4fa1d356432ed4861"
+      },
+      "checksumsSHA256": "58b32a2814bb19ac3afe395e83b42e2df53e22d8f5882f37f9256acbe40d937d",
+      "manifestSHA256": "2a42cc975d7a08aeb42d86b7df370f8df1135b5b6c21f5b58ad0de1beab261dd",
+      "path": "regions/ice-age-trail-5-kettle-moraine-janesville/android",
+      "validationSHA256": "2a5761870ae6e70a9332a8a5482911dc67eb754f99ce6f954e1a94fa5a04f7ee"
+    },
+    "ios": {
+      "checksumsSHA256": "343e4f37e91707cedab96121c86d1d212d2263ac97be11263f8a7d08851f88bc",
+      "manifestSHA256": "81fda118d021f6d250a7663187f31d8cef933e103077233125aef204d842c2f1",
+      "path": "regions/ice-age-trail-5-kettle-moraine-janesville/ios",
+      "validationSHA256": "aea0c445741cda8b44bfe4c7bc1582c3bc470a2dc571cdea4db838aa6fe28469"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ice-age-trail-5-kettle-moraine-janesville",
+  "styleSHA256": "5f43ec53ff74acdec95666b448c5b67af8e50ccafa14a0d7bfec293692ca89de",
+  "terrainLockSHA256": "9fb2f2a1f41dc5bdc65ef54b56ea38c3923d19a304f09ed12c2351b59b291750",
+  "validation": "validation.json"
+}

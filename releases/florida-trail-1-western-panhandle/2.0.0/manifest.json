@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Florida Trail 1/8 Western Panhandle, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 37691392,
+      "path": "releases/florida-trail-1-western-panhandle/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bb30b324eb7bc399bf085aaf625492f97d0f32f97cb4247b352db189d35b927f",
+      "validation": {
+        "empty_tile_count": 31,
+        "logical_tiles_sha256": "3769a6eff7b7c5d8de0b03a166efad9b0ec4d076841d3f8ea8e99bcabe742dcc",
+        "tile_count": 2061
+      }
+    },
+    "grid": {
+      "bytes": 786432,
+      "path": "releases/florida-trail-1-western-panhandle/2.0.0/maps/grid.mbtiles",
+      "sha256": "e7c5f72f6e02ad08160e9bde8d35fd51dbba8c24b4affec41b25a7dd3b7438f9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f8f99ba5743ae2d23a4fc4b0a6c0cc31d3be9ad13b7b781fc1af9b25d3776f53",
+        "tile_count": 2123
+      }
+    },
+    "hillshade": {
+      "bytes": 4444160,
+      "path": "releases/florida-trail-1-western-panhandle/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8645cc3b2ae1e0b2cf7c2aee92be9d373cd0f96642d7a571678e90403b69a45e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a27a3f35cb6d3cb96116830228d1ba77f3d6b60d53f5de98320f81056cf5cb53",
+        "tile_count": 201
+      }
+    },
+    "topography": {
+      "bytes": 10862592,
+      "path": "releases/florida-trail-1-western-panhandle/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f97828a68a135173dac52f9f76d9dfb68030f371999b905a0c84e00545b05e75",
+      "validation": {
+        "empty_tile_count": 43579,
+        "logical_tiles_sha256": "9805527c752b61c1de187e8cff33b91dc2d9a475868fc5774e192f43a6f912cc",
+        "tile_count": 48343
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19628032,
+    "path": "regions/florida-trail-1-western-panhandle/garmin/dist/OpenBareMap-Florida-Trail-1-Western-Panhandle.img",
+    "sha256": "44dd64a4466abf3ce8849c3df36811cecace2714841d38f1245d371217571d89"
+  },
+  "geometryReport": {
+    "path": "build/florida-trail-1-western-panhandle-geometry/geometry-report.json",
+    "sha256": "fb51fc433c2496d829e1c57f0b59f8f60bd1fbf9cecdcd63f774441d07776e02"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15014037,
+    "footprintSHA256": "d70fae67735371ae2c1291fe45ae3d66538a7c15c92e08a8f9aec4a7278429f1",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/florida-trail-1-western-panhandle/florida-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "2ccf67f9c9d1e44fa1212c7347439d861be12ecdbb470111b167440b617dda78",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/florida/florida-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 60018373,
+        "path": "regions/florida-trail-1-western-panhandle/android/OpenBareMap-Android.zip",
+        "sha256": "7ef86cf9c3cebaa8fc1d204e4ff509e8bda6a8feb4ae6253020ff245f9e0e0f7"
+      },
+      "checksumsSHA256": "fc0cb6bc4b9dc4b8e17cc1996fc71af9886b7889d998f2765028fab49a0a94a9",
+      "manifestSHA256": "1fda62d704f0c6c6c4a99e0892f9265a0a1f730a99a9b7bfeb1229ddf3a93e0a",
+      "path": "regions/florida-trail-1-western-panhandle/android",
+      "validationSHA256": "79469c715c9acbb12fc62ba8634f239bc129614a55e1d0820ec054b0013269c5"
+    },
+    "ios": {
+      "checksumsSHA256": "1b190557a67ec238185078345247ca6f2303921170b02407df1d1b8cb646191a",
+      "manifestSHA256": "202bbf87258c7eeb43763510c92dbc9c0562b209875f53b959c74737f0cf6255",
+      "path": "regions/florida-trail-1-western-panhandle/ios",
+      "validationSHA256": "b7bb58659fae15f13b5632246e252384395114801de61ed28abdfb80b41e4ef8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "florida-trail-1-western-panhandle",
+  "styleSHA256": "5152f19be22f49966b8e73fe21405b75e6f112fed09f079f8a8eed34ce357ed6",
+  "terrainLockSHA256": "843fae3d25deaa9b9b95af0cb223accd539ec69514e8770ee6598ecdf886759e",
+  "validation": "validation.json"
+}

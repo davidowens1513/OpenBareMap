@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ice Age Trail 6/6 Eastern Terminus\u2013Door County, with 10 km of offline topographic coverage on each side of the mapped trail and connector lines.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12267520,
+      "path": "releases/ice-age-trail-6-eastern-terminus-door-county/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3159a89c66d3fd83bf87ccb011333fb6a48e4795473699ef17b9538ea9ea9b0a",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "bb11069890b92f2a9eb15f2ab64b77b3db8354214946ec9a0d1d56b9e655a214",
+        "tile_count": 2375
+      }
+    },
+    "grid": {
+      "bytes": 790528,
+      "path": "releases/ice-age-trail-6-eastern-terminus-door-county/2.0.0/maps/grid.mbtiles",
+      "sha256": "9030787947027b972563959205e81044a8eb9f6b07aacb8c69e1b91eb283c23e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b11946a3c326168dae2e61c66b6a84f0e697a6e5afce2ad3bff5c80ac9c12304",
+        "tile_count": 2327
+      }
+    },
+    "hillshade": {
+      "bytes": 4456448,
+      "path": "releases/ice-age-trail-6-eastern-terminus-door-county/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0212eff56014ee3c34fa3075033952a436b5d382ca87911d73e8fab3a9c31a24",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6f9bf327c55849d7f9689129cd885bafa6a5eba76bb86e1bcdc84ac3191a0882",
+        "tile_count": 206
+      }
+    },
+    "topography": {
+      "bytes": 10244096,
+      "path": "releases/ice-age-trail-6-eastern-terminus-door-county/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "89dc1699f00ae5e2d1c8717f5cfca484d2afe206b7a2ffb78e8d81f025eac359",
+      "validation": {
+        "empty_tile_count": 56674,
+        "logical_tiles_sha256": "42b68ad883761d8face1c838bfe09f92c8f0d30f290a4101c92b0cfa723f1970",
+        "tile_count": 62427
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9003008,
+    "path": "regions/ice-age-trail-6-eastern-terminus-door-county/garmin/dist/OpenBareMap-Ice-Age-Trail-6-Eastern-Terminus-Door-County.img",
+    "sha256": "4501aa1d06e3a7ac887956f3cafe10c4464967e2fdf83ac99069f9f46270a6eb"
+  },
+  "geometryReport": {
+    "path": "build/ice-age-trail-6-eastern-terminus-door-county-geometry/geometry-report.json",
+    "sha256": "f5207a0d3acba6db85181b3a42465647f2b31d4fe71886118e612df99560903c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9497227,
+    "footprintSHA256": "52e6219d03316ac21a39c88f65dbdb46127bed274169dc5f9fbd5569ad688ba5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ice-age-trail-6-eastern-terminus-door-county/wisconsin-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "7ee4b7698babf3176d8ed2ec287171728b5dba64bff125535c5ecaf06622147b",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32934745,
+        "path": "regions/ice-age-trail-6-eastern-terminus-door-county/android/OpenBareMap-Android.zip",
+        "sha256": "6be66558b7301b6e9648d012a47b11389719774880591eec583697a57f7175f0"
+      },
+      "checksumsSHA256": "8952791508d62f7bb8974d69dc320bba298f6684d34ca95220d7d7012971aadb",
+      "manifestSHA256": "4a805c1d581b3a0bc152273eb5deb709be84c4883416e1dce8b410031809f928",
+      "path": "regions/ice-age-trail-6-eastern-terminus-door-county/android",
+      "validationSHA256": "3f06d41e40dc5ad43064fa09bd3f34910bfdac0e6a92097c2b22d1f9a4b032a5"
+    },
+    "ios": {
+      "checksumsSHA256": "8f3f5485f9bdc3b79d67639b3d8e1a4f85584aee1befa076d66373ad190f7664",
+      "manifestSHA256": "64508feb73ba4ca174b66bca32ac3a1b63ac011124abe6f15267415e788698f4",
+      "path": "regions/ice-age-trail-6-eastern-terminus-door-county/ios",
+      "validationSHA256": "cb9fae790b04cdab9862af143e860f6712d20424c39e332ee411a0ef1af6ac96"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ice-age-trail-6-eastern-terminus-door-county",
+  "styleSHA256": "6fe1d076b8cb27fad922934e666b1d3b0a3e61dbafc5b9b56ad38450f6d562b0",
+  "terrainLockSHA256": "2cafcebf895dca62e7923fb960ca66204309188a78ffbea0c99f16a9967f3322",
+  "validation": "validation.json"
+}
