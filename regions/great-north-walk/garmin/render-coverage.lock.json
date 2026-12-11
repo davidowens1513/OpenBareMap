@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    150.9497730179333,
+    -33.95229176301855,
+    151.89014660476028,
+    -32.83553496437282
+  ],
+  "contextEnvelope": [
+    150.9497730179333,
+    -33.95229176301855,
+    151.89014660476028,
+    -32.83553496437282
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 57258,
+    "path": "regions/great-north-walk/garmin/render-coverage.geojson",
+    "sha256": "bb1cb26b902712c991a82049a61f321f642cfea4a791ed150b1857494a8a1cf4"
+  },
+  "inputs": [
+    {
+      "path": "regions/great-north-walk/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "00bbeb93059e4096340b01ad10d018424325d7be632d39475446959439876970"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      151.78268626933468,
+      -32.92744419637494
+    ],
+    "start": [
+      151.2105212,
+      -33.86213429999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "great-north-walk",
+  "transparentNativeMap": true
+}

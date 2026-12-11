@@ -1,5 +1,5 @@
 {
-  "coverage": "The Jordan Trail from Dana through Petra to Wadi Rum, including the complete official sections, stage settlements and walking and vehicle approaches.",
+  "coverage": "Jordan Trail section 2/3 from Dana through Petra and Al-Humeima to Wadi Rum, including the complete official stages and walking and vehicle approaches.",
   "coverageAnchors": {
     "al-humeima": {
       "coordinate": [
@@ -47,7 +47,7 @@
   "datasets": {
     "basemap": {
       "empty_tile_count": 6,
-      "logical_tiles_sha256": "7fa8f3373b021a31bff35f672784752c5b0dc747f64e967a4f960ed14154d538",
+      "logical_tiles_sha256": "f4f14210d2881421559dccd2a5c32213df375f347c1019cdb813407fa5f06dcb",
       "tile_count": 1410
     },
     "grid": {
@@ -62,14 +62,18 @@
     },
     "topography": {
       "empty_tile_count": 35001,
-      "logical_tiles_sha256": "fe7cb4dca4d6e029735712b11e3acf8a437a40fbb4da5c814b9b3c702099188a",
+      "logical_tiles_sha256": "7441cac7882cc917b6cf0ae2e60b1fd334ae8eced835fcdad4979b8175b15f12",
       "tile_count": 38755
     }
   },
   "detail": {
     "basemap": {
       "boundaries": 1354,
-      "contours": 0
+      "contours": 0,
+      "permanentIce": {
+        "glacier": 0,
+        "permanent_snow": 0
+      }
     },
     "topography": {
       "boundaries": 0,
@@ -153,19 +157,19 @@
         "0x7": 256,
         "0xa": 836
       },
-      "logicalCombinedSHA256": "a4af13b0019945ad2740f4d2c79ddb6efb19315be0a7663a5d26a13bcbcf26ed",
+      "logicalCombinedSHA256": "44119509e7a74b8853532cb13519f0e0d24284bc95b877abb59c9868e9e6e8d4",
       "logicalHashNote": "Internal file names, sizes and payloads; only CommonHeader creation-date bytes 14..20 are zeroed for hashing. IMG archive headers are excluded. Output bytes are never modified.",
       "logicalTileSHA256": {
-        "49040001.img": "3c961772b82898a7c386cbfcb064f6e934864bb150bc12cdced53aeded570a06",
-        "49040002.img": "d0be5031a637bf4edea6be36914dd96d79aae80477c268e47d40f1c5c391e592",
-        "49040003.img": "3c5a29577651fe34686cbe01c90a62a0e142364586daaae3ae380657047d5489"
+        "49040001.img": "ad2a1ddbee47c1c041ccf77f1c033369ad975ddc637fbf97d121118caabac08f",
+        "49040002.img": "28d9d8015992492f76491ffee0ed0deddc1e770d68075611cbb66b534e8e4db8",
+        "49040003.img": "905c8e8433d4c965ecb9e74fec82891c51c61c2095efb0a4096094c0e00c53b1"
       },
       "pointInstancesAtHighestDetail": {
         "0x10001": 6,
-        "0x10002": 252,
-        "0x10003": 39,
+        "0x10002": 255,
+        "0x10003": 40,
         "0x10004": 4,
-        "0x10006": 487,
+        "0x10006": 488,
         "0x2f0b": 40,
         "0x600": 3,
         "0x6616": 145,
@@ -188,19 +192,19 @@
       "routing": false,
       "subfileBytes": {
         "DEM": 5322588,
-        "LBL": 25601,
-        "MPS": 391,
-        "RGN": 4952708,
+        "LBL": 26503,
+        "MPS": 363,
+        "RGN": 4952796,
         "SRT": 912,
-        "TRE": 64404,
-        "TYP": 3120
+        "TRE": 64431,
+        "TYP": 3213
       },
       "tiles": 3
     },
     "output": {
-      "bytes": 10407936,
+      "bytes": 10408960,
       "path": "regions/jordan-trail-dana-petra-wadi-rum/garmin/dist/OpenBareMap-Jordan-Trail-Dana-Petra-Wadi-Rum.img",
-      "sha256": "9bf1fe0f3d398f9a1b21fb866f4147bb3f2b406039c1be3f9fdf02c94f0457d2"
+      "sha256": "d8c3dd46585c17f2624c41c509bbe58e7ebc1f7eb6c16e9ddbc17837a8bc5fda"
     },
     "routing": false,
     "status": "compiled and structurally inspected; hardware rendering pending"
@@ -214,11 +218,20 @@
     "landcover": {
       "empty_source_areas": [],
       "features": 818,
+      "permanentIce": {
+        "glacier": 0,
+        "permanent_snow": 0
+      },
       "retained": 17,
       "smoothed": 801
     }
   },
-  "irelandGarminPackageRevision": "2.0.1-trail-detail-r1",
+  "irelandArchivedIntermediates": [
+    "build/detail-2.0/basemap.mbtiles",
+    "build/hillshade-a/hillshade.mbtiles",
+    "build/padding-2.0/topography.mbtiles"
+  ],
+  "irelandGarminPackageRevision": "2.0.2-national-trails-r1",
   "irelandPreserved": true,
   "labelGlyphs": {
     "Open Sans Bold": true,
@@ -328,6 +341,10 @@
         "utm-grid": "maps/grid.mbtiles"
       }
     }
+  },
+  "permanentIceSourceCounts": {
+    "glacier": 0,
+    "permanent_snow": 0
   },
   "region": "jordan-trail-dana-petra-wadi-rum",
   "routeCorridor": {

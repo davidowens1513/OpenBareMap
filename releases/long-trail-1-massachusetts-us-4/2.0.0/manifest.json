@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Long Trail 1/2 Massachusetts\u2013US 4, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12476416,
+      "path": "releases/long-trail-1-massachusetts-us-4/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1491eb374b7be75a11ec305575da7d0d295e3ee13dc6eb0d33f42a900f1f3610",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9a239d0051898c7b5f846fba4968c0d65fecc119aa5ef281f6ee529a4858534c",
+        "tile_count": 1374
+      }
+    },
+    "grid": {
+      "bytes": 471040,
+      "path": "releases/long-trail-1-massachusetts-us-4/2.0.0/maps/grid.mbtiles",
+      "sha256": "cedef7b8df536f11f679e6b8c150f1fbbd780f94e786990a6ace300af440ae7c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "22494ec67a72ef32e41209feb9ff9c893dc47f4979a8e52c6c66ad31b8bf533e",
+        "tile_count": 1339
+      }
+    },
+    "hillshade": {
+      "bytes": 3645440,
+      "path": "releases/long-trail-1-massachusetts-us-4/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2d3bb99123f849e6c4d10c347077fca56785190d02f5a3d89502fe5949095ab4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "94102e3736b629cda1cfe203ca4dcb49c51a1785136533958b10e301fac98b3b",
+        "tile_count": 128
+      }
+    },
+    "topography": {
+      "bytes": 15581184,
+      "path": "releases/long-trail-1-massachusetts-us-4/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "48c2b54d71aa1f809717253e249da3eb961140dfe203fd7e9a44b4af8393cb20",
+      "validation": {
+        "empty_tile_count": 54761,
+        "logical_tiles_sha256": "f2e32f5eebf76203e531898de3f17762d7f278e171f3c3d53faee04057d94523",
+        "tile_count": 59902
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8409088,
+    "path": "regions/long-trail-1-massachusetts-us-4/garmin/dist/OpenBareMap-Long-Trail-1-Massachusetts-Us-4.img",
+    "sha256": "095f42b2dc72c9bb78715ce02856095f65bb9a5d84af64e267e204d0d3a49d6e"
+  },
+  "geometryReport": {
+    "path": "build/long-trail-1-massachusetts-us-4-geometry/geometry-report.json",
+    "sha256": "fe583ef0886b1e78a9bd0bb96e78f8d0d36ee940cfa547874f53a8f8fe51ee6d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7595331,
+    "footprintSHA256": "e7d1dc9ee88d6d27bd8cc11d803166aef2b627372dfb948d790815e7bdc9ea70",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/long-trail-1-massachusetts-us-4/long-trail-1-massachusetts-us-4-261210.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "92fc4d75102f836b61d797ebcca9ffa398e442b2473044351c4dabb183bc39fc",
+    "snapshot_date": "2026-12-10",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 37816703,
+        "path": "regions/long-trail-1-massachusetts-us-4/android/OpenBareMap-Android.zip",
+        "sha256": "21148f545fc4b3fdd3616ba271b15b396d6fd383d842ae02eea47412b9cd7c14"
+      },
+      "checksumsSHA256": "67ff72444fcad4b4a889c1877775696e31e64253ef2ac5749b614117ffd9c59a",
+      "manifestSHA256": "5e5e955dddbd9494bf37ef00b291100afcae6feb1eacd2d4f7311eb4538efa2e",
+      "path": "regions/long-trail-1-massachusetts-us-4/android",
+      "validationSHA256": "052f8e9d22bacf62b96ab86ad57e4aa04dc11d046f112617fb9e66ac5901777d"
+    },
+    "ios": {
+      "checksumsSHA256": "639f569cd58f75ebaab0b36844bea1e1967d1b028d55c205fbe4624cf089892d",
+      "manifestSHA256": "989957d821cc4f425f06566414563dd60a31d667cab641c2b7ae198da6700e9c",
+      "path": "regions/long-trail-1-massachusetts-us-4/ios",
+      "validationSHA256": "e68a1cf29a0f1217a3a1039c2e328ccb29ce67e8fcd3e6dfa415849c32d57200"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "long-trail-1-massachusetts-us-4",
+  "styleSHA256": "7548376d5a07f8e3c00fcd01d3cf120236ab688f6f2f5f455521ddbb4a290e62",
+  "terrainLockSHA256": "d4ead3beb5a21aeed46b8c80b7f1b9f54292a8015e68ac99febf3d27626780ef",
+  "validation": "validation.json"
+}

@@ -1,0 +1,33 @@
+{
+  "areaSquareDegrees": 0.6308806994578662,
+  "bounds": [
+    -73.10620107178035,
+    43.58476012926641,
+    -72.36116835469632,
+    45.09862324457215
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/long-trail-2-us-4-canada/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 2031,
+      "path": "data/regions/long-trail-2-us-4-canada/massachusetts.poly",
+      "sha256": "488c681268a93b17ad6b5f50d2938ab691f910ef305e1b20b9212e05a092ec55",
+      "url": "https://download.geofabrik.de/north-america/us/massachusetts/massachusetts.poly"
+    },
+    {
+      "bytes": 5071,
+      "path": "data/regions/long-trail-2-us-4-canada/vermont.poly",
+      "sha256": "626b7e712af56b4c0b1101c90c8a96d9caa7589abfae404d4b0dfbdc1c213ec6",
+      "url": "https://download.geofabrik.de/north-america/us/vermont/vermont.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "finish",
+    "island",
+    "start"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "8e4d67c889f06ce5d8de26b90adb653f1f8e02371158313a022e5551ef677d94"
+}

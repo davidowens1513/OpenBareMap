@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Tahoe Rim Trail, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19439616,
+      "path": "releases/tahoe-rim-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "556ff38a0aed4308f47e3e7924a815c9b05dfaff0e08b211b6e5bd067492bc84",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "81685f4d9826e2847cde2b4a7e50f2900de038771a976c9d4e5cdc13602ee008",
+        "tile_count": 1369
+      }
+    },
+    "grid": {
+      "bytes": 516096,
+      "path": "releases/tahoe-rim-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "679e23c46c10d5535b7d0c8f499db7368ea82e5f187f92de588a4181dd669bb3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3071b722bab923f523280c76c9a735b70ab7e38734890712c15d6366e96d2379",
+        "tile_count": 1345
+      }
+    },
+    "hillshade": {
+      "bytes": 3563520,
+      "path": "releases/tahoe-rim-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6a62355730aba70df7025614d76d98fba589da33355b710f4dff5666762c0c09",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "04c85dae6ae51330ad75aa371fd58939ea1955e5f6ff6758a9d2f3343e8d2c47",
+        "tile_count": 120
+      }
+    },
+    "topography": {
+      "bytes": 20373504,
+      "path": "releases/tahoe-rim-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fa03e2b9e13343b1ccb27f29ba7bcb8758c7b6d162b5df469ff9bebd99a85a0b",
+      "validation": {
+        "empty_tile_count": 52938,
+        "logical_tiles_sha256": "e4661cd9c539949d637e53166ea916e6f0281d064e13ec1586cc462c132a6e81",
+        "tile_count": 57916
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10824704,
+    "path": "regions/tahoe-rim-trail/garmin/dist/OpenBareMap-Tahoe-Rim-Trail.img",
+    "sha256": "dcc5f553fa790a520aa9b6bf2b5e6cec3d07f4f460037ea18e93597e54019a09"
+  },
+  "geometryReport": {
+    "path": "build/tahoe-rim-trail-geometry/geometry-report.json",
+    "sha256": "1b6cdeee2544a99778b475e42d3d0f49ee1656d109d730987b375172cf1b21d7"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13565263,
+    "footprintSHA256": "b90c8544615f7f2d3d1612f09040d67cc77d1149bb05d55c5b164d0884022db0",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/tahoe-rim-trail/tahoe-rim-trail-261210.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "a1f92811fad4c186f0682fc219295f3c5e9f5d490e0fce4d0ea78a98740519fb",
+    "snapshot_date": "2026-12-10",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49424643,
+        "path": "regions/tahoe-rim-trail/android/OpenBareMap-Android.zip",
+        "sha256": "b1579e5c9cabb06813f4d63976f84ce52596078b3f1f34588a3d039009315425"
+      },
+      "checksumsSHA256": "58d396868423008cc58ed08e33b69a4b353b5f1026eb9f86f61137a5ee27179e",
+      "manifestSHA256": "d90fe9b832f637c74a8b637619a3e16951a01da847c32153a4f5f220abfae660",
+      "path": "regions/tahoe-rim-trail/android",
+      "validationSHA256": "dbd5ad32ff4993b1d9c692fcaacfd1473bb2daaca5d6c9d90eb2443675d41dcd"
+    },
+    "ios": {
+      "checksumsSHA256": "dfeb9de701d35aa3788f84ac9540f169c71edf8d38c73a084547654964350145",
+      "manifestSHA256": "a3a54101879ced88cc3f9ab56ae1206762d32ed2c6bfa8c6e147e2e671256cdd",
+      "path": "regions/tahoe-rim-trail/ios",
+      "validationSHA256": "4cef61ba6a0cf1bbbec9dd65604456d8d1e1388b48b725b5db134c2753be06df"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tahoe-rim-trail",
+  "styleSHA256": "0ab69b052b19c3f5537954c10a8c628f88c1ee0e07107d0b72f2ba8754064c9f",
+  "terrainLockSHA256": "10b579d44a7614e2ff068fd1cdbfe61bbe30a518e49fa9dab16c194d097452f3",
+  "validation": "validation.json"
+}

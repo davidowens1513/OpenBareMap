@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -120.36555167824538,
+    38.6321933724663,
+    -119.76526469966694,
+    39.421207363071375
+  ],
+  "contextEnvelope": [
+    -120.36555167824538,
+    38.6321933724663,
+    -119.76526469966694,
+    39.421207363071375
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 47586,
+    "path": "regions/tahoe-rim-trail/garmin/render-coverage.geojson",
+    "sha256": "e49cf63b69a7c338e4df2804ab0ba2df184b75ce072f77fd465d9398520a327f"
+  },
+  "inputs": [
+    {
+      "path": "regions/tahoe-rim-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "b90c8544615f7f2d3d1612f09040d67cc77d1149bb05d55c5b164d0884022db0"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -120.14705430000001,
+      39.16590689999999
+    ],
+    "start": [
+      -120.14705430000001,
+      39.16590689999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "tahoe-rim-trail",
+  "transparentNativeMap": true
+}

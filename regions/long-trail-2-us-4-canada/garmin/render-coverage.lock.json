@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -73.10620107178035,
+    43.58476012926641,
+    -72.36116835469632,
+    45.09862324457215
+  ],
+  "contextEnvelope": [
+    -73.10620107178035,
+    43.58476012926641,
+    -72.36116835469632,
+    45.09862324457215
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 63895,
+    "path": "regions/long-trail-2-us-4-canada/garmin/render-coverage.geojson",
+    "sha256": "202116186c988cab416380e74954134964a703c9eb519a9f1771c4a18d3ced30"
+  },
+  "inputs": [
+    {
+      "path": "regions/long-trail-2-us-4-canada/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "0e669ab6e63ceb9c39577a267edb5e8a88a434e1cee9997536a47c2a9224efcc"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -72.4882482,
+      45.0086505
+    ],
+    "start": [
+      -72.8392734,
+      43.67476589999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "long-trail-2-us-4-canada",
+  "transparentNativeMap": true
+}

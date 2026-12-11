@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Jordan Trail 1/3 Um Qais\u2013Dana, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 19468288,
+      "path": "releases/jordan-trail-1-um-qais-dana/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a3b7b3d57f0f212b8838f59c228c4c3125c265cab24828c87e958be05377977f",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "3e473d5187ebbd1d73c3ed108db1e435fefab94e3c0df47150643b0a28a19310",
+        "tile_count": 2018
+      }
+    },
+    "grid": {
+      "bytes": 770048,
+      "path": "releases/jordan-trail-1-um-qais-dana/2.0.0/maps/grid.mbtiles",
+      "sha256": "182205646d4e967c7575843701178d841c406fbff931f425bae84d50e273302a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d2cad07e957c986b11846fb4233af023f812fe98c0960047ca50da16344d8805",
+        "tile_count": 2023
+      }
+    },
+    "hillshade": {
+      "bytes": 5922816,
+      "path": "releases/jordan-trail-1-um-qais-dana/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ebd42512d713d322df7c5fa73b9929b8c7bdcd440ff3264e389cbd487fb323ba",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f8ca4825e24533d2935c432f98cbceca13fa6e82b2e8b4a1b8dd5de331f89b32",
+        "tile_count": 197
+      }
+    },
+    "topography": {
+      "bytes": 29392896,
+      "path": "releases/jordan-trail-1-um-qais-dana/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8964b0576f1690ba9adce838edd2871c2e4aab65f11377ffd4c5bfe194d03ff2",
+      "validation": {
+        "empty_tile_count": 38671,
+        "logical_tiles_sha256": "d6b9a20303a3b3f010516018331fd1e43260a1862ed633678cfa8e56b734f089",
+        "tile_count": 43020
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17614848,
+    "path": "regions/jordan-trail-1-um-qais-dana/garmin/dist/OpenBareMap-Jordan-Trail-1-Um-Qais-Dana.img",
+    "sha256": "8e48fce083d0a426d896d38dae557072fd7063201fa16486a5eb9913617b4d84"
+  },
+  "geometryReport": {
+    "path": "build/jordan-trail-1-um-qais-dana-geometry/geometry-report.json",
+    "sha256": "9e9eb023fdc121df5b7f7636131886ff41b5bc14e5c530939f01077ef6651bba"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12350753,
+    "footprintSHA256": "170a1e73876b27470a582e79b24228c7c20d1fcbc1d367ef339db3d31b0e935d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/jordan-trail-1-um-qais-dana/jordan-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "23b1272ea921f9f5201af97d4ec712b4bf8e332ab50557b43a07927d9e505c9a",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/jordan/jordan-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 61491235,
+        "path": "regions/jordan-trail-1-um-qais-dana/android/OpenBareMap-Android.zip",
+        "sha256": "8ea4c6ef7187e22e6fb679ddffafb7b95dcdc7414c3c186d0ce07153fd4938f5"
+      },
+      "checksumsSHA256": "e1758d86a0a25f5e0ff656cd20c1d1847b8ca092bbf7bf1c21d668effda5c398",
+      "manifestSHA256": "e91577da70e02d2854243c6f61511f17e6cfbc3d30b2a333f6f34126b020e71b",
+      "path": "regions/jordan-trail-1-um-qais-dana/android",
+      "validationSHA256": "33d5c37b7282152a47f8148f406baf6524c2c509b3b6487024c3fbcaad7c0f4f"
+    },
+    "ios": {
+      "checksumsSHA256": "f73ebbcce869e5b9333f70acaac6e0ba2f31f45a2406631bd3afdf8eaed99e5e",
+      "manifestSHA256": "14f9fa5589d7c203d13403a5b7c385164a027c8a436f213421aeed42db1dfaf4",
+      "path": "regions/jordan-trail-1-um-qais-dana/ios",
+      "validationSHA256": "7342624c1450b73cb8b26f208b73a7581db0338c7174d17f2e8ca70a18a053c9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "jordan-trail-1-um-qais-dana",
+  "styleSHA256": "5a08904e361476c6189510bd0f0c6bf86fb40ba69ef2c981bf329508f68b98a0",
+  "terrainLockSHA256": "826251c30bc565132718e422dd83254aed5d085330527497d04a9acc1d429861",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Great North Walk, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 58834944,
+      "path": "releases/great-north-walk/2.0.0/maps/basemap.mbtiles",
+      "sha256": "68585d4d3b0a913eb8224893c630851218cbfb542aee47b5bf2d2e0ae3109e97",
+      "validation": {
+        "empty_tile_count": 8,
+        "logical_tiles_sha256": "6ebe32b75c587cacf0240cb5583f360693c42698f03561ae3aeea34b78981be3",
+        "tile_count": 1444
+      }
+    },
+    "grid": {
+      "bytes": 552960,
+      "path": "releases/great-north-walk/2.0.0/maps/grid.mbtiles",
+      "sha256": "1e420aa7da5de03fd111767c0d2a8effcad3c33dc66154e29ea3536e102f5f6f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7050f88fa39f64749f48637026decf00fa8bfa1a139a52d8d5e78fa7f4345747",
+        "tile_count": 1462
+      }
+    },
+    "hillshade": {
+      "bytes": 3878912,
+      "path": "releases/great-north-walk/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c76950700da109cc76ee6942d8f49ed3f699fe8daf083a3eeb68d8644bc63d5b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fb785940c05456c756e59e35f8edd2fb70946e2a9771d1e1facd4e778b2d8bc1",
+        "tile_count": 139
+      }
+    },
+    "topography": {
+      "bytes": 18059264,
+      "path": "releases/great-north-walk/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "960c93c8c4033a3799e672e7f13a9df6e157b9610de1a439352f11c3603d341b",
+      "validation": {
+        "empty_tile_count": 37026,
+        "logical_tiles_sha256": "9c361bc63c10e83b446bb14523bd3944dcc7d2d0ad97f5c34818f46ed60d1176",
+        "tile_count": 40821
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20480000,
+    "path": "regions/great-north-walk/garmin/dist/OpenBareMap-Great-North-Walk.img",
+    "sha256": "79551a6d5a6a36dedb715e7bb3bc7a93d86207df87ec6254289d7629bf31d85f"
+  },
+  "geometryReport": {
+    "path": "build/great-north-walk-geometry/geometry-report.json",
+    "sha256": "5353528df6bf98901018fa452376807678949dfd895d097fa0f1bcf8bdb9b44f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 46670401,
+    "footprintSHA256": "00bbeb93059e4096340b01ad10d018424325d7be632d39475446959439876970",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/great-north-walk/new-south-wales-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "771705af0daacf0eadb40778139867325c116e72fc859044f289c3632d8360ed",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/new-south-wales/new-south-wales-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 86780137,
+        "path": "regions/great-north-walk/android/OpenBareMap-Android.zip",
+        "sha256": "e392034086786888672c7ad76c2dde6f01334b16333398fa87a5bdeee7bb2e51"
+      },
+      "checksumsSHA256": "77f526d215071d8816511b485f78d7c191c6d8035cb6e0e0e1b57fa3007ba23a",
+      "manifestSHA256": "57b3978b4c46ea38daa3e9419d938f13c05e2ad00389b3bbcc2760c73656b95f",
+      "path": "regions/great-north-walk/android",
+      "validationSHA256": "53a218c7a11eef4bf7387084fcd71b66896be6a2ee3891914efbdbb9fc2dfd34"
+    },
+    "ios": {
+      "checksumsSHA256": "0b65180b8b01a14386c51e2dba6e4a487515cdd5c4d0000c053907e08a83d07b",
+      "manifestSHA256": "2efcd8f9fdb8dac0834ffdb0047d590661ff862fffde2099b1181a504517db48",
+      "path": "regions/great-north-walk/ios",
+      "validationSHA256": "e93856436e6df87d1103a31b75e54df4319135d5b922f41a0bc59a7bdda9207a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "great-north-walk",
+  "styleSHA256": "7aa12037f838efade6d177d4ccfcd5d330437f768feb4ca5d32d1dfeff2cd0c2",
+  "terrainLockSHA256": "2f8749d55397c366aa5400f4c89ae54c1877c0238d130ceef2aef42c6bac63c2",
+  "validation": "validation.json"
+}

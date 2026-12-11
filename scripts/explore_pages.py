@@ -126,6 +126,8 @@ LONG_DISTANCE_WALKS = (
         set_entry('great-divide-trail'),
         set_entry('bruce-trail'),
         item('east-coast-trail-newfoundland'),
+        set_entry('long-trail'),
+        item('tahoe-rim-trail'),
     )),
     ('European routes', (
         item('gr20'),
@@ -160,12 +162,14 @@ LONG_DISTANCE_WALKS = (
         item('walkers-haute-route'),
         set_entry('nordkalottleden'),
         set_entry('alpe-adria-trail'),
+        item('tour-monte-rosa'),
     )),
     ('Asia', (
-        item('jordan-trail-dana-petra-wadi-rum'),
+        set_entry('jordan-trail'),
         item('maclehose-trail'),
         set_entry('transcaucasian-trail'),
         set_entry('trans-bhutan-trail'),
+        set_entry('pekoe-trail'),
     )),
     ('Oceania', (
         set_entry('bibbulmun-track'),
@@ -179,6 +183,7 @@ LONG_DISTANCE_WALKS = (
         item('lake-waikaremoana-track'),
         item('rakiura-stewart-island'),
         item('queen-charlotte-track'),
+        item('great-north-walk'),
     )),
     ('Global additions', (
         item('camino-de-costa-rica'),

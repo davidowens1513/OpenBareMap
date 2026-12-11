@@ -500,6 +500,15 @@ public class CheckRegionalBackgrounds {
    case "alpe-adria-trail-3-bovec-muggia" -> new double[][]{{13.30184,45.47013},{14.05400,45.47013},{13.30184,46.47263},{14.05400,46.47263}};
    case "trans-bhutan-trail-1-haa-yotong-la" -> new double[][]{{89.18100,27.30059},{90.68731,27.30059},{89.18100,27.68158},{90.68731,27.68158}};
    case "trans-bhutan-trail-2-yotong-la-trashigang" -> new double[][]{{89.54153,27.16988},{91.65264,27.16988},{89.54153,27.64779},{91.65264,27.64779}};
+   case "long-trail-1-massachusetts-us-4" -> new double[][]{{-73.27760,42.65386},{-72.69343,42.65386},{-73.27760,43.76494},{-72.69343,43.76494}};
+   case "long-trail-2-us-4-canada" -> new double[][]{{-73.10620,43.58476},{-72.36117,43.58476},{-73.10620,45.09862},{-72.36117,45.09862}};
+   case "great-north-walk" -> new double[][]{{150.94977,-33.95229},{151.89015,-33.95229},{150.94977,-32.83553},{151.89015,-32.83553}};
+   case "jordan-trail-1-um-qais-dana" -> new double[][]{{35.48376,30.58381},{35.91987,30.58381},{35.48376,32.74389},{35.91987,32.74389}};
+   case "jordan-trail-3-wadi-rum-aqaba" -> new double[][]{{34.87015,29.33180},{35.52363,29.33180},{34.87015,29.66823},{35.52363,29.66823}};
+   case "tour-monte-rosa" -> new double[][]{{7.55148,45.75329},{8.11674,45.75329},{7.55148,46.29989},{8.11674,46.29989}};
+   case "tahoe-rim-trail" -> new double[][]{{-120.36555,38.63219},{-119.76526,38.63219},{-120.36555,39.42121},{-119.76526,39.42121}};
+   case "pekoe-trail-1-hantana-udaweriya" -> new double[][]{{80.51163,6.70011},{80.94851,6.70011},{80.51163,7.35908},{80.94851,7.35908}};
+   case "pekoe-trail-2-udaweriya-pedro-estate" -> new double[][]{{80.70207,6.67425},{81.16069,6.67425},{80.70207,7.09453},{81.16069,7.09453}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

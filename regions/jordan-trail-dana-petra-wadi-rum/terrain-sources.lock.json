@@ -1,5 +1,5 @@
 {
-  "accessed_utc": "2026-11-27T14:40:16.766527+00:00",
+  "accessed_utc": "2026-12-11T09:18:01.705234+00:00",
   "assets": [
     {
       "bytes": 12362735,
@@ -19,9 +19,9 @@
   "commands": [
     [
       "/Applications/QGIS.app/Contents/MacOS/gdalbuildvrt",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/source.vrt",
-      "/Volumes/Extreme SSD/Projects/OpenBareMap/work/nine-map-release/git-openbaremap/data/regions/jordan-trail-dana-petra-wadi-rum/copernicus/Copernicus_DSM_COG_10_N29_00_E035_00_DEM.tif",
-      "/Volumes/Extreme SSD/Projects/OpenBareMap/work/nine-map-release/git-openbaremap/data/regions/jordan-trail-dana-petra-wadi-rum/copernicus/Copernicus_DSM_COG_10_N30_00_E035_00_DEM.tif"
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/source.vrt",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/worldwide-trails-7-14-inputs/copernicus/Copernicus_DSM_COG_10_N29_00_E035_00_DEM.tif",
+      "/Volumes/Extreme SSD/Projects/OpenBareMap/data/regions/worldwide-trails-7-14-inputs/copernicus/Copernicus_DSM_COG_10_N30_00_E035_00_DEM.tif"
     ],
     [
       "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
@@ -45,8 +45,8 @@
       "bilinear",
       "-dstnodata",
       "0",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/source.vrt",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/N29E035.hgt.tif"
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/N29E035.hgt.tif"
     ],
     [
       "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
@@ -55,8 +55,8 @@
       "SRTMHGT",
       "-a_nodata",
       "-32768",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/N29E035.hgt.tif",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/N29E035.hgt"
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/N29E035.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/N29E035.hgt"
     ],
     [
       "/Applications/QGIS.app/Contents/MacOS/gdalwarp",
@@ -80,8 +80,8 @@
       "bilinear",
       "-dstnodata",
       "0",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/source.vrt",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/N30E035.hgt.tif"
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/source.vrt",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/N30E035.hgt.tif"
     ],
     [
       "/Applications/QGIS.app/Contents/MacOS/gdal_translate",
@@ -90,8 +90,8 @@
       "SRTMHGT",
       "-a_nodata",
       "-32768",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/N30E035.hgt.tif",
-      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-lrsoat1k/N30E035.hgt"
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/N30E035.hgt.tif",
+      "/var/folders/rs/8kgplch52b10g5tjrkpkf6jh0000gn/T/OpenBareMap-Copernicus-iu2z4aap/N30E035.hgt"
     ]
   ],
   "coverage": [
@@ -107,19 +107,19 @@
   "sourceAssets": [
     {
       "bytes": 1110900,
-      "path": "data/regions/jordan-trail-dana-petra-wadi-rum/copernicus/tileList.txt",
+      "path": "data/regions/worldwide-trails-7-14-inputs/copernicus/tileList.txt",
       "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
       "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt"
     },
     {
       "bytes": 41980738,
-      "path": "data/regions/jordan-trail-dana-petra-wadi-rum/copernicus/Copernicus_DSM_COG_10_N29_00_E035_00_DEM.tif",
+      "path": "data/regions/worldwide-trails-7-14-inputs/copernicus/Copernicus_DSM_COG_10_N29_00_E035_00_DEM.tif",
       "sha256": "4841069acb5b240570a63d12eb69ebf39d779859be9e298711640df2b96b9c7a",
       "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E035_00_DEM/Copernicus_DSM_COG_10_N29_00_E035_00_DEM.tif"
     },
     {
       "bytes": 42876088,
-      "path": "data/regions/jordan-trail-dana-petra-wadi-rum/copernicus/Copernicus_DSM_COG_10_N30_00_E035_00_DEM.tif",
+      "path": "data/regions/worldwide-trails-7-14-inputs/copernicus/Copernicus_DSM_COG_10_N30_00_E035_00_DEM.tif",
       "sha256": "424f6f068d8ae943c08789b19df7cb15db96e7a76649602ba3facc2c746a92da",
       "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E035_00_DEM/Copernicus_DSM_COG_10_N30_00_E035_00_DEM.tif"
     }

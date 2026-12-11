@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Jordan Trail 3/3 Wadi Rum\u2013Aqaba, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1527808,
+      "path": "releases/jordan-trail-3-wadi-rum-aqaba/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e9d43a90d167eca3b4a81da3f613e13411c55dd8f08a872bd6c54e2ba9431b31",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "3e4211b1c1b2a910367940de5c5b1cc7f7b86295be438c46bfdfe0f31a466d76",
+        "tile_count": 530
+      }
+    },
+    "grid": {
+      "bytes": 212992,
+      "path": "releases/jordan-trail-3-wadi-rum-aqaba/2.0.0/maps/grid.mbtiles",
+      "sha256": "45e8d8900d3aeb2354187f943ea66e94c7e3de38cebc2ef32c08c6bff544b36f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c453701d301467fb1c2a57c420b4c4be68cc69859d44a1dd43d218d5e75e5194",
+        "tile_count": 531
+      }
+    },
+    "hillshade": {
+      "bytes": 1445888,
+      "path": "releases/jordan-trail-3-wadi-rum-aqaba/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c038317c8cfcf38b51603c5b38b18b5af03a8fe4eeb8b7c5d85a097aaec752f6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "452af7693832dfdc33e6180cbc6861de1bdf612956f13c5e6cf4479889678ffb",
+        "tile_count": 59
+      }
+    },
+    "topography": {
+      "bytes": 10084352,
+      "path": "releases/jordan-trail-3-wadi-rum-aqaba/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5c2442b63fe48183ee13fc2185a14a8494ca89e2b18209e8fede353dfc3d4046",
+      "validation": {
+        "empty_tile_count": 35520,
+        "logical_tiles_sha256": "79981957935bc5e11b9d04b9e4679dd8caab06830fada3aa502f0f70aa8ec491",
+        "tile_count": 38413
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3630080,
+    "path": "regions/jordan-trail-3-wadi-rum-aqaba/garmin/dist/OpenBareMap-Jordan-Trail-3-Wadi-Rum-Aqaba.img",
+    "sha256": "df3695e080662f7cce20e0c1b311e63a5618af9deb83c279fa03acb1686664c0"
+  },
+  "geometryReport": {
+    "path": "build/jordan-trail-3-wadi-rum-aqaba-geometry/geometry-report.json",
+    "sha256": "852acc0cdc5cadca5ac7dc7880f7e25c206c26e6d460bbcb6b632217c500651a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1115167,
+    "footprintSHA256": "3a133ae3bd50867500e3c0323939683fd11ac0ea1aab4b315a2a87c3b6542ac8",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/jordan-trail-3-wadi-rum-aqaba/jordan-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "89e0616df4579b32ce11732b2a7897bccb334bb7c2b0193507f46d390474bb0c",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/jordan/jordan-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 17936363,
+        "path": "regions/jordan-trail-3-wadi-rum-aqaba/android/OpenBareMap-Android.zip",
+        "sha256": "41bd64e5aa7447ff0dd5144071d8a740c0528b3eba397cac7409b2f7ade8eb38"
+      },
+      "checksumsSHA256": "a101b616a6444d2abcc125f990b703ec8f7ab43fea29fdd3655c22f7e3810be6",
+      "manifestSHA256": "28215903edc551dbbd1ab0fb31966244fe5e0bad203ba31bd3af3f114ee2af42",
+      "path": "regions/jordan-trail-3-wadi-rum-aqaba/android",
+      "validationSHA256": "ba0f6ac822f998d06abb9c5cab004c426f609d70d33712921666d9e4632dc7e9"
+    },
+    "ios": {
+      "checksumsSHA256": "352c669d1fe9ec5f47552002d1e979e729753c0d63d52cfbd269cb86facc0e8b",
+      "manifestSHA256": "4eb8b7b41ba5297ddb04ea66c74af2f144093132ac54064b6cd551ea7916852f",
+      "path": "regions/jordan-trail-3-wadi-rum-aqaba/ios",
+      "validationSHA256": "22d55825e5357485e22a87026c4ba0ff6b3123629579a16047fac51fdad18b2f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "jordan-trail-3-wadi-rum-aqaba",
+  "styleSHA256": "69737e0cb66e38ff2d80190168660c4bf6868e151ad0deacc532f1c1a18e797e",
+  "terrainLockSHA256": "3f87818d4ec90e2168eaadea2263f8e060e3364e82cdeb6796ec45c6c4819169",
+  "validation": "validation.json"
+}

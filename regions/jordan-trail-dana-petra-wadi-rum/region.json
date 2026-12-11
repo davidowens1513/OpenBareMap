@@ -17,7 +17,7 @@
     32
   ],
   "contourIntervalMetres": 20,
-  "coverage": "The Jordan Trail from Dana through Petra to Wadi Rum, including the complete official sections, stage settlements and walking and vehicle approaches.",
+  "coverage": "Jordan Trail section 2/3 from Dana through Petra and Al-Humeima to Wadi Rum, including the complete official stages and walking and vehicle approaches.",
   "coverageBoundary": true,
   "coverageBoundaryLabel": "12 km Jordan Trail walking and access corridor",
   "destinationLabels": {
@@ -46,8 +46,8 @@
       13
     ],
     "island": [
-      35.475,
-      30.125,
+      35.478,
+      30.322,
       9
     ],
     "little-petra": [
@@ -74,6 +74,7 @@
   ],
   "garminFamilyId": 4904,
   "garminFilename": "OpenBareMap-Jordan-Trail-Dana-Petra-Wadi-Rum.img",
+  "garminName": "OpenBareMap Jordan Trail 2/3 Dana\u2013Wadi Rum",
   "garminPackageRevision": "2.0.0-r1",
   "garminTileStartId": 49040001,
   "garminUseSourceOutline": true,
@@ -93,13 +94,13 @@
     "Dana",
     "Wadi Musa"
   ],
-  "label": "Jordan Trail \u2013 Dana, Petra & Wadi Rum",
+  "label": "Jordan Trail 2/3 Dana\u2013Wadi Rum",
   "labelGlyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
   "mapVersion": "2.0.0",
   "maxzoom": 14,
   "minorWaterwayMinzoom": 10,
   "minzoom": 4,
-  "name": "OpenBareMap Jordan Trail \u2013 Dana, Petra & Wadi Rum",
+  "name": "OpenBareMap Jordan Trail 2/3 Dana\u2013Wadi Rum",
   "nativeLanguage": "en",
   "optionalBasemapLayers": [
     "water_name",
@@ -107,21 +108,27 @@
     "ferry",
     "island_name"
   ],
-  "permanentIce": false,
+  "permanentIce": true,
+  "permanentIceSourceNote": "Glacier and permanent-snow polygons in the locked OpenStreetMap source are included; the mandatory edition audit was run on 11 December 2026, including explicit zero-feature results.",
   "projectedCRS": "EPSG:32636",
   "repairClippedCoastline": true,
   "requireBogFeatures": false,
+  "requiredPermanentIce": [],
   "routeBufferMetres": 12000,
   "routeContinuityMaxMetres": 100,
   "routeCorridor": true,
   "routeOverlayId": "jordan-trail-route",
   "routeOverlayLabel": "Jordan Trail",
-  "sourceBaseURL": "https://download.geofabrik.de/asia/jordan/",
-  "sourceDate": "2026-11-26",
+  "sourceBaseOverrides": {
+    "jordan": "https://download.geofabrik.de/asia/jordan/"
+  },
+  "sourceBaseURL": "https://download.geofabrik.de/asia/",
+  "sourceCacheRegion": "worldwide-trails-7-14-inputs",
+  "sourceDate": "2026-12-10",
   "sourceSlugs": [
     "jordan"
   ],
-  "styleRevision": "2.0.0-jordan-trail-dana-petra-wadi-rum-r1",
+  "styleRevision": "2.0.0-jordan-trail-dana-petra-wadi-rum-r2",
   "terrainAttribution": "Copernicus DEM GLO-30 \u00b7 European Union / ESA \u00b7 DLR / Airbus",
   "terrainBounds": [
     35,
@@ -129,6 +136,7 @@
     36,
     31
   ],
+  "terrainCacheRegion": "worldwide-trails-7-14-inputs",
   "terrainNotice": "Jordan Trail \u2013 Dana, Petra & Wadi Rum elevation: Copernicus DEM GLO-30 Public (AWS 2021 release).\n\nproduced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\n\nThe organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.\n\nLicense: https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf\nSource: https://registry.opendata.aws/copernicus-dem/\nVertical datum: EGM2008 orthometric metres. Native approximately 30 m cells are bilinearly resampled to point-aligned Int16 HGT for the shared terrain pipeline. Ocean-only cells absent from the official public inventory are zero.\n",
   "terrainProvider": "copernicus-glo30",
   "townlands": false,

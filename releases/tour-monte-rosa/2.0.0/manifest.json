@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Tour Monte Rosa, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 21770240,
+      "path": "releases/tour-monte-rosa/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2eceb938eba1b5dec20a74535d3788c96b4511967e5d01062dbf24f22d6c448e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ab89a52a9eba8cbef4e26d7732f07b5443738eea81f4da84882ee026bf34308",
+        "tile_count": 1039
+      }
+    },
+    "grid": {
+      "bytes": 352256,
+      "path": "releases/tour-monte-rosa/2.0.0/maps/grid.mbtiles",
+      "sha256": "52c52578bb8c6970c10718cedfcc0f4354feb638036c95c89f9a81919be39f4c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c595ae16792701a622933d8bb985341f8ec03b8ff210efe8a4de4bb71fb17359",
+        "tile_count": 1018
+      }
+    },
+    "hillshade": {
+      "bytes": 3227648,
+      "path": "releases/tour-monte-rosa/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3e3498e878c2d3ce6477467b192e2b3a76fbeaeed51500385079027def2028c7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "572372e93a417adb0a9f7416bf43ae62691a33204a8956e5793f04e5df977d4b",
+        "tile_count": 94
+      }
+    },
+    "topography": {
+      "bytes": 27553792,
+      "path": "releases/tour-monte-rosa/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "491f350df6816ab57e5dce15ea6f8c122d420da7b3c18e8ff77574e6f6c9e5a7",
+      "validation": {
+        "empty_tile_count": 59310,
+        "logical_tiles_sha256": "cc94d47a87c9dc98d9ab0857d419be1ff786023fdd98c6ef83eeb17d06a12505",
+        "tile_count": 64334
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10823680,
+    "path": "regions/tour-monte-rosa/garmin/dist/OpenBareMap-Tour-Monte-Rosa.img",
+    "sha256": "f53e3e983391f4df26fdec4402915ad59921352da29108db51c918fc15609b2c"
+  },
+  "geometryReport": {
+    "path": "build/tour-monte-rosa-geometry/geometry-report.json",
+    "sha256": "3248a15a8c97527f1461758229624dac131c8084b64cdf4b14d030f8128ed934"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 32325623,
+    "footprintSHA256": "9ca3b577de05f867bfde433dfa2d96877faa2fc30f377dc31724ff90517e1b2f",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/tour-monte-rosa/tour-monte-rosa-261210.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "b2a0760ae49ebe06916f504b133e6dd05a41635c8fa4d0120cfc2969d7dd3bbc",
+    "snapshot_date": "2026-12-10",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 58261892,
+        "path": "regions/tour-monte-rosa/android/OpenBareMap-Android.zip",
+        "sha256": "92b4b25a933585ee15008c6782319db0db5f9111e8b89bb537ec3c667d056106"
+      },
+      "checksumsSHA256": "ae63b46013a0c097627ecb5caebc0b3a074cc0e9ce2bfa63391f727b07379376",
+      "manifestSHA256": "76aaebab603a3bcc379a11fdaf16c586d7b4b0cbfbd5d49a60b435fc0035b838",
+      "path": "regions/tour-monte-rosa/android",
+      "validationSHA256": "ca8155930573d22c8437d48222abee721e25ec50935ca5d6abd03b0fa0ad6a8a"
+    },
+    "ios": {
+      "checksumsSHA256": "85fe981858ad291f48d4cc53e30542cb1038f6d9a9ead859aae106b1af409581",
+      "manifestSHA256": "706cf7d943fc2624ccdd27b64a02eae6529de2831305c9c88f7802fe1e8f2ea4",
+      "path": "regions/tour-monte-rosa/ios",
+      "validationSHA256": "bc55dd61844d635f2ebba954b3eb6deefacd0d4fa13ca051503a780cd716ed81"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tour-monte-rosa",
+  "styleSHA256": "317295b8ae5031d24aa6c5a23ebbff2fe4f3edde0e5b12ebe56d8989108a12ef",
+  "terrainLockSHA256": "81a3f869ab49c215f6baeb6066fc64cec5775563d373488d16cce469ce33079c",
+  "validation": "validation.json"
+}

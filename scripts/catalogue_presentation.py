@@ -151,6 +151,7 @@ COUNTRY_PRESENTATION = {
     'South Africa & Lesotho': ('🇿🇦 🇱🇸', 'South Africa / Lesotho'),
     'Spain': ('🇪🇸', 'Spain'),
     'Spain & France': ('🇪🇸 🇫🇷', 'Spain / France'),
+    'Sri Lanka': ('🇱🇰', 'Sri Lanka'),
     'Slovenia': ('🇸🇮', 'Slovenia'),
     'Sweden': ('🇸🇪', 'Sweden'),
     'Switzerland & Italy': ('🇨🇭 🇮🇹', 'Switzerland / Italy'),

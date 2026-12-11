@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    7.551476764524061,
+    45.75329227562583,
+    8.116738194788496,
+    46.299888292276165
+  ],
+  "contextEnvelope": [
+    7.551476764524061,
+    45.75329227562583,
+    8.116738194788496,
+    46.299888292276165
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 28940,
+    "path": "regions/tour-monte-rosa/garmin/render-coverage.geojson",
+    "sha256": "77f0ccee530f222be795e4d7581152d236758132f477b3f905ce99ec2d3c1687"
+  },
+  "inputs": [
+    {
+      "path": "regions/tour-monte-rosa/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "9ca3b577de05f867bfde433dfa2d96877faa2fc30f377dc31724ff90517e1b2f"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      7.7459748,
+      46.0130132
+    ],
+    "start": [
+      7.7459748,
+      46.0130132
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "tour-monte-rosa",
+  "transparentNativeMap": true
+}

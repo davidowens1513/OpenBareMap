@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Pekoe Trail 2/2 Udaweriya\u2013Pedro Estate, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9740288,
+      "path": "releases/pekoe-trail-2-udaweriya-pedro-estate/2.0.0/maps/basemap.mbtiles",
+      "sha256": "24a3026f4aed0a0dd0736274f5e65a1b8abaf644812c9101be75a71059a84f0e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1b51be49d54c340436b9b0ea457230d4553906c077a81825d7bc6579413aae28",
+        "tile_count": 492
+      }
+    },
+    "grid": {
+      "bytes": 192512,
+      "path": "releases/pekoe-trail-2-udaweriya-pedro-estate/2.0.0/maps/grid.mbtiles",
+      "sha256": "5e7f98a02f83082d3e63f7a7f2b3da96c11664072594f1e9247b518697c25030",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1d74b908cf41c782f8fc838fb4e21eca7af98d6a4374d09d28ca8929c14e8f7e",
+        "tile_count": 474
+      }
+    },
+    "hillshade": {
+      "bytes": 1683456,
+      "path": "releases/pekoe-trail-2-udaweriya-pedro-estate/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "982e4f159fb490549665158e50c0b2aa4cb57e75010b1400d22da09d02de3f46",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "599822436a98a9f8818a6a5bce276766c8764ffc53dada6aa99af3d13aa890f9",
+        "tile_count": 44
+      }
+    },
+    "topography": {
+      "bytes": 13975552,
+      "path": "releases/pekoe-trail-2-udaweriya-pedro-estate/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a07d897989f4e6938f9cccd438926b764f6259c4ea7f5208dc3aaa44574d6158",
+      "validation": {
+        "empty_tile_count": 15261,
+        "logical_tiles_sha256": "a4b7a81b10b7d5dfd5691b445406b3ef388c8c4f1c7e09cdcae3071c67a20f61",
+        "tile_count": 16700
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8059904,
+    "path": "regions/pekoe-trail-2-udaweriya-pedro-estate/garmin/dist/OpenBareMap-Pekoe-Trail-2-Udaweriya-Pedro-Estate.img",
+    "sha256": "2543c94688be127f5af6ec9f9e02042fbcf3766cf27be8a8939249c38b0a4a0f"
+  },
+  "geometryReport": {
+    "path": "build/pekoe-trail-2-udaweriya-pedro-estate-geometry/geometry-report.json",
+    "sha256": "d53ad04f53bf7a840d3ccd00aac7bfc69fcd17fa34579d6a26fcf8a48566861d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 6768123,
+    "footprintSHA256": "7662305f8e6b72539135197e37885604d3cc9710dc2fb6f6b93145e0e4f38a50",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/pekoe-trail-2-udaweriya-pedro-estate/sri-lanka-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "33af40870ebad9b86bcfdb9893e0b2891510e4d3a3d88e9992a2704a583e1802",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/sri-lanka/sri-lanka-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 30606574,
+        "path": "regions/pekoe-trail-2-udaweriya-pedro-estate/android/OpenBareMap-Android.zip",
+        "sha256": "51f0313ec8af0a785106e9c2e0056a881792542aabdeefb0aacd0dd902de151e"
+      },
+      "checksumsSHA256": "40fc59ec7c2eb2113a9bd775a71cc3639eea6e879a8048eece3d3be4bf142d79",
+      "manifestSHA256": "2f59325cb9f046ea7c97947a25ed4ec991216b539a075e29114d73f05eca3592",
+      "path": "regions/pekoe-trail-2-udaweriya-pedro-estate/android",
+      "validationSHA256": "04e0ecab98765bbed2e2c82cf857f7c5d889b9d9f4008874b0d88c18878c9dc8"
+    },
+    "ios": {
+      "checksumsSHA256": "c681b65a9d422b02549701e90ba84c8cfe979a8ce389a8b9aa90c3fa20634aa7",
+      "manifestSHA256": "7305525cd69310a1059990f46ab04e89fb8c3ce3fbd168f005ad4c5e7b896b66",
+      "path": "regions/pekoe-trail-2-udaweriya-pedro-estate/ios",
+      "validationSHA256": "b8b6c1a5d21fc9e88f36fb5f30fe038d8fe6ef9a4b412db1c7b74ef12e4b63a8"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "pekoe-trail-2-udaweriya-pedro-estate",
+  "styleSHA256": "26fe85f5193b6cd7b3dfebbeaa86bbcf3d9f4314b8bf3f7434ae046041d13c46",
+  "terrainLockSHA256": "92703eea5810aa8a5dece00d5ff03e2e861db416ab78ded785f7660b47a042b6",
+  "validation": "validation.json"
+}

@@ -1,7 +1,7 @@
 {
   "center": [
-    35.3619186,
-    30.2059112
+    35.475,
+    30.125
   ],
   "glyphs": "../fonts/{fontstack}/{range}.pbf",
   "layers": [
@@ -36,7 +36,9 @@
             [
               "bare_rock",
               "scree",
-              "shingle"
+              "shingle",
+              "glacier",
+              "permanent_snow"
             ]
           ]
         ]
@@ -283,6 +285,44 @@
           0.62
         ],
         "fill-pattern": "scree-stipple"
+      },
+      "source": "basemap",
+      "source-layer": "landcover",
+      "type": "fill"
+    },
+    {
+      "filter": [
+        "==",
+        [
+          "get",
+          "class"
+        ],
+        "glacier"
+      ],
+      "id": "glacier",
+      "paint": {
+        "fill-color": "#badde9",
+        "fill-opacity": 0.82,
+        "fill-outline-color": "#709bab"
+      },
+      "source": "basemap",
+      "source-layer": "landcover",
+      "type": "fill"
+    },
+    {
+      "filter": [
+        "==",
+        [
+          "get",
+          "class"
+        ],
+        "permanent_snow"
+      ],
+      "id": "permanent_snow",
+      "paint": {
+        "fill-color": "#f0f8fc",
+        "fill-opacity": 0.82,
+        "fill-outline-color": "#93b3c3"
       },
       "source": "basemap",
       "source-layer": "landcover",
@@ -115986,6 +116026,19 @@
       "type": "fill"
     },
     {
+      "id": "coverage-boundary",
+      "paint": {
+        "line-color": "#444444",
+        "line-dasharray": [
+          4,
+          3
+        ],
+        "line-width": 2
+      },
+      "source": "coverage",
+      "type": "line"
+    },
+    {
       "id": "jordan-trail-route",
       "paint": {
         "line-color": "#743b83",
@@ -116006,19 +116059,6 @@
       },
       "source": "jordan-trail-route",
       "type": "line"
-    },
-    {
-      "id": "coverage-boundary",
-      "paint": {
-        "line-color": "#444444",
-        "line-dasharray": [
-          4,
-          3
-        ],
-        "line-width": 2
-      },
-      "source": "coverage",
-      "type": "line"
     }
   ],
   "metadata": {
@@ -116028,9 +116068,10 @@
     "openbaremap:version": "2.0.0",
     "version": "0.4.0"
   },
-  "name": "OpenBareMap Jordan Trail \u2013 Dana, Petra & Wadi Rum 2.0.0",
+  "name": "OpenBareMap Jordan Trail 2/3 Dana\u2013Wadi Rum 2.0.0",
   "sources": {
     "basemap": {
+      "attribution": "\u00a9 <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a> \u00b7 Glacier and permanent-snow polygons in the locked OpenStreetMap source are included; the mandatory edition audit was run on 11 December 2026, including explicit zero-feature results.",
       "type": "vector",
       "url": "../tiles.json"
     },
