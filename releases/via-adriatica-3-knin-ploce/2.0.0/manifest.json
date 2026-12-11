@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Adriatica 3/4 Knin\u2013Plo\u010de, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22151168,
+      "path": "releases/via-adriatica-3-knin-ploce/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5bf78218098e0ef8d50c6d53c78b458099546fcf594397bf5144cb7b36fd6820",
+      "validation": {
+        "empty_tile_count": 52,
+        "logical_tiles_sha256": "6afc435a15f61251d284dcc9937de00b3f9aa3b78a5d270a520ee1d3b9027f68",
+        "tile_count": 1663
+      }
+    },
+    "grid": {
+      "bytes": 598016,
+      "path": "releases/via-adriatica-3-knin-ploce/2.0.0/maps/grid.mbtiles",
+      "sha256": "0c74966145d188f518f2a3a207c4e6d046143deff7166f382a7e038a6ad23a1b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cbb7a9d56700f05a5a5adb32e396fbad17be0f9845e9d4cff8d0bdbfaf0934dd",
+        "tile_count": 1720
+      }
+    },
+    "hillshade": {
+      "bytes": 4050944,
+      "path": "releases/via-adriatica-3-knin-ploce/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cb3d00963195a0a9dff1052bc14de26e9c64e4eb58e70c0a0262fe3a304354d1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d61a4efa36d5e45938f9a6e3d6147e69699f8f15b0bf2c734a863469b148b100",
+        "tile_count": 154
+      }
+    },
+    "topography": {
+      "bytes": 17924096,
+      "path": "releases/via-adriatica-3-knin-ploce/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5f490bef07fcc61fda7d032e658727b9c34d57cd33b62643a5da6589c7688f04",
+      "validation": {
+        "empty_tile_count": 44482,
+        "logical_tiles_sha256": "5a4b16e8465d39fa9938562e2119a0c7cb824c6e4cb629c65bf9fedb7998aa92",
+        "tile_count": 49103
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12156928,
+    "path": "regions/via-adriatica-3-knin-ploce/garmin/dist/OpenBareMap-Via-Adriatica-3-Knin-Ploce.img",
+    "sha256": "04e5c4a5628cb21da30beee12003a309f0bc5fcfe5d811a22fb1b6a5c42261bc"
+  },
+  "geometryReport": {
+    "path": "build/via-adriatica-3-knin-ploce-geometry/geometry-report.json",
+    "sha256": "ac6a1be10b70a5e5073e375e9980a0ea3ee04b3910db71a81105a8b4b16ff69c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17732055,
+    "footprintSHA256": "6509a5ccf7366c56779edba92b0fb161250e0280c25778e3f52f248cd09c18c5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-adriatica-3-knin-ploce/croatia-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "91b2602559e937feab1cca6b9d32bd0b8ec35b2dd922a2a40382792360d546c9",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/croatia/croatia-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 50555396,
+        "path": "regions/via-adriatica-3-knin-ploce/android/OpenBareMap-Android.zip",
+        "sha256": "f8359cee66edd723813033234424ed2dbd6593e603433d7caa05b0bf4991e152"
+      },
+      "checksumsSHA256": "fad8d5b46a7f009de5559ec724ad2a5e07b3c83b2d6a7ae2ff695f8e390e2065",
+      "manifestSHA256": "077d51e86277abfced6941a44ea873e850e952318224e8a8c5d12bf88221c04d",
+      "path": "regions/via-adriatica-3-knin-ploce/android",
+      "validationSHA256": "1b9603551f5f73c656fef200a8ec3f8d3a06aa2063d7f435f7896c6b278ae307"
+    },
+    "ios": {
+      "checksumsSHA256": "73ec864228ee4e13e56aa88fad2e23adf60ff1bcf497687c69274919510371f9",
+      "manifestSHA256": "5465c2337fe032ea97a0927f6e9ffb6eb0ac2ad50c5f86099683670e5542a3dd",
+      "path": "regions/via-adriatica-3-knin-ploce/ios",
+      "validationSHA256": "4aae66d3c4cd8853ad0c38c0e5210021213520a6329f90f2145cf87e908d925d"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-adriatica-3-knin-ploce",
+  "styleSHA256": "d2322ec62966358b18b2bbe6905abb1e99b5669aebe717d663025dffba5ebae3",
+  "terrainLockSHA256": "07e6414b120641bd71454511e79547ca949d2f556c035cf1e6567e3899ce8adc",
+  "validation": "validation.json"
+}

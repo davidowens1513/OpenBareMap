@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Adriatica 4/4 Plo\u010de\u2013Prevlaka, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16326656,
+      "path": "releases/via-adriatica-4-ploce-prevlaka/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bb46e277260279c47891d7e904c8053b204273ec22d5d64498b8c3dc0e54b188",
+      "validation": {
+        "empty_tile_count": 98,
+        "logical_tiles_sha256": "40f68192d54e8c908a29834a9aeccb77cb53dcfb10916536823d6d7efc63d671",
+        "tile_count": 1795
+      }
+    },
+    "grid": {
+      "bytes": 798720,
+      "path": "releases/via-adriatica-4-ploce-prevlaka/2.0.0/maps/grid.mbtiles",
+      "sha256": "d1dacd878af8cb5fc73bd09421ac6f1c6d2bbc759f66b79a1ea6cacf16576aa7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9f84762792fd865c773d13c78203e537fb6ae9c273d724b8c4f85d9c4ea43168",
+        "tile_count": 2232
+      }
+    },
+    "hillshade": {
+      "bytes": 4210688,
+      "path": "releases/via-adriatica-4-ploce-prevlaka/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cd71345d219b10e66b82d872457440896198e1e893e42ae54b42d527f96e6e03",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1485dd1898e74863aec09283d0bf4a02d660dd7053d1760e94314528258fd9f6",
+        "tile_count": 210
+      }
+    },
+    "topography": {
+      "bytes": 20754432,
+      "path": "releases/via-adriatica-4-ploce-prevlaka/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "0e2badd939533c75b6ca0a1f54e83cfa4aa37977b57cb3059e69a12ac3600bd6",
+      "validation": {
+        "empty_tile_count": 49215,
+        "logical_tiles_sha256": "fff894e1a47fffdd43508bf99dddc2009f689e82c681382367cd37fd90510d46",
+        "tile_count": 54045
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11044864,
+    "path": "regions/via-adriatica-4-ploce-prevlaka/garmin/dist/OpenBareMap-Via-Adriatica-4-Ploce-Prevlaka.img",
+    "sha256": "6356121a6d00a1e98a503c3126cb3edb8b6b563e5e59bb5faaaedb18afaf0219"
+  },
+  "geometryReport": {
+    "path": "build/via-adriatica-4-ploce-prevlaka-geometry/geometry-report.json",
+    "sha256": "31f2098ee445f2e216d170d4e682c19e67b3f7847cfd16ba13d522fb4639026b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13080691,
+    "footprintSHA256": "2f7a6bbc2b9f46f6df06ec6b169919bd64d043393ce371db499a8dc0d673dcfc",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-adriatica-4-ploce-prevlaka/croatia-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "138fc10460bbe4935e94a0b0f22f2f54083347f2e82aca3d03b1932c177816cb",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/croatia/croatia-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 48226750,
+        "path": "regions/via-adriatica-4-ploce-prevlaka/android/OpenBareMap-Android.zip",
+        "sha256": "11c88abcbfce1162afc34fbd366194e549eda6747040f881a0cf6c48beda14c0"
+      },
+      "checksumsSHA256": "680a1e0ac432c52412153b55f6a089abb1b0764a9484dc5e3875c09b78f3cae2",
+      "manifestSHA256": "4593cda02bcbf72f554c9687f06a9fcdc78646a56f9481b4230bec7844eaf456",
+      "path": "regions/via-adriatica-4-ploce-prevlaka/android",
+      "validationSHA256": "70017e0a8a7a3b4c446d3402efe4f225eb2c02f5ae9b11680bb420c573a74894"
+    },
+    "ios": {
+      "checksumsSHA256": "5f9313d0fc37f510d26be186f2ff2a27cd1fbf08d5eebb919bbd4a43f147648b",
+      "manifestSHA256": "80542d580f70928f3b0a1c5c6ac7e090c84fa1fa732e6b2e4ae01b39d69f465c",
+      "path": "regions/via-adriatica-4-ploce-prevlaka/ios",
+      "validationSHA256": "158314c3975e8133abec102935e3f6acf4c98b9b8fe7b83a3e80a0b8659e1565"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-adriatica-4-ploce-prevlaka",
+  "styleSHA256": "e5c3bad73743923a84b4ee80662714b1a78ca5bfcf67cd0b521a7e10c45bba5f",
+  "terrainLockSHA256": "8f7f8f153c0bf381b62c78123cb9504fa091753e366d4a7084d643cbdfd3573b",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Adriatica 1/4 Kamenjak\u2013Oltari, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 39010304,
+      "path": "releases/via-adriatica-1-kamenjak-oltari/2.0.0/maps/basemap.mbtiles",
+      "sha256": "45b187024b3fcf6ff015e83e5c3a1844330da5076e4461fa92d708144682b1b1",
+      "validation": {
+        "empty_tile_count": 58,
+        "logical_tiles_sha256": "8f74ea4d53955ca96d0a682d9e2b8fbe300b05c6496a15baf501f4f4c00e38be",
+        "tile_count": 2042
+      }
+    },
+    "grid": {
+      "bytes": 733184,
+      "path": "releases/via-adriatica-1-kamenjak-oltari/2.0.0/maps/grid.mbtiles",
+      "sha256": "d26e3415b2390c9cd241cc16f9a6bd8b5c2a000db9b6f7b5985f54d28bab7f44",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6f906ff299649f2c24c9d26494aba590444bf69942ea7647789753315d434fa1",
+        "tile_count": 2191
+      }
+    },
+    "hillshade": {
+      "bytes": 4751360,
+      "path": "releases/via-adriatica-1-kamenjak-oltari/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a7557897ea64c417b17ea94242e4ad7649961b343e1e943054bc1c68152a388b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "351bff906ba5b89192a082fe25e211bcb3f5b4aac501ac495de3733979195a29",
+        "tile_count": 196
+      }
+    },
+    "topography": {
+      "bytes": 22294528,
+      "path": "releases/via-adriatica-1-kamenjak-oltari/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "147a7c55546625653ee89121263430c60b674830fe70c744c51afefac40c5253",
+      "validation": {
+        "empty_tile_count": 58743,
+        "logical_tiles_sha256": "1118d0628c11e27a63cb4891ea4fedb2431b9ece4946840156af4ac793646bde",
+        "tile_count": 64413
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17774592,
+    "path": "regions/via-adriatica-1-kamenjak-oltari/garmin/dist/OpenBareMap-Via-Adriatica-1-Kamenjak-Oltari.img",
+    "sha256": "4bb873d85c9b9e4379daacbf07178e3e20f9521a334d25c697120b0fa355e0a2"
+  },
+  "geometryReport": {
+    "path": "build/via-adriatica-1-kamenjak-oltari-geometry/geometry-report.json",
+    "sha256": "b129e7ce916cd49ed6571c61d27706f7c80af8879fc448bbce02a27f01cc2b73"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23276340,
+    "footprintSHA256": "75c18de806f254ab98ff0e5a68bfe74edf7df32f0279d8b357576af43a688593",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-adriatica-1-kamenjak-oltari/croatia-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "a9d76e0394e88ffe14da308094a958cde9e2d377211632a8cf804b112f8a225e",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/croatia/croatia-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 73221671,
+        "path": "regions/via-adriatica-1-kamenjak-oltari/android/OpenBareMap-Android.zip",
+        "sha256": "8a72276f9b7fe59ed4c7bf53926e344a8bfe0e109b236edc84811d905370ba3d"
+      },
+      "checksumsSHA256": "273cc1c28f5baef0b0ce9038f91de6746608275d9fee14019911fb7a2eb89a26",
+      "manifestSHA256": "ee6f10fe9ac4ef7a3a11831bd54659047173bb44c6e3075dc989c85d816620d5",
+      "path": "regions/via-adriatica-1-kamenjak-oltari/android",
+      "validationSHA256": "2adc2f7eb6998d83d6903242f6f8cef03ce1b7a172dafb730811fa2249c2e8ad"
+    },
+    "ios": {
+      "checksumsSHA256": "ea1a16633c398d7fabfc14a76d92195cfe557b00ad69a70c441a758a1421c528",
+      "manifestSHA256": "be601d7edc14eeb8c3fab8985b551d6d47c2bd7d2a7b4a305f3c82ffd06bc9f0",
+      "path": "regions/via-adriatica-1-kamenjak-oltari/ios",
+      "validationSHA256": "7d1aade9ade7523d807f3ee32ad106b54a44c6ecef617e6762ba7ecd8e527d59"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-adriatica-1-kamenjak-oltari",
+  "styleSHA256": "f00622c98a806cc30df63c0f56c131c9f56648d117794727f665849508c3848d",
+  "terrainLockSHA256": "2ee849157a80dc89884fd8a111e807717ecf592462a27bb88329b497d72082a7",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "T\u014dkai Nature Trail 2/6 Nabari\u2013Kameyama, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 37896192,
+      "path": "releases/tokai-nature-trail-2-nabari-kameyama/2.0.0/maps/basemap.mbtiles",
+      "sha256": "32baf26671bec02137f34aa5597e0a7fe5db1faa33e886bc05696894ef677b51",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e1330a1488bdd27f55988a3c0e68089f62d10344df047c229a831dd512f750ed",
+        "tile_count": 1112
+      }
+    },
+    "grid": {
+      "bytes": 413696,
+      "path": "releases/tokai-nature-trail-2-nabari-kameyama/2.0.0/maps/grid.mbtiles",
+      "sha256": "03e739fb052b08cec61b59b37a968a57da08c8f2e8e58333235fbe1d2bf5e37c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3f598284197cac9623db7a2619b41b44ce1697774355482feaeecef80c562d78",
+        "tile_count": 1091
+      }
+    },
+    "hillshade": {
+      "bytes": 3710976,
+      "path": "releases/tokai-nature-trail-2-nabari-kameyama/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "dd54bb691c38f49189564b79d09dd4c4923277a6a9aa3a7b73e5a65dfa8864b0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "63836986d0beb2c15a8f4fd65f596a4b54decaf40ec9f2860fdb94ee837d8c28",
+        "tile_count": 100
+      }
+    },
+    "topography": {
+      "bytes": 24485888,
+      "path": "releases/tokai-nature-trail-2-nabari-kameyama/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2cb5c4a90a6bee563106fc5b2b490c0594599fc09fda80f771a1a735e9793347",
+      "validation": {
+        "empty_tile_count": 24749,
+        "logical_tiles_sha256": "745bf71073ba692de6a271a884ad9de6c790f154ec532ecefe1834ca5ca8c698",
+        "tile_count": 27399
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19147776,
+    "path": "regions/tokai-nature-trail-2-nabari-kameyama/garmin/dist/OpenBareMap-Tokai-Nature-Trail-2-Nabari-Kameyama.img",
+    "sha256": "bbbc0caf9d64f8f6bc9b058ed2b41f217bac7033ca343465437570a7b7f157d4"
+  },
+  "geometryReport": {
+    "path": "build/tokai-nature-trail-2-nabari-kameyama-geometry/geometry-report.json",
+    "sha256": "247e027fe850e0474f77f2b623ea075aa423db575ac8cd3f0000017491adb78e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 32426022,
+    "footprintSHA256": "79cc22eb8e3a265f7b2fd2d50f4e9063face846497a987d461b7a7877164e64e",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/tokai-nature-trail-2-nabari-kameyama/kansai-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "1e8d9c47aa7a7414b64849a9e457f67c885bdd8c224ba8f0d1633ab63f5bb85e",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/japan/kansai-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 124052860,
+        "path": "regions/tokai-nature-trail-2-nabari-kameyama/android/OpenBareMap-Android.zip",
+        "sha256": "a3fb362f5afd384816c50ace28fef07a2179c4bedc2649023eae8136d653fb48"
+      },
+      "checksumsSHA256": "a0dc9ff6de908cd1405e1b30d0b831384ab532ed5d0ca55d42c627e6f31ded1b",
+      "manifestSHA256": "cc8989445bd54abc125ea5df61eb1aa77149558a65453a904a65df77e646f45e",
+      "path": "regions/tokai-nature-trail-2-nabari-kameyama/android",
+      "validationSHA256": "c9ca44d2b53baec01b452ac99224a993cbb55af9c55fa048ddd9b2621f424694"
+    },
+    "ios": {
+      "checksumsSHA256": "b73379897d47d2040d3b757e4548377ea9d1a7b5567a5bc2717a9c61d68fd410",
+      "manifestSHA256": "878ca1c8e2ef7ab15adf71b8cfef884af36b58a56d7b41512846b0f7ee0ec116",
+      "path": "regions/tokai-nature-trail-2-nabari-kameyama/ios",
+      "validationSHA256": "bfb6e0fbb60a38d6abffa06b649a7b0426b8bcf124c16701958dc8a019464385"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tokai-nature-trail-2-nabari-kameyama",
+  "styleSHA256": "2ebc8f9fd8010ac873049779031b4bd1db66782175c4aa8080bb3ab40c12d0d9",
+  "terrainLockSHA256": "60f363eee0021715a23e281f36aaed3c2149fb16f2326fe162c54475accfcbbe",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Israel National Trail 2/4 Tel Aviv\u2013Arad, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 41197568,
+      "path": "releases/israel-national-trail-2-tel-aviv-arad/2.0.0/maps/basemap.mbtiles",
+      "sha256": "aa6a5efc1f72e65db8f32a6ae7048bec6b7826d0edf5aa4e24c5342cbc2ae690",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "eb04a1a77c2ae8238f65aa54fca1116ff0cdbf75a4fafd5645c9d780b12ff4b3",
+        "tile_count": 1428
+      }
+    },
+    "grid": {
+      "bytes": 536576,
+      "path": "releases/israel-national-trail-2-tel-aviv-arad/2.0.0/maps/grid.mbtiles",
+      "sha256": "4f3b5a78c5cae38b192fc36a99e780535f77865cdb9ff00a8731752cbd560d46",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6f7f5bc7895339eb3db9c8a52a0020c1c0d75f8b270e2551e2b55792d022cb87",
+        "tile_count": 1396
+      }
+    },
+    "hillshade": {
+      "bytes": 3641344,
+      "path": "releases/israel-national-trail-2-tel-aviv-arad/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f9b6418b5af6af41cdb6ef112a3b91e674baec8571d0fd99e17fc19277cff2da",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2297260d12e1e9082b7d204df9c0976327fc2e64685b2d2362e6075a50f4196b",
+        "tile_count": 132
+      }
+    },
+    "topography": {
+      "bytes": 14086144,
+      "path": "releases/israel-national-trail-2-tel-aviv-arad/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f1c90ae31d430095b09531fe667325d27be3b1124c2ffb45aa7859d368e85c07",
+      "validation": {
+        "empty_tile_count": 34019,
+        "logical_tiles_sha256": "d227048d22d0a1efb4a64382c172bba963707c09728a2171f4cb1e1730eba07a",
+        "tile_count": 37511
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16988160,
+    "path": "regions/israel-national-trail-2-tel-aviv-arad/garmin/dist/OpenBareMap-Israel-National-Trail-2-Tel-Aviv-Arad.img",
+    "sha256": "7c15acf63204db191479014fd3f63e6e999ef52111a1d6534f6408439bfb10fa"
+  },
+  "geometryReport": {
+    "path": "build/israel-national-trail-2-tel-aviv-arad-geometry/geometry-report.json",
+    "sha256": "58c954dc24e9a8c42ab38e69011a85d26350558ea09ae8fb9860c22a2f9b9a40"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 30844908,
+    "footprintSHA256": "30df6644ab430a7aedbf19a95b5855760243d041c5cf281aa84bce299a24cafb",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/israel-national-trail-2-tel-aviv-arad/israel-and-palestine-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "7bfed9ae57436ec562a63ee0d2ce35249239bbdab92041ca369a2b22970c3248",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 64308105,
+        "path": "regions/israel-national-trail-2-tel-aviv-arad/android/OpenBareMap-Android.zip",
+        "sha256": "389c91b86da95ac144f968e0ef30c538e2ca5a22bcfc5c93f1f893d9ee9290f2"
+      },
+      "checksumsSHA256": "ffc4304083cdbe5af2335213ceb8831bbd044791256f458626dcdc66da30e131",
+      "manifestSHA256": "00c49856fe1367179f48000454a8ba1577c042f88fe4ea3ce302e3880bcd171b",
+      "path": "regions/israel-national-trail-2-tel-aviv-arad/android",
+      "validationSHA256": "35c0ed01c5378b8bd619142db69ab3a2387b7fac0a39ba00757886da72a65d95"
+    },
+    "ios": {
+      "checksumsSHA256": "45f28aa37d1304fe520c30a18c9dbb9d07ec8074fb5e16abe552a019f5f8fdc0",
+      "manifestSHA256": "952e77b5959b66564e6f2a7b6723cdac6892cd3eab9852535fd577492f73dd11",
+      "path": "regions/israel-national-trail-2-tel-aviv-arad/ios",
+      "validationSHA256": "8ea99a55efc3680be0a66ab03ad32d32c8c2574f06ba8946f426132c5ed26ec9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "israel-national-trail-2-tel-aviv-arad",
+  "styleSHA256": "68bd20540f99b2a25c4370bf425942717077d21328dce1419b861b6033079d07",
+  "terrainLockSHA256": "ad0e8debd23b9aaa5a0b58fdb10ca9e2456320ac308f68d283b2c1b48b998963",
+  "validation": "validation.json"
+}

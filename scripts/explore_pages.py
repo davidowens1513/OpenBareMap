@@ -166,6 +166,7 @@ LONG_DISTANCE_WALKS = (
         set_entry('alpe-adria-trail'),
         item('tour-monte-rosa'),
         item('e5-alpine-crossing-oberstdorf-meran'),
+        set_entry('via-adriatica'),
     )),
     ('Asia', (
         set_entry('jordan-trail'),
@@ -175,6 +176,8 @@ LONG_DISTANCE_WALKS = (
         set_entry('pekoe-trail'),
         set_entry('st-paul-trail'),
         set_entry('carian-trail'),
+        set_entry('israel-national-trail'),
+        set_entry('tokai-nature-trail'),
     )),
     ('Oceania', (
         set_entry('bibbulmun-track'),

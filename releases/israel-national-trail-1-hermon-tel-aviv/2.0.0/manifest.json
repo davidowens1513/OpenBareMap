@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Israel National Trail 1/4 Hermon\u2013Tel Aviv, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 58818560,
+      "path": "releases/israel-national-trail-1-hermon-tel-aviv/2.0.0/maps/basemap.mbtiles",
+      "sha256": "31344b727a4563193663702f12ff8c16ac076ae487663ad62040481de1574e7f",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "7ac9dbb4c4bbb3bc0b60d81ff2d57df2e1ca25b6c64dc9d1723b270321e6f74f",
+        "tile_count": 1721
+      }
+    },
+    "grid": {
+      "bytes": 745472,
+      "path": "releases/israel-national-trail-1-hermon-tel-aviv/2.0.0/maps/grid.mbtiles",
+      "sha256": "7cb91744f4ccaf36fe1447755fe757a15e8727aa609053b9bd608793ea1e8f80",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1fea23993a4279923584fe2e452876987aa2362685b07d86c83639ff49188e40",
+        "tile_count": 1969
+      }
+    },
+    "hillshade": {
+      "bytes": 4218880,
+      "path": "releases/israel-national-trail-1-hermon-tel-aviv/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e7c9181478042238cf53df4065664c357f81ae2daa40ea2e27f3eb682176bbe8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9d046064f169379563388c8d76c0aed63e390c5a82cbd88ea3227975288702b5",
+        "tile_count": 182
+      }
+    },
+    "topography": {
+      "bytes": 14761984,
+      "path": "releases/israel-national-trail-1-hermon-tel-aviv/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "df2c8682dadddbf2a30f22c4f707de38800136b6e2faa37cd1cc408e5b588e13",
+      "validation": {
+        "empty_tile_count": 39703,
+        "logical_tiles_sha256": "18639c66791f98b8c999452f4a5cc3f9669c86fcc56f298cf662dd769474f125",
+        "tile_count": 43830
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23867392,
+    "path": "regions/israel-national-trail-1-hermon-tel-aviv/garmin/dist/OpenBareMap-Israel-National-Trail-1-Hermon-Tel-Aviv.img",
+    "sha256": "126c66b4fab6ad3080a50443b0b71024b0ebfd483d4e2143c2676a7c5cdff9e1"
+  },
+  "geometryReport": {
+    "path": "build/israel-national-trail-1-hermon-tel-aviv-geometry/geometry-report.json",
+    "sha256": "9959c6bafd4d64b46227b418ac1bf0cb990309e8066fabc3ad2806acfe23cd98"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 42318202,
+    "footprintSHA256": "c01d173b21adbcb347435768a2fb30e0d9f8417ef16390f2ca0e29775c4219e5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/israel-national-trail-1-hermon-tel-aviv/israel-and-palestine-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "04b041eb270571eb12aa8968ea557d385ab4cc01632c08cee4dc245985c8939b",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 83691355,
+        "path": "regions/israel-national-trail-1-hermon-tel-aviv/android/OpenBareMap-Android.zip",
+        "sha256": "ca324ba30479a5845378943e74f8756e6b92d56bb394187b54475813a8b2ece2"
+      },
+      "checksumsSHA256": "803966fc517f7a80731b4e0a80e46a0e69cb12758503beb85527d6c0f523f371",
+      "manifestSHA256": "3ef54ecd021c04ae5af7848ad508b11c35eab562c8ed0982c3e0dc250da1f9d2",
+      "path": "regions/israel-national-trail-1-hermon-tel-aviv/android",
+      "validationSHA256": "a360ae422028a63388b931de3d1e674330f2485d1c8b3845ab620343a3881b6c"
+    },
+    "ios": {
+      "checksumsSHA256": "0fdacc3099064089e071582081db22d397e3661dea384beb16ac896484680f67",
+      "manifestSHA256": "693723079aeb506907d318c7662fc265fc247a3ba296cf6bb8154efded2428ad",
+      "path": "regions/israel-national-trail-1-hermon-tel-aviv/ios",
+      "validationSHA256": "61dc99fd888c7720697e11a314fd771580ade4fcbf44b02bfe151a405a7c32aa"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "israel-national-trail-1-hermon-tel-aviv",
+  "styleSHA256": "5524ea6819eeb18c0b309e759a6dd185918ee53eefcbd567037049dcbb588060",
+  "terrainLockSHA256": "b7ec3233057eab2e018bb600f6cd87e69b22aeef6896a85d0a43ee7394b0bfb3",
+  "validation": "validation.json"
+}

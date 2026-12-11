@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Israel National Trail 3/4 Arad\u2013Mitzpe Ramon, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8912896,
+      "path": "releases/israel-national-trail-3-arad-mitzpe-ramon/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b7c11d8c13e1d893a0f5b07458104c7dc22a5ec3c113c51d1f8afe256651cd80",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "15d3b7ea82454bf10b22ca6131b3f40420435d246c96407a213c4b55d2da925f",
+        "tile_count": 1321
+      }
+    },
+    "grid": {
+      "bytes": 503808,
+      "path": "releases/israel-national-trail-3-arad-mitzpe-ramon/2.0.0/maps/grid.mbtiles",
+      "sha256": "e3985046e69cd59f93b91f5129d2ca4b53ecdd1d601dadc57f66b0f4f08ccd57",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2394bc93ad8be9d3c646f961878e58c40a1107b0e0fec459035bd881eebb3830",
+        "tile_count": 1303
+      }
+    },
+    "hillshade": {
+      "bytes": 3641344,
+      "path": "releases/israel-national-trail-3-arad-mitzpe-ramon/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d1560c2461d431104394c8cf6343c35ce6436a180c29d28e93ae3212543c98a1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "88a16976823d8f47f43223f8d5ddfb8bd2e345d43eba1dda5c2759eddfe41b6d",
+        "tile_count": 118
+      }
+    },
+    "topography": {
+      "bytes": 14311424,
+      "path": "releases/israel-national-trail-3-arad-mitzpe-ramon/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1808c1590592d8eb34032c379b408bbbeb0848a16b9de3af59e57faccef7a3d6",
+      "validation": {
+        "empty_tile_count": 40077,
+        "logical_tiles_sha256": "ef5a6828b39d50bf51d93ffdb1bdded34363f51ea649ec019c0f42f6316e77aa",
+        "tile_count": 43820
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8198656,
+    "path": "regions/israel-national-trail-3-arad-mitzpe-ramon/garmin/dist/OpenBareMap-Israel-National-Trail-3-Arad-Mitzpe-Ramon.img",
+    "sha256": "69568ee7c234d801b7f0a8d333190c008519182e62a6b4df93941d82417012f9"
+  },
+  "geometryReport": {
+    "path": "build/israel-national-trail-3-arad-mitzpe-ramon-geometry/geometry-report.json",
+    "sha256": "2079c6c43b2b2ebd229e453022b48abff01dd92e3ca854556bfa081b32a1dcce"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5165345,
+    "footprintSHA256": "d0467665717dd36ddde976b939d3617986490976b31d000e15f5b4082a6f66d9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/israel-national-trail-3-arad-mitzpe-ramon/israel-and-palestine-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "e0d09ece6e65b2430d8c4356c8e5c9a22c6f8f194c65270653bf6934606db3d0",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32148079,
+        "path": "regions/israel-national-trail-3-arad-mitzpe-ramon/android/OpenBareMap-Android.zip",
+        "sha256": "79191015e24000db8aad9b77ccc460c39edfa9bd1e615764afb29fc8e0e4f0b9"
+      },
+      "checksumsSHA256": "6a0f220e79fdb86718424e87977eec9076c6a574dc75ef9c662130da6607b489",
+      "manifestSHA256": "84fa8c24eb4f49dfade85dab0260bc38b51102b5f11c8d8b30ef3f433edc37c4",
+      "path": "regions/israel-national-trail-3-arad-mitzpe-ramon/android",
+      "validationSHA256": "8bac1f00dbe421e8aebb02b08a79791cffb12cbc1a599504fed8b540212ec474"
+    },
+    "ios": {
+      "checksumsSHA256": "7fc2a91dc4ce0eb2ebe25c6b11d20e7e871604769e9892e2729edc555602e778",
+      "manifestSHA256": "c377acd098b1141175e1512ff322e1916369441ba0d159ed9e929294cb78ea0d",
+      "path": "regions/israel-national-trail-3-arad-mitzpe-ramon/ios",
+      "validationSHA256": "3b7ff8ae74f03a84c14f1731e2ae65fb4a1219556f8504bde4157c0111135742"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "israel-national-trail-3-arad-mitzpe-ramon",
+  "styleSHA256": "4e8b677d20704d93c9dd122ee5f6cc01c9ed68659f6b1efdd83d8869e3d134cd",
+  "terrainLockSHA256": "712da227aa6a733d1252477a99f5893fc265c837b0b0093189688416fa7afa95",
+  "validation": "validation.json"
+}

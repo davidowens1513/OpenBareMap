@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "T\u014dkai Nature Trail 4/6 Ibigawa\u2013Shitara, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 64045056,
+      "path": "releases/tokai-nature-trail-4-ibigawa-shitara/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1538c69ec1c4b0262499187b88e1031fb0bb82f48ffcac8ba171e04f3038f435",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6b1b4fa54bcd9a90e6cb388ab8df4e4ae0108c4ef07adf0902fbff1e4487d892",
+        "tile_count": 1489
+      }
+    },
+    "grid": {
+      "bytes": 552960,
+      "path": "releases/tokai-nature-trail-4-ibigawa-shitara/2.0.0/maps/grid.mbtiles",
+      "sha256": "24dee412f99f5908c469ac888ea374534873e17bd50fc77be6b95e02823d9af1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1b722f5ef77ef36d3a8c70f9929032bbc7cde5c514866d7b895f86fe5335e68e",
+        "tile_count": 1462
+      }
+    },
+    "hillshade": {
+      "bytes": 4972544,
+      "path": "releases/tokai-nature-trail-4-ibigawa-shitara/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c9ee42953db2e2e876ceda6ce1d14adc12faeb01e9d543dfdba71527f37faf2f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e60bb7c1cd6cd4bf01b2343ea9a99b0ce28c7c9e4f842143f50d0dd5c9a76a9f",
+        "tile_count": 129
+      }
+    },
+    "topography": {
+      "bytes": 30425088,
+      "path": "releases/tokai-nature-trail-4-ibigawa-shitara/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3bd80e2a08e7930375f4a41cca3712eca5fc6b7830bd371eab64d4dd8150b36b",
+      "validation": {
+        "empty_tile_count": 29563,
+        "logical_tiles_sha256": "ecd78c14564b14ef8121fb1dea3befae10b9b93d187ded3ea91f3a87c6ae397f",
+        "tile_count": 32854
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 30019584,
+    "path": "regions/tokai-nature-trail-4-ibigawa-shitara/garmin/dist/OpenBareMap-Tokai-Nature-Trail-4-Ibigawa-Shitara.img",
+    "sha256": "024b3b4c186bb35adf517749bbf4b3b5675805265781bb9980f7817ec365acfa"
+  },
+  "geometryReport": {
+    "path": "build/tokai-nature-trail-4-ibigawa-shitara-geometry/geometry-report.json",
+    "sha256": "7625ee051ae493a9ca520670c067e525fbcff75cf6f68f0c0273051db88e3e59"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 64151341,
+    "footprintSHA256": "f5f560ddde7ef51bb2581392e531739ed63081a08fc26d0faae5cd45c200f011",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/tokai-nature-trail-4-ibigawa-shitara/chubu-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "66cc47e88955bc5e412b3ccaa85c2a95883e4d710d4e988235a06759c014a44e",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/japan/chubu-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 156944526,
+        "path": "regions/tokai-nature-trail-4-ibigawa-shitara/android/OpenBareMap-Android.zip",
+        "sha256": "e289a21937b4ef27c7307a7aa265ad76b4f851c08bad345f6b9d2f4a6f07cfb5"
+      },
+      "checksumsSHA256": "f5a36d01fb4c19482a6ea265ab8dd2c536833ad0eba18cb54d67df6d6d5d2b86",
+      "manifestSHA256": "19eb9b628a51cb81a421fcfc7a402c9b2dadea3c78d83f6f083ca65016aa4452",
+      "path": "regions/tokai-nature-trail-4-ibigawa-shitara/android",
+      "validationSHA256": "3813119c140e25fd67b3217a60f323872b2116ccfcad6f4e6f2dc1a5265d34df"
+    },
+    "ios": {
+      "checksumsSHA256": "2862b0149d3875adb44cb1ff9189aeb76509fe3016d1dcc657c04230d9555ac6",
+      "manifestSHA256": "a684411514fdfc1130f525a092191472146b0dd0fc333c0cde8d8705b896decd",
+      "path": "regions/tokai-nature-trail-4-ibigawa-shitara/ios",
+      "validationSHA256": "d4cd57554a51df80147ec41f299984bf1b82c1455b96faf61961f50936b8edfa"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tokai-nature-trail-4-ibigawa-shitara",
+  "styleSHA256": "dec14f3cba4f2e37d369b58766e2761c09d4701d2b41a6b2ee4509e3fb294daa",
+  "terrainLockSHA256": "4dfc26c1390888505cff08e947401b450015f4bd27ee4b2c9e0ca98047f0f2d4",
+  "validation": "validation.json"
+}

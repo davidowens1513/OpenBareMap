@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Adriatica 2/4 Oltari\u2013Knin, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18001920,
+      "path": "releases/via-adriatica-2-oltari-knin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ad4691ec99f6d70c2a1f9747468b10984566bbf6e1badbacb55ec14600286164",
+      "validation": {
+        "empty_tile_count": 18,
+        "logical_tiles_sha256": "28c3a646126936c1438cdec6e926683d349f3455c8fdf3415aec8ff7316ddf20",
+        "tile_count": 1815
+      }
+    },
+    "grid": {
+      "bytes": 606208,
+      "path": "releases/via-adriatica-2-oltari-knin/2.0.0/maps/grid.mbtiles",
+      "sha256": "72fc719506ba1908b60ac4adaa2f6563bd8440ab06223989d9e38f9f5b35eccd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5f1b53be4ae18c76949f919447cad99f3b00b3e6178053bf9f19621acf651e26",
+        "tile_count": 1786
+      }
+    },
+    "hillshade": {
+      "bytes": 4534272,
+      "path": "releases/via-adriatica-2-oltari-knin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "309512eb33cc09338ffd7699bfc07f73e25bdd592f89a6abd522351487b3e147",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0e6f49eb3193a028e1cb583d8775cd0fb94c0be04252c94dc75247be46cfff29",
+        "tile_count": 159
+      }
+    },
+    "topography": {
+      "bytes": 22986752,
+      "path": "releases/via-adriatica-2-oltari-knin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "53922ce261a0a17f20a060c889365485dae6f16f530dd643265051903c2149b4",
+      "validation": {
+        "empty_tile_count": 48952,
+        "logical_tiles_sha256": "f7697087d9e9d222004e29db0e132095fc266f36df332783cc7de5fb42e158cd",
+        "tile_count": 53873
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13285376,
+    "path": "regions/via-adriatica-2-oltari-knin/garmin/dist/OpenBareMap-Via-Adriatica-2-Oltari-Knin.img",
+    "sha256": "b107d1efd4e4328414397351f0ae77499acc910e42ab9c022ad4872fe4559c07"
+  },
+  "geometryReport": {
+    "path": "build/via-adriatica-2-oltari-knin-geometry/geometry-report.json",
+    "sha256": "8b533c9ab1f1cadd462ac8c3246eae8a719438edcf02fd3842e0282c2f72cb28"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12912834,
+    "footprintSHA256": "929f1d875978793e947a4cd1703798428cad363dae3cac4be4799ad892b7a748",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-adriatica-2-oltari-knin/croatia-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "5749106ba48fcad15d0a3482a457c6138bbd1a514ec33d2f4538f5a45f757a87",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/croatia/croatia-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 52630817,
+        "path": "regions/via-adriatica-2-oltari-knin/android/OpenBareMap-Android.zip",
+        "sha256": "4ff5442f01de9e5406e5c505ae90f0bef2c6f366a3f40bd80e21b6cf24a04751"
+      },
+      "checksumsSHA256": "9069f916b3f097cd82b3eb6a91c62c8ffe6a28d53645b0ea414219a1884fd505",
+      "manifestSHA256": "1f0309b6f8d0ac070b15524e925eedc54435cd03c8fdb0216c2e99ac08563763",
+      "path": "regions/via-adriatica-2-oltari-knin/android",
+      "validationSHA256": "be80f7904664f47d9642e32224b018401d261d1ac3ec13eea83c99ce905221cf"
+    },
+    "ios": {
+      "checksumsSHA256": "7a0b3385ae049f22d3888d609117453527a979b29e5b30567cbb947b17d1b468",
+      "manifestSHA256": "530ace7403a70e347d0306b876ecbfbc8edb2a553fda6ee54caf274616670095",
+      "path": "regions/via-adriatica-2-oltari-knin/ios",
+      "validationSHA256": "93734ea480a0c10240369978e4bb4acc227943ef4163978c667c24445e0d70cf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-adriatica-2-oltari-knin",
+  "styleSHA256": "7d46b54a73b9adac5ff18147df1c6b3e5647bc2a0fc61a069771e5066e1f512c",
+  "terrainLockSHA256": "56c1b26639bfa43681051c6cc1783bbfac5950cfc003640086e005c81b7000cb",
+  "validation": "validation.json"
+}

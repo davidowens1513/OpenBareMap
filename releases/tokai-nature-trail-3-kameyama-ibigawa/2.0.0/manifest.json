@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "T\u014dkai Nature Trail 3/6 Kameyama\u2013Ibigawa, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 28545024,
+      "path": "releases/tokai-nature-trail-3-kameyama-ibigawa/2.0.0/maps/basemap.mbtiles",
+      "sha256": "76dd577c13ccc5fa400bcbc534fdc35de870a210aa9263677a1d93b4f8e2dbcb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "94658bda2a92458249d8b9bf97dfcdce8c31e1409c31fce5952c8d5565bfcffb",
+        "tile_count": 1006
+      }
+    },
+    "grid": {
+      "bytes": 368640,
+      "path": "releases/tokai-nature-trail-3-kameyama-ibigawa/2.0.0/maps/grid.mbtiles",
+      "sha256": "da55d9df1ead07cff6f0feedee6c1c83fe6f6d973b7cb65b739aae2c61a2f5d7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "854d9adbfac7dd43855e0d68ae6253826c365b02a045d0209c2817c1c86d8edc",
+        "tile_count": 978
+      }
+    },
+    "hillshade": {
+      "bytes": 3260416,
+      "path": "releases/tokai-nature-trail-3-kameyama-ibigawa/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "09d161ecfa2bd45eb67892cadacb72a506dda9ef4bbecf85f6b0e558be7545b5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6dd2a6c3479b94e11693f2f2369786e62b35468c13430f6462767123a269341a",
+        "tile_count": 99
+      }
+    },
+    "topography": {
+      "bytes": 24080384,
+      "path": "releases/tokai-nature-trail-3-kameyama-ibigawa/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9202ae4d0efcae3f86399d6076b1afcfbf5e5589cc0cd75e16a45f7a8523ebe9",
+      "validation": {
+        "empty_tile_count": 24417,
+        "logical_tiles_sha256": "beced92d0e8d156b51bcafbd5cd4cf00379e868b6c6e95e7bde561308b047832",
+        "tile_count": 26829
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15199232,
+    "path": "regions/tokai-nature-trail-3-kameyama-ibigawa/garmin/dist/OpenBareMap-Tokai-Nature-Trail-3-Kameyama-Ibigawa.img",
+    "sha256": "dff5f80dccf20b091fb9ee360b36a1ec6e274c6673c247ba072b65dac2e57ce3"
+  },
+  "geometryReport": {
+    "path": "build/tokai-nature-trail-3-kameyama-ibigawa-geometry/geometry-report.json",
+    "sha256": "9508fd1db62e46ccd0ebaf33cd16802ea4d26219b4e2f7e315ccbbb32109abfe"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 33798921,
+    "footprintSHA256": "0be05a1cd12d998521981769e8043f95b3e8ba1ae0101ba75be67bc4c7dedd92",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/tokai-nature-trail-3-kameyama-ibigawa/tokai-nature-trail-3-kameyama-ibigawa-261210.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "94df2f8eed14f75ff2e25fad1e34f1fd5bb547c4eaf356d6aa80c6693bcf2d89",
+    "snapshot_date": "2026-12-10",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 113149146,
+        "path": "regions/tokai-nature-trail-3-kameyama-ibigawa/android/OpenBareMap-Android.zip",
+        "sha256": "d9bd67b3169daad6c17efb7c78a9b6316b62fae299c4e1830b3725566f5d38f6"
+      },
+      "checksumsSHA256": "f7b021ae06124cb801c5cc4017f3bfffcfca93464552187f3ae609f7dcb95d74",
+      "manifestSHA256": "f68f1a6b28e3267de0e9fd152e942c24385615e490deaf5387b337a17f7f24d9",
+      "path": "regions/tokai-nature-trail-3-kameyama-ibigawa/android",
+      "validationSHA256": "8c63866edb8d60004d9b3157fb10a456c13a3d5d72f2b0b7803cdc583313d525"
+    },
+    "ios": {
+      "checksumsSHA256": "5d967ec040efc9d39e86d4e6ade537ab499c20751b9b9db69cf4ba6fcbae2400",
+      "manifestSHA256": "231687e1c1a5f864d0d991d37f73552fe0e823719cf987cb32733b959f3d07ec",
+      "path": "regions/tokai-nature-trail-3-kameyama-ibigawa/ios",
+      "validationSHA256": "3c53e6cfa1f0c52026d9deda2a28c5a4c115d86894d3be07e0fea7aac1451162"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "tokai-nature-trail-3-kameyama-ibigawa",
+  "styleSHA256": "86dee9af3aacfd92f6e6d65cbe092345649ba09eed6a082fce6300cc436691d7",
+  "terrainLockSHA256": "e229db24505141a76264c682daedb31aee7abfac82fb8ae9bb211c544eab2a1e",
+  "validation": "validation.json"
+}

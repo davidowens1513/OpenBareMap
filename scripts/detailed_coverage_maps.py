@@ -19,7 +19,8 @@ from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING,
                      WORLDWIDE_FAMOUS_TRAILS, WORLDWIDE_TRAILS_7_14,
-                     FAMOUS_COMPLEX_NINE, FLORIDA_ICE_AGE_TRAILS, profile)
+                     FAMOUS_COMPLEX_NINE, FLORIDA_ICE_AGE_TRAILS,
+                     THREE_MAJOR_TRAILS, profile)
 
 
 SPECS = {
@@ -1050,6 +1051,20 @@ for _region in FAMOUS_COMPLEX_NINE:
     }
 
 for _region in FLORIDA_ICE_AGE_TRAILS:
+    _edition = profile(_region)
+    _west, _south, _east, _north = _edition['bounds']
+    _width_km = ((_east - _west) * 111.32
+                 * math.cos(math.radians((_south + _north) / 2)))
+    _scale = min((10, 20, 30, 50, 100),
+                 key=lambda value: abs(value - _width_km / 5))
+    SPECS[_region] = {
+        'labels': [('start', 10, -18), ('finish', -12, 24)],
+        'road_refs': (), 'coast_only': True, 'scale': _scale,
+        'route': f'regions/{_region}/trail-route.geojson',
+        'route_label': _edition['routeOverlayLabel'],
+    }
+
+for _region in THREE_MAJOR_TRAILS:
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32

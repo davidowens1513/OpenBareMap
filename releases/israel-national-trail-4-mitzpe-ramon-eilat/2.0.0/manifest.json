@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Israel National Trail 4/4 Mitzpe Ramon\u2013Eilat, with 10 km of offline topographic coverage on each side of the mapped trail and official branches.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7188480,
+      "path": "releases/israel-national-trail-4-mitzpe-ramon-eilat/2.0.0/maps/basemap.mbtiles",
+      "sha256": "76bfc765422f31019082d76a20ca5728044d0c5ce55f59afe50f0f071c515747",
+      "validation": {
+        "empty_tile_count": 7,
+        "logical_tiles_sha256": "d2be7a5dcdf609ad862e5bd99e2219dca789dce189177c0a53ed81a5318c03fb",
+        "tile_count": 1282
+      }
+    },
+    "grid": {
+      "bytes": 528384,
+      "path": "releases/israel-national-trail-4-mitzpe-ramon-eilat/2.0.0/maps/grid.mbtiles",
+      "sha256": "1e9bbed04c7ae6e2d48ecfcf881857218817cc6bd6a0445aa2e046c9529d559e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f60246f4a5cf462da65e9b75cff2a5a062efd0b74cde3f620af6117ba74ccbb6",
+        "tile_count": 1380
+      }
+    },
+    "hillshade": {
+      "bytes": 3682304,
+      "path": "releases/israel-national-trail-4-mitzpe-ramon-eilat/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "878a091df23c7ee1152521fa26b83513c1b928cc6ed860994654aff54774090c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "57385e753d91e9fdc15600ddaec58e89c12c42d163a58ce16b7e545175328fb5",
+        "tile_count": 128
+      }
+    },
+    "topography": {
+      "bytes": 15581184,
+      "path": "releases/israel-national-trail-4-mitzpe-ramon-eilat/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d46fd4f817900c7cdc248e1de3675c8125b5cbb895643ce43e8ba2d026182521",
+      "validation": {
+        "empty_tile_count": 44626,
+        "logical_tiles_sha256": "cc6132f4dd4f5a1acedb1c4744ca2e53177bd1376be25ff132bdc5731c11c635",
+        "tile_count": 48881
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8591360,
+    "path": "regions/israel-national-trail-4-mitzpe-ramon-eilat/garmin/dist/OpenBareMap-Israel-National-Trail-4-Mitzpe-Ramon-Eilat.img",
+    "sha256": "301537f575c167370adb62d4348c3a30a9a9603825367a055c43e3d0c7b02e92"
+  },
+  "geometryReport": {
+    "path": "build/israel-national-trail-4-mitzpe-ramon-eilat-geometry/geometry-report.json",
+    "sha256": "a2f1e78d91794e061e6a8f335a2526d52c4759634cea77a2dd7d0d5725cf7ea8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4396404,
+    "footprintSHA256": "8926d1540f6434aab2d026a77079ffc310018abb5e6d6d58eb931aca040e56ec",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/israel-national-trail-4-mitzpe-ramon-eilat/israel-and-palestine-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "2dc9af03c0363ab17f6c0b6f8316eca6365838840a4367d92b887d7fea1695eb",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 31846382,
+        "path": "regions/israel-national-trail-4-mitzpe-ramon-eilat/android/OpenBareMap-Android.zip",
+        "sha256": "afa5d3bc548d81661e37bd0ef631682cb7fce8d814fac4ef7bc0cab4c392eb71"
+      },
+      "checksumsSHA256": "4483f6f3b6079111fee9dd34528de31e3485e09715b90c0e765b6aee4bbe576c",
+      "manifestSHA256": "1ffd1584427d0e753eef34dcda6b73a8571291826c5551ab0a180ea2b5834d27",
+      "path": "regions/israel-national-trail-4-mitzpe-ramon-eilat/android",
+      "validationSHA256": "f15b3d64680890f91e045024c789961bd5e245549aab39b84542c579a6c90eef"
+    },
+    "ios": {
+      "checksumsSHA256": "bc366c8abf5a1233f49b6c7785356b237cc0b715afe0e4dfeba83115e3988bf5",
+      "manifestSHA256": "93d3d41641e465bf8fcd1593b25236c2c9deb93eafb1acdf56aec7768e31a059",
+      "path": "regions/israel-national-trail-4-mitzpe-ramon-eilat/ios",
+      "validationSHA256": "c9350e3cd4f89d630cbf833bdbce7739f5b139d936eaa959968594b2399f3bd3"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "israel-national-trail-4-mitzpe-ramon-eilat",
+  "styleSHA256": "d2fe097fc44161f7cd2e4f81ce47c7418404e0d97c1cc4dbf875071b57fe8d2b",
+  "terrainLockSHA256": "fc931adf2d8e8b058e2d646a85e5bd07b258555d948dee630604ec554c47d18d",
+  "validation": "validation.json"
+}
