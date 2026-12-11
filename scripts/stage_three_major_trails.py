@@ -33,7 +33,7 @@ def record_project(output):
         'scripts/build_three_major_trails.py', 'scripts/stage_three_major_trails.py',
         'tests/test_three_major_trails.py', 'tests/test_map_sets.py',
         'tests/test_explore_pages.py', 'tests/test_catalogue_presentation.py',
-        'tests/test_area_groups.py',
+        'tests/test_area_groups.py', 'tests/test_global_gap_maps.py',
         *(f'regions/{region}' for region in REGIONS),
         *(f'releases/{region}' for region in REGIONS),
     ]

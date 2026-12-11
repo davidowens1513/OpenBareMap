@@ -55,6 +55,8 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertNotIn('href="/maps/pacific-crest-trail-', walks)
         self.assertNotIn('href="/maps/via-francigena-', walks)
         self.assertNotIn('href="/maps/rota-vicentina/"', walks)
+        self.assertNotIn('href="/maps/camino-de-costa-rica/"', walks)
+        self.assertNotIn('href="/maps/shikoku-henro/"', walks)
         self.assertEqual(walks.count('<h3>Western Way</h3>'), 1)
         self.assertIn('href="/sets/western-way/"', walks)
         for region in IRELAND_UK_TRAIL_TRANCHE:
@@ -64,8 +66,8 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 106)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 277)
+        self.assertEqual(len(entries), 104)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 275)
         self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
                              topic_region_ids(topic))
         for entry in entries:
@@ -93,12 +95,24 @@ class ExplorePagesTest(unittest.TestCase):
             'east-iceland-viknaslodir', 'trollaskagi',
             'reunion', 'vancouver-island-west-coast-trail', 'us-isle-royale',
             'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
+            'rakiura-stewart-island',
         }
         for region in excluded:
             self.assertNotIn(f'href="/maps/{region}/"', islands)
         self.assertNotIn('Islands further afield', islands)
+        for region in ('gr20', 'gr221-ruta-pedra-en-sec',
+                       'gr223-cami-de-cavalls', 'gr130-la-palma',
+                       'gr132-la-gomera'):
+            self.assertIn(f'href="/maps/{region}/"', islands)
+        self.assertIn('href="/sets/gr131/"', islands)
+        self.assertNotIn('href="/maps/gr131-', islands)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', islands))
-        self.assertEqual(len(linked), 24)
+        self.assertEqual(len(linked), 28)
+
+    def test_camino_routes_are_excluded_from_long_distance_walks(self):
+        caminos = topic_region_ids(TOPICS['caminos'])
+        walks = topic_region_ids(TOPICS['long-distance-walks'])
+        self.assertFalse(caminos & walks)
 
     def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
         parks = render_topic('national-parks', set(REGIONS), self.countries)

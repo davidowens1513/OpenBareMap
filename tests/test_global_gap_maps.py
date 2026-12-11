@@ -150,10 +150,12 @@ class GlobalGapMapsTest(unittest.TestCase):
 
     def test_explore_and_country_metadata_cover_new_maps(self):
         caminos = topic_region_ids(TOPICS['caminos'])
+        walks = topic_region_ids(TOPICS['long-distance-walks'])
+        pilgrimage_routes = {'camino-de-costa-rica', 'shikoku-henro'}
         self.assertLessEqual(
-            {'camino-de-costa-rica', 'shikoku-henro'}, caminos)
-        self.assertLessEqual(set(ROUTES),
-                             topic_region_ids(TOPICS['long-distance-walks']))
+            pilgrimage_routes, caminos)
+        self.assertFalse(pilgrimage_routes & walks)
+        self.assertLessEqual(set(ROUTES) - pilgrimage_routes, walks)
         self.assertLessEqual({'simien-mountains', 'rwenzori-mountains'},
                              topic_region_ids(TOPICS['national-parks']))
         for region in GLOBAL_GAP_MAPS:

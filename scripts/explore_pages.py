@@ -89,12 +89,19 @@ MEDITERRANEAN_ISLANDS = (
 )
 
 ISLANDS = (
-    ('Atlantic islands', tuple(item(region) for region in (
-        'faroe-islands', 'azores', 'madeira', 'canary-islands',
-    ))),
-    ('Mediterranean islands', tuple(item(region) for region in MEDITERRANEAN_ISLANDS)),
-    ('Oceania', (
-        item('rakiura-stewart-island'),
+    ('Atlantic islands', (
+        *(item(region) for region in (
+            'faroe-islands', 'azores', 'madeira', 'canary-islands',
+        )),
+        item('gr130-la-palma'),
+        set_entry('gr131'),
+        item('gr132-la-gomera'),
+    )),
+    ('Mediterranean islands', (
+        *(item(region) for region in MEDITERRANEAN_ISLANDS),
+        item('gr20'),
+        item('gr221-ruta-pedra-en-sec'),
+        item('gr223-cami-de-cavalls'),
     )),
 )
 ISLANDS = canonical_topic_groups(ISLANDS)
@@ -194,8 +201,6 @@ LONG_DISTANCE_WALKS = (
         item('great-north-walk'),
     )),
     ('Global additions', (
-        item('camino-de-costa-rica'),
-        item('shikoku-henro'),
         item('otter-trail'),
         item('dientes-de-navarino'),
         item('hebridean-way'),
