@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    10.141798613814895,
+    46.53009062807437,
+    11.42946324943693,
+    47.529871889495865
+  ],
+  "contextEnvelope": [
+    10.141798613814895,
+    46.53009062807437,
+    11.42946324943693,
+    47.529871889495865
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 55131,
+    "path": "regions/e5-alpine-crossing-oberstdorf-meran/garmin/render-coverage.geojson",
+    "sha256": "4e0e6d5d8bc4ffd657fb8999757a848306751502e82c5f88e36b7123a7258ba7"
+  },
+  "inputs": [
+    {
+      "path": "regions/e5-alpine-crossing-oberstdorf-meran/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "4b5de8138586b56245c1c357d7c26e9df8e188b9822903a9c009d73e3bc5b1ac"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      11.2788555,
+      46.674341100000014
+    ],
+    "start": [
+      10.286004,
+      47.40723700000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "e5-alpine-crossing-oberstdorf-meran",
+  "transparentNativeMap": true
+}

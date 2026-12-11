@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -72.9845042964859,
+    -13.60259708019841,
+    -72.43539243737078,
+    -13.055103325013558
+  ],
+  "contextEnvelope": [
+    -72.9845042964859,
+    -13.60259708019841,
+    -72.43539243737078,
+    -13.055103325013558
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 29291,
+    "path": "regions/choquequirao-trek/garmin/render-coverage.geojson",
+    "sha256": "528cbbe3f7fc0cc0fbc9d9fb3fd63a23f08c3bd133cea5abd6883c090539fab6"
+  },
+  "inputs": [
+    {
+      "path": "regions/choquequirao-trek/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "983e6d387e634f7b866d64869b50261eee23258db7bb3cb34560b9a7196d122f"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -72.55245201057072,
+      -13.163963859925605
+    ],
+    "start": [
+      -72.8131438,
+      -13.512334300000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "choquequirao-trek",
+  "transparentNativeMap": true
+}

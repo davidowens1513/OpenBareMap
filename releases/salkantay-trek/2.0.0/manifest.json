@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Salkantay Trek, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2256896,
+      "path": "releases/salkantay-trek/2.0.0/maps/basemap.mbtiles",
+      "sha256": "867d7bab167173978617ac4bbdef0deae5d0a6d7dea9e1ec3103be12c113ae6d",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "5be3506d71e88a3d166252d2432bdf621f857ad484cb796e6421a22bb5b1fbbc",
+        "tile_count": 420
+      }
+    },
+    "grid": {
+      "bytes": 176128,
+      "path": "releases/salkantay-trek/2.0.0/maps/grid.mbtiles",
+      "sha256": "464c3246bdc85860a55476a5ff472810a6e4a6b7860b57cd1c73580114908550",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1dded42389baaf2543518232d294bf97f773ee433de16f7db83119bdc9d5e304",
+        "tile_count": 411
+      }
+    },
+    "hillshade": {
+      "bytes": 1400832,
+      "path": "releases/salkantay-trek/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "831c0498d6b619ee9ee54290c43b0070a0800340d610b6d62e49a1afda23931d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "676ae97e3185c91d06479c69ae20ce978cd6767e804a58b08713e122a2cad328",
+        "tile_count": 40
+      }
+    },
+    "topography": {
+      "bytes": 17850368,
+      "path": "releases/salkantay-trek/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ed2b756b81ce16217923eadc728de0e38740569f7548099ac53e660bc2c037c0",
+      "validation": {
+        "empty_tile_count": 23837,
+        "logical_tiles_sha256": "66c8f76e89e8cbb1375254cb2d0a39d95374a80d16fe2b637b0b18b016327101",
+        "tile_count": 25965
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5602304,
+    "path": "regions/salkantay-trek/garmin/dist/OpenBareMap-Salkantay-Trek.img",
+    "sha256": "f46c82b1bc8508ab1045e93788204f272475626a6d925217f23c14419d29b611"
+  },
+  "geometryReport": {
+    "path": "build/salkantay-trek-geometry/geometry-report.json",
+    "sha256": "e52656b7d3cbbf88c89421f475810babf40f80045a321abbc13dfb065234c9a9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3269044,
+    "footprintSHA256": "934dde3e01f7ef856df7d233536c914e354edabf2c50f80180955576f64d3581",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/salkantay-trek/peru-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "873bfbeae4cfae206b3c6a186828cdfa51ded0ace1b105307d64b22761a7a943",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/south-america/peru-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 26269154,
+        "path": "regions/salkantay-trek/android/OpenBareMap-Android.zip",
+        "sha256": "1ab222a8f44cfa0981f0ec38fa9dc2b8cc762ee8ac4a7ecdd988b03c2750dbc5"
+      },
+      "checksumsSHA256": "fd5a442fa5a6b4104469e6fdcacbf5284339fe5a3665fba1096d9ee15c1fc089",
+      "manifestSHA256": "28de38ba332e5b58847d65d28ff698478eaf56c31e5f3d74220bfa0ef88dd6dc",
+      "path": "regions/salkantay-trek/android",
+      "validationSHA256": "ac0116be42c3babd0e37c83f0fb942d789445b051784d455838f0fd389b3a5e3"
+    },
+    "ios": {
+      "checksumsSHA256": "263381d7111dfaf0452515e10c4aa6057d2baa37f02c896a925fdb9e839f717e",
+      "manifestSHA256": "e704986b629962a4181da983f45d37ca25b07dc16744b4ca765a5b75cc8856d3",
+      "path": "regions/salkantay-trek/ios",
+      "validationSHA256": "789f9a93444ddfaa3653888c371712e00b504dd7427da4333632ac5b5e4d0a18"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "salkantay-trek",
+  "styleSHA256": "82e8c1768de1bbad9f4b1a34d5249336c4b20316fdec60797811ba6f142649c6",
+  "terrainLockSHA256": "fe2e33ddd608972cca5dc927db2f8c6a3ed020eab1ac625f7b9dbb96381f7835",
+  "validation": "validation.json"
+}

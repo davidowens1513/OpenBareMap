@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Choquequirao Trek, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2367488,
+      "path": "releases/choquequirao-trek/2.0.0/maps/basemap.mbtiles",
+      "sha256": "edf9d7fb2426b8f6aa0dbe8573de2895fc8aa8ff1f8121641e0de26cc0010fee",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "6a1092b434db27d44536ed1eb017f07518a0d2047fb15058591600de80f0e2d2",
+        "tile_count": 525
+      }
+    },
+    "grid": {
+      "bytes": 212992,
+      "path": "releases/choquequirao-trek/2.0.0/maps/grid.mbtiles",
+      "sha256": "924874e6c75969c59642b9da7ab6abdfe6e5ff8335ebd539d778a2f591240c59",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "340b3853d2ce912489ef9a426a5ac859fd7c37f0c95254387c82e6115c1a4b18",
+        "tile_count": 514
+      }
+    },
+    "hillshade": {
+      "bytes": 1744896,
+      "path": "releases/choquequirao-trek/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "75d8ce1328fcbb0c00ddf7ac0b3087ae56858a57798a73be5d3cc5cfa60f8750",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2f02d568a7827e4423658c8ca94b7b1d774e3adc96ada1f13bf12371ad098e50",
+        "tile_count": 57
+      }
+    },
+    "topography": {
+      "bytes": 22683648,
+      "path": "releases/choquequirao-trek/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3d9617b7d7e7fb68f167e2b4ed08fb06b349976260491af09e0e8291f24f7ff5",
+      "validation": {
+        "empty_tile_count": 23750,
+        "logical_tiles_sha256": "f3e5babf3ea26e6f307ff28a0616921b1011163777990f29dfe8c1a3107554f0",
+        "tile_count": 25965
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7149056,
+    "path": "regions/choquequirao-trek/garmin/dist/OpenBareMap-Choquequirao-Trek.img",
+    "sha256": "7337a6589db9423b16850600ae917fe1401b7d9d1431066a239da0eca2a3dfad"
+  },
+  "geometryReport": {
+    "path": "build/choquequirao-trek-geometry/geometry-report.json",
+    "sha256": "875d0713f511ef7d8c3acc0f9cd5c9bf237f31aab39ecf43cc75a4ab3eb6ce6d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3321743,
+    "footprintSHA256": "983e6d387e634f7b866d64869b50261eee23258db7bb3cb34560b9a7196d122f",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/choquequirao-trek/peru-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "99f370914405ca3ab57882d4d01cad7c5161d28bcb57b38c0f74b0cb917605bb",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/south-america/peru-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 31789354,
+        "path": "regions/choquequirao-trek/android/OpenBareMap-Android.zip",
+        "sha256": "54c0b78200716e0110dc61021083e94fcaa74d1fa7ac25fbdc37d0def2d9e7df"
+      },
+      "checksumsSHA256": "c2ed9a0f2189ebe924b2e5e5e63cb94fc8776a7de1f5f444db907af8d01d267f",
+      "manifestSHA256": "7b02f5fb84c72ca0d6723dbfb0f13cf6fa533325ec872c7839100a3d7c647499",
+      "path": "regions/choquequirao-trek/android",
+      "validationSHA256": "7e468eef4d69c9f68a763f916f1b483daedf40c974b33869a4e5fc8a6163bfcb"
+    },
+    "ios": {
+      "checksumsSHA256": "6302bb8382818dd91f1774eb0fa9b568fdd156803324bdf913a990033ef810e9",
+      "manifestSHA256": "e155022785666a0bca470ee6d947097cdd9696ac20d3e77e69b91f4341c9539d",
+      "path": "regions/choquequirao-trek/ios",
+      "validationSHA256": "f5a301cc2f5705003b95dfa81f3c21dc508295eac86032ad933c4d6789beb20e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "choquequirao-trek",
+  "styleSHA256": "2ae0a7a0cc422f1c18137ba5db304c6745b7cee242d11623618c3e1c8b0934c1",
+  "terrainLockSHA256": "603d981b79ed20f24ae8ee7724d90112a971bee74c9529ca39e1636c0d0140d0",
+  "validation": "validation.json"
+}

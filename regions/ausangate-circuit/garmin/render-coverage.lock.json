@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -71.40859273236491,
+    -13.959664066574193,
+    -71.06784013290476,
+    -13.580823893368612
+  ],
+  "contextEnvelope": [
+    -71.40859273236491,
+    -13.959664066574193,
+    -71.06784013290476,
+    -13.580823893368612
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 23026,
+    "path": "regions/ausangate-circuit/garmin/render-coverage.geojson",
+    "sha256": "24e15c83cd642aec12799b910daff6a74e9d69b4c7f9cb5a8bc33bf4a6de35e5"
+  },
+  "inputs": [
+    {
+      "path": "regions/ausangate-circuit/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "018cc1a415ce8ed2bda350a9b7f1b5ccf30cda97193b68a77e234d1d614421f4"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -71.2553085,
+      -13.7016349
+    ],
+    "start": [
+      -71.2553085,
+      -13.7016349
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "ausangate-circuit",
+  "transparentNativeMap": true
+}

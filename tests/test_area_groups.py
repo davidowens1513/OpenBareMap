@@ -21,14 +21,14 @@ class AreaGroupsTest(unittest.TestCase):
             [
                 ('Ireland & British Isles', 68),
                 ('Western Europe', 157),
-                ('European Alps', 35),
+                ('European Alps', 36),
                 ('Eastern Europe', 20),
                 ('Caucasus', 13),
                 ('Mediterranean Islands', 22),
                 ('Atlantic Islands', 14),
-                ('Asia & Africa', 25),
+                ('Asia & Africa', 30),
                 ('North America', 79),
-                ('South America', 12),
+                ('South America', 15),
                 ('Oceania', 50),
             ],
         )

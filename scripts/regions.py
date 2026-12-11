@@ -199,6 +199,23 @@ WORLDWIDE_TRAILS_7_14 = (
     *PEKOE_TRAIL,
 )
 WORLDWIDE_TRAILS_7_14_GLACIER_REQUIRED = {'tour-monte-rosa'}
+ST_PAUL_TRAIL = (
+    'st-paul-trail-1-antalya-sutculer',
+    'st-paul-trail-2-sutculer-yalvac',
+)
+CARIAN_TRAIL = (
+    'carian-trail-1-bozburun-datca',
+    'carian-trail-2-dalyan-gokova',
+    'carian-trail-3-inner-caria-mugla',
+)
+FAMOUS_COMPLEX_NINE = (
+    'e5-alpine-crossing-oberstdorf-meran', *ST_PAUL_TRAIL, *CARIAN_TRAIL,
+    'salkantay-trek', 'choquequirao-trek', 'ausangate-circuit',
+)
+FAMOUS_COMPLEX_NINE_GLACIER_REQUIRED = {
+    'e5-alpine-crossing-oberstdorf-meran', 'salkantay-trek',
+    'choquequirao-trek', 'ausangate-circuit',
+}
 TRANSCAUCASIAN_TRAIL = (
     'transcaucasian-dilijan', 'transcaucasian-gegham-mountains',
     'transcaucasian-vayots-dzor', 'transcaucasian-upper-svaneti',
@@ -514,6 +531,28 @@ PERMANENT_ICE_POLICIES = {
             'Glacier polygons in the locked OpenStreetMap source were '
             'catalogue-audited on 11 December 2026 and are included.'),
     } for region in WORLDWIDE_TRAILS_7_14_GLACIER_REQUIRED},
+    **{region: {
+        'permanentIce': True,
+        'requiredPermanentIce': [],
+        'permanentIceSourceNote': (
+            'Glacier and permanent-snow polygons in the locked OpenStreetMap '
+            'source are included; the mandatory edition audit was run on '
+            '11 December 2026, including explicit zero-feature results.'),
+    } for region in FAMOUS_COMPLEX_NINE},
+    **{region: {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'Glacier polygons in the locked OpenStreetMap source were '
+            'catalogue-audited on 11 December 2026 and are included.'),
+    } for region in FAMOUS_COMPLEX_NINE_GLACIER_REQUIRED},
+    'e5-alpine-crossing-oberstdorf-meran': {
+        'permanentIce': True,
+        'requiredPermanentIce': ['glacier', 'permanent_snow'],
+        'permanentIceSourceNote': (
+            'Glacier and permanent-snow polygons in the locked OpenStreetMap '
+            'source were catalogue-audited on 11 December 2026 and are included.'),
+    },
     'tour-monte-rosa': {
         'permanentIce': True,
         'requiredPermanentIce': ['glacier', 'permanent_snow'],
@@ -705,7 +744,7 @@ PERMANENT_ICE_POLICIES = {
             'Sambuco polygon (OSM way 1066223941) was excluded.'),
     },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS
 
 
 def clips_to_coverage(edition):
@@ -723,6 +762,8 @@ def profile(region='ireland'):
         edition['requireSummitFeatures'] = (
             region in GLOBAL_GAP_SUMMIT_REQUIRED)
     if region in WORLDWIDE_FAMOUS_TRAILS:
+        edition['requireSummitFeatures'] = True
+    if region in FAMOUS_COMPLEX_NINE:
         edition['requireSummitFeatures'] = True
     if region in PIETERPAD:
         # The very flat northern section can legitimately contain no 100 m

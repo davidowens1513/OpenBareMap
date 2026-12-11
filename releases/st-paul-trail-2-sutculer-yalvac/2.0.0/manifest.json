@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "St Paul Trail 2/2 S\u00fct\u00e7\u00fcler\u2013Yalva\u00e7, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4374528,
+      "path": "releases/st-paul-trail-2-sutculer-yalvac/2.0.0/maps/basemap.mbtiles",
+      "sha256": "398d2f9dbb5fc55bce5304b540d2aefba3b90153b3ba8f3e6f889fb3d22adfe7",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "8521bc9847560c51271b82c2fafe0e3a85c37101c086316fbc6425c7dfbdc3b4",
+        "tile_count": 1216
+      }
+    },
+    "grid": {
+      "bytes": 450560,
+      "path": "releases/st-paul-trail-2-sutculer-yalvac/2.0.0/maps/grid.mbtiles",
+      "sha256": "cc00c0b6721c7c23a5a4586c9b32297486ea748e57de0e1a1241ea1615a04fbd",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "20f00d9ac213dd240e36e4dd1f1c3642e2cb70d14163b27979f8d318fb158793",
+        "tile_count": 1209
+      }
+    },
+    "hillshade": {
+      "bytes": 2936832,
+      "path": "releases/st-paul-trail-2-sutculer-yalvac/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b192c0dfc53a0a296cf0c36ebfe99f47cf29c001564ab9dab05e8523a7abd8e8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "226e86f0c6b2014a8e60c4e57b22f28662d989058735be1e352a00f015cc956e",
+        "tile_count": 125
+      }
+    },
+    "topography": {
+      "bytes": 16396288,
+      "path": "releases/st-paul-trail-2-sutculer-yalvac/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d873ae98f6ec7180673d794e2324dba7545778e7e5e43b8ff1082e03d24d93eb",
+      "validation": {
+        "empty_tile_count": 49562,
+        "logical_tiles_sha256": "70ee34e055deb8c2d4f0f0ef51fc8f64a3fdb89f5e8e3b66cfc3294c0c9cc52a",
+        "tile_count": 53982
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7031808,
+    "path": "regions/st-paul-trail-2-sutculer-yalvac/garmin/dist/OpenBareMap-St-Paul-Trail-2-Sutculer-Yalvac.img",
+    "sha256": "eaf591496bff2455bf934990f85c866ea5d645a200e2782f7f9faef618855c60"
+  },
+  "geometryReport": {
+    "path": "build/st-paul-trail-2-sutculer-yalvac-geometry/geometry-report.json",
+    "sha256": "6dbc31f575bed52fd4751cd53010276997d8ee7d9fc26ad85eb2bde5ab1e18ac"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14098587,
+    "footprintSHA256": "139a4d738ee0073ed86d9c7beb0f1cf21ca10efa7b096f028e97f9dc7be4d166",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/st-paul-trail-2-sutculer-yalvac/turkey-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "03f293e2299887a32519821f3642716328421a3c293cae4d9e98f434fa3b8806",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/turkey/turkey-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 29529114,
+        "path": "regions/st-paul-trail-2-sutculer-yalvac/android/OpenBareMap-Android.zip",
+        "sha256": "146be3533d783b78fa8b478fd36c6a566eb4ef802484b85ea365a8cb19f2d688"
+      },
+      "checksumsSHA256": "6a6194044677a6a3c3e1b50e931e90b5085aea2afc06a2a0e7363b482ddd8e7c",
+      "manifestSHA256": "dd62c861179fa4d18824f626ce74f78f193c1fbc8a690d948efb198889c8ecea",
+      "path": "regions/st-paul-trail-2-sutculer-yalvac/android",
+      "validationSHA256": "50040077637bf3def95110577978f384ff95bf4f33b78b8fe8621cbc84bf5e10"
+    },
+    "ios": {
+      "checksumsSHA256": "11c088f896e5977c899ad4821fd803bc711cce7cae9b846418df88f702fb39e5",
+      "manifestSHA256": "6f0c1233b29cd9b7d6e00d9a1abffb64527beb379c20bc8c881d90194f84e1fc",
+      "path": "regions/st-paul-trail-2-sutculer-yalvac/ios",
+      "validationSHA256": "9894836763eeb3b44504c2fd1fa62d390196e1e5635a5482bba8f824a59a5ecd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "st-paul-trail-2-sutculer-yalvac",
+  "styleSHA256": "054bd62357423601f0540fc8bbd0f223e6406c8f800481ddfbe341657bed9d96",
+  "terrainLockSHA256": "cb152db37d069842f4c746401bb013ec3c7dc25f07121dd968600c74a651b0ec",
+  "validation": "validation.json"
+}

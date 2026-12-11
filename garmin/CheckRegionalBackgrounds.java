@@ -509,6 +509,15 @@ public class CheckRegionalBackgrounds {
    case "tahoe-rim-trail" -> new double[][]{{-120.36555,38.63219},{-119.76526,38.63219},{-120.36555,39.42121},{-119.76526,39.42121}};
    case "pekoe-trail-1-hantana-udaweriya" -> new double[][]{{80.51163,6.70011},{80.94851,6.70011},{80.51163,7.35908},{80.94851,7.35908}};
    case "pekoe-trail-2-udaweriya-pedro-estate" -> new double[][]{{80.70207,6.67425},{81.16069,6.67425},{80.70207,7.09453},{81.16069,7.09453}};
+   case "e5-alpine-crossing-oberstdorf-meran" -> new double[][]{{10.14180,46.53009},{11.42946,46.53009},{10.14180,47.52987},{11.42946,47.52987}};
+   case "st-paul-trail-1-antalya-sutculer" -> new double[][]{{30.70429,36.86791},{31.35261,36.86791},{30.70429,37.74010},{31.35261,37.74010}};
+   case "st-paul-trail-2-sutculer-yalvac" -> new double[][]{{30.58140,37.55992},{31.31871,37.55992},{30.58140,38.44017},{31.31871,38.44017}};
+   case "carian-trail-1-bozburun-datca" -> new double[][]{{27.25161,36.48045},{28.38664,36.48045},{27.25161,36.90198},{28.38664,36.90198}};
+   case "carian-trail-2-dalyan-gokova" -> new double[][]{{27.30017,36.69693},{28.74301,36.69693},{27.30017,37.16217},{28.74301,37.16217}};
+   case "carian-trail-3-inner-caria-mugla" -> new double[][]{{27.40808,36.94719},{28.51731,36.94719},{27.40808,37.64954},{28.51731,37.64954}};
+   case "salkantay-trek" -> new double[][]{{-72.76435,-13.59086},{-72.43819,-13.59086},{-72.76435,-13.05510},{-72.43819,-13.05510}};
+   case "choquequirao-trek" -> new double[][]{{-72.98450,-13.60260},{-72.43539,-13.60260},{-72.98450,-13.05510},{-72.43539,-13.05510}};
+   case "ausangate-circuit" -> new double[][]{{-71.40859,-13.95966},{-71.06784,-13.95966},{-71.40859,-13.58082},{-71.06784,-13.58082}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

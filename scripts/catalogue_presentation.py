@@ -114,6 +114,7 @@ COUNTRY_PRESENTATION = {
     'Germany / Czechia': ('🇩🇪 🇨🇿', 'Germany / Czechia'),
     'Germany': ('🇩🇪', 'Germany'),
     'Germany & Austria': ('🇩🇪 🇦🇹', 'Germany / Austria'),
+    'Germany, Austria & Italy': ('🇩🇪 🇦🇹 🇮🇹', 'Germany / Austria / Italy'),
     'Germany & Belgium': ('🇩🇪 🇧🇪', 'Germany / Belgium'),
     'Germany & Switzerland': ('🇩🇪 🇨🇭', 'Germany / Switzerland'),
     'Germany, Austria, Liechtenstein & Switzerland': ('🇩🇪 🇦🇹 🇱🇮 🇨🇭', 'Germany / Austria / Liechtenstein / Switzerland'),

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "E5 Alpine Crossing Oberstdorf\u2013Meran, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 46817280,
+      "path": "releases/e5-alpine-crossing-oberstdorf-meran/2.0.0/maps/basemap.mbtiles",
+      "sha256": "4c8f8ed1bd553637de530ccdd494917fe3e9d73f96970ffa58e64d3051ab0400",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3bb80c25ed700699ca2ee991fbca8fe6806ef75bda8eb299328faa9e7cf06794",
+        "tile_count": 1694
+      }
+    },
+    "grid": {
+      "bytes": 561152,
+      "path": "releases/e5-alpine-crossing-oberstdorf-meran/2.0.0/maps/grid.mbtiles",
+      "sha256": "68563321c0d0eba4b45b97090c8fb914d241d3635c795edbd8bfb328a278b60c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "336f59fc4f32a31bf360cd8f1c858c82e330d61a4a71a29de206a069ddc585cb",
+        "tile_count": 1641
+      }
+    },
+    "hillshade": {
+      "bytes": 5156864,
+      "path": "releases/e5-alpine-crossing-oberstdorf-meran/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5885cdf14043552043e96e69a685135028a7393499c90612f73881f27ec80843",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d2d07c013836deb1f42fe8930349d9e4edcd30da37e973a4cce70d1d1a6ee7ae",
+        "tile_count": 163
+      }
+    },
+    "topography": {
+      "bytes": 38711296,
+      "path": "releases/e5-alpine-crossing-oberstdorf-meran/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "95a4ab678a24e7ae832f7833df1c764b26c7c5cead390c35487596efadea5984",
+      "validation": {
+        "empty_tile_count": 59923,
+        "logical_tiles_sha256": "81de307ef79a45f117ba50a20916acf1c0281964cc4d1c9242b6fc00180e2f16",
+        "tile_count": 65611
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21512192,
+    "path": "regions/e5-alpine-crossing-oberstdorf-meran/garmin/dist/OpenBareMap-E5-Alpine-Crossing-Oberstdorf-Meran.img",
+    "sha256": "25d2fa01b6c78b9a0309820246e5afcfaa6e7eb1070b5a0f2e7ac6b351aade42"
+  },
+  "geometryReport": {
+    "path": "build/e5-alpine-crossing-oberstdorf-meran-geometry/geometry-report.json",
+    "sha256": "23a9cf077ee99bcaab43a42255b3a41bb688d12efb8418e2ef75ed93fe48413e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 63682065,
+    "footprintSHA256": "4b5de8138586b56245c1c357d7c26e9df8e188b9822903a9c009d73e3bc5b1ac",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/e5-alpine-crossing-oberstdorf-meran/e5-alpine-crossing-oberstdorf-meran-261210.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "66f3af6b28bc1a618eba21ee17a604009d8e6e5173bffed51af4aab166ae5a21",
+    "snapshot_date": "2026-12-10",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 96525101,
+        "path": "regions/e5-alpine-crossing-oberstdorf-meran/android/OpenBareMap-Android.zip",
+        "sha256": "1626455eef46a3cb34d35eb5191fa90d6e4bb8d1c6a2b5701518c7f7456fdcf4"
+      },
+      "checksumsSHA256": "525dcb82b74f79a8293dcf5ce1f6e16af51ae2d317e39366f605e17fee3cf6ca",
+      "manifestSHA256": "c83595ca74b82731c6f6dedf334fef26f81a1601980fe5ada7323501d4ec01be",
+      "path": "regions/e5-alpine-crossing-oberstdorf-meran/android",
+      "validationSHA256": "be53dbbc1193e8a4ae441fb369ec47f5314fefaf621cc24b767329ff45e0e39b"
+    },
+    "ios": {
+      "checksumsSHA256": "5c746a2c663eb939fde6f596790332aed6c8a3001430e771c3658ee82b174c4b",
+      "manifestSHA256": "ffa378d59d5482e3811b11ee815e31d44d6f78790eb602574592eb306025c488",
+      "path": "regions/e5-alpine-crossing-oberstdorf-meran/ios",
+      "validationSHA256": "a913bbd4de39e1bf60054377b75eb191ff23b7b726d10ce4753b36f4b8057b63"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "e5-alpine-crossing-oberstdorf-meran",
+  "styleSHA256": "39bf5fff4373956f5e576dab6e502e38a5e939ab25c32c955ee95f5fceb9bd74",
+  "terrainLockSHA256": "18687feaf44b280bb5af4da5a2c6cf311894227fe3903ea8013c49689fda4193",
+  "validation": "validation.json"
+}

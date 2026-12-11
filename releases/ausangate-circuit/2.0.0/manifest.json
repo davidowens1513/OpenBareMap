@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Ausangate Circuit, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1212416,
+      "path": "releases/ausangate-circuit/2.0.0/maps/basemap.mbtiles",
+      "sha256": "cb49e12f19f829ac8810040cfd0e34fe0daf98867d07c15a2bd8e0356150c69f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1fe9d187420cdc4a9082706d55b13ec2810dca3aef0753390ea47440dbbdf7a8",
+        "tile_count": 336
+      }
+    },
+    "grid": {
+      "bytes": 147456,
+      "path": "releases/ausangate-circuit/2.0.0/maps/grid.mbtiles",
+      "sha256": "a091dfc46726f46e4b4ab44ecd5683fa8324e58acec3114c403a3bf0fc013acb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3a1cd463f50b1f0997bd195de595d7af4d689441dc6654d1819a125fc96418d2",
+        "tile_count": 330
+      }
+    },
+    "hillshade": {
+      "bytes": 1048576,
+      "path": "releases/ausangate-circuit/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8fc86cbf7a6d228638dcfbf850ebd296680cbe7d6352dbea4615669c2ae7309f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a2f064a3567a6a1ef3f4b052e66a26db317fec165ee7514865c7bcf1fe319f85",
+        "tile_count": 39
+      }
+    },
+    "topography": {
+      "bytes": 8916992,
+      "path": "releases/ausangate-circuit/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6c5830e36a0e91cbc58eef67f3a3bef766020324e93da21be767040ee33dcff9",
+      "validation": {
+        "empty_tile_count": 24128,
+        "logical_tiles_sha256": "8dfc33e97aa93a997fbd851ac7a099787432f5f22af9c0f7f34374352348dabf",
+        "tile_count": 26161
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2889728,
+    "path": "regions/ausangate-circuit/garmin/dist/OpenBareMap-Ausangate-Circuit.img",
+    "sha256": "796c5a98a3aae3f02d96b5ee972b39c444dbca9a7a58b79f2cca0122e503f7b6"
+  },
+  "geometryReport": {
+    "path": "build/ausangate-circuit-geometry/geometry-report.json",
+    "sha256": "58ea4409de0f4257835b42352c31a8bc2cdd891134acbca470d48c6d9cbfd6a4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 631160,
+    "footprintSHA256": "018cc1a415ce8ed2bda350a9b7f1b5ccf30cda97193b68a77e234d1d614421f4",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/ausangate-circuit/peru-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "3e6d5682919bd29b3b999499d9c5e7160a4e7bc4c7eaae5d31e8625dc1c94377",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/south-america/peru-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15939344,
+        "path": "regions/ausangate-circuit/android/OpenBareMap-Android.zip",
+        "sha256": "523159bc5806d371b5307d170110214c7308242389be9c1b00190d8e754bc19d"
+      },
+      "checksumsSHA256": "f009b230e1cdcde2619cb5b0ebe2164fd99e85ceaf9f09b4027e5831a4fbe747",
+      "manifestSHA256": "70fb6aec9711bba38c0c222913feb70303eb25711afef5a4b0a123374f0ca66b",
+      "path": "regions/ausangate-circuit/android",
+      "validationSHA256": "4953c8bf615e835065c0b11223d01109e91109e0a8465d2566e0af5fda7b3fa3"
+    },
+    "ios": {
+      "checksumsSHA256": "0b1336b7fd49cab6daf6f04a61379c48df36db91f9a709a21732ab1f0cb4e1d8",
+      "manifestSHA256": "120dc509a153b1194475e928d1218026f19e83f3a113db07112575548072e295",
+      "path": "regions/ausangate-circuit/ios",
+      "validationSHA256": "9d8cb38ab302330ffedadb22565c43030922eb16f84ecd035d830ddecd976c17"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "ausangate-circuit",
+  "styleSHA256": "a1403a002c88c850a6edb37724e0ecc02e6080fee14857d5b2dac20e5bc41b75",
+  "terrainLockSHA256": "15542a17bdbf725d69b3b6d7f19e1d63762ba60f5c9a3d20597db13639e956fa",
+  "validation": "validation.json"
+}

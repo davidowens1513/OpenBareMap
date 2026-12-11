@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Carian Trail 1/3 Bozburun\u2013Dat\u00e7a, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5672960,
+      "path": "releases/carian-trail-1-bozburun-datca/2.0.0/maps/basemap.mbtiles",
+      "sha256": "edcde8c969c7169791b885df893dfdbe54c930ad35b1c82d1edfb8534581e4bb",
+      "validation": {
+        "empty_tile_count": 52,
+        "logical_tiles_sha256": "582f486c1fc9fc4c8310f0586055fea598e02bcf17bed1eaef2c0e8446357ff9",
+        "tile_count": 949
+      }
+    },
+    "grid": {
+      "bytes": 458752,
+      "path": "releases/carian-trail-1-bozburun-datca/2.0.0/maps/grid.mbtiles",
+      "sha256": "8879d09479d384ac126412fbf50aa83927955415656441195adbcf3044812717",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "27c84c0272a4c99962970dc7affbe491a06a9071dacde2187d6b65fb0d8b895d",
+        "tile_count": 1244
+      }
+    },
+    "hillshade": {
+      "bytes": 1560576,
+      "path": "releases/carian-trail-1-bozburun-datca/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "71ae56d831c20c73319461b1d96a4804c3fdf2f5284e0d3cc9acf62b47834bf6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6e8948106ec8f3f8a95faea33657c6f3eafacfc05fcee0385eebe8d7203d3c8c",
+        "tile_count": 119
+      }
+    },
+    "topography": {
+      "bytes": 10276864,
+      "path": "releases/carian-trail-1-bozburun-datca/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5f355181bf363ade5a75d62de58c7dcbc00562c521e712204297718f6ea5151d",
+      "validation": {
+        "empty_tile_count": 17836,
+        "logical_tiles_sha256": "3a40d8c203a7c5acf9b92a0b31f4248a33d24bd5916c04b0b9b4d97db3436366",
+        "tile_count": 19791
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4045824,
+    "path": "regions/carian-trail-1-bozburun-datca/garmin/dist/OpenBareMap-Carian-Trail-1-Bozburun-Datca.img",
+    "sha256": "0d41892221f6e4ee7281d1b9909eebe98c19da011bd66fc6e230d6ae7b28495e"
+  },
+  "geometryReport": {
+    "path": "build/carian-trail-1-bozburun-datca-geometry/geometry-report.json",
+    "sha256": "ef1a4be3bf46847380eb5d0e936c8992f57ebc045cb86346e744591105236a81"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14891220,
+    "footprintSHA256": "eabcdad70c7c51f2ddcd17a6518ab11562393671f862a8ca241a6972c022bcd7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/carian-trail-1-bozburun-datca/turkey-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "29b40e2f27e7c739c948d1b4bcca3cc280a0eafa778339a366b2dd2a6f0529a5",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/turkey/turkey-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 24539425,
+        "path": "regions/carian-trail-1-bozburun-datca/android/OpenBareMap-Android.zip",
+        "sha256": "191205ccc5aeb4857d7e5f6a8bfd0544bf06393e49b4a81c07fc6bce67729908"
+      },
+      "checksumsSHA256": "8269682f5f4b648d0e7ab5bd6bce84f120f52c40ea3359a5fce08c5a7b78c6e6",
+      "manifestSHA256": "8b73515fe9d98a7beb948d1be0d167716fb0fc7718edc94b109b63e218464281",
+      "path": "regions/carian-trail-1-bozburun-datca/android",
+      "validationSHA256": "2c10c0dd23581d1893a5141d29a9ff88dfb54a45308c977051855c2d3ad6804c"
+    },
+    "ios": {
+      "checksumsSHA256": "6ad97d19fdbcc9c78cfbac17583a640092834379d6aafd81105a3c1bde490ab9",
+      "manifestSHA256": "78a586a4e55c3d8c28ff37983e6d7aadea19adbfd2d0ab083a64e84729629c74",
+      "path": "regions/carian-trail-1-bozburun-datca/ios",
+      "validationSHA256": "bce5790a75e4eb8d3e27854effd44509e97787a41bb788036059e305919ee0f7"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "carian-trail-1-bozburun-datca",
+  "styleSHA256": "0f99a82d5eb482d0b093f696f5292caec4c6bebb1b659a851b99407be645d510",
+  "terrainLockSHA256": "c6d028842f6cca85eeb10296b57e3c1c467ed18883ee37952ba690f82aa64a75",
+  "validation": "validation.json"
+}

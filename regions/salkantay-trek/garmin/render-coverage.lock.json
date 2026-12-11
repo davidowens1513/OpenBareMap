@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -72.76434610111247,
+    -13.590862809985904,
+    -72.43818603306383,
+    -13.055103325013558
+  ],
+  "contextEnvelope": [
+    -72.76434610111247,
+    -13.590862809985904,
+    -72.43818603306383,
+    -13.055103325013558
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 27772,
+    "path": "regions/salkantay-trek/garmin/render-coverage.geojson",
+    "sha256": "1f57124844f739af7538fe0da83973efea4b4e6be5e268ba728acbbb686339f6"
+  },
+  "inputs": [
+    {
+      "path": "regions/salkantay-trek/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "934dde3e01f7ef856df7d233536c914e354edabf2c50f80180955576f64d3581"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -72.55246662146031,
+      -13.164252442369747
+    ],
+    "start": [
+      -72.5546865,
+      -13.484334799999996
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "salkantay-trek",
+  "transparentNativeMap": true
+}

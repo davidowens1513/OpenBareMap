@@ -163,6 +163,7 @@ LONG_DISTANCE_WALKS = (
         set_entry('nordkalottleden'),
         set_entry('alpe-adria-trail'),
         item('tour-monte-rosa'),
+        item('e5-alpine-crossing-oberstdorf-meran'),
     )),
     ('Asia', (
         set_entry('jordan-trail'),
@@ -170,6 +171,8 @@ LONG_DISTANCE_WALKS = (
         set_entry('transcaucasian-trail'),
         set_entry('trans-bhutan-trail'),
         set_entry('pekoe-trail'),
+        set_entry('st-paul-trail'),
+        set_entry('carian-trail'),
     )),
     ('Oceania', (
         set_entry('bibbulmun-track'),
@@ -191,6 +194,9 @@ LONG_DISTANCE_WALKS = (
         item('otter-trail'),
         item('dientes-de-navarino'),
         item('hebridean-way'),
+        item('salkantay-trek'),
+        item('choquequirao-trek'),
+        item('ausangate-circuit'),
     )),
 )
 LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)

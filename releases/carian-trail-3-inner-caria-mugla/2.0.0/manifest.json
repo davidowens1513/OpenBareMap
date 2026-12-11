@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Carian Trail 3/3 Inner Caria\u2013Mu\u011fla, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6860800,
+      "path": "releases/carian-trail-3-inner-caria-mugla/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2b491004e2ceb9f8979ce4c69fc4de4d1b402005c12e2f2bb544d332052f54dd",
+      "validation": {
+        "empty_tile_count": 15,
+        "logical_tiles_sha256": "f0c677e97a3339997c31cbf69523edd8ffc7fbe4dce14a87367dac948a8f3591",
+        "tile_count": 1532
+      }
+    },
+    "grid": {
+      "bytes": 573440,
+      "path": "releases/carian-trail-3-inner-caria-mugla/2.0.0/maps/grid.mbtiles",
+      "sha256": "f11d1281ff03071115264f8c6c35b62ddcd207ff8251b7d79b8dfda78d61c0a9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7e531f66c1e299bf4d51572c7afab96655c41c12553aba61501cf5b1807e365d",
+        "tile_count": 1569
+      }
+    },
+    "hillshade": {
+      "bytes": 4534272,
+      "path": "releases/carian-trail-3-inner-caria-mugla/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "93691f9d2b24ea8a8fc622d1d0f2932fe5c16563f6c37e9ddd6e462cbe685a59",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1c4692920e22bf0be1c145e8277d0397ba89528365b4caacdfc74f42a56bd926",
+        "tile_count": 140
+      }
+    },
+    "topography": {
+      "bytes": 23891968,
+      "path": "releases/carian-trail-3-inner-caria-mugla/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d6377f26a4efff1ea13ec33435bf9faf451f02c1e498779afdb13ef6a797588b",
+      "validation": {
+        "empty_tile_count": 29327,
+        "logical_tiles_sha256": "2cfdb9648989cc74a4508a5dc2ea2562d338133167b85c9ff442ffb2917c5ceb",
+        "tile_count": 32979
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10635264,
+    "path": "regions/carian-trail-3-inner-caria-mugla/garmin/dist/OpenBareMap-Carian-Trail-3-Inner-Caria-Mugla.img",
+    "sha256": "570c4e52a2423d8bb89affb8822c4ad1dfb095c61a0cee0f3da7505c6c0f1141"
+  },
+  "geometryReport": {
+    "path": "build/carian-trail-3-inner-caria-mugla-geometry/geometry-report.json",
+    "sha256": "4f2594baae28689917a3328ef64a44c8bd9e8337142366b2bafacbe699d0c80e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15560382,
+    "footprintSHA256": "3a71921f2c0f5857bcaaff52b21c01f23aef390f86a3fb9ea77c239bea161238",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/carian-trail-3-inner-caria-mugla/turkey-261210.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-10T21:21:06Z",
+    "sha256": "baf48bcdbb341f1186675e68fff3a44e11fb5f76a4b14b559345f5322270e0bc",
+    "snapshot_date": "2026-12-10",
+    "url": "https://download.geofabrik.de/europe/turkey/turkey-261210.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 43064308,
+        "path": "regions/carian-trail-3-inner-caria-mugla/android/OpenBareMap-Android.zip",
+        "sha256": "ecd60f569cdb4cf97c7fe3d7e8c458891e83a973c6bfb2cf8c2c3a4b23dfcb7a"
+      },
+      "checksumsSHA256": "738dedc4b9b3c733a98882a3f0d52907e097776310c846bf13722679c9fc9170",
+      "manifestSHA256": "e254ed05f881e28d5a18cf9aa5ee87fcc4ffe83fb34aa390608dda5276ec1279",
+      "path": "regions/carian-trail-3-inner-caria-mugla/android",
+      "validationSHA256": "f8be8a9220ceffa3a3fa364d09b4b103cb73aa41e7fa768c6bcf507dfb7028e8"
+    },
+    "ios": {
+      "checksumsSHA256": "c06d7ed23e8b5a6b5deab6dcef765f49e6c1a26796fd00d34b851bb3f7eda390",
+      "manifestSHA256": "30aadb403efd570528b0757a78d628b5afe23d38060461b2d7b2badd8730256c",
+      "path": "regions/carian-trail-3-inner-caria-mugla/ios",
+      "validationSHA256": "e12e278f618f47b6e3dd8bee5dbec2ba07fce818dd964c3296398d86ef4db923"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "carian-trail-3-inner-caria-mugla",
+  "styleSHA256": "8830192d7b1694a35bc63eca75afd3214f56e4dad9ba2d37aa6260ed8cfaa5d3",
+  "terrainLockSHA256": "f99c2733cb835a769545228f4038172ef1d24009c699d59f3da549fa9920b5c7",
+  "validation": "validation.json"
+}
