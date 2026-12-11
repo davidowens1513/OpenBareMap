@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Nordkalottleden 1/3 Buletj\u00e1vri\u2013Rostahytta, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 37466112,
+      "path": "releases/nordkalottleden-1-buletjavri-rostahytta/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6473eb791a5d8328b2f229d93d164a9a428ff122fd1e5e1f62b2112250bf0717",
+      "validation": {
+        "empty_tile_count": 185,
+        "logical_tiles_sha256": "31f330eec1b82447490751405fc401b22b0e73e2ac0d28be00330830ff267654",
+        "tile_count": 8061
+      }
+    },
+    "grid": {
+      "bytes": 1851392,
+      "path": "releases/nordkalottleden-1-buletjavri-rostahytta/2.0.0/maps/grid.mbtiles",
+      "sha256": "4a0c606073dd333638a8b42ae12adf9e8f582625a528fe9e8f2ff34d097e7d52",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c19dc26166d30e4419bab5e6d0eba2105bff19d1936ca6b1a2df9ad339157476",
+        "tile_count": 7888
+      }
+    },
+    "hillshade": {
+      "bytes": 9625600,
+      "path": "releases/nordkalottleden-1-buletjavri-rostahytta/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "423e18f9237ca83b5c60326ef96413bc4760a9849451e56f948c933b9ec069b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c77053b2d534dcbaebeca72a8ec9d2bc2ccfa5e71cd6e601d2fbda46ea014318",
+        "tile_count": 624
+      }
+    },
+    "topography": {
+      "bytes": 29327360,
+      "path": "releases/nordkalottleden-1-buletjavri-rostahytta/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2d4a098f46a74bd48ffbbe6f8eea9ddc38b58a7eb0fc5f1be147837fdce00f8d",
+      "validation": {
+        "empty_tile_count": 166313,
+        "logical_tiles_sha256": "72069257521479980e5d1968460f0cae1b111aa2d435e9ae2b8361cec4b68c1e",
+        "tile_count": 185566
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20056064,
+    "path": "regions/nordkalottleden-1-buletjavri-rostahytta/garmin/dist/OpenBareMap-Nordkalottleden-1-Buletjavri-Rostahytta.img",
+    "sha256": "c108e89951380206799d6ad05493c02da2f134a2abdd78ee78aa8bfda194bf33"
+  },
+  "geometryReport": {
+    "path": "build/nordkalottleden-1-buletjavri-rostahytta-geometry/geometry-report.json",
+    "sha256": "88fda835d843c86b546314546e95dad1a7badcfbfb86252f6ddd8178c55a8127"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 26701477,
+    "footprintSHA256": "eb47756a5ac6fdb23be2258aca4e1d370bfa8d2a81a0ff9b42aea585472f7588",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/nordkalottleden-1-buletjavri-rostahytta/nordkalottleden-1-buletjavri-rostahytta-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "c84d02d979f9cac3610e9545197335e71fe890877ba9e6c5cb1f2e1266ffe05a",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 86882939,
+        "path": "regions/nordkalottleden-1-buletjavri-rostahytta/android/OpenBareMap-Android.zip",
+        "sha256": "b2c538c5ef36db895eb4d8659aaeb619940e0c91e6367eb17ebeec2b4aca9eb4"
+      },
+      "checksumsSHA256": "9d08b5a9d5b0f2cac6aef7d63a0b4fa2b93070b57a2cfeb6af22104cf60307e3",
+      "manifestSHA256": "7f7af40ce9c95e5cd19e560f4ca9dd03d7eeafcf1a9701a575942a2a77a73aa0",
+      "path": "regions/nordkalottleden-1-buletjavri-rostahytta/android",
+      "validationSHA256": "ebead2d5521b5631cbbb927302fb22e0842ad661293fad203cd5d3c35e3ac056"
+    },
+    "ios": {
+      "checksumsSHA256": "5c72738d7eb888170e7b3c504c91494b68e91d31d180d2e08439663852da8e7e",
+      "manifestSHA256": "a7ca2c62e12a5bafac49cd32990cfc1591900dccb14109582197ef8ce1ebd83f",
+      "path": "regions/nordkalottleden-1-buletjavri-rostahytta/ios",
+      "validationSHA256": "bb08ec634f3e706f434bb02baf2a8da9f97b487adb18f48fc583cea0bf7507fc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "nordkalottleden-1-buletjavri-rostahytta",
+  "styleSHA256": "e492504bf43cb28784316fc2892549a8eda6099a65153d4779f3980930781f6b",
+  "terrainLockSHA256": "a13b2ae41b114e95f0f7f0f80faad16ac998990f18563f1685f5ba2ab4f880db",
+  "validation": "validation.json"
+}

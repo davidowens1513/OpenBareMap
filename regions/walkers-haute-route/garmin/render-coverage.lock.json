@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    6.740288115305335,
+    45.833049545519344,
+    7.94229008344248,
+    46.31437026764792
+  ],
+  "contextEnvelope": [
+    6.740288115305335,
+    45.833049545519344,
+    7.94229008344248,
+    46.31437026764792
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 42618,
+    "path": "regions/walkers-haute-route/garmin/render-coverage.geojson",
+    "sha256": "5902d9a01ea4a7da3f3e0cd4f4e9db4f41f1b810924fc223d2ede6dd2b14deae"
+  },
+  "inputs": [
+    {
+      "path": "regions/walkers-haute-route/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "2b416b4b3c3edd2bb1e12f872d54f724e5bee833b6f27d93b7648c572e45781a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      7.75076142157238,
+      46.01141752533537
+    ],
+    "start": [
+      6.869687700000003,
+      45.92320279999998
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "walkers-haute-route",
+  "transparentNativeMap": true
+}

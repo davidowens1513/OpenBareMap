@@ -1,0 +1,33 @@
+{
+  "areaSquareDegrees": 0.6273262440793389,
+  "bounds": [
+    -120.57203372190946,
+    53.119231703379015,
+    -118.96958242003139,
+    54.08783006195181
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/great-divide-trail-4-sections-g/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 14543,
+      "path": "data/regions/great-divide-trail-4-sections-g/alberta.poly",
+      "sha256": "73107224d9615f29b0c80b7b932c17a17fe18f523bba2014729f46a648024308",
+      "url": "https://download.geofabrik.de/north-america/canada/alberta.poly"
+    },
+    {
+      "bytes": 2671,
+      "path": "data/regions/great-divide-trail-4-sections-g/british-columbia.poly",
+      "sha256": "fce9475100adfe7030b6cad9a58759ff8c09473a78b339fe3452e240e976b408",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "finish",
+    "island",
+    "start"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "ec2c4e703bc8d2469c7e59b7ccf4ee2e4eb2d4d6780dad8c574d0ba1ef256953"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "East Coast Trail, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13131776,
+      "path": "releases/east-coast-trail-newfoundland/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d3cee89b6d9a46fe13da7f7fb38dca369d0a7f20c5fc16698f43c4bd8a88d37c",
+      "validation": {
+        "empty_tile_count": 578,
+        "logical_tiles_sha256": "b2a2ab2f668867974991ac2a2b082783826cfa503f63a6825a68e0547e9063eb",
+        "tile_count": 1735
+      }
+    },
+    "grid": {
+      "bytes": 630784,
+      "path": "releases/east-coast-trail-newfoundland/2.0.0/maps/grid.mbtiles",
+      "sha256": "ef79836c31c41e23d8f09bea66c8cf829d987e69eaf7b07fd85cf8d98212d16b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cf644e0cc20c235552efe7649ac0eec4063489170e428c6b5198f3204ba81b76",
+        "tile_count": 1858
+      }
+    },
+    "hillshade": {
+      "bytes": 2252800,
+      "path": "releases/east-coast-trail-newfoundland/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "42c1b488969503473645bf69696991a2859c9d8ac81e1e06f818c6b246f3f692",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0be977b71c4d33db152e0bdcafffe074be20352913f9cce08f6f05533369d40b",
+        "tile_count": 167
+      }
+    },
+    "topography": {
+      "bytes": 6492160,
+      "path": "releases/east-coast-trail-newfoundland/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d199c156a1dab7d5b96209793f64a37f7c016c3f4eb717c346e95730678c3d17",
+      "validation": {
+        "empty_tile_count": 16199,
+        "logical_tiles_sha256": "3df9e9a844da3526ae34957337647ce64a82fb9859d05a804b18bd95a8a5f5d6",
+        "tile_count": 18271
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6000128,
+    "path": "regions/east-coast-trail-newfoundland/garmin/dist/OpenBareMap-East-Coast-Trail-Newfoundland.img",
+    "sha256": "a0984d8a126321eaa3a78082b36beda66f784ae57f7355596bba86156a54cf0e"
+  },
+  "geometryReport": {
+    "path": "build/east-coast-trail-newfoundland-geometry/geometry-report.json",
+    "sha256": "b679ef32d7ceb42d47b04409331476ccb2495d0b7de6098da5262b84bed5a588"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10774675,
+    "footprintSHA256": "c61efa6f7b227416c98b822d3bc66d88af082b6c984ff9f8c4574bf98045a564",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/east-coast-trail-newfoundland/newfoundland-and-labrador-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "a0c2a2664b15f5c1de89486092a1c5ae31b5be5931f29ec8793a37366609e03d",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/north-america/canada/newfoundland-and-labrador-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 29383379,
+        "path": "regions/east-coast-trail-newfoundland/android/OpenBareMap-Android.zip",
+        "sha256": "49545d04c1d7d0fcf6e7be7493224fa0d2eb0271a6ded673ad25dd54ba5b79be"
+      },
+      "checksumsSHA256": "42f90ff49835d940a867c40134b69f4f8eacbb516486926df0f58df1c102c16c",
+      "manifestSHA256": "977a64d1799e7e43b2ad025682d859a98fa4c88b7dbcb223ed31d255a833e8c5",
+      "path": "regions/east-coast-trail-newfoundland/android",
+      "validationSHA256": "b0fbfd49a7751b48d8a29d506c057f078a05bbd56cf2eddd3db34ecce9592d7b"
+    },
+    "ios": {
+      "checksumsSHA256": "3511a7b7579a2689d103df3c080986dcf986ff2485ab01ebd5957d66955136b9",
+      "manifestSHA256": "a1f64b0a7b0626acb907b9ccdeb331b4943c28f51be3e129fc587db277142de9",
+      "path": "regions/east-coast-trail-newfoundland/ios",
+      "validationSHA256": "ec06b23690d6828c43d2a5b30ab5b677f5e1cf12329cf2505d6f48bd791e4d20"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "east-coast-trail-newfoundland",
+  "styleSHA256": "8167edcf71e180ead1dec46baea6728371947748d676dd8dd9f2b1d25a44d448",
+  "terrainLockSHA256": "99bbf2b871ad2a4049b7291a490a4923b65e43315f95d77ec7728d6dc3871648",
+  "validation": "validation.json"
+}

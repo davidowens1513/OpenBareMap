@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Alpe-Adria Trail 2/3 Noreia\u2013Bovec, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 51621888,
+      "path": "releases/alpe-adria-trail-2-noreia-bovec/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f4b60cf618ece7554bbf701de161bc86492b9e4a6f07aa462854dc83d4eb7ce0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a2148273d2463f7dc847a9a757326479b1c370f68fbcad0c384dc5d6f10b3ef3",
+        "tile_count": 1498
+      }
+    },
+    "grid": {
+      "bytes": 499712,
+      "path": "releases/alpe-adria-trail-2-noreia-bovec/2.0.0/maps/grid.mbtiles",
+      "sha256": "22c4acf72cdc520a486bd67713865d854d583f7d4e97ac281043ec5718f8a99d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5a9ee6f38ef9ffe0acd70097e6c2ba54ba855fd4340c3eda11c7db15562e42e2",
+        "tile_count": 1467
+      }
+    },
+    "hillshade": {
+      "bytes": 4579328,
+      "path": "releases/alpe-adria-trail-2-noreia-bovec/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cb6c6e6497e36b9fba47a6e6d9561e6779c98ecd86d685284f65a01768eb40c3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4b35572e45d4dd578e9a7113d1e3a50b9f6bdf1ea2abe73947a2072934281dee",
+        "tile_count": 126
+      }
+    },
+    "topography": {
+      "bytes": 29941760,
+      "path": "releases/alpe-adria-trail-2-noreia-bovec/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f0d188b56663fa32bc989a1392bcafbc295419174321956b36d40bf0b4b5e62d",
+      "validation": {
+        "empty_tile_count": 44409,
+        "logical_tiles_sha256": "33315d37d0c9716143c552aeb42a4667738a776a0beb3920a4edec93384c0166",
+        "tile_count": 48884
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20696064,
+    "path": "regions/alpe-adria-trail-2-noreia-bovec/garmin/dist/OpenBareMap-Alpe-Adria-Trail-2-Noreia-Bovec.img",
+    "sha256": "1a7c2e45cf67922bee93fb558f255ba2c69af0bb44b88a8bf8dcc842596fd4a9"
+  },
+  "geometryReport": {
+    "path": "build/alpe-adria-trail-2-noreia-bovec-geometry/geometry-report.json",
+    "sha256": "f38226390546da53913c250e3faf8701fca9fc1d37c26d24144ae4179a0d3882"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 64423828,
+    "footprintSHA256": "a53de4121039789edfe7c0c7b8f15815d9af701a7ffdc8209866071c7ab0532c",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/alpe-adria-trail-2-noreia-bovec/alpe-adria-trail-2-noreia-bovec-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "b1dc4df7255661693af7d87c422bee5d67961e0d7486ccbde53e164bafa1f418",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 92261901,
+        "path": "regions/alpe-adria-trail-2-noreia-bovec/android/OpenBareMap-Android.zip",
+        "sha256": "b18389e780671fb52f60e0e6a28253bf13d7374233978a9572f291aacaa44f17"
+      },
+      "checksumsSHA256": "2f0491b1e448073d34036c97312779a299f9d2edc960e9d0ee270a3f57f470c9",
+      "manifestSHA256": "a6ab159a4467bc70995a43511820a48badfb6b517e4488296a9c1037ed715603",
+      "path": "regions/alpe-adria-trail-2-noreia-bovec/android",
+      "validationSHA256": "d1199f50d1951f05293670d78120fe7f00ed50e3013dcf59cbdd2c531e3a1be9"
+    },
+    "ios": {
+      "checksumsSHA256": "a1cc058619eb4625d37e1a40d99b4fc742c7f0a9d44efbbbd4e3a8a5614f8aff",
+      "manifestSHA256": "dee9462fe2c08c11c60baf51e7d679f05c4fb1fa16e2b81064360bbd817741c7",
+      "path": "regions/alpe-adria-trail-2-noreia-bovec/ios",
+      "validationSHA256": "d17b32efaa6d5004a1c82e0addc9581e471a8aadd7470aa5a3ef5ea806904219"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "alpe-adria-trail-2-noreia-bovec",
+  "styleSHA256": "c17cfb67eb7d313a5215c0dbe963a785352afa4cc0bb0f7ba4fc42f845a57bda",
+  "terrainLockSHA256": "343c588ba6a94d9c8a10ab228317c3428644f72f22aa00129be8166ae9fcba09",
+  "validation": "validation.json"
+}

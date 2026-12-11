@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -80.12427193098169,
+    43.00011479073011,
+    -78.92923655851497,
+    43.85799812727359
+  ],
+  "contextEnvelope": [
+    -80.12427193098169,
+    43.00011479073011,
+    -78.92923655851497,
+    43.85799812727359
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 50780,
+    "path": "regions/bruce-trail-1-niagara-toronto/garmin/render-coverage.geojson",
+    "sha256": "626f39f7b5ba09eb99bd757887f30bca99fd2d04fe39cefdff083091220d38ca"
+  },
+  "inputs": [
+    {
+      "path": "regions/bruce-trail-1-niagara-toronto/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "66e5d6589632cf983496c86be5419240c096e9f50dd903d364e2bb90bc3ebb3c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -79.94057957750873,
+      43.76614842134321
+    ],
+    "start": [
+      -79.101514,
+      43.1423603
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "bruce-trail-1-niagara-toronto",
+  "transparentNativeMap": true
+}

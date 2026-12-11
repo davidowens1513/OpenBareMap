@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Bruce Trail 3/3 Sydenham\u2013Peninsula, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8929280,
+      "path": "releases/bruce-trail-3-sydenham-peninsula/2.0.0/maps/basemap.mbtiles",
+      "sha256": "30690fbc60901c39a722d8d86c22baf5fb7bb24bc17d2fbfecfc39a44c44d410",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7c9d418a3da912fcdac827494073e7aef9ccad25f7649c62c8d54df6642f8fec",
+        "tile_count": 1952
+      }
+    },
+    "grid": {
+      "bytes": 643072,
+      "path": "releases/bruce-trail-3-sydenham-peninsula/2.0.0/maps/grid.mbtiles",
+      "sha256": "63cc37cebe2fc4e4b714127afeb88d2c4c6f04f71753dae3f81abdc171637de7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fb0e45abef7bca4fdc89ccf294dec4df9c0c94b20b2f7f4929027c377efc2513",
+        "tile_count": 1912
+      }
+    },
+    "hillshade": {
+      "bytes": 3211264,
+      "path": "releases/bruce-trail-3-sydenham-peninsula/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6b5689f4f87297faaab564216442606b6f00ed1ca166243a7866d74651cb12c0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c28e665e7ec5a12f1601cd5bca62df4a95c8760fb7de3488de95bdfed1e5348a",
+        "tile_count": 169
+      }
+    },
+    "topography": {
+      "bytes": 8867840,
+      "path": "releases/bruce-trail-3-sydenham-peninsula/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "534c61f2b66365f7f0c170eebf6b42cad5d3eab672033302bce7d213f57e7c38",
+      "validation": {
+        "empty_tile_count": 58016,
+        "logical_tiles_sha256": "fed01875db9da00a2911f42858374babe7bd3d1494589af5de78533b799cdf42",
+        "tile_count": 63565
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5769216,
+    "path": "regions/bruce-trail-3-sydenham-peninsula/garmin/dist/OpenBareMap-Bruce-Trail-3-Sydenham-Peninsula.img",
+    "sha256": "217803da42312c78450d869714f81d97f4c5f000212e25ef3a5b0d267c7473d3"
+  },
+  "geometryReport": {
+    "path": "build/bruce-trail-3-sydenham-peninsula-geometry/geometry-report.json",
+    "sha256": "bd5a9365a10b5525fb2a2030daa2dd40fc074471189cde36690dc52f8f8c3a92"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11723134,
+    "footprintSHA256": "7681c08e3986c96722189ec28d032206563bd2255317e229ab30211fb9d59d29",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/bruce-trail-3-sydenham-peninsula/ontario-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "5aaf83e60a328ef89cb7a04e06c5657637e657dcc80c190275a2adaec5acc668",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/north-america/canada/ontario-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 27219842,
+        "path": "regions/bruce-trail-3-sydenham-peninsula/android/OpenBareMap-Android.zip",
+        "sha256": "5f1baee522d8716e4916bb6d2eba028b9a987ec6a2d90b7795440713e91590a0"
+      },
+      "checksumsSHA256": "8f65486f1201b11a622070a5a14821bb10e1ff5a208d1d9949e39bb996ec99b6",
+      "manifestSHA256": "1fb112bc146403f591278db67e2bdd6acf3585e3dab256e50181f25efc6f58fa",
+      "path": "regions/bruce-trail-3-sydenham-peninsula/android",
+      "validationSHA256": "05558791f9bda8d5b64f639b5a615e63273bdcdbd37004a1c6b049b59dc46681"
+    },
+    "ios": {
+      "checksumsSHA256": "55220e49324103650cd1cd20a3599e83af99b21f0182696e7bba315e37c2f635",
+      "manifestSHA256": "6c38e560eadef625f364602b2414dbd3f48bc303b6a070acc2d96f33cef3126d",
+      "path": "regions/bruce-trail-3-sydenham-peninsula/ios",
+      "validationSHA256": "fb1db849f2a6ba45d55ae75cf12875ceb7c998a49edf8d590f16ff1bd258bf0c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "bruce-trail-3-sydenham-peninsula",
+  "styleSHA256": "db49c79715b6987e07ee4102ecd7029cc4f7433023072b2925d12a02ed8a3f1f",
+  "terrainLockSHA256": "fc27145b3e0361a913bdb7e0e677c55980db8cbb67202ad8b5619b6d6a6b6855",
+  "validation": "validation.json"
+}

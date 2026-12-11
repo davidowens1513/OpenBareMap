@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -81.7903130784327,
+    44.39923203876246,
+    -80.50740870369222,
+    45.34774333416582
+  ],
+  "contextEnvelope": [
+    -81.7903130784327,
+    44.39923203876246,
+    -80.50740870369222,
+    45.34774333416582
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 51627,
+    "path": "regions/bruce-trail-3-sydenham-peninsula/garmin/render-coverage.geojson",
+    "sha256": "ffa8e72354772e603c0c437638bb5bad3bbc52c3fc86a42768841cb87748a73b"
+  },
+  "inputs": [
+    {
+      "path": "regions/bruce-trail-3-sydenham-peninsula/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "7681c08e3986c96722189ec28d032206563bd2255317e229ab30211fb9d59d29"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -81.6625498,
+      45.25544110000001
+    ],
+    "start": [
+      -80.9259401,
+      44.5579773
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "bruce-trail-3-sydenham-peninsula",
+  "transparentNativeMap": true
+}

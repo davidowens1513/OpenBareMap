@@ -122,6 +122,10 @@ LONG_DISTANCE_WALKS = (
         set_entry('arizona-trail'),
         set_entry('pacific-northwest-trail'),
         item('john-muir-trail'),
+        set_entry('colorado-trail'),
+        set_entry('great-divide-trail'),
+        set_entry('bruce-trail'),
+        item('east-coast-trail-newfoundland'),
     )),
     ('European routes', (
         item('gr20'),
@@ -153,11 +157,15 @@ LONG_DISTANCE_WALKS = (
         item('laugavegur-fimmvorduhals'),
         item('lycian-way'),
         item('via-transilvanica-terra-saxonum'),
+        item('walkers-haute-route'),
+        set_entry('nordkalottleden'),
+        set_entry('alpe-adria-trail'),
     )),
     ('Asia', (
         item('jordan-trail-dana-petra-wadi-rum'),
         item('maclehose-trail'),
         set_entry('transcaucasian-trail'),
+        set_entry('trans-bhutan-trail'),
     )),
     ('Oceania', (
         set_entry('bibbulmun-track'),

@@ -2399,3 +2399,26 @@ Staging must refresh the eight detailed coverage graphics, both app catalogues,
 the Caminos, Long-distance Walks and National Parks Explore pages, map counts,
 statistics and the sitemap. Stop after local staging for review; upload and
 deployment require the separate coordinated `--publish-release` pass.
+## Worldwide famous-trail tranche
+
+The December 2026 worldwide tranche adds the Colorado Trail, Great Divide
+Trail, Bruce Trail, East Coast Trail, Walker’s Haute Route, Nordkalottleden,
+Alpe-Adria Trail and Trans Bhutan Trail as twenty route-corridor editions.
+Long trails are divided only on formal section or stage boundaries and are also
+published as complete iOS, Android and Garmin route sets. The pinned OSM
+relation families retain formal alternatives (including both Colorado
+Collegiate routes and both Nordkalottleden southern branches), while the Bruce
+Trail maps intentionally contain the nine main-trail relations and not the
+side-trail network.
+
+All twenty maps use 10 km corridors, Copernicus GLO-30 terrain, named-summit
+audits and mandatory glacier/permanent-snow audits. Prepare, source-audit,
+build and publish them with:
+
+```sh
+PYTHONPATH=scripts .venv/bin/python scripts/prepare_worldwide_famous_trails.py
+PYTHONPATH=scripts .venv/bin/python scripts/build_worldwide_famous_trails.py --sources-only --jobs 2
+PYTHONPATH=scripts .venv/bin/python scripts/build_worldwide_famous_trails.py --resume --jobs 2
+PYTHONPATH=scripts .venv/bin/python scripts/stage_worldwide_famous_trails.py --publish-release
+```
+

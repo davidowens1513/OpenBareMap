@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Bruce Trail 2/3 Caledon\u2013Beaver Valley, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16580608,
+      "path": "releases/bruce-trail-2-caledon-beaver-valley/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7107e558c9e7d6349a2daf2e52cc8383b235c60cbd0559d3dd2f08807f8de236",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "40b5c6d3c29f41f3c24f5afe2bd41e18cd9aedbf794df5beb4df58119dacbb58",
+        "tile_count": 1742
+      }
+    },
+    "grid": {
+      "bytes": 581632,
+      "path": "releases/bruce-trail-2-caledon-beaver-valley/2.0.0/maps/grid.mbtiles",
+      "sha256": "ec369b12fe39bb7431eb4095f61f9e2d316365a739e07a9c44098ffa91476c74",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "73072ccbbf09da5a27659cbe2e32c342e70ceb22f84a302c38476ff48e89705b",
+        "tile_count": 1705
+      }
+    },
+    "hillshade": {
+      "bytes": 3973120,
+      "path": "releases/bruce-trail-2-caledon-beaver-valley/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "bd3d557fa828c3107dec01e885036824ad3a677241a051b8e576e6f42b1da95e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "871fba4d07529dca8f4326b67905c8588bc4c96e18d747e8466104494c74375d",
+        "tile_count": 155
+      }
+    },
+    "topography": {
+      "bytes": 10948608,
+      "path": "releases/bruce-trail-2-caledon-beaver-valley/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a41657ec93a6fa957609a8143699545e9a7188b8a5b4c8dd63ba8b2c3772de94",
+      "validation": {
+        "empty_tile_count": 56945,
+        "logical_tiles_sha256": "5c593c5687c54fe10da9286adb44c063828818dd7324d1721621c3eca1155a08",
+        "tile_count": 62497
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9119744,
+    "path": "regions/bruce-trail-2-caledon-beaver-valley/garmin/dist/OpenBareMap-Bruce-Trail-2-Caledon-Beaver-Valley.img",
+    "sha256": "4b5c388e5540bab4c83e33949824e6416db70c172ab929f9abfa947c4fbb11ed"
+  },
+  "geometryReport": {
+    "path": "build/bruce-trail-2-caledon-beaver-valley-geometry/geometry-report.json",
+    "sha256": "5c811edccb9702fa3072dac946b0e0594f940046b7a81b82d7be6b012835deb8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 18263930,
+    "footprintSHA256": "9a1cb4d6a11a42be7ecf44febdf148becd99c6824f4e2e79d2a42354159e8b38",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/bruce-trail-2-caledon-beaver-valley/ontario-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "7fc1e019eb883d4af83e695f00219846354218a120e0f4d4f48a3e3ee8c2c978",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/north-america/canada/ontario-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 37610201,
+        "path": "regions/bruce-trail-2-caledon-beaver-valley/android/OpenBareMap-Android.zip",
+        "sha256": "3fc18ed1e0b741b25f07742ea78dc0b4c49ffcde101eeb6ac4870316f4f7aaf2"
+      },
+      "checksumsSHA256": "b7977cb68f4e0bada8512497503a72ae9d6320c12058d697c0453f5c44528114",
+      "manifestSHA256": "1ae6257ad68eab15f0a4146b366cce887080cebd1385437eea42847a05936d76",
+      "path": "regions/bruce-trail-2-caledon-beaver-valley/android",
+      "validationSHA256": "cecb7992c9c19fcd61b742c47dbf28c1debfb8e8cfb9c01e7accde9b873dadfe"
+    },
+    "ios": {
+      "checksumsSHA256": "6bf221dd357f670b51c56ad2cbc98c376c1ab268472e0a6de4a2f5c12642acf8",
+      "manifestSHA256": "c52befa2eda949b4d094b4f1f55cd10adf77f0a75e75cfc4972c9ef74b147307",
+      "path": "regions/bruce-trail-2-caledon-beaver-valley/ios",
+      "validationSHA256": "ce31d11ee4441967d87d02293b1422ef0169b9dc3e7f78753d3fa141b20baefc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "bruce-trail-2-caledon-beaver-valley",
+  "styleSHA256": "0b783d36bbb349d6a1b7a881c75497bb2d83068a7b38f48701b801b1dbdc0c57",
+  "terrainLockSHA256": "b6a832d569cab1f55801a5146067a493258e7da72c862aa639a7ab986baf92d1",
+  "validation": "validation.json"
+}

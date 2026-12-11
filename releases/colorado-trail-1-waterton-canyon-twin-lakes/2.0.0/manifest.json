@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Colorado Trail 1/3 Waterton Canyon\u2013Twin Lakes, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18989056,
+      "path": "releases/colorado-trail-1-waterton-canyon-twin-lakes/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a914ccbcbe45dd49c28136fc7ba0c1eb8ba0f8362dbbaa01aa89b569f653359f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b0f016960f0a7491a555b75cbe45411a538950c52e8c43e1311a7c174510ff2d",
+        "tile_count": 1817
+      }
+    },
+    "grid": {
+      "bytes": 630784,
+      "path": "releases/colorado-trail-1-waterton-canyon-twin-lakes/2.0.0/maps/grid.mbtiles",
+      "sha256": "2e764ccdcc16c5d7ed30fd35fd01f491858c47c91c75017d416853fc5a126511",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b4191f8af0dfe3c3250e8416b67dd266f71fc6c0073e42be0a1528e3bb13e192",
+        "tile_count": 1781
+      }
+    },
+    "hillshade": {
+      "bytes": 5132288,
+      "path": "releases/colorado-trail-1-waterton-canyon-twin-lakes/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3dbab24186e11ccefc80817b1a87f9c58b5b848ccb26acf189aff7393e5175e8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a01d084dd5efaf5377cac4e693df1242e19d2a6d6d1a415b050b5e52fb00c54d",
+        "tile_count": 161
+      }
+    },
+    "topography": {
+      "bytes": 28303360,
+      "path": "releases/colorado-trail-1-waterton-canyon-twin-lakes/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bb8d258287a71d2a0f7980989d37b58932cba180055b78029a8e2d6376fef60d",
+      "validation": {
+        "empty_tile_count": 65960,
+        "logical_tiles_sha256": "87985e30cfc943cf6c199c261cd1e6a09c6d1822587046104389bdb4ef4ff35e",
+        "tile_count": 72389
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14952448,
+    "path": "regions/colorado-trail-1-waterton-canyon-twin-lakes/garmin/dist/OpenBareMap-Colorado-Trail-1-Waterton-Canyon-Twin-Lakes.img",
+    "sha256": "936360a83142d30f54673f3b9aa667c08db710579272409f5582d6c717c47b5d"
+  },
+  "geometryReport": {
+    "path": "build/colorado-trail-1-waterton-canyon-twin-lakes-geometry/geometry-report.json",
+    "sha256": "c743dcb168e791d1f17e014ce549e752f8644bf0e32a0c46e797743a52b5b079"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13969224,
+    "footprintSHA256": "67710196a304a0e03479c18ede4a975727cbec69542c3e6b19c60907772b73d6",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/colorado-trail-1-waterton-canyon-twin-lakes/colorado-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "bb063e577f7dbffcc19798b6acc63f48acc18b6c47e6af6490427d21c0620a40",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/north-america/us/colorado-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 58637847,
+        "path": "regions/colorado-trail-1-waterton-canyon-twin-lakes/android/OpenBareMap-Android.zip",
+        "sha256": "c8b053d87631e83ec016af4ed0555befee6b51abc35174e0bb7c9104e5bac634"
+      },
+      "checksumsSHA256": "89a13704d7f7bfb020132ff0b826fde273d2d79d90758c6dd3d24d2e758f6274",
+      "manifestSHA256": "254e37ab02e2bec2a744c563b0f365226c810f3ed1b2b8941ab87337e694ac54",
+      "path": "regions/colorado-trail-1-waterton-canyon-twin-lakes/android",
+      "validationSHA256": "8ddffdec33cd03aa8e5253574535cbd21293e6e4d915ade6382ec93bf62008f4"
+    },
+    "ios": {
+      "checksumsSHA256": "9eb97be9a45a1e6cbe63f08401f3f606bad45c7119c2f4315abd4946ddba6f6c",
+      "manifestSHA256": "4480554661c7cf95565cee505042f4a9379bd57445a9aa8b3622c20f5f865d48",
+      "path": "regions/colorado-trail-1-waterton-canyon-twin-lakes/ios",
+      "validationSHA256": "60cade5fe967e983e246238fe09a63a4e0ddd4c107cb90a4c071c04ba26c9386"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "colorado-trail-1-waterton-canyon-twin-lakes",
+  "styleSHA256": "4c5b4de9fa1878368e8675e867a3a787854b27e8e734d1974dc6448c7e2f14f0",
+  "terrainLockSHA256": "d357d304b43ab62336f395005cc835ec8b1f3651bb993439f21f371b67af8e58",
+  "validation": "validation.json"
+}

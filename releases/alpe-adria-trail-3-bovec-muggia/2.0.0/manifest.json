@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Alpe-Adria Trail 3/3 Bovec\u2013Muggia, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 98779136,
+      "path": "releases/alpe-adria-trail-3-bovec-muggia/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0698bb3c696c731cc29930e852ddefc053538171e55eaedff589d5b05ac974c1",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "7eaf5ef3e01777ee654baa723f2019100d715202a8bb7991542eebb6e1bd6f1b",
+        "tile_count": 1766
+      }
+    },
+    "grid": {
+      "bytes": 606208,
+      "path": "releases/alpe-adria-trail-3-bovec-muggia/2.0.0/maps/grid.mbtiles",
+      "sha256": "5de591537107c4ce4acdeea49f400d348f1846b62dedaa4da9b0f72a6823380d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "156312fe070adb646aa21138ff8ee9490e3ecb31690ccf04962a563e6fa8a703",
+        "tile_count": 1772
+      }
+    },
+    "hillshade": {
+      "bytes": 4673536,
+      "path": "releases/alpe-adria-trail-3-bovec-muggia/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9f1df017fb01b381f5425e83bef45d615f89ec544c4345683188f6e2b8fb5804",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "13beec77b67338c5108b90b41dc9b5e581f67e6bca3cfb9aa11ea62c3b9f26a2",
+        "tile_count": 150
+      }
+    },
+    "topography": {
+      "bytes": 26927104,
+      "path": "releases/alpe-adria-trail-3-bovec-muggia/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8968471f18a008fc968454001b09b423549a493f9fd928fe4bb471a1a87b4acf",
+      "validation": {
+        "empty_tile_count": 52344,
+        "logical_tiles_sha256": "98841d9014913d92c61808fdd1a922c8ed880d969f69b7289742ba77633f406f",
+        "tile_count": 57503
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 34026496,
+    "path": "regions/alpe-adria-trail-3-bovec-muggia/garmin/dist/OpenBareMap-Alpe-Adria-Trail-3-Bovec-Muggia.img",
+    "sha256": "e5ba283799b986abdd40f4d47ab0f146b48cc2c9da5fabf7e8d53b6e9895bebe"
+  },
+  "geometryReport": {
+    "path": "build/alpe-adria-trail-3-bovec-muggia-geometry/geometry-report.json",
+    "sha256": "c91a2d332c56829fe0a6e6122c57d7fff40803415ca10052912f97b82572fcba"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 71080702,
+    "footprintSHA256": "7dc1d87c4727d8522605453965f50c0e7d77a8bc23b9e1d7119c7157839e8385",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/alpe-adria-trail-3-bovec-muggia/alpe-adria-trail-3-bovec-muggia-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "820408db715bd3cd88ea6873de6347c805ba0709e68c2fa9436e1062cdf6f8ef",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 137348745,
+        "path": "regions/alpe-adria-trail-3-bovec-muggia/android/OpenBareMap-Android.zip",
+        "sha256": "c4e3a4de0a2b6a2e5c11154961e2f3a756c9379601c1bfbcfaf3b26c464a5675"
+      },
+      "checksumsSHA256": "b9f63fb38e54c740873611b7066a7ec87c13c4b56e28a1654b6cf0eb4fd66dca",
+      "manifestSHA256": "c98d9d8d1b21722f44e639e372a63823063dc580b853d8d8958ce739b599e3b9",
+      "path": "regions/alpe-adria-trail-3-bovec-muggia/android",
+      "validationSHA256": "e3d51bd5c45baf5a260cfee3c02c285908609c206cdf6b5cf316e3896eb65d24"
+    },
+    "ios": {
+      "checksumsSHA256": "320714af2ffc11a03af1ccefe91c45a05bb582b27230ca583014fc507975abdc",
+      "manifestSHA256": "7b63eacda2e13df3ef9028a59a53937fb3cf6b14af5599a968c3cc5c73f91765",
+      "path": "regions/alpe-adria-trail-3-bovec-muggia/ios",
+      "validationSHA256": "07e9eb1036ac81a9d4a8573df4e45da536a146cd34716927fcea43258d4f1177"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "alpe-adria-trail-3-bovec-muggia",
+  "styleSHA256": "03b54ba66eef9bffca7738e5e85dcd1bbbd77b6f552218ec2d5ac303cf557107",
+  "terrainLockSHA256": "a5f6ff1be4fbb4b9ca3d37516d053e438c97e5a1416c5e73c2223c6518d1e399",
+  "validation": "validation.json"
+}

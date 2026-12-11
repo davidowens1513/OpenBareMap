@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -53.11578483743624,
+    46.77098897051,
+    -52.487977529399934,
+    47.89850066877824
+  ],
+  "contextEnvelope": [
+    -53.11578483743624,
+    46.77098897051,
+    -52.487977529399934,
+    47.89850066877824
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 47159,
+    "path": "regions/east-coast-trail-newfoundland/garmin/render-coverage.geojson",
+    "sha256": "9b617051432cdc5790eccdb893cc0f78ea51524986306522a307a4dab41add23"
+  },
+  "inputs": [
+    {
+      "path": "regions/east-coast-trail-newfoundland/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c61efa6f7b227416c98b822d3bc66d88af082b6c984ff9f8c4574bf98045a564"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -52.9391545,
+      46.8623182
+    ],
+    "start": [
+      -52.7866671,
+      47.80854709999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "east-coast-trail-newfoundland",
+  "transparentNativeMap": true
+}

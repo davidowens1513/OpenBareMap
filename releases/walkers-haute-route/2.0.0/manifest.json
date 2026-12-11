@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Walker\u2019s Haute Route, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 45916160,
+      "path": "releases/walkers-haute-route/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7ba045fe24dc91e94f2ced8ab62eb04e71054626cafa6dfd01b6c7b73f2de1f5",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "d6c34ac42ca6c11fe3706e3784fbbca5aa451f1c2720dd97b1457f030115f2d2",
+        "tile_count": 1479
+      }
+    },
+    "grid": {
+      "bytes": 499712,
+      "path": "releases/walkers-haute-route/2.0.0/maps/grid.mbtiles",
+      "sha256": "fa1d040f91a71a7bbde495a67100c30f606509074c1a4d2949ad93da0749a1f8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "44ba0e27d49265927651f865f2ffbd4c0c915119c3b4185912bfcf896f1b43e4",
+        "tile_count": 1452
+      }
+    },
+    "hillshade": {
+      "bytes": 4526080,
+      "path": "releases/walkers-haute-route/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "329650632b5a276eee19fc35c5231d44cc0f7bd8fde83bcbdfe120cce770c3d9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c4eebc8c8a81bf984d5e632cf4efc9965ffe318750093416a0b3fdb6bc0278ca",
+        "tile_count": 129
+      }
+    },
+    "topography": {
+      "bytes": 36204544,
+      "path": "releases/walkers-haute-route/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "490436d3d9541457016633b2d55ba0201d4c8ec9508a3c9ad3614cded1bc0727",
+      "validation": {
+        "empty_tile_count": 58992,
+        "logical_tiles_sha256": "a21aa43f0dfda455610c37bce963bd032c44ebd15be4df3d0eb72ed42598d235",
+        "tile_count": 64553
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20220928,
+    "path": "regions/walkers-haute-route/garmin/dist/OpenBareMap-Walkers-Haute-Route.img",
+    "sha256": "9e68c7a8dab793413a32c5285299cc8b47154c0882b3f5d4aa2f2801e16ddf81"
+  },
+  "geometryReport": {
+    "path": "build/walkers-haute-route-geometry/geometry-report.json",
+    "sha256": "4b6249ed615172dec1e29dd4c83900b200ccbceda43d250ed8c2f5e38b66e08e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 50081793,
+    "footprintSHA256": "2b416b4b3c3edd2bb1e12f872d54f724e5bee833b6f27d93b7648c572e45781a",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/walkers-haute-route/walkers-haute-route-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "e009f88f4033bea598f36f98eaff77a60ff50f1ab2c0eef002a6bdd52fe41d9e",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 92810413,
+        "path": "regions/walkers-haute-route/android/OpenBareMap-Android.zip",
+        "sha256": "5e7d05e833a6f94e963f6ea5422bd8d4218af7221ba3a24be65d0c466417d765"
+      },
+      "checksumsSHA256": "8a8f1e1b01b286c552123f12278d3ffb3142e579d9b7d0f2b884f5fa10ab528f",
+      "manifestSHA256": "ac58bda3240be290840a1e3ecb4cc1494d1de7da21081a5809b31f072b55dad8",
+      "path": "regions/walkers-haute-route/android",
+      "validationSHA256": "8d968c07688fb003073f06f777269b0825807f7b3a0987bb2450bf4a52dab6d2"
+    },
+    "ios": {
+      "checksumsSHA256": "49381e92eaad12b9b37b54f9465c0ae1e0b3f6415254d6bd58f0255af4eec4d5",
+      "manifestSHA256": "54e90245bb1810e7784b4d3ff206a2d1f80689411802b68a42bd39079d5d7b16",
+      "path": "regions/walkers-haute-route/ios",
+      "validationSHA256": "31197c78272dc2b85764043b388759bc764ae3499c7e7db3dc2630232a977670"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "walkers-haute-route",
+  "styleSHA256": "f83c030354fd073bf1754458d40d16bae0c41e26e325d26059a765d5beec8043",
+  "terrainLockSHA256": "f76304bdfa37231f80eb35b519207e4d48850d2db0fb34457c03fce5b3c0653d",
+  "validation": "validation.json"
+}

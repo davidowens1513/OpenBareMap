@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Great Divide Trail 2/4 Sections C\u2013D, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 21159936,
+      "path": "releases/great-divide-trail-2-sections-c-d/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e5108821bbc1a89bca2c310bdff75955435da70482910d493d449e8ce8c85b39",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "d659ca779d45d8667e3cd453e8b4d76008fc654f7ab51ed872491b4c5dd01f63",
+        "tile_count": 3334
+      }
+    },
+    "grid": {
+      "bytes": 1032192,
+      "path": "releases/great-divide-trail-2-sections-c-d/2.0.0/maps/grid.mbtiles",
+      "sha256": "586cd925e28c9c8527d32afd452621b58efa59b8b7e5328326accf63041fb88f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1f3fa8045d7a83113af9fc276483d47dc2bf54cc8dc66ef808ad520e46619f6d",
+        "tile_count": 3266
+      }
+    },
+    "hillshade": {
+      "bytes": 8974336,
+      "path": "releases/great-divide-trail-2-sections-c-d/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "51b1365e96acd19a436a34bc3d3ace1761aafc489381a9eb37acced64c15eac6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b7eb68ab5668cdf25996822656ff13b199fa27e4cd184ff6fda9c4149d217f66",
+        "tile_count": 286
+      }
+    },
+    "topography": {
+      "bytes": 61075456,
+      "path": "releases/great-divide-trail-2-sections-c-d/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f4229e5f9643eb38e7e0136f75cd3934996cd3fd2e53f85abf476a47995d6ba5",
+      "validation": {
+        "empty_tile_count": 102159,
+        "logical_tiles_sha256": "4cb09c75d0fdb3a764cbb706baad653d26b8564aa5557b25a7b18473cf8cede9",
+        "tile_count": 112439
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 26214400,
+    "path": "regions/great-divide-trail-2-sections-c-d/garmin/dist/OpenBareMap-Great-Divide-Trail-2-Sections-C-D.img",
+    "sha256": "22deb801bfd87598a9a1f42007424d580d959cff1c0737bf4c8f23d5014e5096"
+  },
+  "geometryReport": {
+    "path": "build/great-divide-trail-2-sections-c-d-geometry/geometry-report.json",
+    "sha256": "9ccf3f7ec5d2525057266a10515b800c431cb5c2779f3b5d745fcd651fbd5f1d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10639178,
+    "footprintSHA256": "be43aebb7ef6fc3af3141c04b16409cd4fddc525392a34097368a6db43c43373",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/great-divide-trail-2-sections-c-d/great-divide-trail-2-sections-c-d-261209.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "be5761fed5fa92e6d7d987ba88f66415852a9753efa57a13833a20db25571fce",
+    "snapshot_date": "2026-12-09",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 98270528,
+        "path": "regions/great-divide-trail-2-sections-c-d/android/OpenBareMap-Android.zip",
+        "sha256": "b63caa41b6a98fdf290155f9a6d989814dda4c78071d4664041813d1d0b769e5"
+      },
+      "checksumsSHA256": "31246fb7a684b006adf2782585df18e00c2d67924d9f9f1dd2220132599c9122",
+      "manifestSHA256": "25cc5ba9a168d709f92bbec129abbe212421891668403cd695de3d56ee96e1d3",
+      "path": "regions/great-divide-trail-2-sections-c-d/android",
+      "validationSHA256": "dff06de6fac77e1a63ddb9bfc22f0d27c80bd47e18b7e0f1127624f9642d2a95"
+    },
+    "ios": {
+      "checksumsSHA256": "80ffce83ebd793fc0d64fddbfab501c37e72524e6ddd773f47bc369e8abb7113",
+      "manifestSHA256": "98464ff76f48c385a7018e48c1ac2dff4e65c7bc86fb05acad616e0d439c96c3",
+      "path": "regions/great-divide-trail-2-sections-c-d/ios",
+      "validationSHA256": "a894b9a8dd26722b5ff91d21974723d205d10d3a8884da1dd53c05c3c49e814a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "great-divide-trail-2-sections-c-d",
+  "styleSHA256": "6c0ef7a35e4006af8e42a2e6bab7335c5258c7cd74763677d5a0862aad3ae058",
+  "terrainLockSHA256": "51ef40252f15256169f6a048acac2821737a963dab74dd47e3d3c2362237369c",
+  "validation": "validation.json"
+}

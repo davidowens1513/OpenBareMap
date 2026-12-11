@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -80.75890882083299,
+    43.6780134715944,
+    -79.77994448324989,
+    44.61887127454016
+  ],
+  "contextEnvelope": [
+    -80.75890882083299,
+    43.6780134715944,
+    -79.77994448324989,
+    44.61887127454016
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 48706,
+    "path": "regions/bruce-trail-2-caledon-beaver-valley/garmin/render-coverage.geojson",
+    "sha256": "529381adae712b849a226bc49fae429b7b00b45a0c4b0506e6aea005bd98b49b"
+  },
+  "inputs": [
+    {
+      "path": "regions/bruce-trail-2-caledon-beaver-valley/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "9a1cb4d6a11a42be7ecf44febdf148becd99c6824f4e2e79d2a42354159e8b38"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -80.6053408,
+      44.5090104
+    ],
+    "start": [
+      -79.9407195,
+      43.769904499999996
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "bruce-trail-2-caledon-beaver-valley",
+  "transparentNativeMap": true
+}

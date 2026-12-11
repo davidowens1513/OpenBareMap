@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Trans Bhutan Trail 2/2 Yotong La\u2013Trashigang, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8806400,
+      "path": "releases/trans-bhutan-trail-2-yotong-la-trashigang/2.0.0/maps/basemap.mbtiles",
+      "sha256": "25ca36a0a35ede7334157d103c53d9d90f26b767323ef4bef5b0670f333a590c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "aa6b37bb0df8b9f9e60f6a359669d72eba547151c3da3bb314f8b0eb3edb967e",
+        "tile_count": 1098
+      }
+    },
+    "grid": {
+      "bytes": 413696,
+      "path": "releases/trans-bhutan-trail-2-yotong-la-trashigang/2.0.0/maps/grid.mbtiles",
+      "sha256": "9066b0f33cf3fc238350d98d1d47d67d722e68bfc699870412d3a3c0e9a532af",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "69d84137a9a188b4b600991d6897f6964e78cdc3cabfaa386e6be042da701073",
+        "tile_count": 1071
+      }
+    },
+    "hillshade": {
+      "bytes": 3661824,
+      "path": "releases/trans-bhutan-trail-2-yotong-la-trashigang/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8b77e1aee36d337badaa95f22f9b58ca63153232ef6544ff20fc246faaa41014",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9d7c5d2faa080decefb31bb1dd8492ae7f5e5d7ca1755b24c5d42379c3ed52c2",
+        "tile_count": 115
+      }
+    },
+    "topography": {
+      "bytes": 36663296,
+      "path": "releases/trans-bhutan-trail-2-yotong-la-trashigang/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6f706104d2237fef9265417837200129377b2fdb82f8947e31175b51befebd67",
+      "validation": {
+        "empty_tile_count": 43489,
+        "logical_tiles_sha256": "68c87df495203e25a9e12f14c7c63311a32b681e2d3fd8c849143a1888710c4e",
+        "tile_count": 47627
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18081792,
+    "path": "regions/trans-bhutan-trail-2-yotong-la-trashigang/garmin/dist/OpenBareMap-Trans-Bhutan-Trail-2-Yotong-La-Trashigang.img",
+    "sha256": "27ccf8aeccf4b851fca6ccb7e779c3fa4aabcf51d1cac085d3aedb1f2afa77e8"
+  },
+  "geometryReport": {
+    "path": "build/trans-bhutan-trail-2-yotong-la-trashigang-geometry/geometry-report.json",
+    "sha256": "63b9f88be7d033964fab25d108f7ac1a1a09af5c3af1a539fbd62376899183fc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4628943,
+    "footprintSHA256": "bd10cfb1f60c118d33b502154a894bd5eed45872a13775a4082b0cd2bd327acb",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/trans-bhutan-trail-2-yotong-la-trashigang/bhutan-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "f1433fe42f5cc8967c9cc580fc3869170a5d05ffa809215fea7078346feec400",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/asia/bhutan-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54950369,
+        "path": "regions/trans-bhutan-trail-2-yotong-la-trashigang/android/OpenBareMap-Android.zip",
+        "sha256": "e22e8cfc5398b5a1f28a347d9407617e358e7e384174267b55a22f94305c83ff"
+      },
+      "checksumsSHA256": "8d035f922fa1f58fe92b2f29a77ca207fd2abd919550c45facd757be785dbde9",
+      "manifestSHA256": "632d3e45973d7207dd21ccc84c65226633114902a901ece8969d7ad41b8dd3db",
+      "path": "regions/trans-bhutan-trail-2-yotong-la-trashigang/android",
+      "validationSHA256": "56a5443ed54f2fe10abc6c14d501e5c3b7aea90f5f63908ff7203eb16f932418"
+    },
+    "ios": {
+      "checksumsSHA256": "cbb1ca0c3b2d7b6ade7ab8ff87a3d46190f79972349c7e0812600722eadae3d8",
+      "manifestSHA256": "27132b228242694c7343b7e4f831d97af89a9b9560aa42f0df26ac1d0a4a49bc",
+      "path": "regions/trans-bhutan-trail-2-yotong-la-trashigang/ios",
+      "validationSHA256": "ce351f0a4ec129d3ab8adc6234c6a255570ee15f693404d8dfd52659077d5740"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "trans-bhutan-trail-2-yotong-la-trashigang",
+  "styleSHA256": "3a5f2bb821d2bc35eeccc8600615e2a4e3603198c9ebc8c14246b428d834acea",
+  "terrainLockSHA256": "8ff288c4fe12fab56898b6b249fbb97f354f29ddcc6720da7571a2aac74fdfc6",
+  "validation": "validation.json"
+}
