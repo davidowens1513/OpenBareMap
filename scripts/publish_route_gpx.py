@@ -110,12 +110,17 @@ def validate(output, website):
             validate_gpx(path, record)
 
     site = website / 'openbaremap'
+    route_sections = {
+        member for item in ROUTE_SETS for member in item['members']
+    }
     for region, record in manifest['routes'].items():
         page = (site / 'maps' / region / 'index.html').read_text()
-        required = ('<h3>GPX Files</h3>', record['asset']['url'], 'Total route length is ',
-                    'This file contains this map section only.')
+        required = ('<h3>GPX Files</h3>', record['asset']['url'], 'Total route length is ')
         if any(value not in page for value in required):
             raise ValueError(f'{region}: route page is missing GPX details')
+        section_note = 'This file contains this map section only.'
+        if (section_note in page) != (region in route_sections):
+            raise ValueError(f'{region}: route-section GPX wording is incorrect')
     for item in MAP_SETS:
         page = (site / 'sets' / item['slug'] / 'index.html').read_text()
         if item['kind'] == 'Route set':
