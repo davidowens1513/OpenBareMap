@@ -154,8 +154,8 @@ class GlobalGapMapsTest(unittest.TestCase):
         pilgrimage_routes = {'camino-de-costa-rica', 'shikoku-henro'}
         self.assertLessEqual(
             pilgrimage_routes, caminos)
-        self.assertFalse(pilgrimage_routes & walks)
-        self.assertLessEqual(set(ROUTES) - pilgrimage_routes, walks)
+        self.assertLessEqual(pilgrimage_routes, walks)
+        self.assertLessEqual(set(ROUTES), walks)
         self.assertLessEqual({'simien-mountains', 'rwenzori-mountains'},
                              topic_region_ids(TOPICS['national-parks']))
         for region in GLOBAL_GAP_MAPS:

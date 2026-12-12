@@ -95,11 +95,18 @@ CAMINOS = (
         item('fatima-ways'),
         item('camino-de-costa-rica'),
         item('shikoku-henro'),
+        item('kumano-kodo'),
+        set_entry('st-olav-ways'),
+        item('st-cuthberts-way'),
+        set_entry('st-paul-trail'),
+        item('national-famine-way'),
+        item('gr131-7-el-hierro', title='GR131 Camino de la Virgen · El Hierro'),
     )),
     ('Other routes', (
         item('rota-vicentina'),
     )),
 )
+CAMINO_ENTRIES = tuple(entry for _heading, entries in CAMINOS for entry in entries)
 CAMINOS = canonical_topic_groups(CAMINOS)
 
 
@@ -130,6 +137,7 @@ ISLANDS = canonical_topic_groups(ISLANDS)
 
 
 LONG_DISTANCE_WALKS = (
+    ('Camino and pilgrimage routes', CAMINO_ENTRIES),
     ('United Kingdom & Ireland', (
         *(item(region) for region in UK_IRELAND_TRAILS),
         *(item(region) for region in IRELAND_UK_TRAIL_TRANCHE
@@ -231,6 +239,26 @@ LONG_DISTANCE_WALKS = (
         item('ausangate-circuit'),
     )),
 )
+
+
+def deduplicate_topic_entries(groups):
+    """Keep one card when a curated entry is deliberately shared between topics."""
+    seen = set()
+    result = []
+    for heading, entries in groups:
+        unique = []
+        for entry in entries:
+            key = ('set', entry['set']) if entry.get('set') else ('regions', entry['regions'])
+            if key in seen:
+                continue
+            seen.add(key)
+            unique.append(entry)
+        if unique:
+            result.append((heading, tuple(unique)))
+    return tuple(result)
+
+
+LONG_DISTANCE_WALKS = deduplicate_topic_entries(LONG_DISTANCE_WALKS)
 LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
 
 
@@ -346,7 +374,7 @@ TOPICS = {
     'caminos': {
         'title': 'Camino hiking maps',
         'eyebrow': 'Explore · Caminos',
-        'description': 'Follow Camino routes across Spain, Portugal and France with free offline maps for Garmin and BareGPS Worldwide.',
+        'description': 'Follow Camino and pilgrimage routes worldwide with free offline maps for Garmin and BareGPS Worldwide.',
         'lede': 'Camino routes to Santiago de Compostela and other pilgrim ways, grouped by walk. Multi-map routes are described once, followed by every map section.',
         'groups': CAMINOS,
     },

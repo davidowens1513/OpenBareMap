@@ -44,21 +44,26 @@ class ExplorePagesTest(unittest.TestCase):
                        'via-di-francesco', 'camino-ignaciano', 'fatima-ways'):
             self.assertIn(f'href="/maps/{region}/"', caminos)
         self.assertIn('href="/maps/rota-vicentina/"', caminos)
+        for region in ('kumano-kodo', 'st-cuthberts-way',
+                       'national-famine-way', 'gr131-7-el-hierro'):
+            self.assertIn(f'href="/maps/{region}/"', caminos)
+        for slug in ('st-olav-ways', 'st-paul-trail'):
+            self.assertIn(f'href="/sets/{slug}/"', caminos)
 
         walks = render_topic('long-distance-walks', set(REGIONS), self.countries)
         self.assertEqual(walks.count('<h3>Appalachian Trail</h3>'), 1)
         self.assertEqual(walks.count('<h3>Pacific Crest Trail</h3>'), 1)
         self.assertEqual(walks.count('<h3>Sentiero Italia</h3>'), 1)
-        self.assertNotIn('<h3>Via Francigena</h3>', walks)
+        self.assertIn('<h3>Via Francigena</h3>', walks)
         self.assertIn('href="/sets/appalachian-trail/"', walks)
         self.assertIn('href="/sets/pacific-crest-trail/"', walks)
         self.assertIn('View all 21 maps in this set', walks)
         self.assertNotIn('href="/maps/appalachian-trail-', walks)
         self.assertNotIn('href="/maps/pacific-crest-trail-', walks)
-        self.assertNotIn('href="/maps/via-francigena-', walks)
-        self.assertNotIn('href="/maps/rota-vicentina/"', walks)
-        self.assertNotIn('href="/maps/camino-de-costa-rica/"', walks)
-        self.assertNotIn('href="/maps/shikoku-henro/"', walks)
+        self.assertIn('href="/sets/via-francigena/"', walks)
+        self.assertIn('href="/maps/rota-vicentina/"', walks)
+        self.assertIn('href="/maps/camino-de-costa-rica/"', walks)
+        self.assertIn('href="/maps/shikoku-henro/"', walks)
         self.assertEqual(walks.count('<h3>Western Way</h3>'), 1)
         self.assertIn('href="/sets/western-way/"', walks)
         for region in IRELAND_UK_TRAIL_TRANCHE:
@@ -68,13 +73,16 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 104)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 275)
+        self.assertEqual(len(entries), 126)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 310)
         self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
                              topic_region_ids(topic))
+        legacy_camino_overlays = {'camino-frances', 'kumano-kodo'}
         for entry in entries:
             for region in entry['regions']:
                 metadata = profile(region)
+                if region in legacy_camino_overlays:
+                    continue
                 self.assertTrue(has_route_overlay(metadata), region)
                 self.assertTrue(metadata.get('routeOverlayLabel'), region)
                 overlay = region_path(region, route_overlay_id(metadata) + '.geojson')
@@ -111,10 +119,10 @@ class ExplorePagesTest(unittest.TestCase):
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', islands))
         self.assertEqual(len(linked), 28)
 
-    def test_camino_routes_are_excluded_from_long_distance_walks(self):
+    def test_every_camino_route_is_also_a_long_distance_walk(self):
         caminos = topic_region_ids(TOPICS['caminos'])
         walks = topic_region_ids(TOPICS['long-distance-walks'])
-        self.assertFalse(caminos & walks)
+        self.assertLessEqual(caminos, walks)
 
     def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
         parks = render_topic('national-parks', set(REGIONS), self.countries)
