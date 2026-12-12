@@ -93,7 +93,15 @@ class CollectionPublicationTests(unittest.TestCase):
         self.assertIn('Total route length is 124 km.', page)
         self.assertIn('<h3>GPX Files</h3>', page)
         self.assertIn('Download bare .gpx file for Test Route</a> · 412 KB', page)
-        self.assertIn('This file contains this map section only.', page)
+        self.assertNotIn('This file contains this map section only.', page)
+
+        with (patch('stage_map_collection.profile', return_value=metadata),
+              patch('stage_map_collection.preview_url', return_value='https://preview.example'),
+              patch('stage_map_collection.ice_note', return_value=''),
+              patch('stage_map_collection.sets_for_member', return_value=({'kind': 'Route set', 'members': ('one', 'two')},))):
+            section = area_page('test-route', entries, {'test-route': 'Test Country'},
+                                '© OpenStreetMap contributors', route_gpx=route)
+        self.assertIn('This file contains this map section only.', section)
 
     def test_apps_homepage_uses_non_exact_map_count_wording(self):
         page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'

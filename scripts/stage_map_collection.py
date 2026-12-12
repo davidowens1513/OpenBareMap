@@ -25,7 +25,7 @@ from catalogue_limits import (
 from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation, website_countries
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
-from map_sets import MAP_SETS, MAP_SET_URLS, member_set_links, render_map_set_pages
+from map_sets import MAP_SETS, MAP_SET_URLS, member_set_links, render_map_set_pages, sets_for_member
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
@@ -156,12 +156,16 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
             f'{display_length(route_gpx["lengthKm"])} km.</p>'
         )
         asset = route_gpx['asset']
+        section_note = (
+            ' This file contains this map section only.'
+            if any(item['kind'] == 'Route set' and len(item['members']) > 1
+                   for item in sets_for_member(region)) else ''
+        )
         gpx_card = (
             '<article class="card gpx-card"><h3>GPX Files</h3>'
             f'<p><a href="{escape(asset["url"], quote=True)}">Download bare .gpx file for '
             f'{escape(route_gpx["title"])}</a> · {format_size(asset["bytes"])}</p>'
-            '<p class="gpx-note">Route line only; no offline map data. '
-            'This file contains this map section only.</p></article>'
+            f'<p class="gpx-note">Route line only; no offline map data.{section_note}</p></article>'
         )
     return f'''<!doctype html>
 <html lang="en">
