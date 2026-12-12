@@ -71,7 +71,7 @@ class CollectionPublicationTests(unittest.TestCase):
     def test_apps_homepage_uses_non_exact_map_count_wording(self):
         page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'
         self.assertEqual(update_counts(page, PUBLIC_MAP_TOTAL, *APP_COUNT_PATTERNS),
-                         '<p>Explore over 350 offline hiking maps with contours and hillshade.</p>')
+                         '<p>Explore over 500 offline hiking maps with contours and hillshade.</p>')
 
     def test_pages_project_lookup_does_not_require_a_production_branch_column(self):
         rows = [
@@ -128,7 +128,7 @@ class CollectionPublicationTests(unittest.TestCase):
             website = Path(temp)
             (website / 'site').mkdir()
             (website / 'site/index.html').write_text(
-                '<p>Explore over 350 offline hiking maps with contours and hillshade.</p>')
+                '<p>Explore over 500 offline hiking maps with contours and hillshade.</p>')
             with patch.object(delivery, 'public_bytes', return_value=(website / 'site/index.html').read_bytes()):
                 delivery.verify_site('appsbyonzy', website, website, 137, 'release')
 
@@ -173,7 +173,7 @@ class CollectionPublicationTests(unittest.TestCase):
                     return (website / 'openbaremap' / route.lstrip('/') / 'index.html').read_bytes()
                 if '/sitemap.xml' in url:
                     return sitemap.read_bytes()
-                return b'Explore over 350 maps with'
+                return b'Explore over 500 maps with'
 
             with patch.object(delivery, 'public_bytes', side_effect=public):
                 with self.assertRaisesRegex(ValueError, 'Public page differs'):

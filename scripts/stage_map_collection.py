@@ -36,9 +36,9 @@ from stage_worldwide_trekking import merge_worldwide_catalogue
 
 SITE_URL = 'https://openbaremap.com'
 SITE_ROOTS = ('openbaremap', 'site')
-PUBLIC_MAP_TOTAL = 'over 350'
+PUBLIC_MAP_TOTAL = 'over 500'
 APP_COUNT_PATTERNS = (
-    r'(?<=Explore )(?:\d+|over 350)(?= offline hiking maps with)',
+    r'(?<=Explore )(?:\d+|over (?:350|500))(?= offline hiking maps with)',
 )
 
 
@@ -101,7 +101,10 @@ def render_homepage(website, entries, countries, groups, count):
         grid_end = matching_div_close(page, grid_start)
         cards = ''.join(card(region, entries[region], countries) for region in regions)
         page = page[:grid_end] + cards + page[grid_end:]
-    return update_counts(page, PUBLIC_MAP_TOTAL, r'(?<=Explore )(?:\d+|over 350)(?= maps with)')
+    return update_counts(
+        page, PUBLIC_MAP_TOTAL,
+        r'(?<=Explore )(?:\d+|over (?:350|500))(?= maps with)',
+    )
 
 
 def update_counts(page, count, *patterns):
