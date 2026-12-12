@@ -8,8 +8,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from explore_pages import TOPICS, render_explore_pages, render_topic, topic_region_ids
+from explore_pages import (SUBSTANTIAL_NATIONAL_PARK_ROUTES, TOPICS,
+                           render_explore_pages, render_topic, topic_region_ids)
 from catalogue_presentation import website_countries
+from national_park_routes import ROUTE_NATIONAL_PARKS
 from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
                      REGIONS, WESTERN_WAY,
                      has_route_overlay, profile, region_path, route_overlay_id)
@@ -150,6 +152,26 @@ class ExplorePagesTest(unittest.TestCase):
             self.assertNotIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
         self.assertEqual(len(linked), 74)
+
+    def test_national_park_route_cards_name_the_parks_the_route_crosses(self):
+        entries = {
+            entry.get('set') or entry['regions'][0]: entry
+            for entry in SUBSTANTIAL_NATIONAL_PARK_ROUTES
+        }
+        self.assertEqual(set(entries), set(ROUTE_NATIONAL_PARKS) - {
+            'abel-tasman-coast-track', 'paparoa-track',
+            'rakiura-stewart-island',
+        })
+        for route, entry in entries.items():
+            description = entry['description']
+            for park in ROUTE_NATIONAL_PARKS[route]:
+                self.assertIn(park, description, route)
+
+        parks_page = render_topic('national-parks', set(REGIONS), self.countries)
+        for route in ('abel-tasman-coast-track', 'paparoa-track',
+                      'rakiura-stewart-island'):
+            for park in ROUTE_NATIONAL_PARKS[route]:
+                self.assertIn(park, parks_page, route)
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:

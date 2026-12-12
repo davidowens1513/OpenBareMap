@@ -26,6 +26,7 @@ def record_project(output):
         'config/preview-region-groups.json', 'garmin/map-identities.json',
         'garmin/CheckRegionalBackgrounds.java', 'garmin/InspectMap.java',
         'scripts/regions.py', 'scripts/map_sets.py', 'scripts/explore_pages.py',
+        'scripts/national_park_routes.py',
         'scripts/catalogue_presentation.py', 'scripts/detailed_coverage_maps.py',
         'scripts/build_map_set_packages.py', 'scripts/collection_delivery.py',
         'scripts/build_region_garmin.py', 'scripts/build_app_legend.py',

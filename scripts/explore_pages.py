@@ -5,6 +5,7 @@ from pathlib import Path
 
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
+from national_park_routes import ROUTE_NATIONAL_PARKS, with_national_parks
 from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
                      UK_IRELAND_TRAILS, WESTERN_WAY, profile)
 from site_rails import openbaremap_footer, openbaremap_header
@@ -29,6 +30,27 @@ def set_entry(slug, *, regions=None, title=None, description=None):
         'description': description or set_metadata['description'],
         'set': slug,
     }
+
+
+def park_item(region):
+    """A single-edition route card with its national park named in the copy."""
+    return item(
+        region,
+        description=with_national_parks(
+            profile(region)['coverage'], ROUTE_NATIONAL_PARKS[region],
+        ),
+    )
+
+
+def park_set(slug):
+    """A complete route-set card naming parks crossed by the whole route."""
+    metadata = map_set(slug)
+    return set_entry(
+        slug,
+        description=with_national_parks(
+            metadata['description'], ROUTE_NATIONAL_PARKS[slug],
+        ),
+    )
 
 
 def canonical_topic_groups(groups):
@@ -219,60 +241,60 @@ LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
 # route, and regional/natural/country parks do not qualify.
 SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     # Ireland and the British Isles.
-    item('west-highland-way'),
-    item('wicklow-way'),
-    item('speyside-way'),
-    item('pennine-bridleway'),
-    item('rob-roy-way'),
-    set_entry('wales-coast-path'),
-    item('hadrians-wall-path'),
-    item('coast-to-coast-path'),
-    set_entry('pennine-way'),
+    park_item('west-highland-way'),
+    park_item('wicklow-way'),
+    park_item('speyside-way'),
+    park_item('pennine-bridleway'),
+    park_item('rob-roy-way'),
+    park_set('wales-coast-path'),
+    park_item('hadrians-wall-path'),
+    park_item('coast-to-coast-path'),
+    park_set('pennine-way'),
 
     # Continental Europe and its island routes.
-    item('gr10-gr11-pyrenees'),
-    item('malerweg'),
-    item('harzer-hexenstieg'),
-    set_entry('gr5'),
-    item('gr50-peneda-geres'),
-    item('gr52-traversee-du-mercantour'),
-    item('gr54-oisans-ecrins'),
-    item('gr70-stevenson'),
-    set_entry('sentiero-italia'),
-    set_entry('nordkalottleden'),
-    set_entry('via-alpina-red-trail'),
-    set_entry('alpe-adria-trail'),
-    set_entry('via-adriatica'),
-    item('lycian-way'),
-    set_entry('gr131'),
-    item('camino-lebaniego-vadiniense'),
+    park_item('gr10-gr11-pyrenees'),
+    park_item('malerweg'),
+    park_item('harzer-hexenstieg'),
+    park_set('gr5'),
+    park_item('gr50-peneda-geres'),
+    park_item('gr52-traversee-du-mercantour'),
+    park_item('gr54-oisans-ecrins'),
+    park_item('gr70-stevenson'),
+    park_set('sentiero-italia'),
+    park_set('nordkalottleden'),
+    park_set('via-alpina-red-trail'),
+    park_set('alpe-adria-trail'),
+    park_set('via-adriatica'),
+    park_item('lycian-way'),
+    park_set('gr131'),
+    park_item('camino-lebaniego-vadiniense'),
 
     # North America.
-    set_entry('appalachian-trail'),
-    set_entry('pacific-crest-trail'),
-    set_entry('continental-divide-trail'),
-    set_entry('pacific-northwest-trail'),
-    item('john-muir-trail'),
-    set_entry('great-divide-trail'),
+    park_set('appalachian-trail'),
+    park_set('pacific-crest-trail'),
+    park_set('continental-divide-trail'),
+    park_set('pacific-northwest-trail'),
+    park_item('john-muir-trail'),
+    park_set('great-divide-trail'),
 
     # Africa.
-    item('otter-trail'),
+    park_item('otter-trail'),
 
     # Oceania.
-    set_entry('bibbulmun-track'),
-    set_entry('australian-alps-walking-track'),
-    set_entry('te-araroa'),
-    set_entry('heysen-trail'),
-    item('great-ocean-walk'),
-    item('cape-to-cape-track'),
-    item('great-north-walk'),
-    item('tongariro-northern-circuit'),
-    item('heaphy-track'),
-    item('routeburn-track'),
-    item('milford-track'),
-    item('kepler-track'),
-    item('rakiura-track'),
-    item('hump-ridge-track'),
+    park_set('bibbulmun-track'),
+    park_set('australian-alps-walking-track'),
+    park_set('te-araroa'),
+    park_set('heysen-trail'),
+    park_item('great-ocean-walk'),
+    park_item('cape-to-cape-track'),
+    park_item('great-north-walk'),
+    park_item('tongariro-northern-circuit'),
+    park_item('heaphy-track'),
+    park_item('routeburn-track'),
+    park_item('milford-track'),
+    park_item('kepler-track'),
+    park_item('rakiura-track'),
+    park_item('hump-ridge-track'),
 )
 
 
@@ -305,7 +327,9 @@ NATIONAL_PARKS = (
         'nepal-everest', 'mount-fuji-five-lakes', 'simien-mountains',
         'rwenzori-mountains',
     ))),
-    ('Oceania', tuple(item(region) for region in (
+    ('Oceania', tuple(
+        park_item(region) if region in ROUTE_NATIONAL_PARKS else item(region)
+        for region in (
         'fiordland', 'aoraki-mount-cook-westland',
         'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
         'tongariro', 'abel-tasman-coast-track', 'blue-mountains',

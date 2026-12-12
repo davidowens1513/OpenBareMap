@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 
 from site_rails import openbaremap_footer, openbaremap_header
+from national_park_routes import SECTION_NATIONAL_PARKS, with_national_parks
 
 from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      AUSTRALIAN_ALPS_WALKING_TRACK, BIBBULMUN_TRACK,
@@ -803,7 +804,7 @@ def render_set_page(item, countries):
     rows = ''.join(
         '<li class="card"><div><span class="map-set-number" aria-hidden="true">'
         f'{index}</span><h2>{escape(member_title(region, countries))}</h2>'
-        f'<p>{escape(profile(region)["coverage"])}</p></div>'
+        f'<p>{escape(with_national_parks(profile(region)["coverage"], SECTION_NATIONAL_PARKS.get(region, ()), section=True))}</p></div>'
         f'<a href="/maps/{region}/">View map details</a></li>'
         for index, region in enumerate(item['members'], 1)
     )

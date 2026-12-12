@@ -2,6 +2,7 @@ import re
 import sys
 import tempfile
 import unittest
+from html import escape
 from pathlib import Path
 
 
@@ -11,6 +12,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from catalogue_presentation import website_countries
 from map_sets import (MAP_SETS, MAP_SETS_BY_SLUG, member_set_links,
                       render_map_set_pages, render_set_page)
+from national_park_routes import ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS
 from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
 from stage_mediterranean_islands_batch import add_rows
 
@@ -112,6 +114,32 @@ class MapSetsTest(unittest.TestCase):
             page = render_set_page(item, self.countries)
             linked = re.findall(r'href="/maps/([a-z0-9-]+)/"', page)
             self.assertEqual(linked, list(item['members']), item['slug'])
+
+    def test_numbered_route_cards_name_only_the_parks_in_that_section(self):
+        owner = {
+            region: item['slug']
+            for item in MAP_SETS
+            if item['slug'] in ROUTE_NATIONAL_PARKS
+            for region in item['members']
+        }
+        self.assertEqual(set(SECTION_NATIONAL_PARKS), {
+            region for region in owner if region in SECTION_NATIONAL_PARKS
+        })
+        for region, parks in SECTION_NATIONAL_PARKS.items():
+            self.assertLessEqual(set(parks), set(ROUTE_NATIONAL_PARKS[owner[region]]), region)
+
+        for slug in set(owner.values()):
+            page = render_set_page(MAP_SETS_BY_SLUG[slug], self.countries)
+            cards = re.findall(r'<li class="card">.*?</li>', page, re.S)
+            self.assertEqual(len(cards), len(MAP_SETS_BY_SLUG[slug]['members']))
+            for region, card in zip(MAP_SETS_BY_SLUG[slug]['members'], cards):
+                self.assertIn(f'href="/maps/{region}/"', card)
+                expected = SECTION_NATIONAL_PARKS.get(region, ())
+                self.assertEqual('This section passes through' in card, bool(expected), region)
+                for park in expected:
+                    self.assertIn(escape(park), card, region)
+                for park in set(ROUTE_NATIONAL_PARKS[slug]) - set(expected):
+                    self.assertNotIn(escape(park), card, region)
 
     def test_every_member_page_links_back_to_every_parent_set(self):
         for item in MAP_SETS:
