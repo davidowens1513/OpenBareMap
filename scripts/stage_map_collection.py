@@ -25,7 +25,8 @@ from catalogue_limits import (
 from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation, website_countries
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
-from map_sets import MAP_SETS, MAP_SET_URLS, member_set_links, render_map_set_pages, sets_for_member
+from map_sets import (MAP_SETS, MAP_SET_URLS, alphabetical_regions, member_set_links,
+                      render_map_set_pages, sets_for_member)
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
@@ -225,6 +226,7 @@ def update_directory(path, countries, groups):
     )
     page = page[:directory_start] + jumps + page[directory_start:]
     for group, (label, regions) in groups.items():
+        regions = alphabetical_regions(regions)
         for region in regions:
             page = re.sub(rf'\s*<li><a href="{re.escape(region)}/">.*?</a></li>', '', page)
         pattern = re.compile(

@@ -10,7 +10,7 @@ from xml.etree import ElementTree as ET
 
 from area_groups import area_groups
 from explore_pages import render_explore_pages
-from map_sets import MAP_SET_URLS, render_map_set_pages
+from map_sets import MAP_SET_URLS, alphabetical_regions, render_map_set_pages
 from catalogue_presentation import website_countries
 from regions import REGIONS
 
@@ -101,7 +101,10 @@ def regroup_directory(path):
     groups = area_groups(include_empty=False)
     sections = []
     for group in groups:
-        links = ''.join(f'\n          {items[region]}' for region in group['regions'])
+        links = ''.join(
+            f'\n          {items[region]}'
+            for region in alphabetical_regions(group['regions'])
+        )
         sections.append(
             f'      <section class="card" id="{group["id"]}"><h2>{escape(group["title"])}</h2><ul>'
             f'{links}\n      </ul></section>'

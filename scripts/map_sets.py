@@ -5,6 +5,7 @@ from functools import lru_cache
 import json
 from pathlib import Path
 import re
+import unicodedata
 
 from openbaremap import ROOT
 from site_rails import openbaremap_footer, openbaremap_header
@@ -721,6 +722,50 @@ for _item in MAP_SETS:
 
 MAP_SETS_BY_SLUG = {item['slug']: item for item in MAP_SETS}
 MAP_SET_URLS = ('/sets/', *(f'/sets/{item["slug"]}/' for item in MAP_SETS))
+
+
+def alphabetical_regions(regions):
+    """Sort map-directory entries A–Z while retaining complete map-set blocks."""
+    def natural_key(value):
+        normalized = ''.join(
+            character for character in unicodedata.normalize('NFKD', value)
+            if not unicodedata.combining(character)
+        ).casefold()
+        return tuple(
+            int(part) if part.isdigit() else part
+            for part in re.split(r'(\d+)', normalized)
+        )
+
+    requested = tuple(regions)
+    requested_set = set(requested)
+    if len(requested) != len(requested_set):
+        raise ValueError('Map-directory regions contain duplicates')
+
+    sets_by_member = {
+        region: item
+        for item in MAP_SETS
+        for region in item['members']
+    }
+    blocks = []
+    added = set()
+    for region in requested:
+        if region in added:
+            continue
+        item = sets_by_member.get(region)
+        if item:
+            members = tuple(member for member in item['members'] if member in requested_set)
+            if set(members) != (set(item['members']) & requested_set):
+                raise ValueError(f'{item["slug"]}: incomplete map-directory set block')
+            if item['kind'] == 'Map collection':
+                members = tuple(sorted(members, key=lambda member: natural_key(profile(member)['label'])))
+            blocks.append((item['title'], members))
+            added.update(members)
+        else:
+            blocks.append((profile(region)['label'], (region,)))
+            added.add(region)
+
+    blocks.sort(key=lambda block: natural_key(block[0]))
+    return tuple(region for _title, members in blocks for region in members)
 
 
 def map_set(slug):

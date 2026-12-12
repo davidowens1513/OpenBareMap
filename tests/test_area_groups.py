@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from area_groups import area_groups, collection_groups, groups_by_region
 from catalogue_presentation import classification_for
 from explore_pages import TOPICS, topic_region_ids
-from map_sets import MAP_SETS
+from map_sets import MAP_SETS, alphabetical_regions
 from regions import REGIONS
 
 
@@ -55,6 +55,26 @@ class AreaGroupsTest(unittest.TestCase):
                 continue
             groups = {assignments[region]['title'] for region in map_set['members']}
             self.assertEqual(len(groups), 1, f'{map_set["slug"]}: {sorted(groups)}')
+
+    def test_map_directory_is_alphabetical_with_sets_kept_together(self):
+        assignments = groups_by_region()
+        for group in area_groups(include_empty=False):
+            ordered = alphabetical_regions(group['regions'])
+            self.assertEqual(set(ordered), set(group['regions']))
+            self.assertEqual(len(ordered), len(group['regions']))
+            for map_set in MAP_SETS:
+                members = tuple(
+                    region for region in map_set['members']
+                    if assignments[region]['id'] == group['id']
+                )
+                if not members:
+                    continue
+                positions = sorted(ordered.index(region) for region in members)
+                self.assertEqual(
+                    positions,
+                    list(range(positions[0], positions[0] + len(members))),
+                    map_set['slug'],
+                )
 
     def test_every_explore_page_uses_canonical_area_headings(self):
         canonical = {group['title']: group for group in area_groups()}
