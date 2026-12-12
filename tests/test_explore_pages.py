@@ -119,12 +119,37 @@ class ExplorePagesTest(unittest.TestCase):
         for region in ('gros-morne', 'sierra-nevada',
                        'patagonia-torres-del-paine', 'mount-kenya', 'tongariro'):
             self.assertIn(f'href="/maps/{region}/"', parks)
-        for slug in ('uk-national-parks', 'ireland-national-parks', 'us-national-parks'):
+        for slug in ('uk-national-parks', 'ireland-national-parks',
+                     'us-national-parks', 'wales-coast-path', 'pennine-way',
+                     'appalachian-trail', 'pacific-crest-trail',
+                     'continental-divide-trail', 'pacific-northwest-trail',
+                     'great-divide-trail', 'gr5', 'sentiero-italia',
+                     'nordkalottleden', 'via-alpina-red-trail',
+                     'alpe-adria-trail', 'via-adriatica', 'gr131',
+                     'bibbulmun-track', 'australian-alps-walking-track',
+                     'te-araroa', 'heysen-trail'):
             self.assertIn(f'href="/sets/{slug}/"', parks)
         self.assertIn('View all 19 maps in this set', parks)
         self.assertNotIn('href="/maps/mount-rainier/"', parks)
+        self.assertNotIn('href="/maps/lake-waikaremoana-track/"', parks)
+        for region in ('west-highland-way', 'wicklow-way',
+                       'coast-to-coast-path', 'gr10-gr11-pyrenees',
+                       'gr50-peneda-geres', 'gr52-traversee-du-mercantour',
+                       'gr54-oisans-ecrins', 'camino-lebaniego-vadiniense',
+                       'john-muir-trail', 'otter-trail', 'great-ocean-walk',
+                       'cape-to-cape-track', 'great-north-walk',
+                       'tongariro-northern-circuit', 'hump-ridge-track'):
+            self.assertIn(f'href="/maps/{region}/"', parks)
+        for region in ('south-west-coast-path', 'kerry-way',
+                       'offas-dyke-path-1-chepstow-knighton',
+                       'gr240-sulayr', 'arizona-trail-1-mexico-border-oracle',
+                       'bruce-trail-1-niagara-toronto',
+                       'tokai-nature-trail-1-minoo-nabari',
+                       'st-paul-trail-1-antalya-sutculer',
+                       'pekoe-trail-1-hantana-udaweriya'):
+            self.assertNotIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 47)
+        self.assertEqual(len(linked), 74)
 
     def test_renderer_writes_every_topic_page_with_valid_map_links(self):
         with tempfile.TemporaryDirectory() as temporary:

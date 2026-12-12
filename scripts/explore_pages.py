@@ -212,6 +212,70 @@ LONG_DISTANCE_WALKS = (
 LONG_DISTANCE_WALKS = canonical_topic_groups(LONG_DISTANCE_WALKS)
 
 
+# Route inclusion here is intentionally strict.  A national park must be a
+# defining part of the complete route: the route is predominantly in a park,
+# spends a substantial continuous section in one, or crosses several parks in
+# substantial sections.  Touching a boundary, a short stage on a much longer
+# route, and regional/natural/country parks do not qualify.
+SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
+    # Ireland and the British Isles.
+    item('west-highland-way'),
+    item('wicklow-way'),
+    item('speyside-way'),
+    item('pennine-bridleway'),
+    item('rob-roy-way'),
+    set_entry('wales-coast-path'),
+    item('hadrians-wall-path'),
+    item('coast-to-coast-path'),
+    set_entry('pennine-way'),
+
+    # Continental Europe and its island routes.
+    item('gr10-gr11-pyrenees'),
+    item('malerweg'),
+    item('harzer-hexenstieg'),
+    set_entry('gr5'),
+    item('gr50-peneda-geres'),
+    item('gr52-traversee-du-mercantour'),
+    item('gr54-oisans-ecrins'),
+    item('gr70-stevenson'),
+    set_entry('sentiero-italia'),
+    set_entry('nordkalottleden'),
+    set_entry('via-alpina-red-trail'),
+    set_entry('alpe-adria-trail'),
+    set_entry('via-adriatica'),
+    item('lycian-way'),
+    set_entry('gr131'),
+    item('camino-lebaniego-vadiniense'),
+
+    # North America.
+    set_entry('appalachian-trail'),
+    set_entry('pacific-crest-trail'),
+    set_entry('continental-divide-trail'),
+    set_entry('pacific-northwest-trail'),
+    item('john-muir-trail'),
+    set_entry('great-divide-trail'),
+
+    # Africa.
+    item('otter-trail'),
+
+    # Oceania.
+    set_entry('bibbulmun-track'),
+    set_entry('australian-alps-walking-track'),
+    set_entry('te-araroa'),
+    set_entry('heysen-trail'),
+    item('great-ocean-walk'),
+    item('cape-to-cape-track'),
+    item('great-north-walk'),
+    item('tongariro-northern-circuit'),
+    item('heaphy-track'),
+    item('routeburn-track'),
+    item('milford-track'),
+    item('kepler-track'),
+    item('rakiura-track'),
+    item('hump-ridge-track'),
+)
+
+
 NATIONAL_PARKS = (
     ('United Kingdom & Ireland', (
         set_entry('uk-national-parks'), set_entry('ireland-national-parks'),
@@ -246,8 +310,10 @@ NATIONAL_PARKS = (
         'cradle-mountain-overland-track', 'tasman-peninsula-three-capes',
         'tongariro', 'abel-tasman-coast-track', 'blue-mountains',
         'larapinta-trail', 'grampians-gariwerd', 'heaphy-northwest-kahurangi',
-        'paparoa-track', 'lake-waikaremoana-track', 'rakiura-stewart-island',
+        'paparoa-track', 'rakiura-stewart-island',
     ))),
+    ('Routes with substantial national park coverage',
+     SUBSTANTIAL_NATIONAL_PARK_ROUTES),
 )
 NATIONAL_PARKS = canonical_topic_groups(NATIONAL_PARKS)
 
