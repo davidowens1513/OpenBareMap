@@ -767,7 +767,7 @@ def page_shell(title, description, canonical, eyebrow, heading, lede, content):
   <link rel="canonical" href="https://openbaremap.com{canonical}">
   <link rel="icon" href="/assets/openbaremap.png">
   <link rel="stylesheet" href="/maps/area.css?v=20261212-gpx-downloads">
-  <link rel="stylesheet" href="/explore.css?v=20261212-gpx-downloads">
+  <link rel="stylesheet" href="/explore.css?v=20261212-map-set-cards">
   <title>{escape(title)} | OpenBareMap</title>
 </head>
 <body>
@@ -812,15 +812,15 @@ def render_set_page(item, countries, route_gpx=None):
     downloads = ''
     if packages:
         bundle_links = ''.join(
-            f'<li><a href="{escape(url, quote=True)}">Download complete {escape(platform)} set</a></li>'
+            f'<li><a href="{escape(url, quote=True)}">Download complete {escape(platform)} map set</a></li>'
             for platform, url in packages.items() if platform in ('iOS', 'Android')
         )
         downloads = (
-            '<section class="explore-group map-set-downloads"><h2>Download the complete set</h2>'
+            '<section class="explore-group map-set-downloads"><h2>Download the complete map set</h2>'
             '<p class="map-set-download-description">These combined packages contain all maps in this collection. '
             'The individual map pages remain available below.</p>'
             f'<p class="map-set-garmin-download"><a href="{escape(packages["Garmin"], quote=True)}">'
-            'Download complete Garmin set</a></p>'
+            'Download complete Garmin map set</a></p>'
             '<details class="card developers"><summary>iOS and Android bundles for app developers</summary>'
             f'<ul>{bundle_links}</ul></details></section>'
         )
@@ -840,7 +840,7 @@ def render_set_page(item, countries, route_gpx=None):
     count = len(item['members'])
     content = (
         f'<div class="map-set-summary">{country_line(item)}<p class="map-set-count">{count} maps</p></div>'
-        f'{route_details}{downloads}<section class="explore-group"><h2>Maps in this set</h2>'
+        f'{downloads}{route_details}<section class="explore-group"><h2>Maps in this set</h2>'
         f'<ol class="map-set-list">{rows}</ol></section>'
     )
     return page_shell(

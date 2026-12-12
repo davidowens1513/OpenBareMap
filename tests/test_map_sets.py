@@ -159,11 +159,12 @@ class MapSetsTest(unittest.TestCase):
                 item['slug'],
             )
             self.assertIn(f'OpenBareMap-{item["packageName"]}-Garmin.zip', page)
+            self.assertIn('Download the complete map set', page)
             self.assertIn('<summary>iOS and Android bundles for app developers</summary>', page)
-            self.assertLess(page.index('Download complete Garmin set'), page.index('<details class="card developers">'))
+            self.assertLess(page.index('Download complete Garmin map set'), page.index('<details class="card developers">'))
             bundles = page[page.index('<details class="card developers">'):]
-            self.assertIn('Download complete iOS set', bundles)
-            self.assertIn('Download complete Android set', bundles)
+            self.assertIn('Download complete iOS map set', bundles)
+            self.assertIn('Download complete Android map set', bundles)
 
     def test_route_set_page_offers_complete_gpx_but_map_collection_does_not(self):
         record = {
@@ -175,6 +176,7 @@ class MapSetsTest(unittest.TestCase):
         self.assertIn('<h2>GPX Files</h2>', page)
         self.assertIn('Download bare .gpx file for Appalachian Trail</a> · 1.6 MB', page)
         self.assertIn('Complete route.', page)
+        self.assertLess(page.index('Download the complete map set'), page.index('<h2>GPX Files</h2>'))
         collection = render_set_page(MAP_SETS_BY_SLUG['kungsleden'], self.countries)
         self.assertNotIn('GPX Files', collection)
 
