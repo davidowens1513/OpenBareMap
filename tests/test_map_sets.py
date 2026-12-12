@@ -161,8 +161,8 @@ class MapSetsTest(unittest.TestCase):
             self.assertIn(f'OpenBareMap-{item["packageName"]}-Garmin.zip', page)
             self.assertIn('Download the complete map set', page)
             self.assertIn('<summary>iOS and Android bundles for app developers</summary>', page)
-            self.assertLess(page.index('Download complete Garmin map set'), page.index('<details class="card developers">'))
-            bundles = page[page.index('<details class="card developers">'):]
+            self.assertLess(page.index('Download complete Garmin map set'), page.index('map-set-developer-bundles'))
+            bundles = page[page.index('map-set-developer-bundles'):]
             self.assertIn('Download complete iOS map set', bundles)
             self.assertIn('Download complete Android map set', bundles)
 
@@ -176,9 +176,13 @@ class MapSetsTest(unittest.TestCase):
         self.assertIn('<h2>GPX Files</h2>', page)
         self.assertIn('Download bare .gpx file for Appalachian Trail</a> · 1.6 MB', page)
         self.assertIn('Complete route.', page)
+        self.assertLess(page.index('Total route length is '), page.index('Download the complete map set'))
         self.assertLess(page.index('Download the complete map set'), page.index('<h2>GPX Files</h2>'))
+        self.assertLess(page.index('<h2>GPX Files</h2>'), page.index('map-set-developer-bundles'))
         collection = render_set_page(MAP_SETS_BY_SLUG['kungsleden'], self.countries)
         self.assertNotIn('GPX Files', collection)
+        self.assertLess(collection.index('Download the complete map set'),
+                        collection.index('map-set-developer-bundles'))
 
     def test_renderer_writes_index_details_and_homepage_links(self):
         source = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/index.html'

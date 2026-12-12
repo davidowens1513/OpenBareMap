@@ -810,6 +810,7 @@ def render_set_page(item, countries, route_gpx=None):
     )
     packages = item.get('packages', {})
     downloads = ''
+    developer_bundles = ''
     if packages:
         bundle_links = ''.join(
             f'<li><a href="{escape(url, quote=True)}">Download complete {escape(platform)} map set</a></li>'
@@ -820,17 +821,24 @@ def render_set_page(item, countries, route_gpx=None):
             '<p class="map-set-download-description">These combined packages contain all maps in this collection. '
             'The individual map pages remain available below.</p>'
             f'<p class="map-set-garmin-download"><a href="{escape(packages["Garmin"], quote=True)}">'
-            'Download complete Garmin map set</a></p>'
-            '<details class="card developers"><summary>iOS and Android bundles for app developers</summary>'
-            f'<ul>{bundle_links}</ul></details></section>'
+            'Download complete Garmin map set</a></p></section>'
         )
+        developer_bundles = (
+            '<details class="card developers map-set-developer-bundles">'
+            '<summary>iOS and Android bundles for app developers</summary>'
+            f'<ul>{bundle_links}</ul></details>'
+        )
+    route_length = ''
     route_details = ''
     if route_gpx:
         asset = route_gpx['asset']
         size = (f'{max(1, round(asset["bytes"] / 1_000)):,} KB' if asset['bytes'] < 1_000_000
                 else f'{asset["bytes"] / 1_000_000:,.1f} MB')
+        route_length = (
+            f'<p class="map-set-route-length">Total route length is '
+            f'{round(route_gpx["lengthKm"]):,} km.</p>'
+        )
         route_details = (
-            f'<p class="map-set-route-length">Total route length is {round(route_gpx["lengthKm"]):,} km.</p>'
             '<section class="explore-group map-set-gpx"><h2>GPX Files</h2>'
             f'<p><a href="{escape(asset["url"], quote=True)}">Download bare .gpx file for '
             f'{escape(route_gpx["title"])}</a> · {size}</p>'
@@ -840,7 +848,8 @@ def render_set_page(item, countries, route_gpx=None):
     count = len(item['members'])
     content = (
         f'<div class="map-set-summary">{country_line(item)}<p class="map-set-count">{count} maps</p></div>'
-        f'{downloads}{route_details}<section class="explore-group"><h2>Maps in this set</h2>'
+        f'{route_length}{downloads}{route_details}{developer_bundles}'
+        '<section class="explore-group"><h2>Maps in this set</h2>'
         f'<ol class="map-set-list">{rows}</ol></section>'
     )
     return page_shell(
