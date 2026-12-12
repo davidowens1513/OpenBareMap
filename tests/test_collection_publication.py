@@ -68,6 +68,33 @@ class CollectionPublicationTests(unittest.TestCase):
         self.assertIn('OpenStreetMap data and licence', page)
         self.assertNotIn('OpenBareMap project and source', page)
 
+    def test_generated_route_page_has_gpx_and_non_bridged_length_copy(self):
+        entries = {
+            platform: {
+                'url': f'https://downloads.example/{platform}',
+                'instructionsURL': f'https://downloads.example/{platform}/instructions',
+                'bytes': 10_000_000,
+            }
+            for platform in ('ios', 'android', 'garmin')
+        }
+        metadata = {
+            'label': 'Test Route', 'coverage': 'Complete test coverage.',
+            'mapVersion': '2.0.0', 'garminPackageRevision': '2.0.0-r1',
+        }
+        route = {
+            'title': 'Test Route', 'lengthKm': 123.6,
+            'asset': {'url': 'https://downloads.example/Test-Route.gpx', 'bytes': 412_000},
+        }
+        with (patch('stage_map_collection.profile', return_value=metadata),
+              patch('stage_map_collection.preview_url', return_value='https://preview.example'),
+              patch('stage_map_collection.ice_note', return_value='')):
+            page = area_page('test-route', entries, {'test-route': 'Test Country'},
+                             '© OpenStreetMap contributors', route_gpx=route)
+        self.assertIn('Total route length is 124 km.', page)
+        self.assertIn('<h3>GPX Files</h3>', page)
+        self.assertIn('Download bare .gpx file for Test Route</a> · 412 KB', page)
+        self.assertIn('This file contains this map section only.', page)
+
     def test_apps_homepage_uses_non_exact_map_count_wording(self):
         page = '<p>Explore 136 offline hiking maps with contours and hillshade.</p>'
         self.assertEqual(update_counts(page, PUBLIC_MAP_TOTAL, *APP_COUNT_PATTERNS),

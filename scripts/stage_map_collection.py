@@ -119,7 +119,7 @@ def format_megabytes(value):
     return f'{value / 1_000_000:,.0f} MB'
 
 
-def area_page(region, entries, countries, attribution, *, catalogue_deferred=False):
+def area_page(region, entries, countries, attribution, *, catalogue_deferred=False, route_gpx=None):
     metadata = profile(region)
     label = escape(metadata['label'])
     country = escape(countries[region])
@@ -147,6 +147,22 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
     )
     memberships = member_set_links(region)
     memberships_line = f'\n        {memberships}' if memberships else ''
+    route_length = ''
+    gpx_card = ''
+    if route_gpx:
+        from route_gpx import display_length, format_size
+        route_length = (
+            f'<p class="route-length">Total route length is '
+            f'{display_length(route_gpx["lengthKm"])} km.</p>'
+        )
+        asset = route_gpx['asset']
+        gpx_card = (
+            '<article class="card gpx-card"><h3>GPX Files</h3>'
+            f'<p><a href="{escape(asset["url"], quote=True)}">Download bare .gpx file for '
+            f'{escape(route_gpx["title"])}</a> · {format_size(asset["bytes"])}</p>'
+            '<p class="gpx-note">Route line only; no offline map data. '
+            'This file contains this map section only.</p></article>'
+        )
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -155,7 +171,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
   <meta name="description" content="Free offline OpenBareMap for {label}. {coverage}">
   <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="{SITE_URL}/maps/{region}/">
-  <link rel="stylesheet" href="../area.css?v=20261208-map-set-links">
+  <link rel="stylesheet" href="../area.css?v=20261212-gpx-downloads">
   <title>{label} Offline Hiking Map for Garmin &amp; BareGPS | OpenBareMap</title>
 </head>
 <body>
@@ -172,7 +188,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
       <section class="hero-coverage" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Map coverage and detail</h2>
         <figure class="map-frame"><a href="{preview}" aria-label="Open the interactive {label} map" class="coverage-preview-link"><img src="coverage.svg" width="840" height="498" alt="Published OpenBareMap coverage for {label} · {country}"><span class="preview-prompt">Open full map preview</span></a><figcaption>Published mobile map footprint · {escape(attribution)}</figcaption></figure>
-        <p class="extra">{coverage}</p>{ice_note(region)}
+        <p class="extra">{coverage}</p>{route_length}{ice_note(region)}
       </section>
     </div>
     <section class="section" id="download" aria-labelledby="download-title">
@@ -181,6 +197,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
         <article class="card"><h3>Garmin</h3><p><a href="{escape(garmin['url'], quote=True)}">Download Garmin map</a> · {format_megabytes(garmin['bytes'])} (.img)</p><ol><li>Check that your Garmin accepts custom <code>.img</code> maps.</li><li>Copy the downloaded file to the Garmin map folder specified for your device.</li><li>Safely disconnect the device, then enable the region in its map settings.</li></ol><p><a href="{escape(garmin['instructionsURL'], quote=True)}">Full Garmin installation instructions</a> · <a href="/install/#garmin">Garmin setup guide</a></p></article>
         {app_download}
       </div>
+      {gpx_card}
       <details class="card developers"><summary>iOS and Android bundles for app developers</summary><ul><li><a href="{escape(ios['url'], quote=True)}">Download iOS bundle</a> · {format_megabytes(ios['bytes'])} · <a href="{escape(ios['instructionsURL'], quote=True)}">iOS bundle instructions</a></li><li><a href="{escape(android['url'], quote=True)}">Download Android bundle</a> · {format_megabytes(android['bytes'])} · <a href="{escape(android['instructionsURL'], quote=True)}">Android bundle instructions</a></li></ul></details>
     </section>
   </main>

@@ -766,8 +766,8 @@ def page_shell(title, description, canonical, eyebrow, heading, lede, content):
   <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="https://openbaremap.com{canonical}">
   <link rel="icon" href="/assets/openbaremap.png">
-  <link rel="stylesheet" href="/maps/area.css">
-  <link rel="stylesheet" href="/explore.css?v=20261207-set-bundles">
+  <link rel="stylesheet" href="/maps/area.css?v=20261212-gpx-downloads">
+  <link rel="stylesheet" href="/explore.css?v=20261212-gpx-downloads">
   <title>{escape(title)} | OpenBareMap</title>
 </head>
 <body>
@@ -800,7 +800,7 @@ def render_set_index(available):
     )
 
 
-def render_set_page(item, countries):
+def render_set_page(item, countries, route_gpx=None):
     rows = ''.join(
         '<li class="card"><div><span class="map-set-number" aria-hidden="true">'
         f'{index}</span><h2>{escape(member_title(region, countries))}</h2>'
@@ -824,10 +824,23 @@ def render_set_page(item, countries):
             '<details class="card developers"><summary>iOS and Android bundles for app developers</summary>'
             f'<ul>{bundle_links}</ul></details></section>'
         )
+    route_details = ''
+    if route_gpx:
+        asset = route_gpx['asset']
+        size = (f'{max(1, round(asset["bytes"] / 1_000)):,} KB' if asset['bytes'] < 1_000_000
+                else f'{asset["bytes"] / 1_000_000:,.1f} MB')
+        route_details = (
+            f'<p class="map-set-route-length">Total route length is {round(route_gpx["lengthKm"]):,} km.</p>'
+            '<section class="explore-group map-set-gpx"><h2>GPX Files</h2>'
+            f'<p><a href="{escape(asset["url"], quote=True)}">Download bare .gpx file for '
+            f'{escape(route_gpx["title"])}</a> · {size}</p>'
+            '<p class="map-set-download-description">Complete route. Individual section GPX files remain '
+            'available from each map page. Route gaps and branches are kept as separate track segments.</p></section>'
+        )
     count = len(item['members'])
     content = (
         f'<div class="map-set-summary">{country_line(item)}<p class="map-set-count">{count} maps</p></div>'
-        f'{downloads}<section class="explore-group"><h2>Maps in this set</h2>'
+        f'{route_details}{downloads}<section class="explore-group"><h2>Maps in this set</h2>'
         f'<ol class="map-set-list">{rows}</ol></section>'
     )
     return page_shell(
@@ -873,7 +886,7 @@ def update_homepage_sets(path, available, countries):
     Path(path).write_text(page)
 
 
-def render_map_set_pages(site, available, countries):
+def render_map_set_pages(site, available, countries, route_gpx=None):
     site = Path(site)
     sets = site / 'sets'
     index = sets / 'index.html'
@@ -885,7 +898,7 @@ def render_map_set_pages(site, available, countries):
             continue
         destination = sets / item['slug'] / 'index.html'
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(render_set_page(item, countries))
+        destination.write_text(render_set_page(item, countries, (route_gpx or {}).get(item['slug'])))
         paths.append(destination)
     update_homepage_sets(site / 'index.html', available, countries)
     return paths

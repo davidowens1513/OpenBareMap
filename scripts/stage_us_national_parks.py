@@ -250,6 +250,11 @@ def transfer_asset(item, verified):
     if catalogue:
         options = ['--ignore-times', '--metadata', '--metadata-set', 'content-type=application/json',
                    '--metadata-set', 'cache-control=' + CATALOGUE_CACHE_POLICY, '--s3-no-system-metadata=false']
+    elif key.lower().endswith('.gpx'):
+        options = ['--ignore-times', '--metadata', '--metadata-set', 'content-type=application/gpx+xml',
+                   '--metadata-set', 'cache-control=public, max-age=31536000, immutable',
+                   '--metadata-set', f'content-disposition=attachment; filename="{Path(key).name}"',
+                   '--s3-no-system-metadata=false']
     run('rclone', 'copyto', path, REMOTE + key, *options, '--s3-no-check-bucket')
     public_url = PUBLIC + quote(key) + ('?sha256=' + item['sha256'] if catalogue else '')
     size, sha, _ = read_hash(public_url)
@@ -389,7 +394,7 @@ def publish(output, website, *, regions=US_PARK_REGIONS, render_homepage=stage_h
     inventory = json.loads(inventory_path.read_text())
     delivery = {item['path']: item for item in inventory['assets']}
     for item in plan['assets']:
-        if item['key'].endswith(('.zip', '.img')):
+        if item['key'].endswith(('.zip', '.img', '.gpx')):
             delivery[item['path']] = {'path': item['path'], 'bytes': item['bytes'], 'sha256': item['sha256'],
                                       'url': PUBLIC + item['key']}
     inventory['assets'] = sorted(delivery.values(), key=lambda item: item['path'])

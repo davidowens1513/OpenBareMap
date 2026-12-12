@@ -165,6 +165,19 @@ class MapSetsTest(unittest.TestCase):
             self.assertIn('Download complete iOS set', bundles)
             self.assertIn('Download complete Android set', bundles)
 
+    def test_route_set_page_offers_complete_gpx_but_map_collection_does_not(self):
+        record = {
+            'title': 'Appalachian Trail', 'lengthKm': 3524.4,
+            'asset': {'url': 'https://downloads.example/Appalachian-Trail.gpx', 'bytes': 1_600_000},
+        }
+        page = render_set_page(MAP_SETS_BY_SLUG['appalachian-trail'], self.countries, record)
+        self.assertIn('Total route length is 3,524 km.', page)
+        self.assertIn('<h2>GPX Files</h2>', page)
+        self.assertIn('Download bare .gpx file for Appalachian Trail</a> · 1.6 MB', page)
+        self.assertIn('Complete route.', page)
+        collection = render_set_page(MAP_SETS_BY_SLUG['kungsleden'], self.countries)
+        self.assertNotIn('GPX Files', collection)
+
     def test_renderer_writes_index_details_and_homepage_links(self):
         source = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/index.html'
         with tempfile.TemporaryDirectory() as temporary:
