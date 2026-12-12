@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    80.31493329808283,
+    6.683704724134816,
+    80.57887028946014,
+    6.927386277458685
+  ],
+  "contextEnvelope": [
+    80.31493329808283,
+    6.683704724134816,
+    80.57887028946014,
+    6.927386277458685
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 11385,
+    "path": "regions/sri-pada-adams-peak/garmin/render-coverage.geojson",
+    "sha256": "8fdbeccc19ad4da9d7d483b13933062bc240813bfc0571cd268080d0e008885b"
+  },
+  "inputs": [
+    {
+      "path": "regions/sri-pada-adams-peak/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "decbf2741fb28626dd54d8403fcfd6f96b142cd269b4d760573a7e5abd6514ee"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      80.488437,
+      6.810569000000001
+    ],
+    "start": [
+      80.474777,
+      6.825233999999998
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sri-pada-adams-peak",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Vaishno Devi Pilgrimage, with 10 km of offline topographic coverage around every mapped route line. The highlighted line follows the mapped pilgrimage route. Yatra registration and current Shrine Board access and weather instructions remain essential.",
+  "datasets": {
+    "basemap": {
+      "bytes": 987136,
+      "path": "releases/vaishno-devi/2.0.0/maps/basemap.mbtiles",
+      "sha256": "476be22334b925f317d482cfa7d617717643bbeec5a98dfff12c5b300d5ecd16",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0751e511a91fd3df6c1583c87f58bd50e5ed5bcb65a158047677e170d371a57c",
+        "tile_count": 184
+      }
+    },
+    "grid": {
+      "bytes": 73728,
+      "path": "releases/vaishno-devi/2.0.0/maps/grid.mbtiles",
+      "sha256": "99521675f6658a621dfb703c65b725fe72e085d5f30fe476534412c39c8ad0e2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a7579fd6d276f132e2854dc71e4095f095cd9cc7b602147f11c3add704f4f2d3",
+        "tile_count": 175
+      }
+    },
+    "hillshade": {
+      "bytes": 573440,
+      "path": "releases/vaishno-devi/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "fc04243df41f081df07064eaf5ced42f6d136c8007f90145293f44e49d435f81",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e26f48a8a8bfa5fd64c82c8bf95f271d13d47ecdc0ee809f0d22e98cf35c0e77",
+        "tile_count": 18
+      }
+    },
+    "topography": {
+      "bytes": 7360512,
+      "path": "releases/vaishno-devi/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "cde80f21ee79672e1d63305592a35fbf6a420dea06a16c87b54d12dfb36b90d1",
+      "validation": {
+        "empty_tile_count": 49855,
+        "logical_tiles_sha256": "21569bbb5c1a87a4cad966162655d843a2b5b63b92387a7062bbde42f625c234",
+        "tile_count": 53554
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 1601024,
+    "path": "regions/vaishno-devi/garmin/dist/OpenBareMap-Vaishno-Devi.img",
+    "sha256": "6f7cd77873acadfe6986348f87878b58d34e557d1b7c249fe20ea8f234559431"
+  },
+  "geometryReport": {
+    "path": "build/vaishno-devi-geometry/geometry-report.json",
+    "sha256": "e3212596a8997e1c74a1120a98cd168d3fcd3411fa0b177db273ba0a0564377c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1587235,
+    "footprintSHA256": "a9e9a84feb374813de6ef431daeddd761e0de1012abe1a5468b9ebd06328fbbc",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/vaishno-devi/northern-zone-261211.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-11T21:21:20Z",
+    "sha256": "8116f2fb16f2074211b55b6a8dcc7e2e8f210826047264e605d7b8ac1b7cd02e",
+    "snapshot_date": "2026-12-11",
+    "url": "https://download.geofabrik.de/asia/india/northern-zone-261211.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 13477700,
+        "path": "regions/vaishno-devi/android/OpenBareMap-Android.zip",
+        "sha256": "b3ac0e6b84fd4e561cedaf3a5c6d7a20598810f10b7e8aada4689e8b2c162373"
+      },
+      "checksumsSHA256": "ac7b5479815b1b71931ff486668d103ea35845c8f76d7123800e71f597d55b02",
+      "manifestSHA256": "9b15588361fe5bf394653685f3c6275a655255406ea0147b4d4eaaa3a2a3e687",
+      "path": "regions/vaishno-devi/android",
+      "validationSHA256": "ef7218e17d33547638c990bb0d255cc93a698e1ba450f83e37703d3c4adde7f7"
+    },
+    "ios": {
+      "checksumsSHA256": "2756322a61aa2dd63635abcf0a4e0d7f23cbe22dab569fb5510f08aabd2b0a26",
+      "manifestSHA256": "db44d192d85d870234e867fe06faa96f856cc1fb5a6d0932df9b329818f5b879",
+      "path": "regions/vaishno-devi/ios",
+      "validationSHA256": "a9426eb324f48c8cf8938e95760985f69aabed252c234e4b0e6048816e39ec81"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "vaishno-devi",
+  "styleSHA256": "b2eee645bdaa255ff49088fc917d57401cbfa12f2a0302c98fd76d39c902e1b6",
+  "terrainLockSHA256": "c11fd164955f1204c8e0db9cc2e8aea33e0317776d281e9fa0cd1684c8ec21f5",
+  "validation": "validation.json"
+}

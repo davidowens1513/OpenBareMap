@@ -122,6 +122,8 @@ COUNTRY_PRESENTATION = {
     'Greenland': ('🇬🇱', 'Greenland'),
     'Hong Kong': ('🇭🇰', 'Hong Kong'),
     'Iceland': ('🇮🇸', 'Iceland'),
+    'India': ('🇮🇳', 'India'),
+    'Iraq': ('🇮🇶', 'Iraq'),
     'Israel': ('🇮🇱', 'Israel'),
     'Ireland': ('🇮🇪', 'Ireland'),
     'Ireland & Northern Ireland': ('🇮🇪 🇬🇧', 'Ireland / United Kingdom'),

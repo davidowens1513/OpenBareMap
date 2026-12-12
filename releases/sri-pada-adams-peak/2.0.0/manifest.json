@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Sri Pada / Adam\u2019s Peak Pilgrim Routes, with 10 km of offline topographic coverage around every mapped route line. The map includes the three government-recognised main approaches: Hatton\u2013Nallathanniya, Palabaddala and Kuruwita\u2013Erathna. Seasonal controls and sanctuary rules must be checked locally.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1826816,
+      "path": "releases/sri-pada-adams-peak/2.0.0/maps/basemap.mbtiles",
+      "sha256": "280555132f5e2fd2b09a6def08f75977c2457385ca0dabe5ad250d9b36419e84",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5547dec37253fe1e982ab17fa1fbb11dddd8d8ea72cde34b55fb3e9278c0478e",
+        "tile_count": 195
+      }
+    },
+    "grid": {
+      "bytes": 81920,
+      "path": "releases/sri-pada-adams-peak/2.0.0/maps/grid.mbtiles",
+      "sha256": "eae0b7c3dd3fb724ac50dba4a3f021f1dd153cb5e47636740a8a95efa80266ca",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cb8af4b65f46b03a57f9f84de81ea5025dd48a81055a3a7c6603a4b1197c5ca4",
+        "tile_count": 185
+      }
+    },
+    "hillshade": {
+      "bytes": 573440,
+      "path": "releases/sri-pada-adams-peak/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e3c0ab87be8332fe510e2911140882e274ef0c2a741d76013f794cfc6180dce3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a9b51cfe75dcc425b0144c4f16ab92f6a96778f194fad2c1fb1ab8c8a2b6d4b5",
+        "tile_count": 20
+      }
+    },
+    "topography": {
+      "bytes": 4759552,
+      "path": "releases/sri-pada-adams-peak/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2b4bc5673ce612ffc1cfb69b5bf915f83fa809483b8d4a042d63b12dbe444ecf",
+      "validation": {
+        "empty_tile_count": 10898,
+        "logical_tiles_sha256": "c1907b9555d30bdc8f5b73daf657cf9814afe381864cf4051f8a0fb5e6f7b929",
+        "tile_count": 11792
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2059776,
+    "path": "regions/sri-pada-adams-peak/garmin/dist/OpenBareMap-Sri-Pada-Adams-Peak.img",
+    "sha256": "0efd7d22d4ba04e72a51ca0671cb679570ec229812f82304e44c995bf8606a27"
+  },
+  "geometryReport": {
+    "path": "build/sri-pada-adams-peak-geometry/geometry-report.json",
+    "sha256": "95099e7cc1a87f8fc56c85ed0ed162c529a701bc2d6066338defc14acc5530ec"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 1221372,
+    "footprintSHA256": "decbf2741fb28626dd54d8403fcfd6f96b142cd269b4d760573a7e5abd6514ee",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sri-pada-adams-peak/sri-lanka-261211.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-11T21:21:20Z",
+    "sha256": "31f717c06910b5ebd209fa60264cdb8857995f988943cdb5cc569e8ab0cff42a",
+    "snapshot_date": "2026-12-11",
+    "url": "https://download.geofabrik.de/asia/sri-lanka-261211.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 11631865,
+        "path": "regions/sri-pada-adams-peak/android/OpenBareMap-Android.zip",
+        "sha256": "8129b7c9d5c65d7a05d8525a248f4001724c768c84d491ef2bcde8ead0269d34"
+      },
+      "checksumsSHA256": "3922596afc6f2fcba84fd181f73bc3c90e7e2849914b4f90997c5d7c3de408b0",
+      "manifestSHA256": "09e57bd20c83f2730e1644e8adf7c1b20c148797de7710e0b67a8405293e407f",
+      "path": "regions/sri-pada-adams-peak/android",
+      "validationSHA256": "0e2ea27267ebaf04d1670f1f6d1d786a5a1266a2697e9e97699b22e2cbd5f7bf"
+    },
+    "ios": {
+      "checksumsSHA256": "58fc40e9da6541483f86f2f5a5ceb784297491015b605c2ecfaa1fcd01230ecb",
+      "manifestSHA256": "5971672e8dc87275b2a5e1ca7008fb30bd14435083c2cad94592edbbd45457b4",
+      "path": "regions/sri-pada-adams-peak/ios",
+      "validationSHA256": "3894c45345ec551da742d1e1b5a4bbffda43da070227173da5d9d8a29b154058"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sri-pada-adams-peak",
+  "styleSHA256": "ffadf857cc83ac5b82b426ff9c5be88ec9511f08cf5322849cd4e9eb46afe68b",
+  "terrainLockSHA256": "af476e146c516109ea6ced263adc744839b08c50e983e30eaf878fafd2919da7",
+  "validation": "validation.json"
+}

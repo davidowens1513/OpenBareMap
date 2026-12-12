@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    74.8244116109613,
+    32.90203514417631,
+    75.05702530050787,
+    33.12120452041421
+  ],
+  "contextEnvelope": [
+    74.8244116109613,
+    32.90203514417631,
+    75.05702530050787,
+    33.12120452041421
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 9430,
+    "path": "regions/vaishno-devi/garmin/render-coverage.geojson",
+    "sha256": "de1bcc9cc5c96d58f6499c23cd43071dad7ad3798a65b6ef550737d683e4822d"
+  },
+  "inputs": [
+    {
+      "path": "regions/vaishno-devi/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a9e9a84feb374813de6ef431daeddd761e0de1012abe1a5468b9ebd06328fbbc"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      74.94899723196055,
+      33.03106231900883
+    ],
+    "start": [
+      74.9334646,
+      32.993812299999995
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "vaishno-devi",
+  "transparentNativeMap": true
+}

@@ -101,6 +101,13 @@ CAMINOS = (
         set_entry('st-paul-trail'),
         item('national-famine-way'),
         item('gr131-7-el-hierro', title='GR131 Camino de la Virgen · El Hierro'),
+        item('caminho-da-fe'),
+        item('arbaeen-walk'),
+        item('mount-kailash-outer-kora'),
+        item('vaishno-devi'),
+        item('sri-pada-adams-peak'),
+        item('tochar-phadraig-croagh-patrick'),
+        item('warsaw-jasna-gora-pilgrimage'),
     )),
     ('Other routes', (
         item('rota-vicentina'),

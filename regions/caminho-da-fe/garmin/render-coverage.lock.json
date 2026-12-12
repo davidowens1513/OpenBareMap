@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -46.81567447697606,
+    -23.02673216201448,
+    -45.093138208189075,
+    -21.853219732528682
+  ],
+  "contextEnvelope": [
+    -46.81567447697606,
+    -23.02673216201448,
+    -45.093138208189075,
+    -21.853219732528682
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 74294,
+    "path": "regions/caminho-da-fe/garmin/render-coverage.geojson",
+    "sha256": "0e6798d9ed060c4232c51a3ade7162fef72c2d1bb55ae6c5b8f4651cf72a8bd9"
+  },
+  "inputs": [
+    {
+      "path": "regions/caminho-da-fe/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f9c0c802c0a82954fd872f48be351ff4a2bcb470e7b3107effbce69ecd1c4b22"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -45.23429994198282,
+      -22.851694832028695
+    ],
+    "start": [
+      -46.718824,
+      -21.946577
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "caminho-da-fe",
+  "transparentNativeMap": true
+}

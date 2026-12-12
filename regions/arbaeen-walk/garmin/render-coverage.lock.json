@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    43.924827893954,
+    31.939802047838633,
+    44.49689313312112,
+    32.706158978152665
+  ],
+  "contextEnvelope": [
+    43.924827893954,
+    31.939802047838633,
+    44.49689313312112,
+    32.706158978152665
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 32120,
+    "path": "regions/arbaeen-walk/garmin/render-coverage.geojson",
+    "sha256": "c13ca999800a8581ad04abe22bba15fc927be0342ee8c64871da9e96b8fcf88b"
+  },
+  "inputs": [
+    {
+      "path": "regions/arbaeen-walk/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "e8b9f9630fefa5e5c07b73c296fefaf6c13f273d1d03360ffd36497d5aeeb727"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      44.03206600000001,
+      32.61600599999999
+    ],
+    "start": [
+      44.315854,
+      32.030394000000015
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "arbaeen-walk",
+  "transparentNativeMap": true
+}

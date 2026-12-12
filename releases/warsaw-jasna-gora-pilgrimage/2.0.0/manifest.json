@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Warsaw\u2013Jasna G\u00f3ra Pilgrimage, with 10 km of offline topographic coverage around every mapped route line. This edition follows the permanently mapped Warsaw Way of St James to Cz\u0119stochowa. It does not represent every annually organised Jasna G\u00f3ra pilgrimage: event alignments, road controls and access arrangements vary.",
+  "datasets": {
+    "basemap": {
+      "bytes": 150753280,
+      "path": "releases/warsaw-jasna-gora-pilgrimage/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e1a0da45e2976860eafcd90676d0b1297500b4e67149c6b94b5302c3d2f7d645",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5a68227a071a547d695923244693a8346a784501fe59ebe78e730fd65ce6c741",
+        "tile_count": 4237
+      }
+    },
+    "grid": {
+      "bytes": 1298432,
+      "path": "releases/warsaw-jasna-gora-pilgrimage/2.0.0/maps/grid.mbtiles",
+      "sha256": "f089e5a09cdc5a51f6b407a76b98d6d6d689af366722913a91d1c8737418fbba",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5fdf0bdb783fcf298ea6e0caa38d34368de9085a2af4b850e1c0cd728c7fa9a4",
+        "tile_count": 4152
+      }
+    },
+    "hillshade": {
+      "bytes": 7786496,
+      "path": "releases/warsaw-jasna-gora-pilgrimage/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0e3a9c1a180e44b83c6ac5345c88648ed1d8ff7f2dc1121aaa8902f24275e253",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bfc18a9c6d066e923c9a632b825a4905faeae6e571919d231651c423023e3e32",
+        "tile_count": 368
+      }
+    },
+    "topography": {
+      "bytes": 16670720,
+      "path": "releases/warsaw-jasna-gora-pilgrimage/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "42f35629a6b3a90a6f50f6f00bb376a44260225e51c6ccb72d574b0e29ef5856",
+      "validation": {
+        "empty_tile_count": 122409,
+        "logical_tiles_sha256": "6369320c94e804c16e7ef07ef84171950517b9a071ba0978d94df742f5af07e8",
+        "tile_count": 134529
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 48977920,
+    "path": "regions/warsaw-jasna-gora-pilgrimage/garmin/dist/OpenBareMap-Warsaw-Jasna-Gora-Pilgrimage.img",
+    "sha256": "0fc018fdefdb03d8f1362c6f732c729244fe4b941c9702546d2a9557fe6edc10"
+  },
+  "geometryReport": {
+    "path": "build/warsaw-jasna-gora-pilgrimage-geometry/geometry-report.json",
+    "sha256": "d9a32b452be36fa7bee3bb6f188dcdadb460aa8606f8ec562c1e03ac60fa4283"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 165026758,
+    "footprintSHA256": "741b1b0c2b2806ef44137f7d6088a4845e351c4d9fa960bd5b4c824a68aab1a8",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/warsaw-jasna-gora-pilgrimage/poland-261211.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-11T21:21:20Z",
+    "sha256": "dc6a6327421f5e3e4f9a98c64a5e11e8434e9b1358a88054c5ef9d1cdeebe0a5",
+    "snapshot_date": "2026-12-11",
+    "url": "https://download.geofabrik.de/europe/poland-261211.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 182174172,
+        "path": "regions/warsaw-jasna-gora-pilgrimage/android/OpenBareMap-Android.zip",
+        "sha256": "5e0da79235c42058c921a35be852efe961f01da9e04e7d061b9fd3efe925c574"
+      },
+      "checksumsSHA256": "d9b2eb0b6d494a821f6384e2c83215dc935120c827ee855a9fa10113d188495c",
+      "manifestSHA256": "e73463437afb578f202f66f7140e06f24b1f5934a6d145c150f819b51027e4f3",
+      "path": "regions/warsaw-jasna-gora-pilgrimage/android",
+      "validationSHA256": "afc1d77270b58d39c5ca5baf620a9e3d19ece4144f259d2631e9b90734a73db5"
+    },
+    "ios": {
+      "checksumsSHA256": "57732f0d807a0c644eb72e4f4bf9faeb879dd0ef6428fa8a93855b2974ef4ce1",
+      "manifestSHA256": "242cbe5864098a1f12639970d8140957f0b9649c96ed2f0cc25e9eb86fabd720",
+      "path": "regions/warsaw-jasna-gora-pilgrimage/ios",
+      "validationSHA256": "9fae0a11e1cc58a9dd41756ccc69c5ad90b6b144178e1b42e8bb56dc6e8afc5a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "warsaw-jasna-gora-pilgrimage",
+  "styleSHA256": "fa60df2c0fc9b5f432482b1142a2976f962f7c8650ec45bf7b8cd39166b1df40",
+  "terrainLockSHA256": "a761c4f222e4314175925a88889100fd4d63f0efc5921b3e033976a5e7d00e41",
+  "validation": "validation.json"
+}

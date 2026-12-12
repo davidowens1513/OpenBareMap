@@ -546,6 +546,13 @@ public class CheckRegionalBackgrounds {
    case "tokai-nature-trail-4-ibigawa-shitara" -> new double[][]{{136.45135,35.01894},{137.62829,35.01894},{136.45135,35.65754},{137.62829,35.65754}};
    case "tokai-nature-trail-5-shitara-shizuoka" -> new double[][]{{137.40950,34.81732},{138.64040,34.81732},{137.40950,35.21727},{138.64040,35.21727}};
    case "tokai-nature-trail-6-shizuoka-mount-takao" -> new double[][]{{138.29985,34.96156},{139.37804,34.96156},{138.29985,35.72561},{139.37804,35.72561}};
+   case "caminho-da-fe" -> new double[][]{{-46.81567,-23.02673},{-45.09314,-23.02673},{-46.81567,-21.85322},{-45.09314,-21.85322}};
+   case "arbaeen-walk" -> new double[][]{{43.92483,31.93980},{44.49689,31.93980},{43.92483,32.70616},{44.49689,32.70616}};
+   case "mount-kailash-outer-kora" -> new double[][]{{81.15269,30.87083},{81.49121,30.87083},{81.15269,31.19243},{81.49121,31.19243}};
+   case "vaishno-devi" -> new double[][]{{74.82441,32.90204},{75.05703,32.90204},{74.82441,33.12120},{75.05703,33.12120}};
+   case "sri-pada-adams-peak" -> new double[][]{{80.31493,6.68370},{80.57887,6.68370},{80.31493,6.92739},{80.57887,6.92739}};
+   case "tochar-phadraig-croagh-patrick" -> new double[][]{{-9.79449,53.65452},{-9.13231,53.65452},{-9.79449,53.86959},{-9.13231,53.86959}};
+   case "warsaw-jasna-gora-pilgrimage" -> new double[][]{{18.95529,50.72156},{21.16283,50.72156},{18.95529,52.33850},{21.16283,52.33850}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

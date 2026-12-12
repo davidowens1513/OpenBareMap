@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Caminho da F\u00e9 \u00b7 Main Route, with 10 km of offline topographic coverage around every mapped route line. This edition covers the canonical \u00c1guas da Prata\u2013Aparecida main branch. The highlighted line is an OSM-routed representation through the official sequence of route communities, not an official association GPX.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13627392,
+      "path": "releases/caminho-da-fe/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9b21b528b6ed501fd23c4a0c107ac733054d76b29ba4935640af6a50465c6856",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "efe05db9cf8921b12c36be259a2dc538d6072980a48eba311b4642d04bdc30ea",
+        "tile_count": 1647
+      }
+    },
+    "grid": {
+      "bytes": 630784,
+      "path": "releases/caminho-da-fe/2.0.0/maps/grid.mbtiles",
+      "sha256": "bee974cad699f9eca1f48421c1d03583989f0087539c0c9fa83f5600be0563a9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "91fa523dfaafbb80e0c4ead1bcbf3e8ef22ead131c1b9fa38079d9a7b7facfb8",
+        "tile_count": 1610
+      }
+    },
+    "hillshade": {
+      "bytes": 4972544,
+      "path": "releases/caminho-da-fe/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "663619e91e55737f8fc2eedbe60c0be77765fddf08b8585ae7a41ab65d6027f0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4c66f6b9697fbc2fac9487b9ffe178ade9fa4688333ea39acef655ab36a2f015",
+        "tile_count": 156
+      }
+    },
+    "topography": {
+      "bytes": 29876224,
+      "path": "releases/caminho-da-fe/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3fcdeb0e610b95c1c03ac633f6dceceaaa109a77cd9ad375a022f3ca54917404",
+      "validation": {
+        "empty_tile_count": 45067,
+        "logical_tiles_sha256": "b3fe7d6c60c0982a052ec8893db130f5bdb96808f3c1d548504362aaffb7ac13",
+        "tile_count": 49759
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15970304,
+    "path": "regions/caminho-da-fe/garmin/dist/OpenBareMap-Caminho-Da-Fe.img",
+    "sha256": "889c664bd9028db5b874c2100c2b0ebbb29c10e24f77397a4e0a9cde57742f8f"
+  },
+  "geometryReport": {
+    "path": "build/caminho-da-fe-geometry/geometry-report.json",
+    "sha256": "06890e8459d45b88ac946c4b75ad2e1fefe977a0925e32506cf3d1b3ec772547"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8764874,
+    "footprintSHA256": "f9c0c802c0a82954fd872f48be351ff4a2bcb470e7b3107effbce69ecd1c4b22",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/caminho-da-fe/sudeste-261211.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-11T21:21:20Z",
+    "sha256": "cee42ac2c5aeec109142a3444662020b635288ae4c3f34da61539df27c319126",
+    "snapshot_date": "2026-12-11",
+    "url": "https://download.geofabrik.de/south-america/brazil/sudeste-261211.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54863456,
+        "path": "regions/caminho-da-fe/android/OpenBareMap-Android.zip",
+        "sha256": "d5d3e9df681adb095220aefc1662718cb79201edeadff43837daa78e28f1468b"
+      },
+      "checksumsSHA256": "bd155e610c2745a62d23bacf4bbc0036fd0aa12b1755e0498223d4ec54fa4ca8",
+      "manifestSHA256": "423407bdfe6f2e086a504d11f3cb566214f422dcfd584db6e6bff610eae8c33f",
+      "path": "regions/caminho-da-fe/android",
+      "validationSHA256": "fe134062f1d0d3026ad2c2a119622405f5237d3de99cecaf02bc86d0c531f707"
+    },
+    "ios": {
+      "checksumsSHA256": "b975d73f1b12f08014df0df03b47ef4b4789a3738e9bfbeb90b633ac8fd947fb",
+      "manifestSHA256": "a10b3a636bb6bc67a06d1b82d76d9933a3bef02319c063c5d5536a805a36fb6f",
+      "path": "regions/caminho-da-fe/ios",
+      "validationSHA256": "3d747bf96d81648c832060fb0a7427acc450c0a780ec54d9bcf023faadc8b398"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "caminho-da-fe",
+  "styleSHA256": "b808f031b61c132caf41d148b9e2afea24ab14147b854da381704dd2270d5e43",
+  "terrainLockSHA256": "86d26ab0a168aee059f31e52a227f06acc1eb617c496efa0aecdde0ad95f8c67",
+  "validation": "validation.json"
+}

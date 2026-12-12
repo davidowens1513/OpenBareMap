@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    18.955293252686737,
+    50.72156227594585,
+    21.16282528554451,
+    52.33849954505124
+  ],
+  "contextEnvelope": [
+    18.955293252686737,
+    50.72156227594585,
+    21.16282528554451,
+    52.33849954505124
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 92631,
+    "path": "regions/warsaw-jasna-gora-pilgrimage/garmin/render-coverage.geojson",
+    "sha256": "33aa729efc3fd0e594b5d7676dba086293111332cf3b7d43fe8099b418172d2f"
+  },
+  "inputs": [
+    {
+      "path": "regions/warsaw-jasna-gora-pilgrimage/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "741b1b0c2b2806ef44137f7d6088a4845e351c4d9fa960bd5b4c824a68aab1a8"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      19.0970528,
+      50.81202170000001
+    ],
+    "start": [
+      21.0039606,
+      52.2356852
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "warsaw-jasna-gora-pilgrimage",
+  "transparentNativeMap": true
+}

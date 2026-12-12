@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Arba\u2019een Walk \u00b7 Najaf\u2013Karbala, with 10 km of offline topographic coverage around every mapped route line. This is the established Najaf\u2013Karbala pilgrimage corridor. Arba\u2019een is a managed mass event: security controls, pedestrian roads and access arrangements can change each year. Confirm current official instructions before travel.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12140544,
+      "path": "releases/arbaeen-walk/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0cee9a71499ffd1dbe56221ce6125a9323b5734c7a42d62ec88193e6ec72e6eb",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "7cd6b3e6fce9a0c28d51dcb4ade47ea229cb96d83cd4a61ffb82801742367b4d",
+        "tile_count": 815
+      }
+    },
+    "grid": {
+      "bytes": 303104,
+      "path": "releases/arbaeen-walk/2.0.0/maps/grid.mbtiles",
+      "sha256": "c275bef5096815422d3f25aa2f435d21d050cee54ba6acff38f57b27a100784d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "07a28f3733885291ac26a1219aa2da51c468bf34cd377e4fecd04c2e11e6638c",
+        "tile_count": 798
+      }
+    },
+    "hillshade": {
+      "bytes": 1298432,
+      "path": "releases/arbaeen-walk/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0e5d554c7a897c53c1b813c32cb02b3323f2a33794760277cdaeddc2ca472a24",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a18b6780eeae3eb5db4e1a4f34de8b2de42290941fd4d43196cea0dcacf0bd9d",
+        "tile_count": 86
+      }
+    },
+    "topography": {
+      "bytes": 3371008,
+      "path": "releases/arbaeen-walk/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "64dd4f2369925a53fd2a8b694efc0f20a7c312618da80f84f841d15b7026d73c",
+      "validation": {
+        "empty_tile_count": 49248,
+        "logical_tiles_sha256": "c2672dd55f135e7ec8f24f6a5d241aec69a31c17c1163aea57b4d92bbb8286a2",
+        "tile_count": 52905
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5318656,
+    "path": "regions/arbaeen-walk/garmin/dist/OpenBareMap-Arbaeen-Walk.img",
+    "sha256": "34e04da5860c24c8aa2e77ef3d3df3c8095b1d2bf46766991ffde56893207109"
+  },
+  "geometryReport": {
+    "path": "build/arbaeen-walk-geometry/geometry-report.json",
+    "sha256": "cf8c69c58ed9966d86d0ed2c826f6a1231edb86cfe4525f15e6362d6a92fa705"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7525195,
+    "footprintSHA256": "e8b9f9630fefa5e5c07b73c296fefaf6c13f273d1d03360ffd36497d5aeeb727",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/arbaeen-walk/iraq-261211.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-11T21:21:20Z",
+    "sha256": "b2ba34420c6466da1f4f1d1d9f717879b1893af614516f5c9d26e0e3c30784bc",
+    "snapshot_date": "2026-12-11",
+    "url": "https://download.geofabrik.de/asia/iraq-261211.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 21731512,
+        "path": "regions/arbaeen-walk/android/OpenBareMap-Android.zip",
+        "sha256": "000ccb83859f6696b9f6566d7a5648a48e2a1566fb8a913eff73c5d6fb75c38a"
+      },
+      "checksumsSHA256": "1b7dd8ec2753ecc65dcb1a8ffc540df520365c1ce5461f592da1e91a1858afad",
+      "manifestSHA256": "8569a1ab13988367f7a39d8925d9e748622773cce5f0e8ff64981bc4cd95ce59",
+      "path": "regions/arbaeen-walk/android",
+      "validationSHA256": "018977ca63c90fbf2a46757339d9ddaf1c02fc89c41fcf813f04209c16ab5d6f"
+    },
+    "ios": {
+      "checksumsSHA256": "b8f345b25d0cd4442da0f1ababd13b990c93cb3e7d11385eb0738226fef0c25c",
+      "manifestSHA256": "02fb3e0f7d2cda7ec402cff82db031ad205c182bef2b60e6ccd6b407d291c3f1",
+      "path": "regions/arbaeen-walk/ios",
+      "validationSHA256": "d81cfd714a600698bd363e1a440f6575125fc974f4421347a73e67b8912ac90f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "arbaeen-walk",
+  "styleSHA256": "e610188297f416a729a84111d7400e46cfb85b104a1380f26b0201791df6850a",
+  "terrainLockSHA256": "15d9c8a0cd6b5d20444570730e025c330fe6b758021791f0a3a07c048db1f85d",
+  "validation": "validation.json"
+}
