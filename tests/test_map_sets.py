@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from catalogue_presentation import website_countries
 from map_sets import (MAP_SETS, MAP_SETS_BY_SLUG, member_set_links,
-                      render_map_set_pages, render_set_page)
+                      package_size_label, render_map_set_pages, render_set_page)
 from national_park_routes import ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS
 from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
 from stage_mediterranean_islands_batch import add_rows
@@ -160,6 +160,11 @@ class MapSetsTest(unittest.TestCase):
             )
             self.assertIn(f'OpenBareMap-{item["packageName"]}-Garmin.zip', page)
             self.assertIn('Download the complete map set', page)
+            for platform in ('Garmin', 'iOS', 'Android'):
+                self.assertIn(
+                    f'Download complete {platform} map set</a> · {package_size_label(item, platform)}',
+                    page,
+                )
             self.assertIn('<summary>iOS and Android bundles for app developers</summary>', page)
             self.assertLess(page.index('Download complete Garmin map set'), page.index('map-set-developer-bundles'))
             bundles = page[page.index('map-set-developer-bundles'):]

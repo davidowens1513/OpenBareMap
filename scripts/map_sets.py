@@ -1,9 +1,12 @@
 """Map-set metadata and website rendering for related OpenBareMap editions."""
 
 from html import escape
+from functools import lru_cache
+import json
 from pathlib import Path
 import re
 
+from openbaremap import ROOT
 from site_rails import openbaremap_footer, openbaremap_header
 from national_park_routes import SECTION_NATIONAL_PARKS, with_national_parks
 
@@ -49,6 +52,27 @@ US_NATIONAL_PARKS = US_PARK_REGIONS + (
 )
 
 MAP_SET_PACKAGE_VERSION = '1.0.0'
+
+
+@lru_cache(maxsize=1)
+def published_package_records():
+    path = ROOT / 'distribution/map-sets-v1.json'
+    if not path.is_file():
+        raise ValueError('Published map-set package manifest is missing')
+    manifest = json.loads(path.read_text())
+    if manifest.get('format') != 'openbaremap-map-sets-v1':
+        raise ValueError('Unsupported map-set package manifest')
+    return manifest['sets']
+
+
+def package_size_label(item, platform):
+    try:
+        record = published_package_records()[item['slug']]['packages'][platform]
+    except KeyError as error:
+        raise ValueError(f'{item["slug"]}: published {platform} map-set package is missing') from error
+    if record['url'] != item['packages'][platform]:
+        raise ValueError(f'{item["slug"]}: {platform} package URL differs from the published manifest')
+    return f'{record["bytes"] / 1_000_000:,.0f} MB'
 
 
 def package_urls(slug, package_name, version=MAP_SET_PACKAGE_VERSION):
@@ -813,7 +837,8 @@ def render_set_page(item, countries, route_gpx=None):
     developer_bundles = ''
     if packages:
         bundle_links = ''.join(
-            f'<li><a href="{escape(url, quote=True)}">Download complete {escape(platform)} map set</a></li>'
+            f'<li><a href="{escape(url, quote=True)}">Download complete {escape(platform)} map set</a> · '
+            f'{package_size_label(item, platform)}</li>'
             for platform, url in packages.items() if platform in ('iOS', 'Android')
         )
         downloads = (
@@ -821,7 +846,7 @@ def render_set_page(item, countries, route_gpx=None):
             '<p class="map-set-download-description">These combined packages contain all maps in this collection. '
             'The individual map pages remain available below.</p>'
             f'<p class="map-set-garmin-download"><a href="{escape(packages["Garmin"], quote=True)}">'
-            'Download complete Garmin map set</a></p></section>'
+            f'Download complete Garmin map set</a> · {package_size_label(item, "Garmin")}</p></section>'
         )
         developer_bundles = (
             '<details class="card developers map-set-developer-bundles">'
