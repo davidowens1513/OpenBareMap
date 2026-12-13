@@ -53,6 +53,10 @@ def main(website):
         'Free offline topographic mapping for compatible Garmin devices and BareGPS Worldwide.',
         'Free offline topographic mapping with 55 National Trails and Ways for compatible Garmin devices and BareGPS Worldwide.')
     text = text.replace(
+        'Available as an in-app download for BareGPS Ireland on iOS and bundled with BareGPS Ireland on Android.</p>',
+        'Available as an in-app download for BareGPS Ireland on iOS and bundled with BareGPS Ireland on Android. '
+        'Also available as an optional download in BareGPS Worldwide and for Garmin.</p>')
+    text = text.replace(
         '<h3>Garmin</h3>\n          <p><a',
         '<h3>Garmin</h3>\n          <p>The 55 National Trails and Ways use dedicated solid crimson lines, visible from useful overview scales through full detail.</p>\n          <p><a')
     text = text.replace('· 314 MB (.img)', '· 315 MB (.img)')
