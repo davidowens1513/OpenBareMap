@@ -45,7 +45,34 @@ FAMILY_LINKS = {
     'jordan-trail': 'https://www.jordantrail.org/',
 }
 
+# A few early route builds used numbered packaging anchors instead of place names.
+# These public-facing highlights are taken from the linked route bodies and land managers.
+ROUTE_WAYPOINTS = {
+    'north-downs-way': ('Farnham', 'Guildford', 'Box Hill', 'Canterbury', 'Dover'),
+    'speyside-way': ('Buckie', 'Fochabers', 'Craigellachie', 'Aviemore', 'Newtonmore'),
+    'burren-way': ('Lahinch', 'Cliffs of Moher', 'Doolin', 'Ballyvaughan', 'Corofin'),
+    'sheeps-head-way': ('Bantry', 'Durrus', 'Ahakista', 'Kilcrohane', 'Sheep’s Head'),
+    'glyndwrs-way': ('Knighton', 'Llanidloes', 'Machynlleth', 'Lake Vyrnwy', 'Welshpool'),
+    'peddars-way-norfolk-coast-path': (
+        'Knettishall Heath', 'Castle Acre', 'Hunstanton', 'Wells-next-the-Sea', 'Cromer',
+    ),
+    'western-way-galway': ('Oughterard', 'Maam', 'Lough Inagh', 'Leenaun'),
+    'western-way-mayo': ('Leenaun', 'Westport', 'Newport', 'Bellacorick', 'Ballycastle'),
+    'causeway-coast-way': ('Portstewart', 'Portrush', 'Giant’s Causeway', 'Ballintoy', 'Ballycastle'),
+    'yorkshire-wolds-way': ('Hessle', 'Market Weighton', 'Fridaythorpe', 'Filey'),
+    'pennine-bridleway': ('Middleton Top', 'Peak District', 'Settle', 'Mary Towneley Loop', 'Ravenstonedale'),
+    'john-muir-way': ('Helensburgh', 'Loch Lomond', 'Falkirk', 'Edinburgh', 'Dunbar'),
+    'fife-coastal-path': ('Kincardine', 'North Queensferry', 'St Andrews', 'Newport-on-Tay', 'Newburgh'),
+    'rob-roy-way': ('Drymen', 'Aberfoyle', 'Callander', 'Killin', 'Pitlochry'),
+    'st-cuthberts-way': ('Melrose', 'St Boswells', 'Kirk Yetholm', 'Wooler', 'Lindisfarne'),
+    'mourne-way': ('Newcastle', 'Tollymore Forest', 'Spelga', 'Rostrevor'),
+    'national-famine-way': ('Strokestown', 'Clondra', 'Mullingar', 'Maynooth', 'Dublin'),
+}
+
 GENERIC_DESTINATIONS = {'island', 'start', 'finish', 'centre', 'center'}
+GENERIC_DESTINATION_PATTERN = re.compile(
+    r'(?:(?:route|section|stage|part|map)-?\d+|(?:gr\d+|hrp)-(?:atlantic|mediterranean))$', re.I,
+)
 WORD = re.compile(r"[\wÀ-ÖØ-öø-ÿĀ-ž’'-]+", re.UNICODE)
 
 
@@ -113,10 +140,13 @@ def _route_position(region, destination):
 
 
 def route_points(region, limit=5, metadata=None):
+    if region in ROUTE_WAYPOINTS:
+        return list(ROUTE_WAYPOINTS[region][:limit])
     metadata = metadata or profile(region)
     destinations = [
         (key, value) for key, value in metadata.get('destinations', {}).items()
-        if key.lower() not in GENERIC_DESTINATIONS
+        if (key.lower() not in GENERIC_DESTINATIONS
+            and not GENERIC_DESTINATION_PATTERN.fullmatch(key))
     ]
     destinations.sort(key=lambda item: _route_position(region, item[1]))
     destinations = [_display_destination(key) for key, _value in destinations]
@@ -131,44 +161,64 @@ def word_count(value):
     return len(WORD.findall(value))
 
 
+def public_opening(coverage):
+    """Turn terse build coverage metadata into a natural opening sentence."""
+    parts = coverage.strip().split('. ')
+    first = parts[0].rstrip('.')
+    first = re.sub(r',\s*(?:with|in)\s+(?:a\s+)?10 km\b.*$', '', first, flags=re.I)
+    first = re.sub(r'\bcomplete mapped\b', 'complete', first, flags=re.I)
+    first = re.sub(r'\bformally mapped\b', 'established', first, flags=re.I)
+    numbered = re.fullmatch(r'(.+?)\s+\d+/\d+\s+(.+)', first)
+    if numbered:
+        route, section = numbered.groups()
+        route = re.sub(r'^(?:The\s+)?complete\s+', '', route, flags=re.I)
+        route = re.sub(r'^The\s+', '', route, flags=re.I)
+        if section.lower().startswith('section'):
+            opening = f'This map covers {section} of the {route}.'
+        else:
+            opening = f'This map covers the {section} section of the {route}.'
+    else:
+        if first.startswith('The '):
+            first = first[0].lower() + first[1:]
+        opening = f'This map covers {first}.'
+    remainder = '. '.join(parts[1:]).strip()
+    remainder = re.sub(r'\bThis edition covers\b', 'It covers', remainder)
+    remainder = re.sub(r'\bThis edition follows\b', 'It follows', remainder)
+    remainder = re.sub(r'\bThe highlighted (?:line|route)\b', 'The route shown', remainder)
+    if remainder and not remainder.endswith('.'):
+        remainder += '.'
+    return f'{opening} {remainder}'.strip()
+
+
 def route_narrative(region, *, family=None, section=False, metadata=None):
     """Build approximately 100 words of route-specific copy for an edition."""
     metadata = metadata or profile(region)
-    coverage = metadata['coverage'].strip()
-    sentences = [coverage]
+    sentences = [public_opening(metadata['coverage'])]
     points = route_points(region, metadata=metadata)
     if len(points) >= 3:
         sentences.append(
-            f'The mapped line takes in {_join_places(points)}, giving this edition '
-            'a clear sequence of places rather than treating it as general regional coverage.'
+            f'Places shown along the way include {_join_places(points)}.'
         )
     elif len(points) == 2:
         sentences.append(
-            f'The route is kept continuous between {points[0]} and {points[1]}, with its nearby '
-            'paths and terrain shown in context.'
+            f'The walk links {points[0]} and {points[1]}.'
         )
-    else:
-        sentences.append(
-            'The map follows the published route line in sequence, retaining mapped branches, '
-            'connectors and gaps where they form part of the source alignment.'
-        )
-    if '10 km' not in coverage:
-        sentences.append(
-            'A 10 km corridor on either side of the route keeps nearby paths, access settlements '
-            'and the surrounding topography available offline.'
-        )
+    sentences.append(
+        'Coverage extends 10 km to either side of the route, bringing nearby paths, settlements, '
+        'access points and surrounding terrain into view.'
+    )
     parks = SECTION_NATIONAL_PARKS.get(region, ()) if section else ROUTE_NATIONAL_PARKS.get(region, ())
     parks_copy = park_sentence(parks, section=section)
     if parks_copy:
         sentences.append(parks_copy)
-    additions = (
-        'Use the interactive preview to inspect the alignment, junctions and local topography before downloading the offline map.',
-        'Route conditions, access and temporary diversions can change, so current information from the linked route publisher remains important when planning a walk.',
-        'Together, the route line and its surrounding detail make the edition useful both for advance study and for offline reference in the field.',
-    )
-    for addition in additions:
-        if word_count(' '.join(sentences)) < 88:
-            sentences.append(addition)
+    sentences.extend((
+        'The surrounding detail helps with planning approaches, finding services near the trail '
+        'and understanding how the walk fits into the wider landscape.',
+        'Open the preview to explore the walk in detail, then use the downloads below to save the '
+        'map or GPX track for offline use.',
+        'Before setting out, check the linked route website for current conditions, access advice '
+        'and temporary diversions.',
+    ))
     return ' '.join(sentences)
 
 
@@ -184,37 +234,51 @@ def route_set_points(item, limit=8):
     return [values[index] for index in dict.fromkeys(indexes)]
 
 
+def route_set_opening(item):
+    opening = item['description'].strip()
+    before, separator, after = opening.rpartition(', presented ')
+    if separator and re.search(r'\b(?:maps?|editions?|sections?)\.?$', after, flags=re.I):
+        opening = before + '.'
+    opening = re.sub(r'\bformally mapped\b', 'established', opening, flags=re.I)
+    return re.sub(r'\bcomplete mapped\b', 'complete', opening, flags=re.I)
+
+
+def route_card_summary(region):
+    opening = public_opening(profile(region)['coverage'])
+    parks = park_sentence(SECTION_NATIONAL_PARKS.get(region, ()), section=True)
+    return ' '.join(filter(None, (opening, 'The map includes a 10 km route corridor.', parks)))
+
+
 def route_set_narrative(item):
     """Build a broader whole-route overview for a multi-map route page."""
     count = len(item['members'])
-    sentences = [item['description'].strip()]
+    sentences = [route_set_opening(item)]
     points = route_set_points(item)
+    sentences.append(
+        f'Together, the {count} maps cover the entire journey and keep it available for '
+        'practical offline use.'
+    )
     if len(points) >= 3:
         sentences.append(
-            f'Across the full route, the coverage includes places such as {_join_places(points)}. '
-            f'Read in order, the {count} editions use adjoining map boundaries to preserve '
-            'continuity between one section and the next.'
-        )
-    else:
-        sentences.append(
-            f'Read in order, the {count} editions present the complete journey, with adjoining '
-            'map boundaries preserving continuity between one section and the next.'
+            f'Places shown along the way include {_join_places(points)}.'
         )
     sentences.append(
-        'Each map keeps a 10 km corridor around the route, bringing nearby paths, access '
-        'settlements and useful topography into the offline coverage.'
+        'The maps are arranged in route order and can be downloaded individually or as a complete set.'
+    )
+    sentences.append(
+        'Each map includes a 10 km corridor around the route, showing nearby paths, settlements, '
+        'access points and surrounding terrain.'
     )
     parks_copy = park_sentence(ROUTE_NATIONAL_PARKS.get(item['slug'], ()))
     if parks_copy:
         sentences.append(parks_copy)
     sentences.append(
-        'The numbered map pages give the closer section view and section-only GPX download; '
-        'this page provides the complete map set and full-route GPX.'
+        'Use the individual map pages for a closer look and section GPX files, or download the '
+        'complete map set and full-route GPX here.'
     )
-    if word_count(' '.join(sentences)) < 105:
-        sentences.append(
-            'Check the linked route publisher for current stage descriptions, access information '
-            'and any temporary changes before setting out.'
-        )
+    sentences.append(
+        'Before setting out, check the linked route website for current conditions, access advice '
+        'and temporary diversions.'
+    )
     return ' '.join(sentences)
 

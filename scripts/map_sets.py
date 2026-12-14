@@ -10,7 +10,8 @@ import unicodedata
 from openbaremap import ROOT
 from site_rails import openbaremap_footer, openbaremap_header
 from national_park_routes import SECTION_NATIONAL_PARKS, with_national_parks
-from route_narratives import route_link, route_set_narrative
+from route_narratives import (route_card_summary, route_link, route_set_narrative,
+                              route_set_opening)
 
 from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      AUSTRALIAN_ALPS_WALKING_TRACK, BIBBULMUN_TRACK,
@@ -816,11 +817,12 @@ def member_title(region, countries):
 
 def render_set_card(item):
     count = len(item['members'])
+    description = route_set_opening(item) if item['kind'] == 'Route set' else item['description']
     return (
         '<article class="explore-card map-set-card">'
         f'<p class="map-set-kind">{escape(item["kind"])}</p>'
         f'<h3>{escape(item["title"])}</h3>{country_line(item)}'
-        f'<p>{escape(item["description"])}</p>'
+        f'<p>{escape(description)}</p>'
         f'<a class="explore-map-link" href="/sets/{item["slug"]}/">'
         f'View all {count} maps in this set</a></article>'
     )
@@ -874,7 +876,7 @@ def render_set_page(item, countries, route_gpx=None):
     rows = ''.join(
         '<li class="card"><div><span class="map-set-number" aria-hidden="true">'
         f'{index}</span><h2>{escape(member_title(region, countries))}</h2>'
-        f'<p>{escape(with_national_parks(profile(region)["coverage"], SECTION_NATIONAL_PARKS.get(region, ()), section=True))}</p></div>'
+        f'<p>{escape(route_card_summary(region) if item["kind"] == "Route set" else with_national_parks(profile(region)["coverage"], SECTION_NATIONAL_PARKS.get(region, ()), section=True))}</p></div>'
         f'<a href="/maps/{region}/">View map details</a></li>'
         for index, region in enumerate(item['members'], 1)
     )
@@ -934,9 +936,10 @@ def render_set_page(item, countries, route_gpx=None):
         '<section class="explore-group"><h2>Maps in this set</h2>'
         f'<ol class="map-set-list">{rows}</ol></section>'
     )
+    lede = route_set_opening(item) if item['kind'] == 'Route set' else item['description']
     return page_shell(
-        f'{item["title"]} offline map set', item['description'], f'/sets/{item["slug"]}/',
-        f'{item["kind"]} · {count} maps', item['title'], item['description'], content,
+        f'{item["title"]} offline map set', lede, f'/sets/{item["slug"]}/',
+        f'{item["kind"]} · {count} maps', item['title'], lede, content,
     )
 
 

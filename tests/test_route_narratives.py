@@ -9,7 +9,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from map_sets import MAP_SETS, sets_for_member
 from national_park_routes import ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS
 from route_gpx import ROUTE_REGIONS
-from route_narratives import route_link, route_narrative, route_set_narrative, word_count
+from route_narratives import (route_card_summary, route_link, route_narrative,
+                              route_set_narrative, word_count)
 
 
 class RouteNarrativeTests(unittest.TestCase):
@@ -22,10 +23,16 @@ class RouteNarrativeTests(unittest.TestCase):
                               for item in memberships)
                 copy = route_narrative(region, family=family, section=section)
                 self.assertGreaterEqual(word_count(copy), 80)
-                self.assertLessEqual(word_count(copy), 135)
+                self.assertLessEqual(word_count(copy), 165)
                 self.assertIn('10 km', copy)
                 self.assertNotIn('Glaciers are shown', copy)
                 self.assertNotIn('permanent snow', copy.lower())
+                self.assertNotIn('general regional coverage', copy.lower())
+                self.assertNotIn('source alignment', copy.lower())
+                self.assertNotIn('linked route publisher', copy.lower())
+                self.assertNotIn('this edition', copy.lower())
+                self.assertNotIn('highlighted line', copy.lower())
+                self.assertNotRegex(copy, r'\bRoute [1-9]\b')
                 self.assertTrue(route_link(region, family))
                 parks = (SECTION_NATIONAL_PARKS.get(region, ()) if section
                          else ROUTE_NATIONAL_PARKS.get(region, ()))
@@ -38,12 +45,20 @@ class RouteNarrativeTests(unittest.TestCase):
             with self.subTest(route_set=item['slug']):
                 copy = route_set_narrative(item)
                 self.assertGreaterEqual(word_count(copy), 95)
-                self.assertLessEqual(word_count(copy), 180)
+                self.assertLessEqual(word_count(copy), 210)
                 self.assertIn('10 km', copy)
+                self.assertNotIn('edition', copy.lower())
+                self.assertNotIn('map boundaries', copy.lower())
                 self.assertTrue(all(
                     park in copy for park in ROUTE_NATIONAL_PARKS.get(item['slug'], ())
                 ))
                 self.assertTrue(route_link(item['members'][0], item['slug']))
+                for region in item['members']:
+                    card = route_card_summary(region).lower()
+                    self.assertNotIn('formally mapped', card)
+                    self.assertNotIn('complete mapped', card)
+                    self.assertIn('10 km', card)
+                    self.assertNotIn('the the', card)
 
 
 if __name__ == '__main__':
