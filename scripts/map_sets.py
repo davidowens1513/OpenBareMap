@@ -10,6 +10,7 @@ import unicodedata
 from openbaremap import ROOT
 from site_rails import openbaremap_footer, openbaremap_header
 from national_park_routes import SECTION_NATIONAL_PARKS, with_national_parks
+from route_narratives import route_link, route_set_narrative
 
 from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      AUSTRALIAN_ALPS_WALKING_TRACK, BIBBULMUN_TRACK,
@@ -835,8 +836,8 @@ def page_shell(title, description, canonical, eyebrow, heading, lede, content):
   <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="https://openbaremap.com{canonical}">
   <link rel="icon" href="/assets/openbaremap.png">
-  <link rel="stylesheet" href="/maps/area.css?v=20261212-gpx-downloads">
-  <link rel="stylesheet" href="/explore.css?v=20261212-map-set-cards">
+  <link rel="stylesheet" href="/maps/area.css?v=20261214-route-narratives">
+  <link rel="stylesheet" href="/explore.css?v=20261214-route-narratives">
   <title>{escape(title)} | OpenBareMap</title>
 </head>
 <body>
@@ -900,6 +901,7 @@ def render_set_page(item, countries, route_gpx=None):
         )
     route_length = ''
     route_details = ''
+    route_overview = ''
     if route_gpx:
         asset = route_gpx['asset']
         size = (f'{max(1, round(asset["bytes"] / 1_000)):,} KB' if asset['bytes'] < 1_000_000
@@ -907,6 +909,16 @@ def render_set_page(item, countries, route_gpx=None):
         route_length = (
             f'<p class="map-set-route-length">Total route length is '
             f'{round(route_gpx["lengthKm"]):,} km.</p>'
+        )
+        narrative = escape(route_set_narrative(item))
+        source = route_link(item['members'][0], item['slug'])
+        source_link = (
+            f'<p class="route-source"><a href="{escape(source, quote=True)}">'
+            'Route information and updates</a></p>' if source else ''
+        )
+        route_overview = (
+            '<section class="map-set-overview" aria-label="Route overview">'
+            f'<p>{narrative}</p>{source_link}{route_length}</section>'
         )
         route_details = (
             '<section class="explore-group map-set-gpx"><h2>GPX Files</h2>'
@@ -918,7 +930,7 @@ def render_set_page(item, countries, route_gpx=None):
     count = len(item['members'])
     content = (
         f'<div class="map-set-summary">{country_line(item)}<p class="map-set-count">{count} maps</p></div>'
-        f'{route_length}{downloads}{route_details}{developer_bundles}'
+        f'{route_overview}{downloads}{route_details}{developer_bundles}'
         '<section class="explore-group"><h2>Maps in this set</h2>'
         f'<ol class="map-set-list">{rows}</ol></section>'
     )

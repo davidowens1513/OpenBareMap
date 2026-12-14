@@ -1,0 +1,50 @@
+import sys
+from pathlib import Path
+import unittest
+
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+from map_sets import MAP_SETS, sets_for_member
+from national_park_routes import ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS
+from route_gpx import ROUTE_REGIONS
+from route_narratives import route_link, route_narrative, route_set_narrative, word_count
+
+
+class RouteNarrativeTests(unittest.TestCase):
+    def test_every_route_has_substantial_copy_and_a_route_link(self):
+        for region in ROUTE_REGIONS:
+            with self.subTest(region=region):
+                memberships = sets_for_member(region)
+                family = memberships[0]['slug'] if memberships else None
+                section = any(item['kind'] == 'Route set' and len(item['members']) > 1
+                              for item in memberships)
+                copy = route_narrative(region, family=family, section=section)
+                self.assertGreaterEqual(word_count(copy), 80)
+                self.assertLessEqual(word_count(copy), 135)
+                self.assertIn('10 km', copy)
+                self.assertNotIn('Glaciers are shown', copy)
+                self.assertNotIn('permanent snow', copy.lower())
+                self.assertTrue(route_link(region, family))
+                parks = (SECTION_NATIONAL_PARKS.get(region, ()) if section
+                         else ROUTE_NATIONAL_PARKS.get(region, ()))
+                self.assertTrue(all(park in copy for park in parks))
+
+    def test_route_set_overviews_are_broader_and_keep_route_parks(self):
+        for item in MAP_SETS:
+            if item['kind'] != 'Route set':
+                continue
+            with self.subTest(route_set=item['slug']):
+                copy = route_set_narrative(item)
+                self.assertGreaterEqual(word_count(copy), 95)
+                self.assertLessEqual(word_count(copy), 180)
+                self.assertIn('10 km', copy)
+                self.assertTrue(all(
+                    park in copy for park in ROUTE_NATIONAL_PARKS.get(item['slug'], ())
+                ))
+                self.assertTrue(route_link(item['members'][0], item['slug']))
+
+
+if __name__ == '__main__':
+    unittest.main()

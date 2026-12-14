@@ -26,8 +26,9 @@ MANIFEST = ROOT / 'distribution/route-gpx-v1.json'
 ROOT_PATHS = (
     'distribution/route-gpx-v1.json', 'distribution/r2-assets.json',
     'scripts/route_gpx.py', 'scripts/publish_route_gpx.py', 'scripts/stage_map_collection.py',
-    'scripts/map_sets.py', 'scripts/stage_us_national_parks.py',
+    'scripts/map_sets.py', 'scripts/route_narratives.py', 'scripts/stage_us_national_parks.py',
     'tests/test_route_gpx.py', 'tests/test_collection_publication.py', 'tests/test_map_sets.py',
+    'tests/test_route_narratives.py',
 )
 
 
@@ -115,9 +116,17 @@ def validate(output, website):
     }
     for region, record in manifest['routes'].items():
         page = (site / 'maps' / region / 'index.html').read_text()
-        required = ('<h3>GPX Files</h3>', record['asset']['url'], 'Total route length is ')
+        required = ('<div class="route-narrative">', '<h3>GPX Files</h3>',
+                    record['asset']['url'], 'Route information and updates',
+                    'Total route length is ')
         if any(value not in page for value in required):
             raise ValueError(f'{region}: route page is missing GPX details')
+        narrative = page[page.index('<div class="route-narrative">'):
+                         page.index('</div>', page.index('<div class="route-narrative">'))]
+        if narrative.index('Route information and updates') > narrative.index('Total route length is '):
+            raise ValueError(f'{region}: route length must be the final narrative line')
+        if 'Glaciers are shown' in narrative or 'permanent snow' in narrative.lower():
+            raise ValueError(f'{region}: route narrative contains retired ice wording')
         section_note = 'This file contains this map section only.'
         if (section_note in page) != (region in route_sections):
             raise ValueError(f'{region}: route-section GPX wording is incorrect')
@@ -125,8 +134,13 @@ def validate(output, website):
         page = (site / 'sets' / item['slug'] / 'index.html').read_text()
         if item['kind'] == 'Route set':
             record = manifest['routeSets'][item['slug']]
-            if record['asset']['url'] not in page or 'Total route length is ' not in page:
+            if (record['asset']['url'] not in page or '<section class="map-set-overview"' not in page
+                    or 'Route information and updates' not in page or 'Total route length is ' not in page):
                 raise ValueError(f'{item["slug"]}: route-set page is missing its complete GPX')
+            overview = page[page.index('<section class="map-set-overview"'):
+                            page.index('</section>', page.index('<section class="map-set-overview"'))]
+            if overview.index('Route information and updates') > overview.index('Total route length is '):
+                raise ValueError(f'{item["slug"]}: route-set length must end its overview')
             expected = round(sum(manifest['routes'][member]['lengthKm'] for member in item['members']), 3)
             if abs(record['lengthKm'] - expected) > .05:
                 raise ValueError(f'{item["slug"]}: complete route length differs from its sections')
@@ -210,8 +224,8 @@ def publish(output, website, worldwide):
         *(f'openbaremap/maps/{region}/index.html' for region in ROUTE_REGIONS),
         *(f'openbaremap/sets/{item["slug"]}/index.html' for item in MAP_SETS),
     ]
-    root_head = commit_and_push(ROOT, 'Publish route GPX downloads', ROOT_PATHS)
-    site_head = commit_and_push(website, 'Publish route GPX downloads', website_paths)
+    root_head = commit_and_push(ROOT, 'Publish expanded route map narratives', ROOT_PATHS)
+    site_head = commit_and_push(website, 'Publish expanded route map narratives', website_paths)
     if git(ROOT, 'status', '--short') or git(website, 'status', '--short') or git(worldwide, 'status', '--short'):
         raise ValueError('A release checkout is not clean after publication')
     print(f'Published and pushed OpenBareMap {root_head} and website {site_head}.', flush=True)

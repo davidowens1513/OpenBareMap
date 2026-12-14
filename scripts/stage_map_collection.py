@@ -30,6 +30,7 @@ from map_sets import (MAP_SETS, MAP_SET_URLS, alphabetical_regions, member_set_l
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
+from route_narratives import route_link, route_narrative
 from site_rails import openbaremap_footer, openbaremap_header
 from stage_mountain_editions import PUBLIC, download_row, publish, stage, stage_website_archive
 from stage_worldwide_trekking import merge_worldwide_catalogue
@@ -149,13 +150,27 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
     memberships = member_set_links(region)
     memberships_line = f'\n        {memberships}' if memberships else ''
     route_length = ''
+    route_copy = f'<p class="extra">{coverage}</p>{ice_note(region)}'
     gpx_card = ''
     if route_gpx:
         from route_gpx import display_length, format_size
+        memberships = sets_for_member(region)
+        family = memberships[0].get('slug') if memberships else None
+        is_section = any(item['kind'] == 'Route set' and len(item['members']) > 1
+                         for item in memberships)
+        narrative = escape(route_narrative(
+            region, family=family, section=is_section, metadata=metadata,
+        ))
+        source = route_link(region, family)
+        source_link = (
+            f'<p class="route-source"><a href="{escape(source, quote=True)}">'
+            'Route information and updates</a></p>' if source else ''
+        )
         route_length = (
             f'<p class="route-length">Total route length is '
             f'{display_length(route_gpx["lengthKm"])} km.</p>'
         )
+        route_copy = f'<div class="route-narrative"><p class="extra">{narrative}</p>{source_link}{route_length}</div>'
         asset = route_gpx['asset']
         section_note = (
             ' This file contains this map section only.'
@@ -176,7 +191,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
   <meta name="description" content="Free offline OpenBareMap for {label}. {coverage}">
   <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="{SITE_URL}/maps/{region}/">
-  <link rel="stylesheet" href="../area.css?v=20261212-gpx-downloads">
+  <link rel="stylesheet" href="../area.css?v=20261214-route-narratives">
   <title>{label} Offline Hiking Map for Garmin &amp; BareGPS | OpenBareMap</title>
 </head>
 <body>
@@ -193,7 +208,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
       <section class="hero-coverage" aria-labelledby="coverage-title">
         <h2 id="coverage-title">Map coverage and detail</h2>
         <figure class="map-frame"><a href="{preview}" aria-label="Open the interactive {label} map" class="coverage-preview-link"><img src="coverage.svg" width="840" height="498" alt="Published OpenBareMap coverage for {label} · {country}"><span class="preview-prompt">Open full map preview</span></a><figcaption>Published mobile map footprint · {escape(attribution)}</figcaption></figure>
-        <p class="extra">{coverage}</p>{route_length}{ice_note(region)}
+        {route_copy}
       </section>
     </div>
     <section class="section" id="download" aria-labelledby="download-title">
