@@ -114,6 +114,12 @@ def validate(output, website):
     route_sections = {
         member for item in ROUTE_SETS for member in item['members']
     }
+    for path in (site / 'maps').glob('*/index.html'):
+        page = path.read_text()
+        if ('Glaciers are shown in blue' in page
+                or 'permanent snow' in page.lower()
+                or 'map key distinguishes glaciers from mapped permanent snowfields' in page):
+            raise ValueError(f'{path.parent.name}: map page contains retired ice wording')
     for region, record in manifest['routes'].items():
         page = (site / 'maps' / region / 'index.html').read_text()
         required = ('<div class="route-narrative">', '<h3>GPX Files</h3>',
@@ -221,7 +227,7 @@ def publish(output, website, worldwide):
         'cloudflare/download-stats/worker.test.mjs', 'openbaremap/maps/area.css',
         'openbaremap/explore.css', 'openbaremap/index.html', 'openbaremap/sitemap.xml',
         'openbaremap/sets/index.html',
-        *(f'openbaremap/maps/{region}/index.html' for region in ROUTE_REGIONS),
+        *(f'openbaremap/maps/{region}/index.html' for region in REGIONS),
         *(f'openbaremap/sets/{item["slug"]}/index.html' for item in MAP_SETS),
     ]
     root_head = commit_and_push(ROOT, 'Publish expanded route map narratives', ROOT_PATHS)

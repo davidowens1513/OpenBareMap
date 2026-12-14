@@ -49,15 +49,8 @@ def preview_url(region):
 
 
 def ice_note(region):
-    metadata = profile(region)
-    if not metadata.get('permanentIce'):
-        return ''
-    validation = ROOT / 'releases' / region / metadata['mapVersion'] / 'validation.json'
-    if validation.is_file():
-        counts = json.loads(validation.read_text()).get('permanentIceSourceCounts')
-        if counts and not any(counts.values()):
-            return ''
-    return '<p>Glaciers are shown in blue. The map key includes a separate symbol for permanent snowfields.</p>'
+    """Permanent-ice rendering is a map feature, not public narrative copy."""
+    return ''
 
 
 def card(region, entries, countries):
