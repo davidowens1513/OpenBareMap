@@ -597,6 +597,112 @@ SECTION_DETAILS = {
     'via-francigena-7-rome-benevento': 'South of Rome, the route crosses Lazio and the Apennine approaches of Campania, linking ancient roads, abbey country and inland towns on the way to Benevento.',
     'via-francigena-8-benevento-bari': 'From Benevento, recognised alternatives cross the southern Apennines and Gargano country or follow lower inland and coastal lines towards Bari.',
     'via-francigena-9-bari-leuca': 'The final Puglian journey passes Romanesque towns, olive country and the Adriatic shore before reaching Santa Maria di Leuca at the heel of Italy.',
+    'via-de-la-plata-2-zafra-caceres': 'Zafra and the dehesas of Extremadura lead to Roman Mérida, after which old tracks continue north across open country to Cáceres.',
+    'via-de-la-plata-3-caceres-salamanca': 'Beyond Cáceres, the route passes the reservoirs and granite country near Plasencia, crosses the Tagus system and approaches Salamanca across the Castilian plateau.',
+    'via-de-la-plata-4-salamanca-granja-de-moreruela': 'Salamanca and Zamora anchor a largely level northern section that ends at Granja de Moreruela, where the Camino Sanabrés turns west.',
+    'camino-mozarabe-1-almeria-granada': 'From Almería, the path crosses the dry interior through Guadix and the Sierra Nevada foothills before reaching Granada beneath the Alhambra.',
+    'camino-mozarabe-2-granada-malaga-jaen-cordoba': 'Separate approaches from Granada, Málaga and Jaén cross olive-growing country and converge before the shared route enters Córdoba.',
+    'camino-mozarabe-3-cordoba-merida': 'The trail leaves Córdoba for the Sierra Morena and the quieter landscapes of northern Andalucía and Extremadura, with a mapped branch through Trujillo before Mérida.',
+    'appalachian-trail-1-springer-davenport': 'Springer Mountain begins the northbound trail; Blood Mountain, Fontana Dam and the crest of the Great Smoky Mountains then lead towards Davenport Gap.',
+    'appalachian-trail-2-davenport-damascus': 'Hot Springs, the Roan Highlands and long wooded ridges carry the trail from the Smokies towards the celebrated trail town of Damascus.',
+    'appalachian-trail-4-daleville-harpers-ferry': 'The Blue Ridge leads to Rockfish Gap and Shenandoah, where the trail follows Skyline Drive country before descending towards Harpers Ferry.',
+    'appalachian-trail-5-harpers-ferry-delaware-water-gap': 'This lower, more settled stretch crosses Maryland and Pennsylvania by way of South Mountain, the Cumberland Valley and the long ridges above the Susquehanna.',
+    'appalachian-trail-6-delaware-water-gap-north-adams': 'New Jersey wetlands and ridges give way to the Hudson crossing, Connecticut hills and the Berkshires before North Adams.',
+    'appalachian-trail-8-gorham-katahdin': 'Western Maine’s lakes and rugged ranges precede the Hundred-Mile Wilderness and the final ascent of Katahdin in Baxter State Park.',
+    'pacific-crest-trail-1-campo-cajon': 'From the Mexican border, the trail crosses the Laguna Mountains and dry Southern California ranges through Warner Springs and Big Bear towards Cajon Pass.',
+    'pacific-crest-trail-2-cajon-walker': 'The San Gabriel and Tehachapi ranges provide repeated climbs before the path skirts the Mojave and reaches Walker Pass at the southern Sierra.',
+    'pacific-crest-trail-3-walker-tuolumne': 'Kennedy Meadows marks the entrance to the high Sierra, followed by Forester Pass, the John Muir Trail country and Yosemite’s Tuolumne Meadows.',
+    'pacific-crest-trail-4-tuolumne-donner': 'North of Tuolumne, the route crosses volcanic and granite ridges through Sonora Pass and the Tahoe region before Donner Summit.',
+    'pacific-crest-trail-5-donner-burney': 'The northern Sierra becomes lower and more forested through Sierra City and Belden, then the path enters volcanic country near Lassen and Burney Falls.',
+    'pacific-crest-trail-6-burney-ashland': 'Castle Crags, the Trinity Alps approaches and the Klamath Mountains create a rugged northern California passage before the Oregon border and Ashland.',
+    'pacific-crest-trail-7-ashland-willamette': 'Southern Oregon’s forested volcanic spine passes Fish Lake, Crater Lake country and Mount Thielsen on the way to Willamette Pass.',
+    'pacific-crest-trail-8-willamette-cascade-locks': 'The Three Sisters, Mount Jefferson and Mount Hood dominate this Cascade section before the trail drops to the Columbia River at Cascade Locks.',
+    'pacific-crest-trail-9-cascade-locks-snoqualmie': 'Washington begins with Mount Adams and the exposed ridges of Goat Rocks, followed by White and Chinook passes on the approach to Snoqualmie.',
+    'pacific-crest-trail-10-snoqualmie-canada-border': 'Stevens Pass, Glacier Peak Wilderness and the remote North Cascades precede the final border approach through Harts Pass to Monument 78.',
+    'transcaucasian-dilijan': 'Forest paths and village tracks cross Dilijan National Park between the Gosh and Hovk areas, revealing a greener face of the Armenian highlands.',
+    'transcaucasian-gegham-mountains': 'The route crosses Armenia’s volcanic Gegham range near Mount Azhdahak, linking the Selim Caravanserai country with the shores of Lake Sevan.',
+    'transcaucasian-vayots-dzor': 'Dry canyons, high pasture and historic village paths carry the trail from the Yeghegnadzor area across Vayots Dzor towards Sisian.',
+    'transcaucasian-upper-svaneti': 'High Caucasus valleys connect Kvemo Marghi, Mestia and Ushguli beneath Svaneti’s towers and major mountain walls.',
+    'transcaucasian-imereti-racha': 'This Georgian section crosses the forested ridge between Imereti and Racha, linking the Sachkhere road approaches with Oni.',
+    'transcaucasian-samtskhe-javakheti': 'Borjomi’s wooded mountain country gives way to the open volcanic plateau and Lake Tabatskuri before the route reaches Gandzani.',
+    'transcaucasian-siyazan': 'From the sacred mountain of Besh Barmag, the path enters the dry foothills above Siyazan and continues towards the Afurja valley.',
+    'transcaucasian-guba': 'Afurja, Khinalig and Laza are linked by steep valleys and high grazing country in Azerbaijan’s Greater Caucasus.',
+    'transcaucasian-gabala-oghuz': 'Mountain paths cross the highlands between Laza, Gabala and Oghuz, with forested valleys below the main Caucasus ridge.',
+    'transcaucasian-sheki': 'The trail approaches the historic city of Sheki through foothill forest and rural valleys between Gashgachay and Dashagil.',
+    'transcaucasian-gakh': 'Ilisu is the focal point of this section, which crosses forested slopes and mountain valleys between Gashgachay and Mamrukh.',
+    'transcaucasian-zagatala': 'The route links Mamrukh and Gabizdara through the Zaqatala foothills, a landscape of forest, villages and steep Caucasus valleys.',
+    'continental-divide-trail-5-leadville-rabbit-ears-pass': 'From Leadville, the route crosses the high Mosquito and Tenmile country, passes the Colorado River headwaters and continues towards Rabbit Ears Pass.',
+    'continental-divide-trail-10-helena-canada-border': 'The final Montana section crosses the Scapegoat and Bob Marshall wilderness complex before entering Glacier National Park and reaching Canada.',
+    'via-alpina-red-trail-7-sainte-foy-tarentaise-ceillac': 'The route crosses the French Alps through the Tarentaise, Vanoise approaches and Queyras, linking high passes and valley villages between Sainte-Foy and Ceillac.',
+    'wales-coast-path-2-caernarfon-aberystwyth': 'The path follows the Menai shore, circles the Llŷn Peninsula and continues around Cardigan Bay through Porthmadog and Barmouth to Aberystwyth.',
+    'wales-coast-path-4-tenby-chepstow': 'South Pembrokeshire gives way to Carmarthen Bay, Gower, the Glamorgan coast and the Severn estuary before Chepstow.',
+    'pacific-northwest-trail-5-deception-pass-cape-alava': 'After Deception Pass, the route crosses Whidbey and the Olympic Peninsula before finishing among rainforest and Pacific beaches at Cape Alava.',
+    'heysen-trail-1-cape-jervis-kuitpo-forest': 'The opening section follows the Fleurieu Peninsula’s cliffs and beaches from Cape Jervis, then turns inland through farming country towards Kuitpo Forest.',
+    'heysen-trail-2-kuitpo-forest-tanunda': 'Wooded Mount Lofty ridges, Adelaide’s eastern hills and the vineyards of the Barossa carry the trail towards Tanunda.',
+    'heysen-trail-6-wirrabara-forest-dutchmans-stern': 'Beyond Wirrabara, the trail enters the southern Flinders Ranges, crossing dry ridges and pastoral country towards Dutchmans Stern.',
+    'heysen-trail-7-dutchmans-stern-mernmerna-creek': 'The route moves deeper into the Flinders through rugged ranges, gorges and historic station country between Dutchmans Stern and Mernmerna Creek.',
+    'heysen-trail-8-mernmerna-creek-parachilna-gorge': 'The final stages pass the folded ridges and red-rock gorges of the central Flinders before ending at Parachilna Gorge.',
+    'pennine-way-1-edale-middleton': 'Kinder Scout begins the northward journey, followed by the South Pennines, Malham’s limestone country and the climb towards Cross Fell and Teesdale.',
+    'pennine-way-2-middleton-kirk-yetholm': 'High Force and the upper Tees lead to Hadrian’s Wall, the Cheviots and the final border descent into Kirk Yetholm.',
+    'colorado-trail-1-waterton-canyon-twin-lakes': 'The route leaves Denver through Waterton Canyon, crosses the Front Range and South Park, then approaches the Sawatch Mountains at Twin Lakes.',
+    'colorado-trail-3-monarch-pass-durango': 'West of Monarch Pass, the trail crosses the Cochetopa Hills and the high San Juan country before its long descent towards Durango.',
+    'great-divide-trail-1-sections-a-b': 'Waterton Lakes and the Castle–Crown country lead north through the southern Canadian Rockies towards the Kananaskis valleys.',
+    'great-divide-trail-2-sections-c-d': 'Kananaskis gives way to the national-park corridor around Banff, Kootenay and Yoho before the route reaches the North Saskatchewan.',
+    'great-divide-trail-3-sections-e-f': 'The route continues through the Rockies north of the Saskatchewan crossing, entering Jasper’s vast valleys and mountain passes.',
+    'great-divide-trail-4-sections-g': 'Beyond Jasper, the trail becomes increasingly remote through Mount Robson country and the northern Rockies towards Kakwa Lake.',
+    'bruce-trail-1-niagara-toronto': 'The trail begins beside the Niagara River, follows the escarpment past Hamilton and Burlington, and reaches the rural edge of the Toronto region near Caledon.',
+    'bruce-trail-2-caledon-beaver-valley': 'Caledon’s rolling escarpment leads through the Blue Mountains and wooded cliff country towards the orchards and slopes of Beaver Valley.',
+    'bruce-trail-3-sydenham-peninsula': 'From the Sydenham section near Owen Sound, the path follows Georgian Bay’s limestone cliffs and clear-water shore to Tobermory.',
+    'nordkalottleden-1-buletjavri-rostahytta': 'The northern section crosses open tundra and border country between Buletjávri and Rostahytta, with long distances between road access points.',
+    'nordkalottleden-2-daertahytta-sitashytta': 'Remote huts, broad valleys and exposed passes define the central crossing between Dærtahytta and Sitashytta.',
+    'nordkalottleden-3-pauro-sulitjelma-kvikkjokk': 'From Pauro, the route enters lake and mountain country around Sulitjelma before its branches reach Kvikkjokk and the Swedish trail network.',
+    'alpe-adria-trail-1-grossglockner-noreia': 'The route begins beneath the Grossglockner and Pasterze, descends through the Hohe Tauern valleys and continues across Carinthia towards Noreia.',
+    'alpe-adria-trail-2-noreia-bovec': 'Carinthian lakes and the border mountains lead into Slovenia’s Julian Alps and the turquoise Soča valley at Bovec.',
+    'alpe-adria-trail-3-bovec-muggia': 'From Bovec, the path follows the Soča through wine country and the Karst before reaching the Adriatic shore near Muggia.',
+    'trans-bhutan-trail-1-haa-yotong-la': 'Haa, Thimphu, Punakha and Trongsa lie along the western half, connected by forest paths, suspension bridges and a succession of high passes.',
+    'long-trail-1-massachusetts-us-4': 'The southern Long Trail shares the Appalachian Trail across Stratton, Bromley and Killington before reaching US 4 at Sherburne Pass.',
+    'long-trail-2-us-4-canada': 'North of US 4, the route becomes rougher and quieter across Camel’s Hump, Mount Mansfield and the northern Green Mountains towards Canada.',
+    'jordan-trail-1-um-qais-dana': 'From Um Qais, the trail crosses Ajloun’s wooded hills, village country and the Dead Sea escarpment before reaching the vast Dana landscape.',
+    'jordan-trail-dana-petra-wadi-rum': 'Dana, Feynan and the back route into Petra precede the desert stages through Al-Humeima towards Wadi Rum’s sandstone mountains.',
+    'jordan-trail-3-wadi-rum-aqaba': 'The final section leaves Wadi Rum for a remote desert crossing, then descends through rugged mountains to the Red Sea at Aqaba.',
+    'pekoe-trail-1-hantana-udaweriya': 'The western half leaves the hills above Kandy, crosses working tea estates and reaches the high plateaux and valleys around Udaweriya.',
+    'pekoe-trail-2-udaweriya-pedro-estate': 'Tea-country paths continue through Haputale and the higher estates around Nuwara Eliya before the finish at Pedro Estate.',
+    'sentiero-italia-1-sardinia': 'The Sardinian stages cross granite uplands, pastoral interiors and the rugged Gennargentu landscapes between the island’s northern and south-eastern trailheads.',
+    'sentiero-italia-3-calabria': 'From Reggio Calabria, the route crosses Aspromonte, Sila and Pollino, following the mountain backbone north towards Morano Calabro.',
+    'sentiero-italia-4-basilicata': 'The Basilicata section traverses Pollino and the Lucanian Apennines, linking remote ridges and inland villages between Morano Calabro and Fortino.',
+    'sentiero-italia-5-campania': 'Campania’s stages cross the Cilento interior and southern Apennines, connecting mountain villages on the journey from Fortino towards Termini.',
+    'sentiero-italia-6-apulia-molise': 'The trail leaves Grottaglie, crosses the Murgia and inland Apulia, then enters the rolling mountain country of Molise towards San Marco La Catola.',
+    'sentiero-italia-7-molise-abruzzo': 'From San Marco La Catola, the route climbs through Molise and the Abruzzo Apennines towards the high plateau and villages around Rivisondoli.',
+    'sentiero-italia-8-abruzzo-lazio': 'This section crosses the protected mountain country around Pescasseroli, linking Abruzzo’s high valleys with the Lazio borderlands.',
+    'sentiero-italia-9-lazio-abruzzo': 'The route moves through the central Apennines between Alvito, the Laga Mountains and Accumoli, crossing several major protected landscapes.',
+    'sentiero-italia-10-umbria-marche': 'The path follows the wooded Apennine watershed through Umbria and the Marche between San Martino and Bocca Trabaria.',
+    'sentiero-italia-11-tuscany-emilia': 'Bocca Trabaria begins a long northern Apennine crossing through Tuscany and Emilia towards Passo dei Due Santi.',
+    'sentiero-italia-12-liguria-piedmont': 'The Ligurian section follows the mountain divide above the sea, then turns inland through the western Apennines towards Piedmont.',
+    'sentiero-italia-13-aosta-piedmont': 'High Alpine paths link Rifugio Savoia with the valleys and passes of Aosta and northern Piedmont on the way to Alpe Garte.',
+    'sentiero-italia-15-piedmont-lombardy': 'From Susa, the trail crosses Piedmont’s Alpine valleys and high passes before reaching Carcoforo near the Lombardy approaches.',
+    'sentiero-italia-16-lombardy-west': 'Monte Rosa country and the lakes and valleys of western Lombardy shape the route between Rifugio Pastore and Cannobio.',
+    'sentiero-italia-17-lombardy-east': 'The eastern Lombardy stages connect lake country with the Bergamasque Alps and their high rifugi before Brunone.',
+    'sentiero-italia-18-trentino': 'From Filorera, the route crosses the high valleys and passes of Trentino towards Rifugio Bozzi and the Tonale region.',
+    'sentiero-italia-19-trentino-veneto': 'The trail continues through Trentino’s eastern ranges and the Dolomites, linking Rifugio Bozzi with Arabba.',
+    'sentiero-italia-20-veneto-friuli': 'Marmolada and the eastern Dolomites give way to the Carnic Alps as the route approaches Friuli and Rifugio Calvi.',
+    'sentiero-italia-21-friuli-julian': 'The final north-eastern stages cross the Carnic and Julian border ranges before reaching San Bartolomeo.',
+    'israel-national-trail-1-hermon-tel-aviv': 'The northern section descends from Mount Hermon through Galilee, the Carmel region and Mediterranean landscapes towards Tel Aviv.',
+    'israel-national-trail-2-tel-aviv-arad': 'From Tel Aviv, the trail crosses central Israel and the Jerusalem hills before reaching the edge of the Negev at Arad.',
+    'israel-national-trail-3-arad-mitzpe-ramon': 'This desert section passes major wadis and the rim of Makhtesh Ramon before reaching Mitzpe Ramon.',
+    'israel-national-trail-4-mitzpe-ramon-eilat': 'The final Negev journey crosses remote desert ridges, craters and canyons before descending to Eilat on the Gulf of Aqaba.',
+    'via-adriatica-1-kamenjak-oltari': 'The northern section begins in Istria, crosses Učka and follows the first great Velebit ridges towards Oltari.',
+    'via-adriatica-2-oltari-knin': 'Velebit’s limestone peaks, Paklenica and the inland ranges above northern Dalmatia lead south towards Knin.',
+    'tokai-nature-trail-1-minoo-nabari': 'From Minoo, the trail crosses the wooded hills and historic temple country around Osaka, Kyoto and Nara towards Nabari.',
+    'tokai-nature-trail-2-nabari-kameyama': 'The route continues through the forested uplands and old travel corridors of Mie between Nabari and Kameyama.',
+    'tokai-nature-trail-3-kameyama-ibigawa': 'From Kameyama, hill paths and settled valleys cross the Suzuka and western Gifu country towards Ibigawa.',
+    'tokai-nature-trail-4-ibigawa-shitara': 'This central section crosses the forested interior of Gifu and Aichi through river valleys and quiet mountain settlements.',
+    'tokai-nature-trail-5-shitara-shizuoka': 'The trail passes through the mountain country of eastern Aichi and western Shizuoka on its approach to the Mount Fuji region.',
+    'tokai-nature-trail-6-shizuoka-mount-takao': 'Mount Fuji landscapes, lakes and wooded hills accompany the final eastern journey through Yamanashi and Kanagawa to Mount Takao.',
+    'st-paul-trail-1-antalya-sutculer': 'The southern approaches begin near Perge and Aspendos, then climb from Mediterranean foothills into forested Taurus country around Sütçüler.',
+    'st-paul-trail-2-sutculer-yalvac': 'Beyond Sütçüler, mountain paths cross the Taurus interior towards Lake Eğirdir and ancient Antioch in Pisidia at Yalvaç.',
+    'carian-trail-1-bozburun-datca': 'Old paths circle the rugged Bozburun and Datça peninsulas through pine forest, fishing villages and long Aegean headlands.',
+    'carian-trail-2-dalyan-gokova': 'The route follows the coast and hills between Dalyan and the Gulf of Gökova, passing wetlands, ancient sites and pine-backed bays.',
+    'carian-trail-3-inner-caria-mugla': 'This inland strand explores the hills, villages and archaeological landscapes of historic Caria around Muğla.',
 }
 
 GENERIC_DESTINATIONS = {'island', 'start', 'finish', 'centre', 'center'}
@@ -607,6 +713,10 @@ GENERIC_PLACE_LABEL = re.compile(
     r'(?:route|trail|map|section|stage|part|boundary|centre|center)(?:\s|$)', re.I,
 )
 WORD = re.compile(r"[\wÀ-ÖØ-öø-ÿĀ-ž’'-]+", re.UNICODE)
+
+ROUTE_TITLES_WITHOUT_ARTICLE = {
+    'Nordkalottleden', 'Sentiero Italia', 'Te Araroa',
+}
 
 
 def _boundary_reference(region):
@@ -748,6 +858,45 @@ def public_opening(coverage):
     return f'{opening} {remainder}'.strip()
 
 
+def section_card_opening(region, route_title, metadata=None):
+    """Give a constituent card an explicitly subordinate, section-led opening."""
+    metadata = metadata or profile(region)
+    route_name = (route_title if route_title in ROUTE_TITLES_WITHOUT_ARTICLE
+                  else f'the {route_title}')
+    label = metadata['label']
+    labelled = re.fullmatch(rf'{re.escape(route_title)}.*?\s+\d+/\d+\s+(.+)', label)
+    if labelled:
+        endpoints = re.fullmatch(r'(.+?)\s*[–—]\s*(.+)', labelled.group(1))
+        if endpoints:
+            return f'This section of {route_name} runs from {endpoints.group(1)} to {endpoints.group(2)}.'
+
+    opening = public_opening(metadata['coverage'])
+    opening = re.sub(r',\s*with 10 km\b.*$', '.', opening, flags=re.I)
+
+    between = re.match(r'^Between (.+?) and (.+?), the .+? crosses a distinct part', opening)
+    if between:
+        return f'This section of {route_name} runs from {between.group(1)} to {between.group(2)}.'
+
+    for prefix in (f'The {route_title}', route_title):
+        if opening.startswith(prefix + ' '):
+            result = f'This section of {route_name}{opening[len(prefix):]}'
+            result = re.sub(
+                r'^This section of Sentiero Italia CAI stages (?:runs )?from ',
+                'This section of Sentiero Italia runs from ', result,
+            )
+            return result
+
+    if labelled:
+        return f'This section of {route_name} crosses {labelled.group(1)}.'
+
+    points = route_points(region, limit=2, metadata=metadata)
+    if len(points) == 2:
+        return f'This section of {route_name} runs between {points[0]} and {points[1]}.'
+    if points:
+        return f'This section of {route_name} passes {points[0]}.'
+    return f'This section of {route_name} continues the longer route.'
+
+
 def point_sentence(region, points):
     if len(points) < 2:
         return ''
@@ -819,6 +968,18 @@ def route_narrative(region, *, family=None, section=False, metadata=None):
         sentences.append(parks_copy)
     sentences.append(corridor_sentence(region))
     return ' '.join(filter(None, sentences))
+
+
+def route_section_card_narrative(region, *, family, route_title, metadata=None):
+    """Build concise, wholly local copy for a constituent card on a route-set page."""
+    metadata = metadata or profile(region)
+    detail = SECTION_DETAILS.get(region)
+    points = route_points(region, metadata=metadata)
+    places = point_sentence(region, points) if not detail else ''
+    parks = park_sentence(SECTION_NATIONAL_PARKS.get(region, ()), section=True)
+    return ' '.join(filter(None, (
+        section_card_opening(region, route_title, metadata), detail, places, parks,
+    )))
 
 
 def route_set_points(item, limit=8):

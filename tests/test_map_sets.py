@@ -14,7 +14,7 @@ from map_sets import (MAP_SETS, MAP_SETS_BY_SLUG, member_set_links,
                       package_size_label, render_map_set_pages, render_set_page)
 from national_park_routes import ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS
 from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
-from route_narratives import route_narrative
+from route_narratives import route_section_card_narrative
 from stage_mediterranean_islands_batch import add_rows
 
 
@@ -136,7 +136,7 @@ class MapSetsTest(unittest.TestCase):
             for region, card in zip(MAP_SETS_BY_SLUG[slug]['members'], cards):
                 self.assertIn(f'href="/maps/{region}/"', card)
                 self.assertIn(
-                    f'<p>{escape(route_narrative(region, family=slug, section=True))}</p>',
+                    f'<p>{escape(route_section_card_narrative(region, family=slug, route_title=MAP_SETS_BY_SLUG[slug]["title"]))}</p>',
                     card,
                 )
                 expected = SECTION_NATIONAL_PARKS.get(region, ())
