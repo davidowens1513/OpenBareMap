@@ -26,10 +26,13 @@ class CoverageGraphicTests(unittest.TestCase):
 
     def test_legacy_graphic_receives_border_layer_and_safe_scale(self):
         source = '''<svg><g clip-path="url(#map)">
-<g fill="#1c3026" stroke="#fffefa"></g></g>
+<g fill="#1c3026" stroke="#fffefa"></g>
+<g fill="#1c3026" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle"></g></g>
 <g><path d="M120 467v12h630v-12" fill="none" stroke="#1c3026" stroke-width="2.5"/><text x="764" y="483">100 km</text></g></svg>'''
         updated = modernize_coverage_svg('alps-west', source)
         self.assertIn('class="country-border"', updated)
+        self.assertIn('class="country-border-key"', updated)
+        self.assertIn('class="country-border-lines"', updated)
         match = re.search(r'class="map-scale" d="M([0-9.]+) 467v12h([0-9.]+)v-12"', updated)
         self.assertIsNotNone(match)
         self.assertGreaterEqual(float(match.group(1)), 620)

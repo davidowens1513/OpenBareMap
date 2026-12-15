@@ -1243,6 +1243,50 @@ def country_boundary_paths(frame, path_line, tolerance):
     return paths
 
 
+def style_country_boundary_layer(source):
+    """Turn raw border paths into a cased symbol and add an explanatory key."""
+    if 'class="country-border-key"' in source:
+        return source
+
+    # Bring the small set of older, manually reviewed border paths under the
+    # same symbol as newly projected Natural Earth paths.
+    source = re.sub(
+        r'<path d="([^"]+)" fill="none" stroke="#71657b" stroke-width="2" '
+        r'stroke-dasharray="6 5"/>',
+        r'<path class="country-border" d="\1"/>', source,
+    )
+    border = re.compile(
+        r'<path class="country-border" d="([^"]+)"(?: fill="none" stroke="#6f665b" '
+        r'stroke-width="2" stroke-dasharray="7 5" stroke-linecap="round")?/>'
+    )
+
+    def cased(match):
+        path = match.group(1)
+        return (
+            f'<g class="country-border-lines"><path d="{path}" fill="none" stroke="#fffefa" '
+            'stroke-width="5.5" stroke-linecap="round"/>'
+            f'<path class="country-border" d="{path}" fill="none" stroke="#5d4b3d" '
+            'stroke-width="2.4" stroke-dasharray="9 4 2 4" stroke-linecap="round"/></g>'
+        )
+
+    source, count = border.subn(cased, source)
+    if not count:
+        return source
+    key = (
+        '<g class="country-border-key" font-family="Arial,sans-serif" font-size="17" '
+        'font-weight="700" fill="#1c3026"><rect x="14" y="13" width="166" height="38" '
+        'rx="8" fill="#fffefa" fill-opacity=".9"/>'
+        '<path d="M27 32H66" fill="none" stroke="#fffefa" stroke-width="5.5"/>'
+        '<path d="M27 32H66" fill="none" stroke="#5d4b3d" stroke-width="2.4" '
+        'stroke-dasharray="9 4 2 4"/><text x="76" y="38">Country border</text></g>'
+    )
+    compass = ('<g fill="#1c3026" font-family="Arial,sans-serif" font-size="23" '
+               'font-weight="700" text-anchor="middle">')
+    if compass not in source:
+        raise ValueError('Cannot place the country-border key')
+    return source.replace(compass, key + compass, 1)
+
+
 def mapped_context(region, frame, spec):
     """Read the map build's coastline and selected features from its locked OSM extract."""
     import osmium
@@ -1425,7 +1469,7 @@ def coverage_svg(region):
                         'stroke="#7337a8" stroke-width="5" stroke-linecap="round"/>'
                         f'<text x="317" y="482">{escape(route_label)}</text></g>')
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img">
 <title>{label} map coverage</title>
 <defs><clipPath id="map"><rect width="840" height="450"/></clipPath></defs>
 <g clip-path="url(#map)">{''.join(layers)}
@@ -1433,6 +1477,7 @@ def coverage_svg(region):
 <g fill="#765f43" stroke="#fffefa" stroke-width="3" paint-order="stroke" font-family="Arial,sans-serif" font-size="17" font-weight="700">{''.join(road_labels)}</g>
 <g fill="#1c3026" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle"><rect x="784" y="13" width="43" height="62" rx="9" fill="#fffefa" fill-opacity=".88"/><text x="805.5" y="39">N</text><path d="M805.5 46l-8 18 8-5 8 5z"/></g></g>
 <g font-family="Arial,sans-serif" font-size="22" fill="#1c3026"><rect y="450" width="840" height="48" fill="#fafbf7"/><path d="M0 450H840" stroke="#c8d5c6"/><rect x="20" y="464" width="25" height="20" rx="3" fill="#c2ddbf" stroke="#146b35" stroke-width="2.5"/><text x="57" y="482">Map coverage</text>{footer_route}<path class="map-scale" d="M{scale_start:.1f} 467v12h{scale_pixels:.1f}v-12" fill="none" stroke="#1c3026" stroke-width="2.5"/><text class="map-scale-label" x="{scale_label_x:.1f}" y="482">{scale_label}</text></g></svg>\n'''
+    return style_country_boundary_layer(svg)
 
 
 def modernize_coverage_svg(region, source):
@@ -1468,6 +1513,7 @@ def modernize_coverage_svg(region, source):
             if count != 1:
                 raise ValueError(f'{region}: cannot place country-boundary layer')
 
+    source = style_country_boundary_layer(source)
     if 'class="map-scale"' in source:
         return source
     middle_latitude = (south + north) / 2
