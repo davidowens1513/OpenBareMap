@@ -24,11 +24,14 @@ from stage_us_national_parks import PUBLIC, stage_website_archive, upload_releas
 
 MANIFEST = ROOT / 'distribution/route-gpx-v1.json'
 ROOT_PATHS = (
+    'assets/natural-earth-admin-0-boundaries.geojson',
     'distribution/route-gpx-v1.json', 'distribution/r2-assets.json',
-    'scripts/route_gpx.py', 'scripts/publish_route_gpx.py', 'scripts/stage_map_collection.py',
+    'scripts/acquire_country_boundaries.py', 'scripts/detailed_coverage_maps.py',
+    'scripts/refresh_coverage_graphics.py', 'scripts/route_gpx.py',
+    'scripts/publish_route_gpx.py', 'scripts/stage_map_collection.py',
     'scripts/map_sets.py', 'scripts/route_narratives.py', 'scripts/stage_us_national_parks.py',
     'tests/test_route_gpx.py', 'tests/test_collection_publication.py', 'tests/test_map_sets.py',
-    'tests/test_route_narratives.py',
+    'tests/test_coverage_graphics.py', 'tests/test_route_narratives.py',
 )
 
 
@@ -228,10 +231,12 @@ def publish(output, website, worldwide):
         'openbaremap/explore.css', 'openbaremap/index.html', 'openbaremap/sitemap.xml',
         'openbaremap/sets/index.html',
         *(f'openbaremap/maps/{region}/index.html' for region in REGIONS),
+        *(f'openbaremap/maps/{region}/coverage.svg' for region in REGIONS),
         *(f'openbaremap/sets/{item["slug"]}/index.html' for item in MAP_SETS),
     ]
-    root_head = commit_and_push(ROOT, 'Publish expanded route map narratives', ROOT_PATHS)
-    site_head = commit_and_push(website, 'Publish expanded route map narratives', website_paths)
+    message = 'Publish country borders and collision-safe map scales'
+    root_head = commit_and_push(ROOT, message, ROOT_PATHS)
+    site_head = commit_and_push(website, message, website_paths)
     if git(ROOT, 'status', '--short') or git(website, 'status', '--short') or git(worldwide, 'status', '--short'):
         raise ValueError('A release checkout is not clean after publication')
     print(f'Published and pushed OpenBareMap {root_head} and website {site_head}.', flush=True)

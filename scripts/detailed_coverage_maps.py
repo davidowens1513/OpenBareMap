@@ -2,8 +2,10 @@
 """Generate contextual SVGs for OpenBareMap area pages."""
 
 from html import escape
+from functools import lru_cache
 import json
 import math
+import re
 
 from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
@@ -21,6 +23,10 @@ from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      WORLDWIDE_FAMOUS_TRAILS, WORLDWIDE_TRAILS_7_14,
                      FAMOUS_COMPLEX_NINE, FLORIDA_ICE_AGE_TRAILS,
                      THREE_MAJOR_TRAILS, PILGRIMAGE_ROUTES_2026, profile)
+
+
+COUNTRY_BOUNDARIES = ROOT / 'assets/natural-earth-admin-0-boundaries.geojson'
+NICE_SCALE_KM = (.5, 1, 2, 5, 10, 20, 30, 50, 100, 200, 300, 500)
 
 
 SPECS = {
@@ -1204,6 +1210,39 @@ def geometry_parts(geometry, kind):
             yield from geometry_parts(part, kind)
 
 
+@lru_cache(maxsize=1)
+def country_boundary_geometries():
+    """Return pinned, worldwide Natural Earth land-boundary linework."""
+    data = json.loads(COUNTRY_BOUNDARIES.read_text())
+    if data.get('sourceSHA256') != '74d9c16229c095fde65943a9919e337682f044bcebccb120764f38edf3b70f4a':
+        raise ValueError('Country-boundary provenance is missing or changed')
+    return tuple(shape(feature['geometry']) for feature in data['features'])
+
+
+def fitted_scale(width_km, map_width, preferred):
+    """Choose a truthful round scale that fits the reserved footer column."""
+    maximum_km = width_km * 105 / map_width
+    available = [value for value in NICE_SCALE_KM if value <= maximum_km + 1e-9]
+    scale_km = min(preferred, max(available)) if available else NICE_SCALE_KM[0]
+    pixels = map_width * scale_km / width_km
+    label = f'{scale_km:g} km' if scale_km >= 1 else f'{scale_km * 1000:g} m'
+    label_width = len(label) * 13
+    scale_end = 826 - label_width - 12
+    return scale_km, pixels, scale_end - pixels, scale_end + 12, label
+
+
+def country_boundary_paths(frame, path_line, tolerance):
+    """Project country boundaries intersecting a coverage-card frame."""
+    paths = []
+    for boundary in country_boundary_geometries():
+        if not boundary.intersects(frame):
+            continue
+        clipped = boundary.intersection(frame).simplify(tolerance, preserve_topology=True)
+        paths.extend(path_line(line.coords) for line in geometry_parts(clipped, 'LineString')
+                     if len(line.coords) > 1)
+    return paths
+
+
 def mapped_context(region, frame, spec):
     """Read the map build's coastline and selected features from its locked OSM extract."""
     import osmium
@@ -1331,6 +1370,15 @@ def coverage_svg(region):
         layers.append(f'<path d="{geometry_path(coverage)}" fill="none" stroke="#146b35" stroke-width="2.6" stroke-dasharray="8 5" stroke-linejoin="round"/>')
     else:
         layers.append(f'<path d="{geometry_path(coverage)}" fill="#55a265" fill-opacity=".26" stroke="#146b35" stroke-width="3.3" stroke-linejoin="round" fill-rule="evenodd"/>')
+    boundary_paths = country_boundary_paths(
+        box(west, south, east, north), path_line,
+        max(east - west, north - south) / 1400,
+    )
+    layers.extend(
+        f'<path class="country-border" d="{path}" fill="none" stroke="#6f665b" '
+        'stroke-width="2" stroke-dasharray="7 5" stroke-linecap="round"/>'
+        for path in boundary_paths
+    )
     route_path = spec.get('route')
     route_label = spec.get('route_label', 'Jordan Trail')
     if reviewed_trail := spec.get('reviewed_trail'):
@@ -1367,12 +1415,15 @@ def coverage_svg(region):
         road_labels.append(f'<text x="{x:.1f}" y="{y:.1f}" transform="rotate(-8 {x:.1f} {y:.1f})">{escape(text)}</text>')
 
     width_km = (east - west) * 111.32 * longitude_scale
-    scale_km = spec['scale']
-    scale_pixels = map_width * scale_km / width_km
-    scale_start = min(590, 750 - scale_pixels)
+    scale_km, scale_pixels, scale_start, scale_label_x, scale_label = fitted_scale(
+        width_km, map_width, spec['scale'],
+    )
     footer_route = ''
     if route_path:
-        footer_route = f'<path d="M315 474H355" stroke="#7337a8" stroke-width="5" stroke-linecap="round"/><text x="368" y="483">{escape(route_label)}</text>'
+        route_font_size = min(22, max(14, 285 / max(len(route_label) * .56, 1)))
+        footer_route = (f'<g font-size="{route_font_size:.1f}"><path d="M270 474H305" '
+                        'stroke="#7337a8" stroke-width="5" stroke-linecap="round"/>'
+                        f'<text x="317" y="482">{escape(route_label)}</text></g>')
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img">
 <title>{label} map coverage</title>
@@ -1381,7 +1432,62 @@ def coverage_svg(region):
 <g fill="#1c3026" stroke="#fffefa" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-family="Arial,sans-serif" font-size="21" font-weight="700">{''.join(labels)}</g>
 <g fill="#765f43" stroke="#fffefa" stroke-width="3" paint-order="stroke" font-family="Arial,sans-serif" font-size="17" font-weight="700">{''.join(road_labels)}</g>
 <g fill="#1c3026" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle"><rect x="784" y="13" width="43" height="62" rx="9" fill="#fffefa" fill-opacity=".88"/><text x="805.5" y="39">N</text><path d="M805.5 46l-8 18 8-5 8 5z"/></g></g>
-<g font-family="Arial,sans-serif" font-size="24" fill="#1c3026"><rect y="450" width="840" height="48" fill="#fafbf7"/><path d="M0 450H840" stroke="#c8d5c6"/><rect x="20" y="464" width="25" height="20" rx="3" fill="#c2ddbf" stroke="#146b35" stroke-width="2.5"/><text x="57" y="483">Map coverage</text>{footer_route}<path d="M{scale_start} 467v12h{scale_pixels:.1f}v-12" fill="none" stroke="#1c3026" stroke-width="2.5"/><text x="{scale_start + scale_pixels + 14:.1f}" y="483">{scale_km} km</text></g></svg>\n'''
+<g font-family="Arial,sans-serif" font-size="22" fill="#1c3026"><rect y="450" width="840" height="48" fill="#fafbf7"/><path d="M0 450H840" stroke="#c8d5c6"/><rect x="20" y="464" width="25" height="20" rx="3" fill="#c2ddbf" stroke="#146b35" stroke-width="2.5"/><text x="57" y="482">Map coverage</text>{footer_route}<path class="map-scale" d="M{scale_start:.1f} 467v12h{scale_pixels:.1f}v-12" fill="none" stroke="#1c3026" stroke-width="2.5"/><text class="map-scale-label" x="{scale_label_x:.1f}" y="482">{scale_label}</text></g></svg>\n'''
+
+
+def modernize_coverage_svg(region, source):
+    """Add current borders and a collision-safe scale to an older bespoke graphic."""
+    metadata = profile(region)
+    west, south, east, north = metadata['bounds']
+
+    def point(coordinate):
+        return (50 + (coordinate[0] - west) / (east - west) * 740,
+                30 + (north - coordinate[1]) / (north - south) * 390)
+
+    def path_line(coordinates):
+        values = [point(coordinate) for coordinate in coordinates]
+        return 'M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in values)
+
+    # Earlier bespoke cards sometimes already carried a reviewed international
+    # border. Keep that linework; otherwise add the same pinned layer as the
+    # generated cards.
+    if 'class="country-border"' not in source and '#71657b' not in source:
+        paths = country_boundary_paths(
+            box(west, south, east, north), path_line,
+            max(east - west, north - south) / 1400,
+        )
+        if paths:
+            layer = ''.join(
+                f'<path class="country-border" d="{path}" fill="none" stroke="#6f665b" '
+                'stroke-width="2" stroke-dasharray="7 5" stroke-linecap="round"/>'
+                for path in paths
+            )
+            source, count = re.subn(
+                r'(<g fill="#1c3026" stroke="#fffefa")', layer + r'\1', source, count=1,
+            )
+            if count != 1:
+                raise ValueError(f'{region}: cannot place country-boundary layer')
+
+    if 'class="map-scale"' in source:
+        return source
+    middle_latitude = (south + north) / 2
+    width_km = (east - west) * 111.32 * math.cos(math.radians(middle_latitude))
+    match = re.search(
+        r'<path d="M[-0-9.]+ 467v12h[-0-9.]+v-12" '
+        r'fill="none" stroke="#1c3026" stroke-width="2.5"/>\s*'
+        r'<text x="[-0-9.]+" y="483">([0-9.]+) km</text>',
+        source,
+    )
+    if not match:
+        raise ValueError(f'{region}: cannot find legacy coverage-card scale')
+    preferred = float(match.group(1))
+    _, pixels, scale_start, label_x, label = fitted_scale(width_km, 740, preferred)
+    replacement = (
+        f'<path class="map-scale" d="M{scale_start:.1f} 467v12h{pixels:.1f}v-12" '
+        'fill="none" stroke="#1c3026" stroke-width="2.5"/>'
+        f'<text class="map-scale-label" x="{label_x:.1f}" y="483">{label}</text>'
+    )
+    return source[:match.start()] + replacement + source[match.end():]
 
 
 if __name__ == '__main__':
