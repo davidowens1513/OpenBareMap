@@ -26,6 +26,7 @@ MANIFEST = ROOT / 'distribution/route-gpx-v1.json'
 ROOT_PATHS = (
     'assets/natural-earth-admin-0-boundaries.geojson',
     'distribution/route-gpx-v1.json', 'distribution/r2-assets.json',
+    'maintenance/permanent-ice-audit-2026-12-20.json',
     'scripts/acquire_country_boundaries.py', 'scripts/detailed_coverage_maps.py',
     'scripts/refresh_coverage_graphics.py', 'scripts/route_gpx.py',
     'scripts/publish_route_gpx.py', 'scripts/stage_map_collection.py',
@@ -234,7 +235,7 @@ def publish(output, website, worldwide):
         *(f'openbaremap/maps/{region}/coverage.svg' for region in REGIONS),
         *(f'openbaremap/sets/{item["slug"]}/index.html' for item in MAP_SETS),
     ]
-    message = 'Expand Scotland and Ireland route GPX catalogue'
+    message = 'Expand European route GPX catalogue'
     root_head = commit_and_push(ROOT, message, ROOT_PATHS)
     site_head = commit_and_push(website, message, website_paths)
     if git(ROOT, 'status', '--short') or git(website, 'status', '--short') or git(worldwide, 'status', '--short'):
