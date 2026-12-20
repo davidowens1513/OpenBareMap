@@ -234,7 +234,7 @@ def publish(output, website, worldwide):
         *(f'openbaremap/maps/{region}/coverage.svg' for region in REGIONS),
         *(f'openbaremap/sets/{item["slug"]}/index.html' for item in MAP_SETS),
     ]
-    message = 'Publish country borders and collision-safe map scales'
+    message = 'Expand Scotland and Ireland route GPX catalogue'
     root_head = commit_and_push(ROOT, message, ROOT_PATHS)
     site_head = commit_and_push(website, message, website_paths)
     if git(ROOT, 'status', '--short') or git(website, 'status', '--short') or git(worldwide, 'status', '--short'):
