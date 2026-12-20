@@ -12,7 +12,7 @@ from explore_pages import (SUBSTANTIAL_NATIONAL_PARK_ROUTES, TOPICS,
                            render_explore_pages, render_topic, topic_region_ids)
 from catalogue_presentation import website_countries
 from national_park_routes import ROUTE_NATIONAL_PARKS
-from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
+from regions import (EUROPE_COMPACT_ROUTES, IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
                      UK_IRELAND_ROUTE_EXPANSION, REGIONS, WESTERN_WAY,
                      has_route_overlay, profile, region_path, route_overlay_id)
 
@@ -73,11 +73,13 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 143)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 327)
+        self.assertEqual(len(entries), 144)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 328)
         self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
                              topic_region_ids(topic))
         self.assertLessEqual(set(UK_IRELAND_ROUTE_EXPANSION),
+                             topic_region_ids(topic))
+        self.assertLessEqual(set(EUROPE_COMPACT_ROUTES),
                              topic_region_ids(topic))
         legacy_camino_overlays = {'camino-frances', 'kumano-kodo'}
         for entry in entries:

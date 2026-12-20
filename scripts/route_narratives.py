@@ -77,6 +77,7 @@ ROUTE_WAYPOINTS = {
     'sligo-way': ('Lough Talt', 'Collooney', 'Lough Gill', 'Dromahair'),
     'south-leinster-way': ('Kildavin', 'Borris', 'Graiguenamanagh', 'Inistioge', 'Carrick-on-Suir'),
     'blackwater-way': ('Clogheen', 'Fermoy', 'Mallow', 'Millstreet', 'Shrone'),
+    'mullerthal-trail': ('Echternach', 'Rosport', 'Berdorf', 'Müllerthal', 'Beaufort', 'Larochette'),
 }
 
 ROUTE_WARNINGS = {
@@ -173,6 +174,7 @@ ROUTE_CONTEXTS = {
     'sligo-way': 'The Sligo Way crosses the county from Lough Talt in the Ox Mountains to Dromahair beside Lough Gill. High moorland views towards Benbulben, Slieve League and the Nephin range give way to forest, farmland and lakeside woodland in a landscape rich in megalithic remains and associations with W. B. Yeats.',
     'south-leinster-way': 'The South Leinster Way travels south-west from Kildavin across Carlow and Kilkenny to Carrick-on-Suir. Heathery mountain flanks, the River Barrow, old demesne country and conifer forest create a varied middle journey, while historic towns and long rural road sections connect the principal upland passages.',
     'blackwater-way': 'The Blackwater Way combines the Avondhu and Duhallow ways in a long traverse from the Waterford border across north Cork towards Kerry. River valley, forestry, bog roads and mountain foothills are joined by standing stones, stone circles, holy wells and other traces of the communities that have occupied this landscape.',
+    'mullerthal-trail': 'The Mullerthal Trail forms three interlinked loops through eastern Luxembourg’s so-called Little Switzerland. Narrow paths enter beech forest, sandstone ravines and a remarkable maze of cliffs, caves and rock passages, while open plateaux, orchards and the Sauer valley provide a gentler contrast between the wooded sections.',
     'west-highland-way': 'From the edge of Glasgow the path follows Loch Lomond, crosses Rannoch Moor and climbs through Glen Coe before entering Lochaber beneath Ben Nevis.',
     'john-muir-trail': 'The trail runs from Yosemite Valley to Mount Whitney through the high Sierra, crossing a succession of major passes and long wilderness stretches shared with the Pacific Crest Trail.',
     'tour-du-mont-blanc': 'The circuit encircles the Mont Blanc massif through France, Italy and Switzerland, crossing high cols between the valleys of Chamonix, Courmayeur and the Val Ferret.',
@@ -386,6 +388,7 @@ ROUTE_DETAILS = {
     'sligo-way': 'Lough Talt, Easky Lough, the Ox Mountains and Union Wood divide the eastbound walk into clear changes of scene. The closing woodland beside Lough Gill passes country associated with the Lake Isle of Innisfree before the trail reaches Dromahair and nearby Creevelea Friary.',
     'south-leinster-way': 'Mount Leinster and the Blackstairs dominate the opening stages before the route reaches Borris, Graiguenamanagh and the River Barrow. Brandon Hill, Inistioge and the wooded Kilkenny valleys then precede the long final approach to the River Suir at Carrick-on-Suir.',
     'blackwater-way': 'The Knockmealdown foothills and the Avondhu country lead through Kilworth, Fermoy and the Blackwater valley towards Mallow and Bweeng. Beyond, the Duhallow Way continues into the uplands around Millstreet, with a notable final climb below Caherbarnagh and the Paps near the Kerry border.',
+    'mullerthal-trail': 'The eastern loop joins Echternach with the river country around Rosport; the central loop concentrates the best-known rock landscapes around Berdorf, Consdorf and Müllerthal; the western loop reaches the castles of Beaufort and Larochette through stream valleys and forest. The Wollefsschlucht fissure, Huel Lee cave, Kallektuff spring and Schéissendëmpel waterfall are among the trail’s defining landmarks.',
     'west-highland-way': 'Conic Hill, the rough eastern shore of Loch Lomond, the old military road across Rannoch Moor and the Devil’s Staircase are the route’s defining passages.',
     'john-muir-trail': 'Evolution Valley, Muir Pass, the Rae Lakes, Forester Pass and the final ascent of Whitney concentrate many of the Sierra Nevada’s best-known wilderness landscapes into one journey.',
     'tour-du-mont-blanc': 'Les Houches, Les Contamines, Courmayeur and Champex provide the principal valley stops, while the Col de la Seigne and Grand Col Ferret carry the route across national borders.',

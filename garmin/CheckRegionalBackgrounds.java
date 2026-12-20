@@ -563,6 +563,7 @@ public class CheckRegionalBackgrounds {
    case "sligo-way" -> new double[][]{{-9.08926,53.99909},{-8.15021,53.99909},{-9.08926,54.33526},{-8.15021,54.33526}};
    case "south-leinster-way" -> new double[][]{{-7.55648,52.25390},{-6.53675,52.25390},{-7.55648,52.77362},{-6.53675,52.77362}};
    case "blackwater-way" -> new double[][]{{-9.40466,51.91664},{-7.80955,51.91664},{-9.40466,52.36671},{-7.80955,52.36671}};
+   case "mullerthal-trail" -> new double[][]{{6.08047,49.65313},{6.64185,49.65313},{6.08047,49.93278},{6.64185,49.93278}};
    default -> throw new IllegalArgumentException(args[0]);
   };
   int tiles=0,polygons=0;Set<Integer> resolutions=new TreeSet<>();

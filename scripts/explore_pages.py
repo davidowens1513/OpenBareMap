@@ -6,7 +6,7 @@ from pathlib import Path
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
 from national_park_routes import ROUTE_NATIONAL_PARKS, with_national_parks
-from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
+from regions import (EUROPE_COMPACT_ROUTES, IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
                      UK_IRELAND_ROUTE_EXPANSION, UK_IRELAND_TRAILS,
                      WESTERN_WAY, profile)
 from site_rails import openbaremap_footer, openbaremap_header
@@ -178,6 +178,7 @@ LONG_DISTANCE_WALKS = (
         set_entry('ice-age-trail'),
     )),
     ('European routes', (
+        *(item(region) for region in EUROPE_COMPACT_ROUTES),
         item('gr20'),
         item('gr10-gr11-pyrenees'),
         item('rheinsteig'),

@@ -158,8 +158,8 @@ another French or Spanish GR in the next cycle.
 
 | Priority | Candidate | Scope | Source readiness | Proposed packaging |
 | ---: | --- | --- | --- | --- |
-| 1 | Mullerthal Trail, Luxembourg | 112 km; three loops | Official Luxembourg open-data GPX is available | One edition and one GPX, with loops as separate tracks |
-| 2 | Juliana Trail, Slovenia | 270 km main circuit; 16 stages | Official stage GPX/KML is available | One edition and one GPX for the main circuit; exclude extensions initially |
+| 1 | Mullerthal Trail, Luxembourg | 112 km; three loops | Official Luxembourg open-data GeoJSON is CC0 1.0 | One edition and one GPX, with loops as separate tracks |
+| 2 | Juliana Trail, Slovenia | 270 km main circuit; 16 stages | Official GPX is available, but no redistribution licence is stated | One edition and one GPX for the main circuit; exclude extensions initially |
 
 References: [Mullerthal Trail](https://www.mullerthal.lu/discover-the-mullerthal-region/hiking/mullerthal-trail),
 [Luxembourg open GPX data](https://data.public.lu/en/datasets/sentiers-de-randonnee-mullerthal-trail/),
@@ -169,6 +169,20 @@ These are good pilots for official GPX ingestion because OpenBareMap currently
 derives public GPX from canonical GeoJSON rather than redistributing arbitrary
 third-party files. The preparation step should record the source licence,
 checksum and transformation into the canonical overlay.
+
+Implementation update, 20 December 2026: Mullerthal is prepared as one map
+edition from the three official CC0 route features. The official loops remain
+separate tracks in the derived GPX; the five Extra Tours are intentionally out
+of scope. The prepared route is 112.6 km, uses a 10 km map corridor, and has
+reviewed named-summit and permanent-ice audits.
+
+Juliana has been source-audited but is not cleared for publication. The official
+270 km download is suitable for comparison, but its website does not state a
+redistribution licence. The current OpenStreetMap top-level relation expands to
+only about 161 km and is therefore not a complete ODbL substitute. Publication
+must wait for either explicit permission/licensing from the official publisher
+or a complete redistributable route source. Do not copy the official GPX into a
+public OpenBareMap download without that clearance.
 
 ### Wave 2: sectioned national routes
 

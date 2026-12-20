@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete 113 km Mullerthal Trail as three official loops around Echternach, Berdorf, M\u00fcllerthal, Beaufort and Larochette, with 10 km of offline topographic coverage on each side.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22417408,
+      "path": "releases/mullerthal-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f6a2f1b00fb40c38a295fba6464bf610a0283c637d8d449b416f7228e93f6617",
+      "validation": {
+        "empty_tile_count": 53,
+        "logical_tiles_sha256": "82b82326336df1bcf1919b8f7f097a6c485fd488c8a8c0e0e9c351fbb05115f3",
+        "tile_count": 567
+      }
+    },
+    "grid": {
+      "bytes": 225280,
+      "path": "releases/mullerthal-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "c2b50ba9ddc2cece1412f862b21e58dbd5e4af3f1dc7fb5507eb6dbd6765982e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d3140d3827462d06a34623d988ed3cb468ddb78cb66e92297c0eadc32d5a64c8",
+        "tile_count": 627
+      }
+    },
+    "hillshade": {
+      "bytes": 1675264,
+      "path": "releases/mullerthal-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a3dd8c2a1733890b9a8433c7ed6e7b7b52fcfe5e40bc9ef78e0c5b8f8808cf86",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "93b33249726dbdfb2b2c01422ae875d841e763931d7021d9a0ea856306c92d6b",
+        "tile_count": 58
+      }
+    },
+    "topography": {
+      "bytes": 6549504,
+      "path": "releases/mullerthal-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "259d13ec33612ac602b9ea3f78615444a25eefb173bae0ce4227836bbe1d1faa",
+      "validation": {
+        "empty_tile_count": 36094,
+        "logical_tiles_sha256": "b111bb5712e4c7d3cac34a06b01df094bb07e6ec5b31b4ac50516e8e36181032",
+        "tile_count": 39256
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6972416,
+    "path": "regions/mullerthal-trail/garmin/dist/OpenBareMap-Mullerthal-Trail.img",
+    "sha256": "f834dcedbb0ed8604e61c3cf0875ecc8f1f5675fe38fc074c0d70fceddec646a"
+  },
+  "geometryReport": {
+    "path": "build/mullerthal-trail-geometry/geometry-report.json",
+    "sha256": "2b40d9305f6d6971c0dcdb95b79c7cba8f6588f446dc13e47e3a907018a9d777"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13141149,
+    "footprintSHA256": "a96c5447ae70356193fbf3f84f8cb3fc73d402e10d0373c4f6a440c021f9e8ae",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/mullerthal-trail/luxembourg-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "639e95b466c2954f8ff97f2bdf49a4e0ab87193041ea966f3d00bf09077664d4",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/luxembourg-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 35570415,
+        "path": "regions/mullerthal-trail/android/OpenBareMap-Android.zip",
+        "sha256": "a7bcc9b77aed3365891f14bcb3c552d4dad7c9524aec2627e3dfb89ede975f54"
+      },
+      "checksumsSHA256": "56d3f37334812ef8696feba4e49fe6206a90e2d64b58a61711e7aa9094b6425a",
+      "manifestSHA256": "40ebba43fb6be9247a2d0593dcd0f1003af9b765b24c42587ffe7abc015717fb",
+      "path": "regions/mullerthal-trail/android",
+      "validationSHA256": "c2f77ff0de982105ac1e7a03942a888c82927b1e3c02ef621aece313db209076"
+    },
+    "ios": {
+      "checksumsSHA256": "6447979ccf9b211db3c257087a626a20ceb334ed2444c6bfb8313fc146280322",
+      "manifestSHA256": "e5615068203dbe0f6447695dfe844591785971a3920fb1e9fed3e07dce3af0f4",
+      "path": "regions/mullerthal-trail/ios",
+      "validationSHA256": "142cb50a188150495a0142b3ec892ac1d4a495623d3203e724785f0098fc1f56"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "mullerthal-trail",
+  "styleSHA256": "1e7f0b5f5a63f26beb06db948da7aaccb18da6014ca450c8b9dbd527244bc73e",
+  "terrainLockSHA256": "bef957330e6baf38447020553bf48f2a1724c8ae946e42377206fc5a0704ba83",
+  "validation": "validation.json"
+}

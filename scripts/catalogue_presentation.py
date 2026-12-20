@@ -128,6 +128,7 @@ COUNTRY_PRESENTATION = {
     'Ireland': ('🇮🇪', 'Ireland'),
     'Ireland & Northern Ireland': ('🇮🇪 🇬🇧', 'Ireland / United Kingdom'),
     'Italy': ('🇮🇹', 'Italy'),
+    'Luxembourg': ('🇱🇺', 'Luxembourg'),
     'Italy & Austria': ('🇮🇹 🇦🇹', 'Italy / Austria'),
     'Italy & Slovenia': ('🇮🇹 🇸🇮', 'Italy / Slovenia'),
     'Japan': ('🇯🇵', 'Japan'),
