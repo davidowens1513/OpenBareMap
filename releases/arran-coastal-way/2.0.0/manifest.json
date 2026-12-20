@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Arran Coastal Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4288512,
+      "path": "releases/arran-coastal-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "882889a9060859cdece06ce79448597cd503d03e4030aa2529d0bfa7f47cfdf0",
+      "validation": {
+        "empty_tile_count": 577,
+        "logical_tiles_sha256": "be3a142a546d58e8066d6397d029cbd17a21cbe57b3e37b9d912773b0d1a1833",
+        "tile_count": 1240
+      }
+    },
+    "grid": {
+      "bytes": 389120,
+      "path": "releases/arran-coastal-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "12128da41b8e9d6d46728829b9c2210087cbc1e176cb97e86eb392e8ccdb7976",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0b01f481a73c7248a266dfd220c7c81fcabc79ee47351ff2773941df8697212d",
+        "tile_count": 1214
+      }
+    },
+    "hillshade": {
+      "bytes": 1175552,
+      "path": "releases/arran-coastal-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a2beaa9c36d2348ffad90df3508e78787b89bf847f4ef6ff2c8559996385e634",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2a6d36f1f43dc7a2ad93862127ad22bb3ede24a88106f920a4c9e612225dd527",
+        "tile_count": 102
+      }
+    },
+    "topography": {
+      "bytes": 7573504,
+      "path": "releases/arran-coastal-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d20ded315ddd896f35407c5ecf25d58306153bde4a4af14c37b8faca7ffa6fd1",
+      "validation": {
+        "empty_tile_count": 42390,
+        "logical_tiles_sha256": "db1c7800752663333d65ddb20f322a1bc5a9b091eda005c818e9d176a660274e",
+        "tile_count": 45773
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 1996288,
+    "path": "regions/arran-coastal-way/garmin/dist/OpenBareMap-Arran-Coastal-Way.img",
+    "sha256": "97e8990aba7700aae2f1314ff668e9c9436abf8e8950544159ccad11f48b841f"
+  },
+  "geometryReport": {
+    "path": "build/arran-coastal-way-geometry/geometry-report.json",
+    "sha256": "7f75e41011a087c03efecd687ee879a45f0bc514d280ed64d4d7eeb354fdb299"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12601534,
+    "footprintSHA256": "6f4389a90a6fe74eb5ac46e034a59ea6dd99cc9d91963f82f35b361a1d178667",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/arran-coastal-way/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "0cc238cdfdc773457f53071fbeae80674aca467a0f88ccefc127530a23dd7907",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20342680,
+        "path": "regions/arran-coastal-way/android/OpenBareMap-Android.zip",
+        "sha256": "1c4d9c1fe37b5b9c2c431bd11343194f1baa60af2b17de6c2b0085d39b723f9d"
+      },
+      "checksumsSHA256": "481222b7f31a4cdd3d56b228783aecd7976e8f7f76c62551c3258a4a5ac2d4ca",
+      "manifestSHA256": "5e0c4cc2722a91a3604c413c6ae3bad0cf9dfd3d96168c65cc555ebb4bf698fd",
+      "path": "regions/arran-coastal-way/android",
+      "validationSHA256": "7ed2f9d1e8c5f4bd962c300d82dd12e696093e25264bc129404f7a9ef4acdf8f"
+    },
+    "ios": {
+      "checksumsSHA256": "79a59e74f835ef456ebf5c9a8b5b8b019b744161d7a9c9c57daa6322ca17fae8",
+      "manifestSHA256": "302c12a3850f6d3cabc1f806a599b3ee4b1493d1fcd2f5b1aa94428268d26443",
+      "path": "regions/arran-coastal-way/ios",
+      "validationSHA256": "16d1b31679cabdd506dd8eb2eacee0e3bdf080ca1f906155ffbc7022d03d0360"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "arran-coastal-way",
+  "styleSHA256": "6fd57cd524449c6abb9db925cce500bc1c0286b0fd6dae43740862a019030fef",
+  "terrainLockSHA256": "b88d49ffb1e788e295237a04ac013f6ecbdfb2e39f27816d061ef93a164f3e31",
+  "validation": "validation.json"
+}

@@ -1973,6 +1973,61 @@ the Ireland & British Isles group, coverage previews, sitemap and download
 statistics, deploy both Pages sites, push all three repositories, and clean
 temporary release inputs only after live verification.
 
+## Scotland and Ireland route expansion
+
+Ten standalone route-corridor editions implement the 20 December 2026 route
+audit: Kintyre Way, Arran Coastal Way, Loch Lomond & Cowal Way, Borders Abbeys
+Way, Romans and Reivers Route, Barrow Way, Royal Canal Way, Sligo Way, South
+Leinster Way and Blackwater Way. Each is a complete named route in one map and
+publishes one canonical GPX. All ten appear under Ireland & British Isles and
+Long Distance Walks. None belongs to Caminos, Islands or National Parks.
+
+The maps intentionally stand alone rather than forming a route set. In
+particular, the three western Scotland routes are useful neighbours but require
+ferry or road transfers and are not one formal continuous walk. Blackwater Way
+is retained as its formal parent route, recursively expanding the Avondhu and
+Duhallow relation members rather than inventing a connecting line.
+
+The route overlays use pinned OpenStreetMap relation families and the 9
+December 2026 Scotland and all-island Geofabrik extracts. Each map is clipped
+to a 10 km corridor around the mapped linework. The source record preserves
+relation versions, checksums, measured length, official scope and current
+warnings. South Leinster Way includes Sport Ireland's current closure notice
+for the Carrick-on-Suir–Piltown section; coastal, canal and river routes carry
+their relevant tide or temporary-diversion advice.
+
+Every edition enables glacier and permanent-snow processing and records both
+locked-source counts, including explicit zero results. Named mountains are
+audited and retained where the corridor contains them; the deliberately flat
+Barrow Way and Royal Canal Way do not require a summit feature. The standard
+hiking-route, track/path, natural-line, water-name, boundary and transport
+layers are included in mobile, Garmin and preview builds. Preview pages use the
+shared key with the named route overlay and the 10 km coverage boundary.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/stage_uk_ireland_route_expansion.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide --preflight
+python3 scripts/build_uk_ireland_route_expansion.py --sources-only --jobs 2
+PYTHONPATH=work/python python3 scripts/audit_catalogue_permanent_ice.py \
+  --output maintenance/permanent-ice-audit-2026-12-20.json
+python3 scripts/sync_permanent_ice_policy.py
+python3 scripts/build_uk_ireland_route_expansion.py --resume --jobs 2
+python3 scripts/stage_uk_ireland_route_expansion.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide
+python3 scripts/stage_uk_ireland_route_expansion.py \
+  --website-repo /path/to/AppsByOnzy-Website \
+  --worldwide-repo /path/to/BareGPS-Worldwide --publish-release
+```
+
+The coordinated publication pass uploads and reads back the ten mobile bundles,
+ten Garmin images, previews and ten GPX files; rebuilds both catalogues, the
+route manifest, area pages, sitemap and statistics routes; deploys the Pages
+sites and download-statistics Worker; imports the Worldwide fallback; and
+commits and pushes all three repositories.
+
 ## Iberian Camino expansion
 
 Nine route-corridor editions extend the Camino catalogue: Camino Finisterre and

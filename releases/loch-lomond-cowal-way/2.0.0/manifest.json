@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Loch Lomond & Cowal Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7962624,
+      "path": "releases/loch-lomond-cowal-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c63ab0408bfb1f6cdbe56cd5153a6ad497bdc99e8330c1b4fa4f06281d7377b0",
+      "validation": {
+        "empty_tile_count": 49,
+        "logical_tiles_sha256": "3df712db7a0b46968a21942d5d7aecf684de209c759c25501ad41b2e0e416965",
+        "tile_count": 1386
+      }
+    },
+    "grid": {
+      "bytes": 425984,
+      "path": "releases/loch-lomond-cowal-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "0f82a948eb79321e7e62440d9e8718068363c619f4341cbbb131db65e513f81e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0b31a2ee3caf88d50515e5b8d534149dad90c0786fd30e3f089d17616ea30e85",
+        "tile_count": 1344
+      }
+    },
+    "hillshade": {
+      "bytes": 2834432,
+      "path": "releases/loch-lomond-cowal-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8ca7e2ef8f7ef59783398924e75d3fc97177b3e6096c622d3c62cb751720d920",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e63fe319e019e51329acd112ebbb7a593b75e2feedf72588ec36c02eed038b7e",
+        "tile_count": 117
+      }
+    },
+    "topography": {
+      "bytes": 15646720,
+      "path": "releases/loch-lomond-cowal-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5888f4aa0671b7b27e1d95800cae6ddf7338ce7d89e4b22ea559c5331c2d9ca1",
+      "validation": {
+        "empty_tile_count": 57947,
+        "logical_tiles_sha256": "a152bee776c3e3b628531fb41aea3ed3477943abd7b7295933843e00cfa578a8",
+        "tile_count": 63052
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5249024,
+    "path": "regions/loch-lomond-cowal-way/garmin/dist/OpenBareMap-Loch-Lomond-Cowal-Way.img",
+    "sha256": "1d3ba61f31fc5802fc4bd1217b7dbfdbf651f7f834dbaf67d60cbb3b8a6ad289"
+  },
+  "geometryReport": {
+    "path": "build/loch-lomond-cowal-way-geometry/geometry-report.json",
+    "sha256": "d1f1c399cc236da251ab7406bd29a6fa53888c3cf95886080dc7e276a10b15e8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15346421,
+    "footprintSHA256": "f2195af81aad7fbb6261935473e8478274bcc07c47739b323d32cbaa35052991",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/loch-lomond-cowal-way/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "6cb2dbfeccc52b124a1cc20b0d4763ebf048b6e0c67193c78b5fc42c6e940baf",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 34889928,
+        "path": "regions/loch-lomond-cowal-way/android/OpenBareMap-Android.zip",
+        "sha256": "36c539ff4568afe331b57a5b845ceac43694e27b6cfbd5b560689921e69982b9"
+      },
+      "checksumsSHA256": "ca2185ed495a515ea3abf5e57416cda3fed6f19424f15f0f5484abd4c997caa5",
+      "manifestSHA256": "741996d63225f5361df78cef9c0a48b593f059e83337553a0686e8c33306d7bb",
+      "path": "regions/loch-lomond-cowal-way/android",
+      "validationSHA256": "4cbd3574efe2f813373d5eec9f09275491bad79342732070fce9c1bd8e807752"
+    },
+    "ios": {
+      "checksumsSHA256": "ce8a8397a34d7dd5b611f3ed21049ae0866e1dad41276b4455fa376644ce3c78",
+      "manifestSHA256": "a17930adffa8e4ec44aed7e17ea7235010be452479a5380801fdba5deb982106",
+      "path": "regions/loch-lomond-cowal-way/ios",
+      "validationSHA256": "f8748a3237e9de414c17fb7ee0a46012bdc0e4e3ce2a3d84ee54925a3eef5f79"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "loch-lomond-cowal-way",
+  "styleSHA256": "08ffabacb0941f772da8f9f5f85836dc29d17c3218df2a7c34b8f57d2ffbacaa",
+  "terrainLockSHA256": "a81b2374d0f692d8ee0d32a9a3db278ed6c3651a1a6905a5c19b3a30863c930e",
+  "validation": "validation.json"
+}

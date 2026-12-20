@@ -15,6 +15,7 @@ from regions import (BRITISH_LONG_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      GLOBAL_GAP_MAPS,
                      GR_PRIORITY_ROUTES, NEXT_GR_ROUTES, SPANISH_GRS,
                      IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
+                     UK_IRELAND_ROUTE_EXPANSION,
                      ITALIAN_ROUTE_TRAILS, SENTIERO_ITALIA,
                      NEXT_EUROPEAN_ROUTES,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
@@ -888,7 +889,8 @@ for _region in BRITISH_LONG_ROUTES:
         'route_label': _edition['routeOverlayLabel'],
     }
 
-for _region in IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS:
+for _region in (IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS +
+                UK_IRELAND_ROUTE_EXPANSION):
     _edition = profile(_region)
     _labels = [(key, 10 if index % 2 == 0 else -150, -12 if index % 2 == 0 else 24)
                for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]

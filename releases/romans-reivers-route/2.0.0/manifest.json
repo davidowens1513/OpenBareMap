@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Romans and Reivers Route, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9039872,
+      "path": "releases/romans-reivers-route/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c1e61b16b7f12faade2c40f0d50964e701a032f32fa98e67dee9c72851a0ff52",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "dfa02dcb1bde803599d11d4f3c7675adce9da3216d31a206cc951840fb24c01d",
+        "tile_count": 1300
+      }
+    },
+    "grid": {
+      "bytes": 385024,
+      "path": "releases/romans-reivers-route/2.0.0/maps/grid.mbtiles",
+      "sha256": "0e3dde2c00d5f5de12566c76d20578804df76378f381a33d7117220de53a24e1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "34405584aacca5a77fb44072e0fef30abcc23d567f7c8080856a85f29f531007",
+        "tile_count": 1266
+      }
+    },
+    "hillshade": {
+      "bytes": 2715648,
+      "path": "releases/romans-reivers-route/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8bb32559cd26a78da5773c980a1cea35c202a8c1bd9bc413236a5a47590928ae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f9d4f3144691c1e7883c73dfde2af1d583906c0bfbff02e58cefa1a627834fac",
+        "tile_count": 116
+      }
+    },
+    "topography": {
+      "bytes": 10260480,
+      "path": "releases/romans-reivers-route/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "dfb015202c9418bb60834bb664be980c400425890d85e55a0e78ebf9e1f67616",
+      "validation": {
+        "empty_tile_count": 42237,
+        "logical_tiles_sha256": "9e9be2c380b928932170c976ec928798932e6a2ea9f78b2ea33e738557a97c2b",
+        "tile_count": 46255
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5221376,
+    "path": "regions/romans-reivers-route/garmin/dist/OpenBareMap-Romans-Reivers-Route.img",
+    "sha256": "65920c1e5475bb5330a8bcc2cbad2d54365f22ec547ba251d77c69457d1160fb"
+  },
+  "geometryReport": {
+    "path": "build/romans-reivers-route-geometry/geometry-report.json",
+    "sha256": "564a84775475ee6d1e1e892b6c4430fe733e3f90135dd9f34d62b7f3d2bc4c36"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14510272,
+    "footprintSHA256": "4d1d65de33f73acbe1ea10e8d1534c79342cc101e3ea70ce8eab4802c65b0ee6",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/romans-reivers-route/scotland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "b673d43aedc46819b8a5ac8a4cea2b0055a55f833a41fbe0e74335a85740c0fd",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 27737168,
+        "path": "regions/romans-reivers-route/android/OpenBareMap-Android.zip",
+        "sha256": "503351bfd3b8f6fcd74a99101e83e024896270560fe1ec40df696ca6c18724a5"
+      },
+      "checksumsSHA256": "712cc1918392e7d5e7ebd3c097532308e0fe98bbed09fb5d30727620448c7c75",
+      "manifestSHA256": "8c1c3750b7b1be9f9eaa87c71868c9f1cc109675f251fa183d40257450a2c3db",
+      "path": "regions/romans-reivers-route/android",
+      "validationSHA256": "2f6e24f24cb57a90df5fba4e3861876821c82af54461f6d846ddc58b8de1a0f0"
+    },
+    "ios": {
+      "checksumsSHA256": "d1bac7e7f9bda73611d16e8b88f49950e4ca2fa4c97f43ee19f1b3885ff4a3af",
+      "manifestSHA256": "c0cb9e555d11d5cd1f8d64969688753c32b8a023199750a648c120668c0d1064",
+      "path": "regions/romans-reivers-route/ios",
+      "validationSHA256": "659727c9ad6f356e4db128a88f6a7807da7aea57a2e8eeb57b6aae110cf66d40"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "romans-reivers-route",
+  "styleSHA256": "fdcdd760f2354f98f65f635a722ff6457c7373e8ebabfaf70db4bc2e977674c4",
+  "terrainLockSHA256": "d412114cdff51d83862516ec14bc61802495fea99ebe4b414f3a4766330bd6c7",
+  "validation": "validation.json"
+}

@@ -67,6 +67,31 @@ ROUTE_WAYPOINTS = {
     'st-cuthberts-way': ('Melrose', 'St Boswells', 'Kirk Yetholm', 'Wooler', 'Lindisfarne'),
     'mourne-way': ('Newcastle', 'Tollymore Forest', 'Spelga', 'Rostrevor'),
     'national-famine-way': ('Strokestown', 'Clondra', 'Mullingar', 'Maynooth', 'Dublin'),
+    'kintyre-way': ('Tarbert', 'Carradale', 'Campbeltown', 'Southend', 'Machrihanish'),
+    'arran-coastal-way': ('Brodick', 'Lochranza', 'Blackwaterfoot', 'Whiting Bay'),
+    'loch-lomond-cowal-way': ('Portavadie', 'Tighnabruaich', 'Strachur', 'Arrochar', 'Inveruglas'),
+    'borders-abbeys-way': ('Kelso', 'Jedburgh', 'Hawick', 'Selkirk', 'Melrose'),
+    'romans-reivers-route': ('Ae', 'Beattock', 'Eskdalemuir', 'Hawick'),
+    'barrow-way': ('Robertstown', 'Rathangan', 'Athy', 'Carlow', 'St Mullins'),
+    'royal-canal-way': ('Dublin', 'Maynooth', 'Mullingar', 'Abbeyshrule', 'Cloondara'),
+    'sligo-way': ('Lough Talt', 'Collooney', 'Lough Gill', 'Dromahair'),
+    'south-leinster-way': ('Kildavin', 'Borris', 'Graiguenamanagh', 'Inistioge', 'Carrick-on-Suir'),
+    'blackwater-way': ('Clogheen', 'Fermoy', 'Mallow', 'Millstreet', 'Shrone'),
+}
+
+ROUTE_WARNINGS = {
+    'arran-coastal-way': (
+        'Some coastal sections are tidal or rough underfoot, so current '
+        'official route and tide advice should be checked before walking.'),
+    'barrow-way': (
+        'Canal and river works can cause temporary diversions; consult current '
+        'Sport Ireland and Waterways Ireland notices.'),
+    'royal-canal-way': (
+        'Waterways works can cause temporary diversions; consult current Sport '
+        'Ireland and Waterways Ireland notices.'),
+    'south-leinster-way': (
+        'Sport Ireland currently records a closure between Carrick-on-Suir and '
+        'Piltown; consult the current official notice before walking.'),
 }
 
 # Route character belongs to the walk, not to the packaging.  Multi-map routes share
@@ -138,6 +163,16 @@ ROUTE_CONTEXTS = {
     'st-cuthberts-way': 'This cross-border pilgrimage leaves Melrose, crosses the Eildon Hills and Cheviots, then reaches Lindisfarne by the tidal causeway across the sands.',
     'mourne-way': 'The Mourne Way crosses forest, open mountain country and high passes between Newcastle and Rostrevor, with the granite Mournes rising around much of the route.',
     'national-famine-way': 'Following the story of the 1847 emigrant walk from Strokestown, the route reaches the Shannon at Clondra and then accompanies the Royal Canal into Dublin.',
+    'kintyre-way': 'The route crosses the long Kintyre peninsula from Tarbert to Machrihanish, alternating between forest, open moor, sheltered lochs and Atlantic-facing coast.',
+    'arran-coastal-way': 'This circuit follows Arran’s shoreline through villages, beaches and rocky coastal passages, with the island’s high northern mountains forming a constant backdrop.',
+    'loch-lomond-cowal-way': 'The route links the quiet sea lochs and wooded hills of Cowal with Arrochar and Loch Lomond, crossing a succession of glens from Portavadie to Inveruglas.',
+    'borders-abbeys-way': 'A broad circuit through the Scottish Borders connects the ruined abbeys and river towns of Kelso, Jedburgh, Melrose and Dryburgh with quieter pastoral hills.',
+    'romans-reivers-route': 'Forest tracks, old drove roads and Border hills carry the route from Ae to Hawick through country shaped by Roman roads and the history of the reivers.',
+    'barrow-way': 'The way begins beside the Grand Canal before following the River Barrow south through a chain of historic towns, wooded banks and old navigation paths.',
+    'royal-canal-way': 'This largely level route accompanies the restored Royal Canal from Dublin through the Midlands to the Shannon at Cloondara, using long waterside towpaths.',
+    'sligo-way': 'The trail crosses south County Sligo from the Ox Mountains towards Lough Gill, combining forest tracks, upland moor and views of the distinctive northern hills.',
+    'south-leinster-way': 'The route crosses the southern Leinster uplands from Kildavin to Carrick-on-Suir through the Blackstairs, Brandon Hill and the wooded valleys of Kilkenny.',
+    'blackwater-way': 'Combining the Avondhu and Duhallow ways, this long traverse follows mountain foothills and the Blackwater country from Clogheen towards the Kerry border.',
     'west-highland-way': 'From the edge of Glasgow the path follows Loch Lomond, crosses Rannoch Moor and climbs through Glen Coe before entering Lochaber beneath Ben Nevis.',
     'john-muir-trail': 'The trail runs from Yosemite Valley to Mount Whitney through the high Sierra, crossing a succession of major passes and long wilderness stretches shared with the Pacific Crest Trail.',
     'tour-du-mont-blanc': 'The circuit encircles the Mont Blanc massif through France, Italy and Switzerland, crossing high cols between the valleys of Chamonix, Courmayeur and the Val Ferret.',
@@ -341,6 +376,16 @@ ROUTE_DETAILS = {
     'st-cuthberts-way': 'Dryburgh and the River Tweed lead into the Cheviots; beyond Wooler, the final crossing of the tidal sands to Holy Island gives the pilgrimage its unmistakable conclusion.',
     'mourne-way': 'Tollymore and Rostrevor forests frame the crossing, while views towards Slieve Donard, the central reservoirs and Carlingford Lough accompany the higher ground.',
     'national-famine-way': 'Bronze shoe sculptures and other memorial markers recall the 1,490 tenants who walked from Strokestown to Dublin before emigrating during the Great Famine.',
+    'kintyre-way': 'Skipness Castle, Carradale Bay, Campbeltown Loch and the coast around Southend divide the peninsula journey into distinct eastern, southern and Atlantic sections.',
+    'arran-coastal-way': 'Goat Fell and the northern ridges rise above the path, while Lochranza, the King’s Cave coast and Holy Isle provide the island circuit’s strongest landmarks.',
+    'loch-lomond-cowal-way': 'Kyles of Bute views, the wooded shore of Loch Eck and the Arrochar Alps lead gradually from the Firth of Clyde to the mountain edge of Loch Lomond.',
+    'borders-abbeys-way': 'The abbeys at Kelso, Jedburgh, Dryburgh and Melrose anchor the circuit, while the Tweed and Teviot valleys link the Border towns between them.',
+    'romans-reivers-route': 'The route passes the Moffat Hills and Eskdalemuir forest before entering Teviotdale, where old earthworks, drove roads and tower-house country reinforce its historical theme.',
+    'barrow-way': 'Locks, weirs and old mill towns accompany the walk through Athy, Carlow, Leighlinbridge and Graiguenamanagh before the wooded final reach to St Mullins.',
+    'royal-canal-way': 'Maynooth and Mullingar are the principal towns; farther west, the canal passes quieter bog and farmland before meeting the Shannon navigation at Cloondara.',
+    'sligo-way': 'Lough Talt, the Ox Mountains, Union Wood and the shores of Lough Gill create a varied eastbound route with views towards Knocknarea and Benbulben country.',
+    'south-leinster-way': 'The Blackstairs Mountains and Mount Leinster dominate the opening stages; the Barrow crossing and Brandon Hill precede the final approach to the Suir.',
+    'blackwater-way': 'The Knockmealdown foothills, the Blackwater valley, Mallow and the uplands around Millstreet mark the change from the Avondhu Way to the Duhallow Way.',
     'west-highland-way': 'Conic Hill, the rough eastern shore of Loch Lomond, the old military road across Rannoch Moor and the Devil’s Staircase are the route’s defining passages.',
     'john-muir-trail': 'Evolution Valley, Muir Pass, the Rae Lakes, Forester Pass and the final ascent of Whitney concentrate many of the Sierra Nevada’s best-known wilderness landscapes into one journey.',
     'tour-du-mont-blanc': 'Les Houches, Les Contamines, Courmayeur and Champex provide the principal valley stops, while the Col de la Seigne and Grand Col Ferret carry the route across national borders.',
@@ -942,7 +987,7 @@ def route_context(region, family, metadata, *, section=False):
     key = region if region in ROUTE_CONTEXTS else family
     overview = ROUTE_CONTEXTS.get(key) or inferred_context(region, metadata)
     detail = ROUTE_DETAILS.get(key) or ROUTE_DETAILS.get(family)
-    return ' '.join(filter(None, (overview, detail)))
+    return ' '.join(filter(None, (overview, detail, ROUTE_WARNINGS.get(region))))
 
 
 def corridor_sentence(key):

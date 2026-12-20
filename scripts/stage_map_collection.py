@@ -458,6 +458,9 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
         homepage.write_text(render_homepage(homepage, entries, countries, groups, count))
         apps.write_text(update_counts(apps.read_text(), PUBLIC_MAP_TOTAL, *APP_COUNT_PATTERNS))
         maps = standalone / 'maps'
+        route_gpx_path = ROOT / 'distribution/route-gpx-v1.json'
+        route_gpx = (json.loads(route_gpx_path.read_text())
+                     if route_gpx_path.is_file() else {'routes': {}, 'routeSets': {}})
         changed = [homepage, apps, maps / 'index.html', standalone / 'sitemap.xml']
         for region, downloads in entries.items():
             destination = maps / region
@@ -466,6 +469,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
             page.write_text(area_page(
                 region, downloads, countries, source_note(region),
                 catalogue_deferred=defer_app_catalogues,
+                route_gpx=route_gpx['routes'].get(region),
             ))
             coverage = destination / 'coverage.svg'
             if region in refresh_coverage:
@@ -491,10 +495,6 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
                 r'\s*<!-- map-memberships:start -->.*?<!-- map-memberships:end -->',
                 '', source, flags=re.S,
             )
-            source = re.sub(
-                r'href="\.\./area\.css(?:\?[^\"]*)?"',
-                'href="../area.css?v=20261208-map-set-links"', source,
-            )
             marker = '</div>'
             hero = source.find('<div class="hero-actions">')
             if hero == -1:
@@ -508,7 +508,8 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
             changed.append(page)
         update_directory(maps / 'index.html', countries, collection_groups(REGIONS))
         changed += render_explore_pages(standalone, REGIONS, countries)
-        changed += render_map_set_pages(standalone, REGIONS, countries)
+        changed += render_map_set_pages(
+            standalone, REGIONS, countries, route_gpx['routeSets'])
         update_sitemap(standalone / 'sitemap.xml', entries)
         validate_release(output, prepared)
         archives = [('openbaremap', 'openbaremap-pages.zip'), ('site', 'appsbyonzy-pages.zip')]

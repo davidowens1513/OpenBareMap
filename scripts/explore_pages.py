@@ -7,7 +7,8 @@ from area_groups import area_groups, groups_by_region
 from map_sets import map_set
 from national_park_routes import ROUTE_NATIONAL_PARKS, with_national_parks
 from regions import (IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
-                     UK_IRELAND_TRAILS, WESTERN_WAY, profile)
+                     UK_IRELAND_ROUTE_EXPANSION, UK_IRELAND_TRAILS,
+                     WESTERN_WAY, profile)
 from site_rails import openbaremap_footer, openbaremap_header
 
 
@@ -151,6 +152,7 @@ LONG_DISTANCE_WALKS = (
           if region not in WESTERN_WAY),
         set_entry('western-way'),
         *(item(region) for region in UK_IRELAND_NEXT_TRAILS),
+        *(item(region) for region in UK_IRELAND_ROUTE_EXPANSION),
         set_entry('wales-coast-path'),
         item('hadrians-wall-path'),
         item('coast-to-coast-path'),

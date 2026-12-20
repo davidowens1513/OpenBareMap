@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sligo Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12312576,
+      "path": "releases/sligo-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "8a467ee870d215c6191cb08881caaf7022c41589dc19359c6577126a085eb3ab",
+      "validation": {
+        "empty_tile_count": 47,
+        "logical_tiles_sha256": "9bb34a3d7f3e1c1c905448dcf331020ca02dce39e6018a253b07b1261ba6a75e",
+        "tile_count": 1104
+      }
+    },
+    "grid": {
+      "bytes": 331776,
+      "path": "releases/sligo-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "eecf5124547847687d56a359a6386860f77564c8c9688cde733e0af61a6d10da",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ac068f61957faeec8a2f933fa04133562d5c27acabacad083c6d881fb3c2740",
+        "tile_count": 1073
+      }
+    },
+    "hillshade": {
+      "bytes": 1908736,
+      "path": "releases/sligo-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f6f5ca55d5695a8a831a4f65c4aaa4f1aebef70a77c20b9da49d66403346461a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f106aa6b3cc7b984c1f86f0e9a840472a2cc2aa2283adb9e4cc3ce7de80b02ce",
+        "tile_count": 101
+      }
+    },
+    "topography": {
+      "bytes": 7270400,
+      "path": "releases/sligo-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8299b56b75499131e3f01974a896a762c2a21a772a08d9c2aa427720ef607ce3",
+      "validation": {
+        "empty_tile_count": 38699,
+        "logical_tiles_sha256": "196d5e9b5449bbdbee54472d3cc13416a318717d2b66c2687ece30cad3cd10c2",
+        "tile_count": 42295
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4755456,
+    "path": "regions/sligo-way/garmin/dist/OpenBareMap-Sligo-Way.img",
+    "sha256": "8f6ceee7c4e9b7e79711b5695639826fff784d5167b290f250d24a88d7612923"
+  },
+  "geometryReport": {
+    "path": "build/sligo-way-geometry/geometry-report.json",
+    "sha256": "c1d821bdfdc00c4a6a000e3962b318479e29574f92dfcaa6ed9b6e6f5dcdecbf"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12963781,
+    "footprintSHA256": "dae489dda67f9f0741539113aa82566bfb5842957efce1a74f16054250e7dcc7",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sligo-way/ireland-and-northern-ireland-261209.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-09T21:20:55Z",
+    "sha256": "71c6b8b94e67a340757424390d331eb0f1669618d02f47ae16b50929ed181215",
+    "snapshot_date": "2026-12-09",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261209.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 27939306,
+        "path": "regions/sligo-way/android/OpenBareMap-Android.zip",
+        "sha256": "a8511a85f9a2e4bdb9ca3f5c081a080b5a53ee182fe807c2e240e39fd308089b"
+      },
+      "checksumsSHA256": "ad50782332e20f6d7fb682c3749627c7375ea581214c29f4f75d1dd9e6cc0974",
+      "manifestSHA256": "ffa01bbad378ded4337851633dbeb6a8aa6f7db73726b9d2d9165762f39553ee",
+      "path": "regions/sligo-way/android",
+      "validationSHA256": "c2f89f83ebc39c4efc57df7caa87662a4498054e61c71f75d299fe6a83ad2a69"
+    },
+    "ios": {
+      "checksumsSHA256": "420130dcec3a900ba6fe2ae713c61b64084fab0f7eac1fdb5c1dca2e0f3b367c",
+      "manifestSHA256": "aeb67bc61d152abadc354163e9e05886227e91784a81d42b2d964ed450cd2beb",
+      "path": "regions/sligo-way/ios",
+      "validationSHA256": "3045b090fb0965c89ab89be41f3d588908ca5b90cbf02d471aab745e3461f2e6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sligo-way",
+  "styleSHA256": "a701350d4f480d2437eb1335a31fe4b85df94f221591fb5ac7582cb7c7c6203f",
+  "terrainLockSHA256": "63c7cae238283688032144456ca86c1b44992ebe982c89b7e135d201e2072fa8",
+  "validation": "validation.json"
+}
