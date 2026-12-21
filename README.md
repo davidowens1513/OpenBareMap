@@ -6,7 +6,7 @@ Related editions are also published as [map sets](https://openbaremap.com/sets/)
 
 OpenBareMap is an offline topographic map for hiking, available in **590 regional editions** across Europe, North and South America, Asia, Africa and Oceania. Each edition has **20 m contours**, its own source coverage, map databases and platform packages. Mobile bundles are integration components for apps using MapLibre Native. Garmin downloads are display-only maps; the public [Garmin compatibility guide](https://openbaremap.com/garmin-compatibility/) separates devices tested in use from related models expected to work.
 
-The website, direct downloads and both BareGPS Worldwide catalogues include all 590 editions. BareGPS Worldwide 2.0.2, which supports the expanded catalogue, was approved and released on 8 December 2026. The route-download manifest currently publishes 417 individual route GPX files and 53 complete route-set GPX files.
+The website, direct downloads and both BareGPS Worldwide catalogues include all 590 editions. BareGPS Worldwide 2.0.2, which supports the expanded catalogue, was approved and released on 8 December 2026. The route-download manifest currently publishes 435 individual route GPX files and 54 complete route-set GPX files.
 
 The [20 December 2026 route and GPX expansion audit](docs/route-gpx-expansion-audit-2026-12-20.md) identifies source-ready additions in Britain and Ireland and a phased continental European roadmap.
 
