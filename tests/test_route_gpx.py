@@ -19,7 +19,7 @@ class RouteGpxTests(unittest.TestCase):
     def test_route_inventory_matches_every_canonical_overlay(self):
         expected = tuple(region for region in REGIONS if has_route_overlay(profile(region)))
         self.assertEqual(ROUTE_REGIONS, expected)
-        self.assertEqual(len(ROUTE_REGIONS), 459)
+        self.assertEqual(len(ROUTE_REGIONS), 460)
         self.assertEqual(len(ROUTE_DOWNLOAD_SETS), 62)
         self.assertEqual(ROUTE_SETS, ROUTE_DOWNLOAD_SETS)
         self.assertTrue(all(

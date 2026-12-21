@@ -125,6 +125,7 @@ COUNTRY_PRESENTATION = {
     'Lithuania, Latvia & Estonia': ('🇱🇹 🇱🇻 🇪🇪', 'Lithuania / Latvia / Estonia'),
     'Greece': ('🇬🇷', 'Greece'),
     'Greenland': ('🇬🇱', 'Greenland'),
+    'Guatemala': ('🇬🇹', 'Guatemala'),
     'Hong Kong': ('🇭🇰', 'Hong Kong'),
     'Iceland': ('🇮🇸', 'Iceland'),
     'India': ('🇮🇳', 'India'),

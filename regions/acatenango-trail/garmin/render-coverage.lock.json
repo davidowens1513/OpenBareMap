@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -90.97309762589778,
+    14.410023920486276,
+    -90.77656383904593,
+    14.629908333429581
+  ],
+  "contextEnvelope": [
+    -90.97309762589778,
+    14.410023920486276,
+    -90.77656383904593,
+    14.629908333429581
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 10051,
+    "path": "regions/acatenango-trail/garmin/render-coverage.geojson",
+    "sha256": "7d8ac8990cac8bc9b4a6ea83a0892e9ce50e84a72570ff43479e77973a6bf9be"
+  },
+  "inputs": [
+    {
+      "path": "regions/acatenango-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "535cb23f88832d2154325f67703affdb0ad7524ea6f5f630e7c75e26f645e6eb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "camp": [
+      -90.871449,
+      14.495496
+    ],
+    "finish": [
+      -90.875709,
+      14.500685
+    ],
+    "start": [
+      -90.869855,
+      14.538178
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "acatenango-trail",
+  "transparentNativeMap": true
+}

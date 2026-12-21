@@ -202,7 +202,8 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
     if any(route.is_empty for _name, route in metric_routes):
         raise ValueError(f'{slug}: empty route geometry')
     lengths = {name: route.length / 1000 for name, route in metric_routes}
-    if any(length < 25 for length in lengths.values()):
+    minimum_length = spec.get('minimumRouteLengthKilometres', 25)
+    if any(length < minimum_length for length in lengths.values()):
         raise ValueError(f'{slug}: implausibly short route: {lengths}')
     metric_union = union_all([route for _name, route in metric_routes])
     corridor_metric = metric_union.buffer(BUFFER_METRES, quad_segs=16)
@@ -217,6 +218,8 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
         ('Outside map coverage', box(-180, -85, 180, 85).difference(corridor)),)))
     write(directory / 'park-boundary.geojson', {'type': 'FeatureCollection', 'features': []})
     def source_url(path):
+        if spec.get('routeSourceURL') and path.name == spec.get('routeSourceFilename'):
+            return spec['routeSourceURL']
         known = {
             GERMANY: 'https://download.geofabrik.de/europe/germany-latest.osm.pbf',
             SWITZERLAND: 'https://download.geofabrik.de/europe/switzerland-latest.osm.pbf',
@@ -252,8 +255,9 @@ def prepare(slug, spec, named_routes, relation_versions, source_paths):
         'coverageSquareKilometres': round(corridor_metric.area / 1e6, 1),
         'routeSHA256': digest(directory / 'trail-route.geojson'),
         'coverageSHA256': digest(directory / 'coverage.geojson'),
-        'note': ('The route overlay expands pinned OpenStreetMap relations. '
-                 'No straight route connectors are invented.'),
+        'note': spec.get('routeSourceNote', (
+            'The route overlay expands pinned OpenStreetMap relations. '
+            'No straight route connectors are invented.')),
     })
 
     longest = max(metric_routes, key=lambda row: row[1].length)[1]

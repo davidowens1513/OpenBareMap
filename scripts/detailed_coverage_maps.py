@@ -11,7 +11,7 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import (BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROUTES, EUROPE_ROADMAP_ROUTES,
+from regions import (ACATENANGO_RELEASE, BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROUTES, EUROPE_ROADMAP_ROUTES,
                      FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      GLOBAL_GAP_MAPS,
                      GR_PRIORITY_ROUTES, NEXT_GR_ROUTES, SPANISH_GRS,
@@ -1118,7 +1118,7 @@ for _region in GLOBAL_GAP_MAPS:
                  'scale': _scale}
     SPECS[_region] = _spec
 
-for _region in PILGRIMAGE_ROUTES_2026:
+for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE):
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32

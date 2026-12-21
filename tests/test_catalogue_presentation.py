@@ -59,6 +59,10 @@ class CataloguePresentationTest(unittest.TestCase):
             'Sorrento, Amalfi & Bay of Naples\n🇮🇹 Italy · Walking area',
         )
         self.assertEqual(
+            catalogue_title('acatenango-trail', 'Guatemala'),
+            'Acatenango Trail\n🇬🇹 Guatemala · Long-distance trail',
+        )
+        self.assertEqual(
             presented_location('Azores\n🇵🇹 Portugal · Islands'),
             '🇵🇹 Portugal',
         )
