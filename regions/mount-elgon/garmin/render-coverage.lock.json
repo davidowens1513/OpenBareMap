@@ -1,0 +1,57 @@
+{
+  "bounds": [
+    34.14982734870418,
+    0.7731929889123779,
+    34.88350834103416,
+    1.492127560130738
+  ],
+  "contextEnvelope": [
+    34.14982734870418,
+    0.7731929889123779,
+    34.88350834103416,
+    1.492127560130738
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 40090,
+    "path": "regions/mount-elgon/garmin/render-coverage.geojson",
+    "sha256": "9afa4543719529f2e4630d77777a47c31cb41235e12706e1a68aec4495e66f2f"
+  },
+  "inputs": [
+    {
+      "path": "regions/mount-elgon/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "ea24ddfcbdb48a1a459788351bffbbacf9d3943c60309a8c58458b378b28bfcf"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "budadiri": [
+      34.342,
+      1.174
+    ],
+    "chorlim": [
+      34.73,
+      1.096
+    ],
+    "koitoboss": [
+      34.746,
+      1.145
+    ],
+    "mbale": [
+      34.176,
+      1.081
+    ],
+    "sipi": [
+      34.379,
+      1.336
+    ],
+    "wagagai": [
+      34.543,
+      1.118
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "mount-elgon",
+  "transparentNativeMap": true
+}

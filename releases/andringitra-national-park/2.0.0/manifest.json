@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Andringitra National Park and its managed walking country, including Namoly, Andriampotsy, Diavolana, Pic Boby / Imarivolanitra, Tsaranoro and the eastern approaches. Madagascar National Parks\u2019 current circuit, guide and access arrangements remain authoritative.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1216512,
+      "path": "releases/andringitra-national-park/2.0.0/maps/basemap.mbtiles",
+      "sha256": "17961a00f099b47314698cb5bbabbb8a6dcbe887ed8fe26fdfbca5f27e7b2d89",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "73a2c6eb1fc20c80fac18a986efae6c28028b1ec9960384c03bd9905decd7e2b",
+        "tile_count": 457
+      }
+    },
+    "grid": {
+      "bytes": 200704,
+      "path": "releases/andringitra-national-park/2.0.0/maps/grid.mbtiles",
+      "sha256": "03ecfe9f0541be0ba0dc9bf871bada61faba9a7e34f5ab994c1798c23651a287",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "37f91d3fe28a1285890349bec6f637f5ec03222418b2d1d7859a572cb8cecded",
+        "tile_count": 470
+      }
+    },
+    "hillshade": {
+      "bytes": 1642496,
+      "path": "releases/andringitra-national-park/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cf16115cbfe59c75cbbd471fa7d06e0eb2a4ae5c2d5877efe99976e96efde222",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "abce4b37b0787766673500949a7c8126809063dedbe06b672e61631eb4957acd",
+        "tile_count": 41
+      }
+    },
+    "topography": {
+      "bytes": 12517376,
+      "path": "releases/andringitra-national-park/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8dcba8edb1b1d3194acd0d3b16a69b817ea098cd0c6086becee1d5c5b7d28a14",
+      "validation": {
+        "empty_tile_count": 25984,
+        "logical_tiles_sha256": "d285f7fe83c19e75a8c6f3a2245cd96333b837474bd685311406fac98ec411f4",
+        "tile_count": 28180
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3748352,
+    "path": "regions/andringitra-national-park/garmin/dist/OpenBareMap-Andringitra-National-Park.img",
+    "sha256": "de50493578079fddee65641a929940b086f16788f0f7e009fb796099b83ebb43"
+  },
+  "geometryReport": {
+    "path": "build/andringitra-national-park-geometry/geometry-report.json",
+    "sha256": "0940e00e119b76c57a648544b7fabad86bd9e9eb5bb3a2e82e9e49db33b9b52d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 867990,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/andringitra-national-park/madagascar-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "d17bc10776f1ab449971a74fc9bb8b791bbe18b5d3de8ffce1758441aab058ba",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/africa/madagascar/madagascar-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 20149545,
+        "path": "regions/andringitra-national-park/android/OpenBareMap-Android.zip",
+        "sha256": "bf4ad03c733847fc9153fde10ce70fb7ca98b3374793a05823e6c1ea4f09a1f8"
+      },
+      "checksumsSHA256": "61484a42fe391da53bdc23206042f9ed005cc8af3ab41f02853ac7563c6d0a55",
+      "manifestSHA256": "4233e1ebfa2f8387afad4daf08c904280022161d80611304f7f7f91481feb0dd",
+      "path": "regions/andringitra-national-park/android",
+      "validationSHA256": "1906ac5da012c56b51dd3ed60c91b59c7bd850f18176263096093a18c13a5480"
+    },
+    "ios": {
+      "checksumsSHA256": "9cc39cad000939f38d6c560b3f589e1ee85ac6953dd5b00f0f9d0290ca7179cf",
+      "manifestSHA256": "e38ee2f4345818e1c45bfc83677decd856c763f0c8fbffb689c8b592d8e7df79",
+      "path": "regions/andringitra-national-park/ios",
+      "validationSHA256": "ab7b48b0126453125ab5acb4b32583461e52b6989db546e386a9df1284091566"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "andringitra-national-park",
+  "styleSHA256": "eb1f6e30cdcce722d8a872edd7c9bec54dae03c239f5df29dccf298ed8b0f0ea",
+  "terrainLockSHA256": "420985f8ef861a7aa6dfafbbdcf83dcc968bfa17eb09061d0bbd538eacbe65c2",
+  "validation": "validation.json"
+}

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Kinabalu Park and its principal visitor approaches, including park headquarters, Timpohon Gate, Panalaban, Low\u2019s Peak, Mesilau, Kundasang and Poring. Mount Kinabalu climbing requires an official permit and licensed guide; current Sabah Parks rules control access.",
+  "datasets": {
+    "basemap": {
+      "bytes": 4526080,
+      "path": "releases/kinabalu-park/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0f0d118d3e3693157910a0c61c60004b4f5524dc43118848ea8073b7db4eb2ad",
+      "validation": {
+        "empty_tile_count": 90,
+        "logical_tiles_sha256": "de4d77c1e1e5dd741826688e624df9655a21b066df3301dbbfaf04026381ec82",
+        "tile_count": 874
+      }
+    },
+    "grid": {
+      "bytes": 335872,
+      "path": "releases/kinabalu-park/2.0.0/maps/grid.mbtiles",
+      "sha256": "4463f3a4591433122df1d3642454286cb7a030901b73b575a12c90dd32d0a909",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21d4dd21ae0faa36791496862ccdb207c6cb4037bcbcbdbb71a275c0f26e3a50",
+        "tile_count": 864
+      }
+    },
+    "hillshade": {
+      "bytes": 2985984,
+      "path": "releases/kinabalu-park/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4f92760b8f960e43e709a6ea203392b6abc212d909ccab72d48b05441bea2b0f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "535c4c423ac9cebc751178d96a837fc52427ee387a8ef7607d934dba13cb04e2",
+        "tile_count": 75
+      }
+    },
+    "topography": {
+      "bytes": 25927680,
+      "path": "releases/kinabalu-park/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6d081a7d99b71d138f813d37f6cc1ccc052c2f7f9bba80fda50cd93df1b41088",
+      "validation": {
+        "empty_tile_count": 19024,
+        "logical_tiles_sha256": "7da36d7bad28f31916dd5373ca61de96a5eb9789f2acdcc0b67d1891fc2a8fc8",
+        "tile_count": 21131
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8249344,
+    "path": "regions/kinabalu-park/garmin/dist/OpenBareMap-Kinabalu-Park.img",
+    "sha256": "e453d7872f15657994b7f2f177041292f927bdfce1dd11edd0c8c0b28c5bb292"
+  },
+  "geometryReport": {
+    "path": "build/kinabalu-park-geometry/geometry-report.json",
+    "sha256": "6d437643ac330a7960a90cc9e82921fac308ef0e41d2722628819ac875e7863f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4990990,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/kinabalu-park/malaysia-singapore-brunei-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "3b49da00be67f533fa3ddd1caa4974c5e406f2abfc1c3b399d7fedbdea83d63f",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei/malaysia-singapore-brunei-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 38505539,
+        "path": "regions/kinabalu-park/android/OpenBareMap-Android.zip",
+        "sha256": "316b1a305cdb957257f0c26c06e89a607696f6e5bcc0e11bd75c9fe649c7618d"
+      },
+      "checksumsSHA256": "3667657eeee6b65c4183c285a472e71e4c6ee5236de14c31f8ba229fe4855e44",
+      "manifestSHA256": "2786de3f7035fa3a1913dc20e451d0285b7607eec203478f12982b47d8b80c72",
+      "path": "regions/kinabalu-park/android",
+      "validationSHA256": "3dfa5ef284834a6bef045bf662684a47d4f09f8de683ed6c3414db0ebed92661"
+    },
+    "ios": {
+      "checksumsSHA256": "f67ae90dddfdbe1cba6261f0e4e15e897d21f42e8f9d9986f50a5e2f465b55a0",
+      "manifestSHA256": "8d3de39ae69470dba9245d2072dd02000a0a80fa6c446d98098b05e633c1f059",
+      "path": "regions/kinabalu-park/ios",
+      "validationSHA256": "d90fc132537a10eb5ce06657554b54a83a0e374ee738a077ae956236094617d2"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "kinabalu-park",
+  "styleSHA256": "af8f6534f5583f1fcb1c11e65bef0e1fad2df6bdbdd390c3591edc58d20605fb",
+  "terrainLockSHA256": "328a393dffe5e6fbe7097f3a4021a8cc00d2f1359cc77844b8c122bd8f1cfb26",
+  "validation": "validation.json"
+}

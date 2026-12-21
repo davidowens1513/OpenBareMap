@@ -175,7 +175,7 @@ class ExplorePagesTest(unittest.TestCase):
                        'pekoe-trail-1-hantana-udaweriya'):
             self.assertNotIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 89)
+        self.assertEqual(len(linked), 93)
 
     def test_national_park_route_cards_name_the_parks_the_route_crosses(self):
         entries = {

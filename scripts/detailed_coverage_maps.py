@@ -24,6 +24,7 @@ from regions import (ACATENANGO_RELEASE, BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROU
                      BENTON_MACKAYE_TRAIL, MOUNTAINS_TO_SEA_TRAIL,
                      NEXT_WORLDWIDE_REGIONAL_MAPS,
                      REGIONAL_MAPS_FIRST_SIX_NEW,
+                     REGIONAL_MAPS_SECOND_SIX_NEW,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING,
@@ -1140,7 +1141,8 @@ for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE,
         'route_label': _edition['routeOverlayLabel'],
     }
 
-for _region in (*NEXT_WORLDWIDE_REGIONAL_MAPS, *REGIONAL_MAPS_FIRST_SIX_NEW):
+for _region in (*NEXT_WORLDWIDE_REGIONAL_MAPS, *REGIONAL_MAPS_FIRST_SIX_NEW,
+                *REGIONAL_MAPS_SECOND_SIX_NEW):
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32
@@ -1156,6 +1158,26 @@ for _region in (*NEXT_WORLDWIDE_REGIONAL_MAPS, *REGIONAL_MAPS_FIRST_SIX_NEW):
         ],
         'road_refs': (), 'coast_only': True, 'scale': _scale,
     }
+
+# These compact parks have several named features within a few kilometres of
+# one another. Keep the labels individually reviewed rather than relying on the
+# alternating generic offsets used for more widely spaced regional maps.
+SPECS['kinabalu-park']['labels'] = [
+    ('kundasang', -75, 35), ('lows-peak', -135, -24),
+    ('mesilau', -90, -35), ('panalaban', -135, 53),
+    ('park-hq', 10, 34), ('poring', 10, -17),
+    ('timpohon', 10, -38),
+]
+SPECS['iztaccihuatl-popocatepetl']['labels'] = [
+    ('altzomoni', -125, -13), ('amecameca', -135, 28),
+    ('iztaccihuatl', 10, -18), ('la-joya', -135, 43),
+    ('paso-cortes', 10, 31), ('popocatepetl', -135, 28),
+]
+SPECS['andringitra-national-park']['labels'] = [
+    ('andriampotsy', 10, -30), ('diavolana', -135, 12),
+    ('morarano', 10, -18), ('namoly', -135, -18),
+    ('pic-boby', 10, 34), ('tsaranoro', -135, 28),
+]
 
 # The Dientes circuit starts and finishes in Puerto Williams; one label is
 # clearer than printing the same place twice.

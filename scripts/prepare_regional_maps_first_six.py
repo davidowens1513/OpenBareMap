@@ -20,6 +20,7 @@ from stage_mountain_editions import preview_url
 SNAPSHOT = '2026-12-20'
 WORK = ROOT / 'work/regional-maps-first-six'
 BOUNDARY_SOURCES = WORK / 'boundary-sources'
+SOURCE_CACHE = 'regional-maps-first-six-inputs'
 OSM_ATTRIBUTION = 'OpenStreetMap contributors, ODbL'
 GLYPHS = (
     'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
@@ -173,20 +174,26 @@ def metric_crs(geometry):
     return zone, f'EPSG:{32700 + zone if south else 32600 + zone}'
 
 
-def boundary_geometry(slug, relation):
+def boundary_geometry(slug, spec):
     source_path = BOUNDARY_SOURCES / f'{slug}.json'
     rows = json.loads(source_path.read_text())
-    if (len(rows) != 1 or rows[0].get('osm_type') != 'relation'
-            or rows[0].get('osm_id') != relation):
+    objects = spec.get('osmObjects') or [('relation', spec['relation'])]
+    expected = {(kind, identifier) for kind, identifier in objects}
+    actual = {(row.get('osm_type'), row.get('osm_id')) for row in rows}
+    if len(rows) != len(objects) or actual != expected:
         raise ValueError(f'{slug}: unexpected boundary response')
-    geometry = shape(rows[0]['geojson'])
+    geometries = [shape(row['geojson']) for row in rows]
+    if any(geometry.geom_type not in {'Polygon', 'MultiPolygon'}
+           for geometry in geometries):
+        raise ValueError(f'{slug}: boundary is not polygonal')
+    geometry = union_all(geometries)
     if geometry.geom_type not in {'Polygon', 'MultiPolygon'}:
         raise ValueError(f'{slug}: boundary is not polygonal')
     return geometry, source_path
 
 
 def prepare_area(slug, spec):
-    focus, source_path = boundary_geometry(slug, spec['relation'])
+    focus, source_path = boundary_geometry(slug, spec)
     zone, crs = metric_crs(focus)
     project = Transformer.from_crs(4326, crs, always_xy=True).transform
     unproject = Transformer.from_crs(crs, 4326, always_xy=True).transform
@@ -214,11 +221,16 @@ def prepare_area(slug, spec):
     }
     for name, content in files.items():
         write(directory / name, content)
+    objects = spec.get('osmObjects') or [('relation', spec['relation'])]
+    osm_ids = ','.join(('R' if kind == 'relation' else 'W') + str(identifier)
+                       for kind, identifier in objects)
     write(directory / 'boundary-source.json', {
         'source': ('https://nominatim.openstreetmap.org/lookup?osm_ids='
-                   f'R{spec["relation"]}&format=jsonv2&polygon_geojson=1'),
-        'sourceKind': 'osm-protected-area-relation',
-        'relationId': spec['relation'], 'sourceSHA256': digest(source_path),
+                   f'{osm_ids}&format=jsonv2&polygon_geojson=1'),
+        'sourceKind': 'osm-protected-area-object',
+        'osmObjects': [{'type': kind, 'id': identifier}
+                       for kind, identifier in objects],
+        'sourceSHA256': digest(source_path),
         'attribution': OSM_ATTRIBUTION, 'reference': spec['reference'],
         'note': ('Protected-area relation geometry retrieved through Nominatim. '
                  'The coverage is a regional footprint, not a route overlay.'),
@@ -235,8 +247,8 @@ def prepare_area(slug, spec):
         'family': spec['family'], 'zone': zone, 'bounds': list(coverage.bounds),
         'date': SNAPSHOT, 'sources': list(source['sources']),
         'base': source['base'], 'overrides': source['overrides'],
-        'cache': 'regional-maps-first-six-inputs',
-        'terrain_cache': 'regional-maps-first-six-inputs',
+        'cache': SOURCE_CACHE,
+        'terrain_cache': SOURCE_CACHE,
         'language': source['language'], 'glyphs': spec.get('glyphs', GLYPHS),
         'coverage': spec['coverage'], 'destinations': spec['destinations'],
         'inspection': [], 'ice': True,

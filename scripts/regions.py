@@ -296,6 +296,10 @@ REGIONAL_MAPS_FIRST_SIX_NEW = (
     'langtang-gosainkunda-helambu', 'yushan-national-park',
     'mount-rinjani-lombok',
 )
+REGIONAL_MAPS_SECOND_SIX_NEW = (
+    'mount-elgon', 'kinabalu-park',
+    'iztaccihuatl-popocatepetl', 'andringitra-national-park',
+)
 COLORADO_TRAIL = (
     'colorado-trail-1-waterton-canyon-twin-lakes',
     'colorado-trail-2-collegiate-routes',
@@ -1080,7 +1084,7 @@ PERMANENT_ICE_POLICIES = {
             'Sambuco polygon (OSM way 1066223941) was excluded.'),
     },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + UK_IRELAND_ROUTE_EXPANSION + EUROPE_COMPACT_ROUTES + EUROPE_ROADMAP_ROUTES + NEXT_ROUTE_PROGRAMME + NEXT_ROUTE_WAVE + ACATENANGO_RELEASE + NORTH_AMERICAN_ROUTE_WAVE + WORLDWIDE_ROUTE_WAVE + NEXT_WORLDWIDE_ROUTE_WAVE + REGIONAL_MAPS_FIRST_SIX_NEW + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + FLORIDA_ICE_AGE_TRAILS + THREE_MAJOR_TRAILS + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS + PILGRIMAGE_ROUTES_2026
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + UK_IRELAND_ROUTE_EXPANSION + EUROPE_COMPACT_ROUTES + EUROPE_ROADMAP_ROUTES + NEXT_ROUTE_PROGRAMME + NEXT_ROUTE_WAVE + ACATENANGO_RELEASE + NORTH_AMERICAN_ROUTE_WAVE + WORLDWIDE_ROUTE_WAVE + NEXT_WORLDWIDE_ROUTE_WAVE + REGIONAL_MAPS_FIRST_SIX_NEW + REGIONAL_MAPS_SECOND_SIX_NEW + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + FLORIDA_ICE_AGE_TRAILS + THREE_MAJOR_TRAILS + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS + PILGRIMAGE_ROUTES_2026
 
 
 def clips_to_coverage(edition):
@@ -1109,6 +1113,8 @@ def profile(region='ireland'):
     if region in NEXT_WORLDWIDE_ROUTE_WAVE:
         edition['requireSummitFeatures'] = edition.get('requireSummitFeatures', False)
     if region in REGIONAL_MAPS_FIRST_SIX_NEW:
+        edition['requireSummitFeatures'] = edition.get('requireSummitFeatures', True)
+    if region in REGIONAL_MAPS_SECOND_SIX_NEW:
         edition['requireSummitFeatures'] = edition.get('requireSummitFeatures', True)
     if region in FAMOUS_COMPLEX_NINE:
         edition['requireSummitFeatures'] = True

@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Iztacc\u00edhuatl\u2013Popocat\u00e9petl National Park, including Paso de Cort\u00e9s, La Joya, Altzomoni, Iztacc\u00edhuatl and the principal authorised visitor approaches. The map does not present an ascent of active Popocat\u00e9petl; CONANP reservations, closures and CENAPRED volcanic safety restrictions remain authoritative.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8294400,
+      "path": "releases/iztaccihuatl-popocatepetl/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0b3843429f2db9e65b7ec563c7211bf0f61826b46374dfe4f78431c6bab38e16",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7fd806c1987520651d7ff016d35a3bd5e25cab7fb45f7bd670f560b76239f8d1",
+        "tile_count": 726
+      }
+    },
+    "grid": {
+      "bytes": 282624,
+      "path": "releases/iztaccihuatl-popocatepetl/2.0.0/maps/grid.mbtiles",
+      "sha256": "6edbe89a8ec6382595ead17a3eb9ce3378d28c27ffa5d0c3f79c3e2ee29110d6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "172dbe88a0dfdaac279ab1256daaf0fd51c57c7f20deb2c4fff676196e768055",
+        "tile_count": 717
+      }
+    },
+    "hillshade": {
+      "bytes": 2256896,
+      "path": "releases/iztaccihuatl-popocatepetl/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3ccb38326fc847c0ed012256c29782be3f71648493c5dca318179f3dfd12c837",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ef035a0353a0976edce389d95d21e8310d674cc9f84a7909d668b86f2588d486",
+        "tile_count": 67
+      }
+    },
+    "topography": {
+      "bytes": 14471168,
+      "path": "releases/iztaccihuatl-popocatepetl/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "09175141d9b099e81d2bc2139ac860e9da519672dc1357922f3a10a9e6f708b3",
+      "validation": {
+        "empty_tile_count": 32695,
+        "logical_tiles_sha256": "29e796901bbac03d9c847f601850a5d1464b401d2d8f915229a06970c3b451c9",
+        "tile_count": 35687
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6455296,
+    "path": "regions/iztaccihuatl-popocatepetl/garmin/dist/OpenBareMap-Iztaccihuatl-Popocatepetl.img",
+    "sha256": "05d826549df97578c4617fee0c152aa7e9b49635809fcd0b2b4789c815f614af"
+  },
+  "geometryReport": {
+    "path": "build/iztaccihuatl-popocatepetl-geometry/geometry-report.json",
+    "sha256": "56f028d85561577426571df0989b4bb9cea0ceb79059d198b5bb1015e198b1c4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16676546,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/iztaccihuatl-popocatepetl/mexico-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "90b17ca7cfa2003f3296f35be041f0a0e5633cc9b0fb5f0ff6a3ce7579a31c6f",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/mexico/mexico-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 30103626,
+        "path": "regions/iztaccihuatl-popocatepetl/android/OpenBareMap-Android.zip",
+        "sha256": "623db6acfe11275648ee81fb00d77b82e4fb85e9f2c57927c90831f1b96d7323"
+      },
+      "checksumsSHA256": "0f6e3c89b07229d5f42e62cba50883d886a9aee8a8ec6793b3a3ddfeabedc23c",
+      "manifestSHA256": "09663a63b901b94eec81c4fda09f727ccfccd744b57bb5c403bac05ea75e9427",
+      "path": "regions/iztaccihuatl-popocatepetl/android",
+      "validationSHA256": "6db379c158b17baf088f4e3b9f118ce585281b1014daa1988cbb586c5dac9bb4"
+    },
+    "ios": {
+      "checksumsSHA256": "25cab71fd396d51da9dff60d1797889a4f6f6de57f74e16aa1ef4eff00d1c5df",
+      "manifestSHA256": "6676b09fe35af58c6e6ebd3f195f04d4edead82d3e3086b643bf172a21d5ad08",
+      "path": "regions/iztaccihuatl-popocatepetl/ios",
+      "validationSHA256": "b5c08e978a92ce0077477b7824014540b6f5f756fdb7deee48288c3ea0bd11ec"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "iztaccihuatl-popocatepetl",
+  "styleSHA256": "808fbd144e3fb26d844b14db4e3e7b30139a3fc3be301a81902e829029c2c5a5",
+  "terrainLockSHA256": "894f0006cf0857e585ddd63b346ad0c302a2a157bd5deaba38e55506ccfb1304",
+  "validation": "validation.json"
+}

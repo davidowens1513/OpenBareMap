@@ -413,12 +413,14 @@ NATIONAL_PARKS = (
         'chapada-diamantina', 'serra-dos-orgaos',
         'el-cocuy-national-park',
         'los-nevados-cocora', 'nahuel-huapi-bariloche',
+        'iztaccihuatl-popocatepetl',
     ))),
     ('Africa & Asia', tuple(item(region) for region in (
         'high-atlas-toubkal', 'kilimanjaro', 'cape-peninsula', 'mount-kenya',
         'nepal-everest', 'mount-fuji-five-lakes', 'simien-mountains',
         'rwenzori-mountains', 'langtang-gosainkunda-helambu',
         'yushan-national-park', 'mount-rinjani-lombok',
+        'mount-elgon', 'kinabalu-park', 'andringitra-national-park',
     ))),
     ('Oceania', tuple(
         park_item(region) if region in ROUTE_NATIONAL_PARKS else item(region)

@@ -40,8 +40,11 @@ public class CheckRegionalBackgrounds {
   boolean firstSixRegional=Set.of("los-nevados-cocora","nahuel-huapi-bariloche",
    "langtang-gosainkunda-helambu","yushan-national-park",
    "mount-rinjani-lombok").contains(region);
+  boolean secondSixRegional=Set.of("mount-elgon","kinabalu-park",
+   "iztaccihuatl-popocatepetl","andringitra-national-park").contains(region);
   return roadmap||nextProgramme||nextWave||region.equals("acatenango-trail")
-   ||northAmericanWave||worldwideWave||nextWorldwideWave||firstSixRegional;
+   ||northAmericanWave||worldwideWave||nextWorldwideWave||firstSixRegional
+   ||secondSixRegional;
  }
  public static void main(String[] args) throws Exception {
   if(args.length!=2)throw new IllegalArgumentException("region image");
