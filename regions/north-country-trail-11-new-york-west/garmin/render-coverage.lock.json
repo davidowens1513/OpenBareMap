@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -79.01868378846177,
+    41.907944625201836,
+    -75.32688968996067,
+    43.31603653781035
+  ],
+  "contextEnvelope": [
+    -79.01868378846177,
+    41.907944625201836,
+    -75.32688968996067,
+    43.31603653781035
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 130433,
+    "path": "regions/north-country-trail-11-new-york-west/garmin/render-coverage.geojson",
+    "sha256": "6d7d896b0384262519b93c210eea5fb861747b4f630cb73868ce040591eff4cc"
+  },
+  "inputs": [
+    {
+      "path": "regions/north-country-trail-11-new-york-west/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d44c1b8de48a8ea5487ceb6afa98fd7d03634933ef710319ba2c88856d3d3365"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -75.4574013,
+      43.210691999999995
+    ],
+    "start": [
+      -78.89800031636933,
+      41.998000307381965
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "north-country-trail-11-new-york-west",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "International Appalachian Trail 1/4 Maine, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6959104,
+      "path": "releases/international-appalachian-trail-1-maine/2.0.0/maps/basemap.mbtiles",
+      "sha256": "def4fbd79357d67182708ba3a0f318b9184eb3867bf8ff79348222e8a1711922",
+      "validation": {
+        "empty_tile_count": 271,
+        "logical_tiles_sha256": "61a6aa9eb14d8574fb7bbc52400602cdcdeacbf53369161cfdc521592a4205be",
+        "tile_count": 2370
+      }
+    },
+    "grid": {
+      "bytes": 774144,
+      "path": "releases/international-appalachian-trail-1-maine/2.0.0/maps/grid.mbtiles",
+      "sha256": "f7b6fb1551008311cce63a7612120e6d05114769661a6f8fa0166683a865c281",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5fe8cbdb86145683863368ebe74d72e9a0dcfec1fd5b3c130cce060e7987593d",
+        "tile_count": 2314
+      }
+    },
+    "hillshade": {
+      "bytes": 5550080,
+      "path": "releases/international-appalachian-trail-1-maine/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6671a509571824df2f1e50b80905beba065cc9a2defa3f469d6f8de6b3995747",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b2358ea3857a142bbcc36f71aa7cca30156fac9715659701f72d849ca9485213",
+        "tile_count": 215
+      }
+    },
+    "topography": {
+      "bytes": 16445440,
+      "path": "releases/international-appalachian-trail-1-maine/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5d1cdaed4d04b61113db3672290e3cfb86d6c494b645eb1681ae049d647350a8",
+      "validation": {
+        "empty_tile_count": 53498,
+        "logical_tiles_sha256": "8d4254467a0dd04414b2088ee969c015ad45d5b0e39e1af80f15ba69dcd6aa4c",
+        "tile_count": 59592
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11200512,
+    "path": "regions/international-appalachian-trail-1-maine/garmin/dist/OpenBareMap-International-Appalachian-Trail-1-Maine.img",
+    "sha256": "6db6525887ad852c61e4fae03c40de9511d5d8f99d39de7fdfaddfbcfd796abb"
+  },
+  "geometryReport": {
+    "path": "build/international-appalachian-trail-1-maine-geometry/geometry-report.json",
+    "sha256": "6ce9af72ad0c3d0a278acb8608081fe3ff625bb380faf34c5ec8eb740ba0d6a0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4004313,
+    "footprintSHA256": "63e49420dfbc369cc94380e833f24b81912f5a2d9ad69902ee6b072546b9eb83",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/international-appalachian-trail-1-maine/maine-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "924ee60f75900adb3fea1a1ccc821a0adfc0b3575d029f1a32f6398ffeedb5dd",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/maine-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 35932211,
+        "path": "regions/international-appalachian-trail-1-maine/android/OpenBareMap-Android.zip",
+        "sha256": "4c64db0be4deb879355ed5cbc52c75fe448b4d61bfc9266b5fcbd74816bdea36"
+      },
+      "checksumsSHA256": "7a560951127956fa00a315812fb46cb1c5f66770ae086c27ae15a50784153a2a",
+      "manifestSHA256": "e6b6942c9265761c0975dd8d3bd35ec24fe71d086578effadae825244e4e50ff",
+      "path": "regions/international-appalachian-trail-1-maine/android",
+      "validationSHA256": "5e9bd41e54e95aee88471d3dbc2047e6b69dc23f0f0c9fcf96629387dfa59a7f"
+    },
+    "ios": {
+      "checksumsSHA256": "1801ad29b8413775dce2b240b32f0dfc9cda390c635c623ffbeb55c85f5a653d",
+      "manifestSHA256": "57f1f7d39a2ed13d4f908943026c6aa6c69e5c3405e234ac537be8e0cf36c050",
+      "path": "regions/international-appalachian-trail-1-maine/ios",
+      "validationSHA256": "845e935e8ef66e7e042dc9531b1af74fe3ad245ad10eade3be7bc382248f8bab"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "international-appalachian-trail-1-maine",
+  "styleSHA256": "6df05189d22c8569b186e5f3538c79d8b1efb95e712e8b0402ef758602815e53",
+  "terrainLockSHA256": "f2b5089f849ec0a29fc81fd5efe2b6e54455f928572a87b772919e463551fe3b",
+  "validation": "validation.json"
+}

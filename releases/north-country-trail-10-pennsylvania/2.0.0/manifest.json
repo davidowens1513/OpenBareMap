@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 10/13 Pennsylvania, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18989056,
+      "path": "releases/north-country-trail-10-pennsylvania/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ddc9c4171f472f345a7aa13b37bbea4c0516d5759cde6f0b7a6440205d84c288",
+      "validation": {
+        "empty_tile_count": 27,
+        "logical_tiles_sha256": "76064085a496aad27b7a2752ff3a96c8160af7fc3ebbe641649e8c5912b8cc41",
+        "tile_count": 2806
+      }
+    },
+    "grid": {
+      "bytes": 987136,
+      "path": "releases/north-country-trail-10-pennsylvania/2.0.0/maps/grid.mbtiles",
+      "sha256": "cb2f992adda511e0a8f7464d85af7eff0a414b93c1037708e285ce8665111576",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3d9830caeb007e076a862acea795f91265b4d74f1539d0ec8fca126cf5b23e08",
+        "tile_count": 2786
+      }
+    },
+    "hillshade": {
+      "bytes": 7991296,
+      "path": "releases/north-country-trail-10-pennsylvania/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cd8a4f452702c88f08c4b0502c381d2129de5e0a03a6ab7c9e9b6813842d1abb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "fad1640459be52cfc75bee567a47b1fabc9bd8077db1e9fc3c0c04dbc103f989",
+        "tile_count": 253
+      }
+    },
+    "topography": {
+      "bytes": 28200960,
+      "path": "releases/north-country-trail-10-pennsylvania/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "340a3e87bcc4794557fb2c036fa30d066277c2e463cc89fad46f6bcdc1177a3d",
+      "validation": {
+        "empty_tile_count": 84398,
+        "logical_tiles_sha256": "931b1be886b7d6ad46bb4a084bf7d8d515fbe3d62d2ab096d66025f61f5ccdee",
+        "tile_count": 92926
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17956864,
+    "path": "regions/north-country-trail-10-pennsylvania/garmin/dist/OpenBareMap-North-Country-Trail-10-Pennsylvania.img",
+    "sha256": "cd9086975409b3c05e019678f2c3540570c300f1105c2e74846e6a273cad2410"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-10-pennsylvania-geometry/geometry-report.json",
+    "sha256": "952a96f388a132144245d8c170adb0469d6bdf123377a04815fede19e0fed042"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9728602,
+    "footprintSHA256": "c889846efac16df2f9ab51d7a51f136793089c3a79b71ab9eeab17b2b5710889",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-10-pennsylvania/pennsylvania-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "8440aef7e7387e2fdb5c65042657c515a8a2fe4b6724df153a8b81f6b3fa1661",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/pennsylvania-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 62230215,
+        "path": "regions/north-country-trail-10-pennsylvania/android/OpenBareMap-Android.zip",
+        "sha256": "ef8021c390b9373e549ce74e975493d7ace5a0e561a50be2a1e3aa75306cff11"
+      },
+      "checksumsSHA256": "b77424879cc98cc589e1125ee59c43e2361191eb4c2864bbcc5cfafe39fcb84f",
+      "manifestSHA256": "05ef0a5858a883c031397c49113416a4264ad69bfbab2b4f812fd61051698d2a",
+      "path": "regions/north-country-trail-10-pennsylvania/android",
+      "validationSHA256": "e8d6cf874bceaa252e32ef7f523cc3e73320b79a760f80759b835aee56dd235f"
+    },
+    "ios": {
+      "checksumsSHA256": "f2889183db33f7f607411603698341c1148c10bc04e69f06edbb1b28f227cd17",
+      "manifestSHA256": "773677aa30d8159e513d67d8696f0ab04b7adbb2d21cf8a4f5e73fcfacaaa0f9",
+      "path": "regions/north-country-trail-10-pennsylvania/ios",
+      "validationSHA256": "fd88f642008353fcf470e76c2a2fba13aec5b238e592b3a8df2f58996d46a809"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-10-pennsylvania",
+  "styleSHA256": "13cac3b9a915a39613243e7ecd638ceed5ce2cf30dd9aa1a9d2f6c04e294415c",
+  "terrainLockSHA256": "1cef3034ae0feb799072300339d235db20638f4ab0127f3622ed40905309470c",
+  "validation": "validation.json"
+}

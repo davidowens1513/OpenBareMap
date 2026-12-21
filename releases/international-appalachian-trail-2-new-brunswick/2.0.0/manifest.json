@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "International Appalachian Trail 2/4 New Brunswick, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9822208,
+      "path": "releases/international-appalachian-trail-2-new-brunswick/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b6ac2e0b136bfc1be86607ba0f83036d7003b278dccbb7df54ec7b76b43bf415",
+      "validation": {
+        "empty_tile_count": 73,
+        "logical_tiles_sha256": "517f92764dc5c2c484347d8b968c0add4a4c8cac348d9a2bdcb4a8a82a3624c1",
+        "tile_count": 2887
+      }
+    },
+    "grid": {
+      "bytes": 966656,
+      "path": "releases/international-appalachian-trail-2-new-brunswick/2.0.0/maps/grid.mbtiles",
+      "sha256": "7a65ee4ed2d85aeb7d3b2f836860ace811dcc6af45d5829697ed2ea0e75425a1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6a848dca387f07708f89483d667069def66410f01eb473c5b29ad6fba86f2063",
+        "tile_count": 2873
+      }
+    },
+    "hillshade": {
+      "bytes": 7303168,
+      "path": "releases/international-appalachian-trail-2-new-brunswick/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5bf7ba013fb23ab3bdd34fd524f94fcf7738b0fcbab10a75ec0c1768e8f6911f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9b55fb2cbb305b6e2c17d8a242e8573cf4ac4288f8556264a4a811e24598775f",
+        "tile_count": 244
+      }
+    },
+    "topography": {
+      "bytes": 22032384,
+      "path": "releases/international-appalachian-trail-2-new-brunswick/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1af82114f24a1136812167cab8148b525d7c0c6014cbaaaabf24c41985503089",
+      "validation": {
+        "empty_tile_count": 66235,
+        "logical_tiles_sha256": "2fe226899fd05de074bef358a1e3910faac4529ce902116fb45f460d049da6c7",
+        "tile_count": 73536
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13754368,
+    "path": "regions/international-appalachian-trail-2-new-brunswick/garmin/dist/OpenBareMap-International-Appalachian-Trail-2-New-Brunswick.img",
+    "sha256": "d3256c3e6ff88b1a233204cac96ef6d426d8f1a600e1becc9db445c2f70c2ae7"
+  },
+  "geometryReport": {
+    "path": "build/international-appalachian-trail-2-new-brunswick-geometry/geometry-report.json",
+    "sha256": "dff65738dff5e0b8c2bed87aba75237e517cb1700e9f005a9197c6255d514a12"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 4910302,
+    "footprintSHA256": "320abcf65dc585a0157d00226b6290ffb79ded4de94e55ca058c4fd54a4da6a1",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/international-appalachian-trail-2-new-brunswick/new-brunswick-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "0a23a0a2a02d53227594ee764299161945f7dc4dd06dc9d776b636aa74a278a9",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/canada/new-brunswick-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 45868609,
+        "path": "regions/international-appalachian-trail-2-new-brunswick/android/OpenBareMap-Android.zip",
+        "sha256": "5157e96c80ecd50efae133696df282e337668368a1dbb7a668fc9f31ce1c4d2c"
+      },
+      "checksumsSHA256": "7df4507dc2b4261fa30925828efd3aafd246c73e31123c0c490dfe80281a4016",
+      "manifestSHA256": "d390450e0b70685b9c9684f1a37b1fb96d11175583bcbed9fde74863e27ad29b",
+      "path": "regions/international-appalachian-trail-2-new-brunswick/android",
+      "validationSHA256": "681aa8d5c36a3f41ac9f8dce0db7bdcd0d936b83fe5ad9979bc3bb7bdc4b3248"
+    },
+    "ios": {
+      "checksumsSHA256": "e40de2b29616649502f0e2ac11c5c8fe05c393e10ded3420b28ec90530950558",
+      "manifestSHA256": "5aacb9ee908c5895d730b87767ec092b8b70a4ac7300be33dc44d6cd596cf657",
+      "path": "regions/international-appalachian-trail-2-new-brunswick/ios",
+      "validationSHA256": "fd8fb0d14d3dafa7372fee9430e7819a2e07bcb999d63725578c147d1f81f2a4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "international-appalachian-trail-2-new-brunswick",
+  "styleSHA256": "79e4a161efb7dada28469bedaef4e1d2b17ef900ebb3e5f1feeca3b8e3cda82d",
+  "terrainLockSHA256": "ac6bf82dc9a427f0b6b53b5f9cf0b3a8ce61982fdcef6e18bfeed7cfdf87f720",
+  "validation": "validation.json"
+}

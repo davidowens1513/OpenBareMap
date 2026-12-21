@@ -2540,3 +2540,9 @@ PYTHONPATH=scripts .venv/bin/python scripts/build_worldwide_famous_trails.py --r
 PYTHONPATH=scripts .venv/bin/python scripts/stage_worldwide_famous_trails.py --publish-release
 ```
 
+## North Country, Superior Hiking and original International Appalachian Trail
+
+The 21 December 2026 North American route wave adds 19 route-corridor editions. North Country Trail is an ordered 13-map set from North Dakota to Vermont, Superior Hiking Trail is a two-map set along Minnesota’s North Shore, and the original connected International Appalachian Trail is a four-map set through Maine, New Brunswick and Québec to Cap Gaspé. All member names carry their route position, and each set has a main page, complete platform packages, combined GPX and Main page / Start / Previous / Next / End navigation.
+
+The displayed lines expand pinned OpenStreetMap route relations under ODbL and are checked against the relevant route bodies. The New Brunswick IAT relation’s bundled Maine approach is separated at the international boundary; Québec is divided between the formal inland and coastal relation groups. Mapped gaps and alternatives are retained, and no straight connectors are invented. Every edition receives a 10 km corridor, named-summit and explicit glacier/permanent-snow audits, detailed route narrative, contextual preview and GPX download. See `docs/north-american-route-wave-2026-12-21.md` for the release audit and source links.
+

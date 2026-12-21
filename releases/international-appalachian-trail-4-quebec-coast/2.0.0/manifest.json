@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "International Appalachian Trail 4/4 Qu\u00e9bec Coast, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 6791168,
+      "path": "releases/international-appalachian-trail-4-quebec-coast/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d669ae292ad13e63d946e713259d909bdd72c5a3aa84640e3796a9677d00b726",
+      "validation": {
+        "empty_tile_count": 181,
+        "logical_tiles_sha256": "029c3a4f4e52d911795f06ac4bc1a9eee8f695b5e069e04fa122d6040fdd2782",
+        "tile_count": 1891
+      }
+    },
+    "grid": {
+      "bytes": 774144,
+      "path": "releases/international-appalachian-trail-4-quebec-coast/2.0.0/maps/grid.mbtiles",
+      "sha256": "d15125363a1b2a5fca8a83476bd49af3fd724409eeeac17c2c65d74c5b24e59f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e8bff97a9f05b344877ba208c6619b8b840fc9a9fa73407935010d5cd3e08044",
+        "tile_count": 2310
+      }
+    },
+    "hillshade": {
+      "bytes": 3735552,
+      "path": "releases/international-appalachian-trail-4-quebec-coast/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "aad11537b78750286bafb4e7652934d4597e62fd4e67b3c8dd8e449291a38683",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ec4e3c7556d51d25794402959b7f4cb3eeb025a98b30e93b6de14de569c8410e",
+        "tile_count": 204
+      }
+    },
+    "topography": {
+      "bytes": 15339520,
+      "path": "releases/international-appalachian-trail-4-quebec-coast/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bc4853ecd3499e945613d4bd9b42da537e44131590ca9bc3b90c3d0714d8b0f5",
+      "validation": {
+        "empty_tile_count": 53369,
+        "logical_tiles_sha256": "2505bbcee2d2c342ad69cdfc8d706a97532003b4298043bbc76fee7f16899cde",
+        "tile_count": 58336
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9216000,
+    "path": "regions/international-appalachian-trail-4-quebec-coast/garmin/dist/OpenBareMap-International-Appalachian-Trail-4-Quebec-Coast.img",
+    "sha256": "86c7d5c1c5da3aaf62869f055c14c451b5b07eee2cde5512a2a3878ce87e4f0d"
+  },
+  "geometryReport": {
+    "path": "build/international-appalachian-trail-4-quebec-coast-geometry/geometry-report.json",
+    "sha256": "5fb910a91af85815494dc2d5ce80b0eb48868cd8797e0263f165213c00f8678b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5841054,
+    "footprintSHA256": "b37bcf2e579864af792599ed51032f84d7d784e88af4d7b1c0eb795bc8080e66",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/international-appalachian-trail-4-quebec-coast/quebec-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "53922a334b6a02579dd2f8d479e41c86d11f7c66341f081df2c257d868f26af7",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/canada/quebec-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32600108,
+        "path": "regions/international-appalachian-trail-4-quebec-coast/android/OpenBareMap-Android.zip",
+        "sha256": "40def35f8f38868d59d97068e7d475303d1fb00d4d7fc5511d13514d6b86ee60"
+      },
+      "checksumsSHA256": "c5a21dc4acd94ac44a405773cd4a1a16d925b0fce08c2dd5f45f33cca1b96938",
+      "manifestSHA256": "b0dcd93d74330baf2b32724e6c30ce509adac1d87b8c31c133723c6a8d2529eb",
+      "path": "regions/international-appalachian-trail-4-quebec-coast/android",
+      "validationSHA256": "be20d75da0f30f404a96b6bac899ff0d3e08e12ef0d32b2762ce5e48a898911e"
+    },
+    "ios": {
+      "checksumsSHA256": "4fa5a37203ba7ff35cf9488b417f9624c30c5996227e182053a718c3436d7e8a",
+      "manifestSHA256": "4fcaf2464111b2a99d901ce2523eac13dba4930a28a404c173b94636f67811d3",
+      "path": "regions/international-appalachian-trail-4-quebec-coast/ios",
+      "validationSHA256": "08dacbff06ce3c74584592e7524dbcd242d7d87fb94d51e3de325f95822cb10a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "international-appalachian-trail-4-quebec-coast",
+  "styleSHA256": "9015383f3d311c23e8964396b01d68a67f1f501bd346cca2642a105e1338d20c",
+  "terrainLockSHA256": "8710bd9f2cc88136045e64549c3d093ede3703a12e058c0e6073b481dd9a32b5",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 5/13 Western Upper Michigan, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15814656,
+      "path": "releases/north-country-trail-5-upper-michigan-west/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d8f51a700056c057217d52ba3329fb7b2f36e78136e0f6a47b177aa37580fa53",
+      "validation": {
+        "empty_tile_count": 87,
+        "logical_tiles_sha256": "c08ac22c58122188465d4cda22cee33038ff56b411aea2bb9463acb9b242ce34",
+        "tile_count": 3427
+      }
+    },
+    "grid": {
+      "bytes": 1138688,
+      "path": "releases/north-country-trail-5-upper-michigan-west/2.0.0/maps/grid.mbtiles",
+      "sha256": "c13cef89876cc21b1d2c33c84d9c318a8aa4b4062a3d32d9db3fa9a8035904c4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8bd73dd39c9c41814eddd21b42a778d2ef0ca260b9cf1a274262e7790f9f0d24",
+        "tile_count": 3365
+      }
+    },
+    "hillshade": {
+      "bytes": 7372800,
+      "path": "releases/north-country-trail-5-upper-michigan-west/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0b495d11719500aeb344538b763dc0742c4371da9d4956d536a55ab01ea81ed0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "78dc5d2f860c2284f62f39c89f3fc99a195fc40fad251acb9267867bcbf70d2d",
+        "tile_count": 297
+      }
+    },
+    "topography": {
+      "bytes": 19460096,
+      "path": "releases/north-country-trail-5-upper-michigan-west/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "14b7dd3d1e75d74d20f269eb10f078d6c1d09586af9bed9a26b20467a1ddc1c0",
+      "validation": {
+        "empty_tile_count": 65843,
+        "logical_tiles_sha256": "76c487eaf5d3eaf94f1e4d89db8ee3f7158827c467855b2ed31f7f7f146ba74f",
+        "tile_count": 73320
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15237120,
+    "path": "regions/north-country-trail-5-upper-michigan-west/garmin/dist/OpenBareMap-North-Country-Trail-5-Upper-Michigan-West.img",
+    "sha256": "05dee6e2bddfa966e658b56d15e38d91f4b05001ce6ad7e45accc37a61f60110"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-5-upper-michigan-west-geometry/geometry-report.json",
+    "sha256": "8a0d8131b79e515da2a9496c3f5fa3cf8d253fe721f00afa933f090532d3696b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14088881,
+    "footprintSHA256": "30f5cd382d7085cd382fbbcadaafcda9f3795b81268a3b2547e67a27ac465434",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-5-upper-michigan-west/michigan-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "19855522af728a20006d7392a2413c9b67e110e7ea20d549ad61221fe47cd35d",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/michigan-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 50023155,
+        "path": "regions/north-country-trail-5-upper-michigan-west/android/OpenBareMap-Android.zip",
+        "sha256": "ac657145908ece278feadd183cacf472097aaeec0c5521c070e1e47b021f8435"
+      },
+      "checksumsSHA256": "96eea47e63ce076c989ec49b5d2155fcfc85571392e27bd943b216e4f53fd316",
+      "manifestSHA256": "2bf0d50d0a879d417e26fd71492ac12c7cd497be6e6e38045168456d86109a6f",
+      "path": "regions/north-country-trail-5-upper-michigan-west/android",
+      "validationSHA256": "f21332439c6f9aa13de99e6fd375309d4a55808678837d9e451ae3115131e660"
+    },
+    "ios": {
+      "checksumsSHA256": "290fa7c45574ee452894cd641111d738e9949cb2e58825b44f42326e298cb46f",
+      "manifestSHA256": "c559b9b7c009e28d49383dce9a2ad8b3ebbb17ab4fa5b313247ef95d881ddaf2",
+      "path": "regions/north-country-trail-5-upper-michigan-west/ios",
+      "validationSHA256": "f34a35f9de2612339ebb94d77f3e1603b64b8913e6c26662c78067751e24b59a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-5-upper-michigan-west",
+  "styleSHA256": "5cfe67b0ae86dfd7bc514925400a765b10b8a43001f15ea84dd9b14b42d0962f",
+  "terrainLockSHA256": "16b8150f2f715118c641c44d95b1b118cdd83d7afd7376933faf56f2c4ba5b54",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 12/13 Eastern New York, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10838016,
+      "path": "releases/north-country-trail-12-new-york-east/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f743368ec4248b647cbf9ecc030521483d79d0eece206de380b0b95b170464b4",
+      "validation": {
+        "empty_tile_count": 75,
+        "logical_tiles_sha256": "a9701b18605eeaf630f3fa2b2381873f024c3498332a00cabad143b2085df9fa",
+        "tile_count": 2762
+      }
+    },
+    "grid": {
+      "bytes": 933888,
+      "path": "releases/north-country-trail-12-new-york-east/2.0.0/maps/grid.mbtiles",
+      "sha256": "e2d411f2ed3fc3f9e28b33f14cef72eec00a472759bc3c2c8e6998e1c011bcb6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ec660b858245b79f289add32e490e7b65f6554cab4020d2e175c82a75e672172",
+        "tile_count": 2749
+      }
+    },
+    "hillshade": {
+      "bytes": 7299072,
+      "path": "releases/north-country-trail-12-new-york-east/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2880644d1d47374895dd612d8a4d0f3a31fa82f3781464e426da05afd2f64623",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "098b3bf5a8c1df005ab0014cb85fabf008bc76593674ba9b02b09b248d06ee8d",
+        "tile_count": 239
+      }
+    },
+    "topography": {
+      "bytes": 24469504,
+      "path": "releases/north-country-trail-12-new-york-east/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "34b3398ab5283ba88c5343aba8e8add619e8453dad171f20983703a30dabfe9c",
+      "validation": {
+        "empty_tile_count": 70582,
+        "logical_tiles_sha256": "d95664631e0ba3a1a169474bf65c2e690d6b23d2e16f63b6f0455cb5ecbd677e",
+        "tile_count": 78196
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16019456,
+    "path": "regions/north-country-trail-12-new-york-east/garmin/dist/OpenBareMap-North-Country-Trail-12-New-York-East.img",
+    "sha256": "2cc64c371d4c252978b06e9d099c0fe34076fb329116fbc4dabf58e4d24ec97b"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-12-new-york-east-geometry/geometry-report.json",
+    "sha256": "2841e78812933bbb97a4997f71b9b5b7971fc73f6ab4a58ff69d53b634c0cfaf"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7994945,
+    "footprintSHA256": "9c9d57c301f125ae739f8119abcc4b33333f3015d97d781a7e613cfda4b3a50c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-12-new-york-east/new-york-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "2779870d4a4d909675128aab7b4f61b6fe58eaecc4e5c3005184a6ad168f7a2a",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/new-york-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 48968233,
+        "path": "regions/north-country-trail-12-new-york-east/android/OpenBareMap-Android.zip",
+        "sha256": "d2f0dfb0f45038e32857ca8c0781541a24a5328a9fc4384504f0cab00b44e368"
+      },
+      "checksumsSHA256": "d3baf1cd979830289017a9a3fa61630f8f5da01ca12599fec7133504be2d4a77",
+      "manifestSHA256": "b187e214517788184be5d298e523850f05416b300fc7472067fa8023a549936f",
+      "path": "regions/north-country-trail-12-new-york-east/android",
+      "validationSHA256": "a944d0880ebb5832cffd10cba8190b9ab66e0f73694d1a0b98ffe55907777462"
+    },
+    "ios": {
+      "checksumsSHA256": "420ffc2e5d9fa59750fc5321a93a4a0f6e47b172eb823f6fb5f46cafbb27df27",
+      "manifestSHA256": "32cf0edc2c60dae6d8492911c399c86cece9363a818f8c46d4c46cb930e04334",
+      "path": "regions/north-country-trail-12-new-york-east/ios",
+      "validationSHA256": "be4238c5a293227ec7f2d523d08b4a9099be05b8f0a8e0fe8cfd6c85d7359bd6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-12-new-york-east",
+  "styleSHA256": "25266865884cc7a7140445964afa9786dd2cb02ae8008dcf6ec63ed1c6167c05",
+  "terrainLockSHA256": "aab3a55047fdc49b9adc0e563331381cff8f673bdf420aeef298fc683e701907",
+  "validation": "validation.json"
+}

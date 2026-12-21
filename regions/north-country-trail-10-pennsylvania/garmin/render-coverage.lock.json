@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -80.63743880484625,
+    40.68477035940081,
+    -78.72561966408323,
+    42.08781407955509
+  ],
+  "contextEnvelope": [
+    -80.63743880484625,
+    40.68477035940081,
+    -78.72561966408323,
+    42.08781407955509
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 83724,
+    "path": "regions/north-country-trail-10-pennsylvania/garmin/render-coverage.geojson",
+    "sha256": "759b73edabfc31977f580ee125f94d75c2b47f0495b728f13aa0fce5b7a99d97"
+  },
+  "inputs": [
+    {
+      "path": "regions/north-country-trail-10-pennsylvania/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c889846efac16df2f9ab51d7a51f136793089c3a79b71ab9eeab17b2b5710889"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -78.8982344,
+      41.997790099999996
+    ],
+    "start": [
+      -80.51894912547559,
+      40.77499206565177
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "north-country-trail-10-pennsylvania",
+  "transparentNativeMap": true
+}

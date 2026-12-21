@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 2/13 Western Minnesota, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 21823488,
+      "path": "releases/north-country-trail-2-minnesota-west/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c54a11049f2595da21587c5a9d90fe79fdcbaf2530ac5e3511e00b6571c304c6",
+      "validation": {
+        "empty_tile_count": 72,
+        "logical_tiles_sha256": "b7c83634df26a737078fbbe9aa32d92e648c19d12b4288bbeebf5eb37757778c",
+        "tile_count": 4231
+      }
+    },
+    "grid": {
+      "bytes": 1404928,
+      "path": "releases/north-country-trail-2-minnesota-west/2.0.0/maps/grid.mbtiles",
+      "sha256": "9e1b490e904d12ca202a4a1bbd4fbbe0a84c7d40a9b27caf72079d720eb083b9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e65217802c7b1435252f73c1a1c2e362582334efe09300660cf569ab3d18bd93",
+        "tile_count": 4147
+      }
+    },
+    "hillshade": {
+      "bytes": 9289728,
+      "path": "releases/north-country-trail-2-minnesota-west/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "fe3c92c536739178c429e91012880393b20a299f59e66e928866b12313542813",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "164f6774ec5ad48294c25b4210511d237177170abbf2689ed58135026c50402e",
+        "tile_count": 368
+      }
+    },
+    "topography": {
+      "bytes": 21499904,
+      "path": "releases/north-country-trail-2-minnesota-west/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f3bfb702b0c5d09db8758a8d2395601c9c7fc34a4608caa828c81500e14449b1",
+      "validation": {
+        "empty_tile_count": 88397,
+        "logical_tiles_sha256": "afabea01a655d3b1b4062308489d5b1aeccd9ce18f28ef40cba735bd015bff39",
+        "tile_count": 98349
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22417408,
+    "path": "regions/north-country-trail-2-minnesota-west/garmin/dist/OpenBareMap-North-Country-Trail-2-Minnesota-West.img",
+    "sha256": "26f50e06a3d6bbbee7efcc03220ea9800d542b821d36dc9e9cae81d3e475d986"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-2-minnesota-west-geometry/geometry-report.json",
+    "sha256": "a2d41338e116a77685d24acc0b05c98c0099fb10bfdfd97cf4310b52fd98cf88"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14171787,
+    "footprintSHA256": "2a9014601ffadace8e8b9d0ab7b5e4b3dddb17b02057f315110800c7dd90f192",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-2-minnesota-west/minnesota-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "e077a563cd12d0ff78eb61a7339e90a08d5bf1c56a47f862a9475b7e3461d3a2",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/minnesota-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 60192256,
+        "path": "regions/north-country-trail-2-minnesota-west/android/OpenBareMap-Android.zip",
+        "sha256": "9ebf0001bc0a7d53db08077f6657af6c4c2520a66c407796b7a46ecfc716473f"
+      },
+      "checksumsSHA256": "615ed18db13c9223c88e953fc298fcdc0da3d556a1d5b3257f99b98d3ba19847",
+      "manifestSHA256": "61cb006c83b89b177d48dbda40e90613d02dd319a37ea5528e2a0654e8fa8d13",
+      "path": "regions/north-country-trail-2-minnesota-west/android",
+      "validationSHA256": "b023d623ca5612e45050190f40abdd8cee2107ac664610a118c3d3e57d1b1b3b"
+    },
+    "ios": {
+      "checksumsSHA256": "4cd3e0fd114e44eac070c4db58cc1e9bbf7cae6bfe0da304282c71b1ced3eaaf",
+      "manifestSHA256": "613f7a43871ab8834c605273da2e89ad80f69a81814d707ce4ae78647ff0f618",
+      "path": "regions/north-country-trail-2-minnesota-west/ios",
+      "validationSHA256": "d41d408b3239e3280aad3176c2b23f6af9b28bb10fc749185c29cd8dee8078cc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-2-minnesota-west",
+  "styleSHA256": "4a0b6d14ca3503faa2f5077e0b1290cbdfd5074ac45882d2d50a774e1fb824c9",
+  "terrainLockSHA256": "2cb549d22cda65b2aa96f588ac18db0a87b1c6f8394c4d896d42d04e44933b18",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 4/13 Wisconsin, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13877248,
+      "path": "releases/north-country-trail-4-wisconsin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "47f936a5b70a75949617dce54fcf624b698af2b4fbc807cab1d6a03f310a7624",
+      "validation": {
+        "empty_tile_count": 56,
+        "logical_tiles_sha256": "36e15fb24172d2ccdc0959001844e5b004b8b02e24dc9b009c35f960de9b04b7",
+        "tile_count": 2674
+      }
+    },
+    "grid": {
+      "bytes": 892928,
+      "path": "releases/north-country-trail-4-wisconsin/2.0.0/maps/grid.mbtiles",
+      "sha256": "efd02c04c1936963d08dd2f4adcf339e195326387bc8588d3c93b74ee0b5a6ce",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "845bd6107e03131153323bc5391f1a13babe848a89731befbcba995dfe973f3c",
+        "tile_count": 2631
+      }
+    },
+    "hillshade": {
+      "bytes": 6455296,
+      "path": "releases/north-country-trail-4-wisconsin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e7fc0231f26836b2fcf1443deb2d23c83d099bfec89801fd44ca12d36f941457",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1fc77b1a3cfea270784609cc270bb0b98e6060a21a5505f7771980ec489fd159",
+        "tile_count": 229
+      }
+    },
+    "topography": {
+      "bytes": 14958592,
+      "path": "releases/north-country-trail-4-wisconsin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ccfff7079ec6701a3cc19575d95695224ddff38c8b728a73888b16870820ec18",
+      "validation": {
+        "empty_tile_count": 54703,
+        "logical_tiles_sha256": "b0ad69ee050ff43c5ce6261e1fa46e067276498d10094967e5eaa4ca9b121906",
+        "tile_count": 61093
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 13584384,
+    "path": "regions/north-country-trail-4-wisconsin/garmin/dist/OpenBareMap-North-Country-Trail-4-Wisconsin.img",
+    "sha256": "ac42b97c989f4dfef317cf4f0c63c59f8d8faee1e124a26bf80b50d2ebc8e9f5"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-4-wisconsin-geometry/geometry-report.json",
+    "sha256": "827def479ea559bd7fd553d60df447e9fff83513dadb56dc5ef31295cb9ff31e"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9058607,
+    "footprintSHA256": "6e08187d80f08d47af5b2d4abcac5309dbceffbf4847770e0cdbf85b51d55142",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-4-wisconsin/wisconsin-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "0039e283dc7743d558a07ab0115b33ade43faf9d5641b19d35ff582fb28ed8aa",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/wisconsin-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 41708254,
+        "path": "regions/north-country-trail-4-wisconsin/android/OpenBareMap-Android.zip",
+        "sha256": "ae8a4319896228e7d2a451f0cb607269eab2e49936a5f15837cb39cb15f8e2b7"
+      },
+      "checksumsSHA256": "2e9849944ee6b823b75595aba4bd38c9688b0d61e573c4c2ba1dffdb968a32b2",
+      "manifestSHA256": "a88c2063eff1ca0dfffe28a7ed444d851382306039adacd8fbaa5336333845c9",
+      "path": "regions/north-country-trail-4-wisconsin/android",
+      "validationSHA256": "6e661e6be19375831a9e3652fe80c5348022fd5f592d3e29acec32e84aca661b"
+    },
+    "ios": {
+      "checksumsSHA256": "afdc8487b7e1e546b1f4291ba7be341f94017b31436552005ffa9cdff1fe9c21",
+      "manifestSHA256": "a874d73e694fabc36bc99b1dc8c37b30de3ff63d9de6efd5901ab8aa9cd4501d",
+      "path": "regions/north-country-trail-4-wisconsin/ios",
+      "validationSHA256": "8364d830a511e2470655f55961fad078bcd72b7e94aec646ca5c6cd533942feb"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-4-wisconsin",
+  "styleSHA256": "e401839d297fdb5ce0619c5778b4e61c5fe22a5daa192c40b2ee68a1c1502562",
+  "terrainLockSHA256": "e9ec2db9f01cf6cc78bdd2633202734bbfe65bc18cd4848a0d097c3aa77a3dcd",
+  "validation": "validation.json"
+}

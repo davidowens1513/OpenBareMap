@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Superior Hiking Trail 2/2 Two Harbors\u2013270\u00b0 Overlook, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15347712,
+      "path": "releases/superior-hiking-trail-2-two-harbors-270-overlook/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c01328c38c806c66d034f70acec2019381d6e398ba638db5939741bc06f9fb31",
+      "validation": {
+        "empty_tile_count": 24,
+        "logical_tiles_sha256": "78d0e9948a12db78e24ea998f109e81dd959cb19ccfa352c82d866b9d05a8134",
+        "tile_count": 2483
+      }
+    },
+    "grid": {
+      "bytes": 819200,
+      "path": "releases/superior-hiking-trail-2-two-harbors-270-overlook/2.0.0/maps/grid.mbtiles",
+      "sha256": "6e4e1987ace080372b4aaa695edbb02249b0a2c04e9f5877373eb97971f59fa7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f1b44de14ffa83fe1603d67cf65c3acceb758b5dce062419078f0f9dbdb08781",
+        "tile_count": 2410
+      }
+    },
+    "hillshade": {
+      "bytes": 4091904,
+      "path": "releases/superior-hiking-trail-2-two-harbors-270-overlook/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4333032345a56636df74a3ee37a17a540c73d2211d9673ba64b848e8ba8115bf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5ca7a7a668f83b4e2242589b5bf88b2e19ed20c50760f66ff2ee754db17cc75f",
+        "tile_count": 226
+      }
+    },
+    "topography": {
+      "bytes": 13475840,
+      "path": "releases/superior-hiking-trail-2-two-harbors-270-overlook/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "442a330529019578254b19f45d3f67e1eb4dee184e5a7220391454817b1325c6",
+      "validation": {
+        "empty_tile_count": 95261,
+        "logical_tiles_sha256": "ca6264c593197d54d87b57da82ed8a3bc44de4840a3c31ff4d5e3baf965c52d2",
+        "tile_count": 103542
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8407040,
+    "path": "regions/superior-hiking-trail-2-two-harbors-270-overlook/garmin/dist/OpenBareMap-Superior-Hiking-Trail-2-Two-Harbors-270-Overlook.img",
+    "sha256": "1602cd3b86c73f8428e1145c00dc15ebd46825d726e3cad7c4d5d410aa4042d6"
+  },
+  "geometryReport": {
+    "path": "build/superior-hiking-trail-2-two-harbors-270-overlook-geometry/geometry-report.json",
+    "sha256": "6ef51676aa48ac3a2b3f56a08663e468b2535077f732a1351812c3e58bd9898f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9543711,
+    "footprintSHA256": "a6b4f57c44dc3cf3f2634ccabcedb0e3f3f2ad4657e93de88562182e4a46d964",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/superior-hiking-trail-2-two-harbors-270-overlook/minnesota-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "d7fe6afeec3e88d8f77d9d0570a264c43fdc82b02d5f857fc1d6230175e261f5",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/minnesota-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 39760178,
+        "path": "regions/superior-hiking-trail-2-two-harbors-270-overlook/android/OpenBareMap-Android.zip",
+        "sha256": "7ba61841815d38cd573e5efef7fd5630b649890faa4389a911f00eea0a10c758"
+      },
+      "checksumsSHA256": "05d02cce5f219a72d5f2f0a53fc1495c6e9bd4f94c937de821913ede8a7e2f42",
+      "manifestSHA256": "63cb07972207e5e9e673cd14928f8d8731b2bd7030c88702e5ae274f019034f4",
+      "path": "regions/superior-hiking-trail-2-two-harbors-270-overlook/android",
+      "validationSHA256": "2f9185cacdae64959e486e809a3f575047d56ced00d63e0b1018e022daafc2f9"
+    },
+    "ios": {
+      "checksumsSHA256": "89f30d5ddc99ddf6ae11a0640de2afba01aa5488a1ecf9ec1040e95324bf6128",
+      "manifestSHA256": "b7432e6ad70c905b4b60aeb191f20d88b8b947e3f1f624bb15c003c6c156eb5e",
+      "path": "regions/superior-hiking-trail-2-two-harbors-270-overlook/ios",
+      "validationSHA256": "7359aa4d3f32642cd4638907bc63ee8910772ad24eba77463f531cb3fe7cfd56"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "superior-hiking-trail-2-two-harbors-270-overlook",
+  "styleSHA256": "bd77423ead27eff9a7c7ee3aadc9d4f76b6691cdaf6c0b0ce60365bb2d72d3b7",
+  "terrainLockSHA256": "0057e89fff72d8997249b777499e86d9ade0547cd047874a5cc624b36d7213ba",
+  "validation": "validation.json"
+}

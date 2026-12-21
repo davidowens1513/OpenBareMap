@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 7/13 Lower Michigan, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 47681536,
+      "path": "releases/north-country-trail-7-lower-michigan/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d01e0bcaad1a328ad04913c3ee1b0159c55161bc5e2657704a8e804d32d8c53e",
+      "validation": {
+        "empty_tile_count": 1,
+        "logical_tiles_sha256": "461cc455f48970e86c1f5b7a5736cb4bfdfd3fd8e0845c9dd10b51fcd7f5c566",
+        "tile_count": 6718
+      }
+    },
+    "grid": {
+      "bytes": 2289664,
+      "path": "releases/north-country-trail-7-lower-michigan/2.0.0/maps/grid.mbtiles",
+      "sha256": "6627ad58462790a2fabbb8a6f3ade31be46f5afbb6adfb6790e6109656b9a9bf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1238c2bc5fdabcc8f14b187257920a303162401a58b6f6fa923fd4b0f0814481",
+        "tile_count": 6634
+      }
+    },
+    "hillshade": {
+      "bytes": 17289216,
+      "path": "releases/north-country-trail-7-lower-michigan/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "e9fb0b4bc5d523d54e252716b3f2f13f5fa8bcb9e41590241e886cd1de1594b4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2b9df2d9b1ea657a43d3958356ca52e364a2622163c2d928bb1acd58f46231df",
+        "tile_count": 584
+      }
+    },
+    "topography": {
+      "bytes": 41385984,
+      "path": "releases/north-country-trail-7-lower-michigan/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d65e6172fc17238a5f61aca36e3cf56ae6d01355036adf0da2f38a05289fa72d",
+      "validation": {
+        "empty_tile_count": 119968,
+        "logical_tiles_sha256": "bf8d7f6649258519923c3a2a6b99469f561cded87473fc89fc8de7d76bd9550e",
+        "tile_count": 134607
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 57577472,
+    "path": "regions/north-country-trail-7-lower-michigan/garmin/dist/OpenBareMap-North-Country-Trail-7-Lower-Michigan.img",
+    "sha256": "5397252e1c57b1172525ba3edc3e4015d75ee30af9647c7d06d9320f19d9a426"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-7-lower-michigan-geometry/geometry-report.json",
+    "sha256": "d86ad9f4a122ba6002df9c1296a4348a5244faa8d01e679a2e32dc65318be5d4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 30015349,
+    "footprintSHA256": "6254e3876472ff1aca52b8345a33c48061e24a82e9202269cff845618f98f11a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-7-lower-michigan/michigan-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "074f684c59ab0927ddea37fd44c1ec38f2edfd392bd8d94e31b4a2cb9d66e1a1",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/michigan-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 116319923,
+        "path": "regions/north-country-trail-7-lower-michigan/android/OpenBareMap-Android.zip",
+        "sha256": "078b3720a966fc4d522ea27d654bf3903260e897875355e39a86f4711d098326"
+      },
+      "checksumsSHA256": "157454143faed7bfbd10d74b8c14a7daf8bc08634c21f4b636c61702b809a026",
+      "manifestSHA256": "7ff2cc81ff2b4d7e28726bf462be6c00881fb34aaf293feeaf63a0334ffa499e",
+      "path": "regions/north-country-trail-7-lower-michigan/android",
+      "validationSHA256": "a5c1ed9aa1c5c01da1e699d0de65adc96b45f8d623e7acc1292dbffc372cfea5"
+    },
+    "ios": {
+      "checksumsSHA256": "7421d72b3d9c6cd0edbac949b2439453e237eb722f436ea1a40a138636dc292b",
+      "manifestSHA256": "e6c370b9d3b6d957427786c0ed6233612deae4c107c52c1eac9c71361f480220",
+      "path": "regions/north-country-trail-7-lower-michigan/ios",
+      "validationSHA256": "398e15583e2460b21707d51bab7998621d9e9d5a7f6bcd9508aa346097565177"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-7-lower-michigan",
+  "styleSHA256": "fd9e3f714fd0800abd189b92c908c882e7cbef33d94ce36ed757d08041f74cbb",
+  "terrainLockSHA256": "8b035b3792faa628b7c9677a9596187a41c2891bd77a07d709fd21d3311580ca",
+  "validation": "validation.json"
+}

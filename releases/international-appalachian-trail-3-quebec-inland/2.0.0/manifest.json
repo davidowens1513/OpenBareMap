@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "International Appalachian Trail 3/4 Qu\u00e9bec Inland, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 9637888,
+      "path": "releases/international-appalachian-trail-3-quebec-inland/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7813a2eb8fd35624c66a17195cf9caa37e396ef223ff24782deab3172d976ace",
+      "validation": {
+        "empty_tile_count": 22,
+        "logical_tiles_sha256": "e634adfca18c89f38132989cc9c98c1a1e9d7de93a94f71a5f102590d1a841a6",
+        "tile_count": 3066
+      }
+    },
+    "grid": {
+      "bytes": 1007616,
+      "path": "releases/international-appalachian-trail-3-quebec-inland/2.0.0/maps/grid.mbtiles",
+      "sha256": "1aa3bde71240de1ddb318c6f390fb1f6782171accca781b9347266aa1cc46e43",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c4762b584282a41038ac57747beaeea6dd700565a97a0c891962a763402dd6bf",
+        "tile_count": 2993
+      }
+    },
+    "hillshade": {
+      "bytes": 7839744,
+      "path": "releases/international-appalachian-trail-3-quebec-inland/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "52286b9e0706f1c152e6fff0e927526eb74d8c3ef06d900b8594be2891400cb1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3dc6ecc53f54a4c59d8785e6a022c83868092169d308d773723a67850fd2a16e",
+        "tile_count": 261
+      }
+    },
+    "topography": {
+      "bytes": 28897280,
+      "path": "releases/international-appalachian-trail-3-quebec-inland/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8f13aeccf90b08f185f8f152254c69238c7230ce3371f64bc23d9aa0706b07cd",
+      "validation": {
+        "empty_tile_count": 79944,
+        "logical_tiles_sha256": "b4cbb6ed76f14f83515527751edb5427d6892da0d4eda9358b56ea2d5f5ef324",
+        "tile_count": 88183
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17115136,
+    "path": "regions/international-appalachian-trail-3-quebec-inland/garmin/dist/OpenBareMap-International-Appalachian-Trail-3-Quebec-Inland.img",
+    "sha256": "e6f23a9ca67af93b7c6b6156f82d4720b0e8284e4c06aeed66046744dcf9e5d8"
+  },
+  "geometryReport": {
+    "path": "build/international-appalachian-trail-3-quebec-inland-geometry/geometry-report.json",
+    "sha256": "13b2c2d0e33ffd0179edcfc016d2607467b27eefe0f9d9caf3b280f11a25da6d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7254887,
+    "footprintSHA256": "a13c299cadeb826749072cd677b44b60acf0ff10e1680b0c7e68f157a246ef77",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/international-appalachian-trail-3-quebec-inland/quebec-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "d901959d81629cc807d20cd0835f2f24a19bcd578cb09fef50bd62d730420688",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/canada/quebec-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54119562,
+        "path": "regions/international-appalachian-trail-3-quebec-inland/android/OpenBareMap-Android.zip",
+        "sha256": "2f95dc68c14a931c42de8fcb1bd7d8acc76eeddbed34526e64c5e7bd71b21be4"
+      },
+      "checksumsSHA256": "0d791c177c331bb67f28a1ee537e482a48a3e0be53d6a324ac8b66a87ff8628d",
+      "manifestSHA256": "c2339630f46602fb711e797cd4d2b26d8fa0c2b1476b110ceb97f45b6f55f3db",
+      "path": "regions/international-appalachian-trail-3-quebec-inland/android",
+      "validationSHA256": "62c181883782861da885d8ae04969a74dd9897ed068a579a4d0310f927b08596"
+    },
+    "ios": {
+      "checksumsSHA256": "2ae25179394d0fda406222256300d86c9c0c56e362f5ca0ef29d3089454f3a28",
+      "manifestSHA256": "d2cbe92f7ccc2057e48e10f2869b5102fe5a54380760f34960c7deea5ec5a53b",
+      "path": "regions/international-appalachian-trail-3-quebec-inland/ios",
+      "validationSHA256": "b79f3beb93818d10312415a85d255d92fe734c81c219145a04ce4076d79864bf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "international-appalachian-trail-3-quebec-inland",
+  "styleSHA256": "8d5872e0d634e32f7972026c8a426e9ec4fd741fc6035307e14fa34ecef4e757",
+  "terrainLockSHA256": "54b92b2cdde520170ea55a2601c33a6b96509e9424bf47cc450c4f8b7a21743b",
+  "validation": "validation.json"
+}

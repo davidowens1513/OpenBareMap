@@ -19,6 +19,7 @@ from regions import (ACATENANGO_RELEASE, BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROU
                      UK_IRELAND_ROUTE_EXPANSION,
                      ITALIAN_ROUTE_TRAILS, SENTIERO_ITALIA,
                      NEXT_EUROPEAN_ROUTES, NEXT_ROUTE_PROGRAMME, NEXT_ROUTE_WAVE,
+                     NORTH_AMERICAN_ROUTE_WAVE,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING,
@@ -1118,7 +1119,8 @@ for _region in GLOBAL_GAP_MAPS:
                  'scale': _scale}
     SPECS[_region] = _spec
 
-for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE):
+for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE,
+                *NORTH_AMERICAN_ROUTE_WAVE):
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32

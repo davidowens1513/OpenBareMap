@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "North Country Trail 9/13 Eastern Ohio, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 35614720,
+      "path": "releases/north-country-trail-9-ohio-east/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5dffa1058b5b42210a8977d6c06f7b70d599d62674ecaa4333d991491983087c",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "7e8ac36d5d7b3ca28add154b36892268bcec6156f71e4fb5b8ee99e138198ac2",
+        "tile_count": 4318
+      }
+    },
+    "grid": {
+      "bytes": 1503232,
+      "path": "releases/north-country-trail-9-ohio-east/2.0.0/maps/grid.mbtiles",
+      "sha256": "d050f5158c6eb45d88c1eeb1f2202b60e75a75f531d51d389bf9e644e23f1dc3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "66656378389059ff6543afe3d3c536ececa07649f447be52b85b59665e9ac9c4",
+        "tile_count": 4289
+      }
+    },
+    "hillshade": {
+      "bytes": 13025280,
+      "path": "releases/north-country-trail-9-ohio-east/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8eff40d3319563ed1a06a46d3c44ef5ceea28e7ce1c7ac85bd6fcb1adb277c61",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "006aa4aee95654e8a990be12331e939388d8c26a872f5b990449d348687d56ca",
+        "tile_count": 371
+      }
+    },
+    "topography": {
+      "bytes": 47898624,
+      "path": "releases/north-country-trail-9-ohio-east/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "77fe6dc049f7e981b4ed52311ad02e5141ab13c60709d102fc1549f404096767",
+      "validation": {
+        "empty_tile_count": 63990,
+        "logical_tiles_sha256": "e0335afdaef165e218a987ecd2e9b79f1c8920c6f185d268f957f3d5e3cfb819",
+        "tile_count": 72616
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 41598976,
+    "path": "regions/north-country-trail-9-ohio-east/garmin/dist/OpenBareMap-North-Country-Trail-9-Ohio-East.img",
+    "sha256": "d349a2d1fb0d1f6978f836637e1a887c2e20e7e42fdbcf3c4ec3db3c4f866598"
+  },
+  "geometryReport": {
+    "path": "build/north-country-trail-9-ohio-east-geometry/geometry-report.json",
+    "sha256": "db5c6277a591531495c1e34a66df35366f99c99ea1709511be6ca80b465b0e46"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17644061,
+    "footprintSHA256": "dc4489f0a4d7d87ed5a1304962f1b9f0244ae7b0f3d56d7b3a6ac3adb40cf4d0",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/north-country-trail-9-ohio-east/ohio-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "cc3a41d292c929001731a0a6da2878c6e66c6f2f0a78c33af07fd7674b694ee0",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/ohio-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 104758024,
+        "path": "regions/north-country-trail-9-ohio-east/android/OpenBareMap-Android.zip",
+        "sha256": "db96d1bcafa77d02a36228f574c9bc23fded20b5c19da928b84426a32fdffb70"
+      },
+      "checksumsSHA256": "f6c5f0bf7cb9e51cb7f85383e003b1dd4d51bd7fd1026b253696b5169882ffd8",
+      "manifestSHA256": "8f424121fe67f66bf902f11dc09c58ceea98b2045ead3f7a3c6be502ce16d3ac",
+      "path": "regions/north-country-trail-9-ohio-east/android",
+      "validationSHA256": "54fd0340f14844e102fd509a7d85a386aeb1bbdae171a3585587a36e8b884828"
+    },
+    "ios": {
+      "checksumsSHA256": "8b7b5ccd25cc3adfb55588e465e97df83017e8cbb8bb31ed6ef200eb2a5c8013",
+      "manifestSHA256": "5d2a6ada3dcfe89c7b92ae166d5a7c32c80c50e08cdf11a4445ef46b3154aa15",
+      "path": "regions/north-country-trail-9-ohio-east/ios",
+      "validationSHA256": "2b4d1a8661e51d81fd94c1b42b651f3fada8207906607e3639769d7ca34e9e72"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "north-country-trail-9-ohio-east",
+  "styleSHA256": "b42a45f8f995673e6b9953efa037b153c94a7f4ea8327501ef13d64d101a6206",
+  "terrainLockSHA256": "41de659af821c3894afd02b19d249975d24a9fa3df075488cd0c2762e37d0c3c",
+  "validation": "validation.json"
+}

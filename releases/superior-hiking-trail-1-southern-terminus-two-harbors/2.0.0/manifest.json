@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Superior Hiking Trail 1/2 Southern Terminus\u2013Two Harbors, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11616256,
+      "path": "releases/superior-hiking-trail-1-southern-terminus-two-harbors/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bea7f2d4e83e9255f628779d565a23fab18695ca337d900dcf74c92535f5202f",
+      "validation": {
+        "empty_tile_count": 35,
+        "logical_tiles_sha256": "a25a9ce0634c2e4c9578ade59703885da9c374127d8d977f9020d2fa47161dde",
+        "tile_count": 1240
+      }
+    },
+    "grid": {
+      "bytes": 405504,
+      "path": "releases/superior-hiking-trail-1-southern-terminus-two-harbors/2.0.0/maps/grid.mbtiles",
+      "sha256": "279cdf7c31b34cc4e122dc9afe4ccb58644bfad37a93320b20ac66f94f54004c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2b0c37b666fd7afb24a29bec36ad5576c9ae34c01dfeb463847dfd53377fef57",
+        "tile_count": 1209
+      }
+    },
+    "hillshade": {
+      "bytes": 2555904,
+      "path": "releases/superior-hiking-trail-1-southern-terminus-two-harbors/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d8f6e0e187c1adcb2bb15eacde2fc57e059459e044138c129acad80978c763ea",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "41deb7887bb2d75a848e1d4e9fbc838e6866ac5f3117491a8c6c897ea6152b31",
+        "tile_count": 115
+      }
+    },
+    "topography": {
+      "bytes": 7729152,
+      "path": "releases/superior-hiking-trail-1-southern-terminus-two-harbors/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e4ad4911cbb40213861da33153c9a5e190a74e5183c9d1ead6bae2dd228b7ab7",
+      "validation": {
+        "empty_tile_count": 60350,
+        "logical_tiles_sha256": "4125d3247897b6919a50fa4e342312f1a61aac8e89279aada8bd21041ccb6efa",
+        "tile_count": 65590
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5496832,
+    "path": "regions/superior-hiking-trail-1-southern-terminus-two-harbors/garmin/dist/OpenBareMap-Superior-Hiking-Trail-1-Southern-Terminus-Two-Harbors.img",
+    "sha256": "b2c07ced497b72326d852915ea5d2cabbf89969f25b84cb55b16f67e03022cb5"
+  },
+  "geometryReport": {
+    "path": "build/superior-hiking-trail-1-southern-terminus-two-harbors-geometry/geometry-report.json",
+    "sha256": "c0a7594671c2db371e7a2f9367581b57603bc754b1cac07a937591bf8dcc0f53"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9911218,
+    "footprintSHA256": "a70b5440e58006f4fc55eeb2c795d59d2b9619d006412f1b8a5e31473e7d9901",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/superior-hiking-trail-1-southern-terminus-two-harbors/minnesota-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "f740346897130df36b5fa8de313d1df4b75a204331c8ece2689e3e2975fb229c",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/minnesota-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 27498137,
+        "path": "regions/superior-hiking-trail-1-southern-terminus-two-harbors/android/OpenBareMap-Android.zip",
+        "sha256": "bd76570308930a81752ff796cf1cda64200aaae15912fd38c9045ae84eabc0e7"
+      },
+      "checksumsSHA256": "6cc4e2c0b896dfaf8dab3c402312d56118286069605a08f18b4cbf567a82cdb5",
+      "manifestSHA256": "e1c9461cc1248f247dbd9efb38c4d9c029845eb0e382d6f1bcfbbc39797e568a",
+      "path": "regions/superior-hiking-trail-1-southern-terminus-two-harbors/android",
+      "validationSHA256": "82bf04f50f067f53528963b6163beb1cd74da2790206782788d284dd327ec392"
+    },
+    "ios": {
+      "checksumsSHA256": "7d50f3ad931933bd70ad97a5857a08d3c20a672c6514a2204d4b44dc29ab1246",
+      "manifestSHA256": "ae10321c55ffca9fd754761a612a67b2183a18eabe71a482cf9397c0b6da4b6b",
+      "path": "regions/superior-hiking-trail-1-southern-terminus-two-harbors/ios",
+      "validationSHA256": "aed5758897baaa1bb329ab0356136634e08dc4a984d9ba14201abb0d52815a32"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "superior-hiking-trail-1-southern-terminus-two-harbors",
+  "styleSHA256": "f841dedb7b9057e01880cc82668dfb3477750bef69549cb1a64c1c245c15b43c",
+  "terrainLockSHA256": "20d763a2fd54fc50f19a05f32febf782b2da7abb7238edf029de5be6ec12573c",
+  "validation": "validation.json"
+}

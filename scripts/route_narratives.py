@@ -31,6 +31,9 @@ ROUTE_LINKS = {
 }
 
 FAMILY_LINKS = {
+    'north-country-trail': 'https://northcountrytrail.org/the-trail/hike-resources/',
+    'superior-hiking-trail': 'https://superiorhiking.org/thru-hiking/',
+    'international-appalachian-trail': 'https://iat-sia.org/the-trail/',
     'national-blue-trail': 'https://www.kektura.hu/okt-szakaszok',
     'snp-trail': 'https://www.cestahrdinov.sk/cesta-hrdinov-snp/',
     'kom-emine': 'https://www.era-ewv-ferp.org/e-paths/e3/e3-in-bulgaria/',
@@ -888,6 +891,54 @@ SECTION_DETAILS.update({
     'skaneleden-5-oresund': 'SL5 follows western Skåne beside the Öresund, combining Malmö and Helsingborg approaches with beaches, coastal grassland and the dramatic rocky peninsula of Kullaberg.',
     'skaneleden-6-vattenriket': 'SL6 is shaped by Kristianstad Vattenrike, where wetlands, lakes, rivers and broad sandy shores support rich birdlife before the trail reaches forested inland sections.',
     'skaneleden-7-sydkust': 'SL7 keeps close to Skåne’s southern Baltic shore, linking fishing towns, open farmland, dunes and long beaches on a relatively gentle coastal journey.',
+})
+
+# The original North American IAT and the two Great Lakes trails use the same
+# route-first editorial structure as the established long-distance sets.
+ROUTE_CONTEXTS.update({
+    'north-country-trail': 'The North Country National Scenic Trail makes an immense journey from the Missouri River country of North Dakota through Minnesota, Wisconsin and both Michigan peninsulas, then across Ohio, Pennsylvania and New York to Vermont. Forest, prairie, lake shore, working landscapes and small towns recur in very different proportions across the eight states.',
+    'superior-hiking-trail': 'The Superior Hiking Trail follows the high ground above Lake Superior’s North Shore. Its footpath crosses a succession of rocky ridges, boreal forest, river gorges and waterfalls between the Duluth area and the Canadian-border country, repeatedly returning to wide views over the lake.',
+    'international-appalachian-trail': 'The original connected International Appalachian Trail continues the Appalachian mountain story north from Katahdin Woods and Waters. It crosses rural northern Maine and New Brunswick before climbing into Québec’s Matane and Gaspésie mountains, then turns east beside the Gulf of St Lawrence to the cliffs of Cap Gaspé.',
+})
+
+ROUTE_DETAILS.update({
+    'north-country-trail': 'Lake Sakakawea, the Minnesota lake country, the Boundary Waters region, the western Lake Superior uplands and the long passages beside three Great Lakes provide the northern chapters. Farther east, canal corridors, wooded Appalachian plateaux, the Finger Lakes and Adirondack approaches lead to the Green Mountains.',
+    'superior-hiking-trail': 'Jay Cooke and the Duluth-area ridges introduce the route before the path reaches Two Harbors and the increasingly rugged North Shore. Gooseberry, Split Rock, Tettegouche and the Temperance, Cascade and Judge C. R. Magney river country punctuate the long north-eastern half.',
+    'international-appalachian-trail': 'The Maine section uses logging roads, rural roads and forest paths to reach the international border. New Brunswick adds the Tobique valley and Mount Carleton country; Québec brings the route’s sustained mountain terrain around Mont Logan, Mont Albert and Mont Jacques-Cartier before the final coastal passage through Forillon.',
+})
+
+SECTION_CONTEXTS.update({
+    'north-country-trail': 'This section belongs to the North Country trail’s long west-to-east progression, combining purpose-built footpath with rural roads, multi-use corridors and established regional trails where the national route uses them.',
+    'superior-hiking-trail': 'Blue blazes lead through North Shore forest, rocky ridges and deeply cut river valleys, with repeated climbs away from Lake Superior and broad returns to its horizon.',
+    'international-appalachian-trail': 'This section follows the northern Appalachian chain through forest, working landscapes and mountain country, with trail surfaces and remoteness changing substantially between jurisdictions.',
+})
+
+SECTION_NOTES.update({
+    'north-country-trail': 'The route remains under development in places and uses road walks or temporary alignments. Check the North Country Trail Association’s current map and local chapter notices before travel.',
+    'superior-hiking-trail': 'River crossings, storm damage, seasonal closures and campsite conditions can alter itineraries; current Superior Hiking Trail Association notices remain authoritative.',
+    'international-appalachian-trail': 'Waymarking, access, services and road-walking conditions differ between Maine, New Brunswick and Québec. Check each chapter’s current guidance and protected-area rules.',
+})
+
+SECTION_DETAILS.update({
+    'north-country-trail-1-north-dakota': 'From Lake Sakakawea the route crosses open prairie, badland edges, river valleys and farm country on its long eastward passage towards the Red River and Fargo.',
+    'north-country-trail-2-minnesota-west': 'Western Minnesota brings tallgrass prairie remnants, river corridors and the lake-and-forest transition, gradually leaving the open Red River country for the wooded interior near Grand Rapids.',
+    'north-country-trail-3-minnesota-east': 'From the central lake country the trail enters the Chippewa and Superior national forests, reaches the Boundary Waters region and Lake Superior uplands, then turns south-west towards Jay Cooke.',
+    'north-country-trail-4-wisconsin': 'The Wisconsin passage crosses the wooded north of the state through glacial lake country and established regional trails before reaching the Michigan border near Lake Superior.',
+    'north-country-trail-5-upper-michigan-west': 'The western Upper Peninsula combines the Porcupine Mountains, Lake Superior shore, waterfalls, old mining country and long forest stages on the approach to Marquette.',
+    'north-country-trail-6-upper-michigan-east': 'East of Marquette the route continues through Superior shore country and the forests of the central Upper Peninsula, then reaches the Straits of Mackinac.',
+    'north-country-trail-7-lower-michigan': 'The Lower Peninsula section moves through northern forest, the Manistee river country and a chain of state forests and rural communities before reaching the Ohio line.',
+    'north-country-trail-8-ohio-west': 'Western Ohio uses towpaths, wooded river corridors, reservoirs and rural connections, revealing a landscape shaped as much by canal history as by natural ridges.',
+    'north-country-trail-9-ohio-east': 'The eastern half reaches hillier Appalachian Ohio, crossing state forests, reclaimed landscapes and the Muskingum and Ohio river country towards Pennsylvania.',
+    'north-country-trail-10-pennsylvania': 'Pennsylvania’s route traverses the wooded Allegheny Plateau and the Allegheny National Forest, with river valleys and small towns separating long forested passages.',
+    'north-country-trail-11-new-york-west': 'From the Pennsylvania line the trail crosses the Southern Tier and Finger Lakes region, using gorges, lake country, forest and rural paths on its way towards central New York.',
+    'north-country-trail-12-new-york-east': 'The eastern New York section links canal and forest corridors with the Adirondack approaches before turning towards the state line in the Champlain valley.',
+    'north-country-trail-13-vermont': 'The final Vermont passage crosses the Champlain valley and wooded Green Mountain country to the North Country Trail’s eastern connection with the Appalachian Trail.',
+    'superior-hiking-trail-1-southern-terminus-two-harbors': 'The southern section begins beside the Wisconsin border, crosses Jay Cooke and the ridges above Duluth, then follows forested high ground and river valleys towards Two Harbors.',
+    'superior-hiking-trail-2-two-harbors-270-overlook': 'North of Two Harbors the trail passes the celebrated waterfalls and rocky uplands of the North Shore parks, continuing through increasingly remote forest to the 270° Overlook near the Canadian border.',
+    'international-appalachian-trail-1-maine': 'From Katahdin Loop Road the trail follows the East Branch of the Penobscot, logging roads, rural paths and the Aroostook countryside to the international boundary near Fort Fairfield.',
+    'international-appalachian-trail-2-new-brunswick': 'The New Brunswick line follows the Tobique country through Plaster Rock, reaches Mount Carleton and continues by road, rail trail and valley routes to the Restigouche crossing at Flatlands.',
+    'international-appalachian-trail-3-quebec-inland': 'From Matapédia the route climbs through the Matapédia valley, Réserve faunique de Matane and Parc national de la Gaspésie, crossing the high Chic-Chocs before reaching the north coast.',
+    'international-appalachian-trail-4-quebec-coast': 'The final section follows the Haute-Gaspésie and Côte-de-Gaspé landscapes, alternating coastal settlements and high ground before entering Forillon and ending above the sea at Cap Gaspé.',
 })
 
 # The 2026-12-21 Europe wave uses the same whole-route and section-specific

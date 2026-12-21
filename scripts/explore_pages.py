@@ -180,6 +180,9 @@ LONG_DISTANCE_WALKS = (
         item('tahoe-rim-trail'),
         set_entry('florida-trail'),
         set_entry('ice-age-trail'),
+        set_entry('north-country-trail'),
+        set_entry('superior-hiking-trail'),
+        set_entry('international-appalachian-trail'),
     )),
     ('European routes', (
         *(item(region) for region in EUROPE_COMPACT_ROUTES),
@@ -343,6 +346,8 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_set('pacific-northwest-trail'),
     park_item('john-muir-trail'),
     park_set('great-divide-trail'),
+    park_set('north-country-trail'),
+    park_set('international-appalachian-trail'),
 
     # Africa.
     park_item('otter-trail'),

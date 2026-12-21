@@ -29,7 +29,10 @@ public class CheckRegionalBackgrounds {
     "sormlandsleden","rothaarsteig","camino-del-salvador",
     "torres-del-paine-w-trek","torres-del-paine-o-circuit").contains(args[0]);
   boolean acatenango=args[0].equals("acatenango-trail");
-  double[][] excluded=(roadmap||nextProgramme||nextWave||acatenango)?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
+  boolean northAmericanWave=args[0].startsWith("north-country-trail-")
+   ||args[0].startsWith("superior-hiking-trail-")
+   ||args[0].startsWith("international-appalachian-trail-");
+  double[][] excluded=(roadmap||nextProgramme||nextWave||acatenango||northAmericanWave)?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
    case "england-wales" -> new double[][]{{-6.2603,53.3493},{-5.93,54.60}};
    case "ireland" -> new double[][]{{-5.606,55.426},{-3.179,51.482},{-3.188,55.953}};
    case "scotland" -> new double[][]{{-5.93,54.60},{-6.2603,53.3493},{-.128,51.507}};

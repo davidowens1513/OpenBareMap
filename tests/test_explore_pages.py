@@ -73,8 +73,8 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 170)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 392)
+        self.assertEqual(len(entries), 173)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 411)
         self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
                              topic_region_ids(topic))
         self.assertLessEqual(set(UK_IRELAND_ROUTE_EXPANSION),

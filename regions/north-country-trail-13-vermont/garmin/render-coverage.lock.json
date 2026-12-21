@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -73.54784540709215,
+    43.58476012926641,
+    -72.71527282039379,
+    44.14322617447509
+  ],
+  "contextEnvelope": [
+    -73.54784540709215,
+    43.58476012926641,
+    -72.71527282039379,
+    44.14322617447509
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 28746,
+    "path": "regions/north-country-trail-13-vermont/garmin/render-coverage.geojson",
+    "sha256": "9e452affae082d759d5c7c0f3c66be695f44452fa09303950e5bbc09a0d64948"
+  },
+  "inputs": [
+    {
+      "path": "regions/north-country-trail-13-vermont/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "3eb29a017367e9126c100acc832f49019f741cff689f522b97473a825e40d05c"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -72.83932355859352,
+      43.67495472039984
+    ],
+    "start": [
+      -73.42298392582315,
+      44.03299348768861
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "north-country-trail-13-vermont",
+  "transparentNativeMap": true
+}

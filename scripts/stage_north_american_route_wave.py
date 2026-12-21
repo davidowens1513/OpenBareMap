@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Stage or publish the North Country, Superior Hiking and original IAT sets."""
+
+import json
+import sys
+
+from openbaremap import ROOT
+from prepare_north_american_route_wave import EDITIONS
+from regions import NORTH_AMERICAN_ROUTE_WAVE, region_path
+from stage_map_collection import collection_cli
+from stage_mediterranean_islands_batch import record_editions
+
+
+REGIONS = NORTH_AMERICAN_ROUTE_WAVE
+COUNTRIES = {slug: spec['country'] for slug, spec in EDITIONS.items()}
+GROUPS = {'north-america': ('North America', REGIONS)}
+
+
+def verify_release_audits():
+    for region in REGIONS:
+        ice = json.loads(region_path(region, 'permanent-ice-audit.json').read_text())
+        if ice.get('status') != 'reviewed' or not ice.get('enabled'):
+            raise ValueError(f'Unresolved permanent-ice audit: {region}')
+        summit = json.loads(region_path(region, 'named-summits-audit.json').read_text())
+        if summit.get('status') != 'reviewed':
+            raise ValueError(f'Unresolved named-summit audit: {region}')
+
+
+def record_project(output):
+    return record_editions(output, REGIONS) + [
+        'README.md', 'docs/regional-editions.md',
+        'docs/north-american-route-wave-2026-12-21.md',
+        'maintenance/permanent-ice-audit-2026-12-21.json',
+        'distribution/map-sets-v1.json', 'distribution/route-gpx-v1.json',
+        'distribution/r2-assets.json', 'config/preview-regions.json',
+        'config/preview-region-groups.json', 'garmin/map-identities.json',
+        'garmin/CheckRegionalBackgrounds.java', 'scripts/regions.py',
+        'scripts/map_sets.py', 'scripts/explore_pages.py',
+        'scripts/catalogue_presentation.py', 'scripts/detailed_coverage_maps.py',
+        'scripts/route_narratives.py', 'scripts/prepare_north_american_route_wave.py',
+        'scripts/build_north_american_route_wave.py',
+        'scripts/stage_north_american_route_wave.py',
+        'tests/test_north_american_route_wave.py', 'tests/test_map_sets.py',
+        'tests/test_explore_pages.py', 'tests/test_catalogue_presentation.py',
+        'tests/test_area_groups.py', 'tests/test_route_gpx.py',
+        *(f'regions/{region}' for region in REGIONS),
+        *(f'releases/{region}' for region in REGIONS),
+    ]
+
+
+if __name__ == '__main__':
+    if '--preflight' not in sys.argv:
+        verify_release_audits()
+    collection_cli(
+        __doc__, ROOT / 'work/north-american-route-wave-publication',
+        REGIONS, COUNTRIES, GROUPS, refresh_coverage=REGIONS,
+        record_project=record_project, record_staged_project=True,
+    )

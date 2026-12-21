@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -92.43031139313715,
+    46.165891926704084,
+    -90.2717019155585,
+    46.69763687375525
+  ],
+  "contextEnvelope": [
+    -92.43031139313715,
+    46.165891926704084,
+    -90.2717019155585,
+    46.69763687375525
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 70323,
+    "path": "regions/north-country-trail-4-wisconsin/garmin/render-coverage.geojson",
+    "sha256": "3bd5374fa00d69a920e6d4fba99b92826fc5606797fa513e220922cd10f0cc14"
+  },
+  "inputs": [
+    {
+      "path": "regions/north-country-trail-4-wisconsin/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6e08187d80f08d47af5b2d4abcac5309dbceffbf4847770e0cdbf85b51d55142"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -90.41438967021914,
+      46.55726467948132
+    ],
+    "start": [
+      -92.2916396,
+      46.6076472
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "north-country-trail-4-wisconsin",
+  "transparentNativeMap": true
+}
