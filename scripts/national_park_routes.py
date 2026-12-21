@@ -120,6 +120,10 @@ ROUTE_NATIONAL_PARKS = {
         'Kootenay National Park', 'Yoho National Park',
         'Jasper National Park',
     ),
+    'north-country-trail': ('Cuyahoga Valley National Park',),
+    'international-appalachian-trail': (
+        'Parc national de la Gaspésie', 'Forillon National Park',
+    ),
 
     # Africa.
     'otter-trail': ('Garden Route National Park',),
@@ -260,6 +264,13 @@ SECTION_NATIONAL_PARKS = {
     'gr131-5-la-gomera': ('Garajonay National Park',),
     'gr131-6-la-palma': ('Caldera de Taburiente National Park',),
 
+    'north-country-trail-9-ohio-east': ('Cuyahoga Valley National Park',),
+    'international-appalachian-trail-3-quebec-inland': (
+        'Parc national de la Gaspésie',
+    ),
+    'international-appalachian-trail-4-quebec-coast': (
+        'Forillon National Park',
+    ),
     'appalachian-trail-1-springer-davenport': (
         'Great Smoky Mountains National Park',
     ),
