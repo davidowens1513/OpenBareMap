@@ -15,7 +15,8 @@ from xml.etree import ElementTree as ET
 from catalogue_presentation import website_countries
 from collection_delivery import (deploy_sites, git, preflight, publish_download_stats,
                                  remote_main, undo_cloudflare_email_protection)
-from map_sets import MAP_SETS, MAP_SET_URLS, render_map_set_pages
+from map_sets import (MAP_SETS, MAP_SET_URLS, member_set_links, render_map_set_pages,
+                      update_member_set_links)
 from openbaremap import ROOT, write
 from regions import REGIONS, profile
 from route_gpx import ROUTE_REGIONS, ROUTE_SETS, build, validate_gpx
@@ -101,6 +102,12 @@ def stage(output, website, worldwide):
             region, load_downloads(region, catalogue), countries, source_note(region),
             route_gpx=manifest['routes'][region],
         ))
+    set_members = {member for item in MAP_SETS for member in item['members']}
+    for region in sorted(set_members):
+        page = maps / region / 'index.html'
+        if not page.is_file():
+            raise ValueError(f'Map-set member page is missing: {region}')
+        update_member_set_links(page, region)
     render_map_set_pages(site, REGIONS, countries, manifest['routeSets'])
     changed_urls = {
         f'{SITE_URL}/maps/{region}/' for region in ROUTE_REGIONS
@@ -160,7 +167,17 @@ def validate(output, website):
         if (section_note in page) != (region in route_sections):
             raise ValueError(f'{region}: route-section GPX wording is incorrect')
     for item in MAP_SETS:
-        page = (site / 'sets' / item['slug'] / 'index.html').read_text()
+        main_page = site / 'sets' / item['slug'] / 'index.html'
+        if not main_page.is_file():
+            raise ValueError(f'{item["slug"]}: map set main page is missing')
+        page = main_page.read_text()
+        for member in item['members']:
+            member_page = site / 'maps' / member / 'index.html'
+            if not member_page.is_file():
+                raise ValueError(f'{item["slug"]}: member page is missing: {member}')
+            expected_navigation = member_set_links(member)
+            if expected_navigation not in member_page.read_text():
+                raise ValueError(f'{member}: map-set navigation is missing or out of date')
         if item['kind'] == 'Route set':
             record = manifest['routeSets'][item['slug']]
             if (record['asset']['url'] not in page or '<section class="map-set-overview"' not in page

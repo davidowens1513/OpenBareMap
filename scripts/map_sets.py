@@ -832,16 +832,68 @@ def sets_for_member(region):
 
 
 def member_set_links(region):
-    """Render backlinks from an individual map page to its set landing pages."""
-    rows = ''.join(
-        f'<p class="map-set-membership">{escape(item["title"])} '
-        f'<a href="/sets/{item["slug"]}/">Main Page</a></p>'
-        for item in sets_for_member(region)
-    )
+    """Render set backlinks and ordered navigation on individual map pages."""
+    rows = []
+    for item in sets_for_member(region):
+        main = f'<a href="/sets/{item["slug"]}/">Main page</a>'
+        if item['kind'] != 'Route set':
+            rows.append(
+                f'<p class="map-set-membership">{escape(item["title"])} {main}</p>'
+            )
+            continue
+
+        members = item['members']
+        index = members.index(region)
+
+        def control(label, target, *, current=False):
+            if target is None:
+                return f'<span class="map-set-disabled" aria-disabled="true">{label}</span>'
+            if current:
+                return f'<span class="map-set-current" aria-current="page">{label}</span>'
+            return f'<a href="/maps/{target}/">{label}</a>'
+
+        controls = (
+            main,
+            control('Start', members[0], current=index == 0),
+            control('Previous', members[index - 1] if index > 0 else None),
+            control('Next', members[index + 1] if index + 1 < len(members) else None),
+            control('End', members[-1], current=index == len(members) - 1),
+        )
+        navigation = (
+            '<span class="map-set-separator" aria-hidden="true"> | </span>'.join(controls)
+        )
+        rows.append(
+            f'<nav class="map-set-membership" aria-label="{escape(item["title"], quote=True)} '
+            f'route navigation"><span class="map-set-title">{escape(item["title"])}</span> '
+            f'{navigation}</nav>'
+        )
+    rows = ''.join(rows)
     return (
         '<!-- map-memberships:start -->' + rows + '<!-- map-memberships:end -->'
         if rows else ''
     )
+
+
+def update_member_set_links(path, region):
+    """Replace the generated set-navigation block on one published map page."""
+    path = Path(path)
+    source = path.read_text()
+    source = re.sub(
+        r'\s*<!-- map-memberships:start -->.*?<!-- map-memberships:end -->',
+        '', source, flags=re.S,
+    )
+    links = member_set_links(region)
+    if links:
+        marker = '</div>'
+        hero = source.find('<div class="hero-actions">')
+        if hero == -1:
+            raise ValueError(f'Map-set member page lacks hero actions: {region}')
+        closing = source.find(marker, hero)
+        if closing == -1:
+            raise ValueError(f'Map-set member page has unclosed hero actions: {region}')
+        closing += len(marker)
+        source = source[:closing] + '\n        ' + links + source[closing:]
+    path.write_text(source)
 
 
 def available_set(item, available):
@@ -887,8 +939,8 @@ def page_shell(title, description, canonical, eyebrow, heading, lede, content):
   <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="https://openbaremap.com{canonical}">
   <link rel="icon" href="/assets/openbaremap.png">
-  <link rel="stylesheet" href="/maps/area.css?v=20261214-route-narratives">
-  <link rel="stylesheet" href="/explore.css?v=20261214-route-narratives">
+  <link rel="stylesheet" href="/maps/area.css?v=20261221-route-navigation">
+  <link rel="stylesheet" href="/explore.css?v=20261221-route-navigation">
   <title>{escape(title)} | OpenBareMap</title>
 </head>
 <body>

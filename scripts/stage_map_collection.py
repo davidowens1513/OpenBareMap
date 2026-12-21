@@ -26,7 +26,7 @@ from detailed_coverage_maps import SPECS, coverage_svg
 from catalogue_presentation import apply_catalogue_presentation, website_countries
 from explore_pages import EXPLORE_ROUTES, render_explore_pages
 from map_sets import (MAP_SETS, MAP_SET_URLS, alphabetical_regions, member_set_links,
-                      render_map_set_pages, sets_for_member)
+                      render_map_set_pages, sets_for_member, update_member_set_links)
 from openbaremap import ROOT
 from package_preview_ui import grouped_options
 from regions import REGIONS, profile
@@ -184,7 +184,7 @@ def area_page(region, entries, countries, attribution, *, catalogue_deferred=Fal
   <meta name="description" content="Free offline OpenBareMap for {label}. {coverage}">
   <meta name="theme-color" content="#f7f8f2">
   <link rel="canonical" href="{SITE_URL}/maps/{region}/">
-  <link rel="stylesheet" href="../area.css?v=20261214-route-narratives">
+  <link rel="stylesheet" href="../area.css?v=20261221-route-navigation">
   <title>{label} Offline Hiking Map for Garmin &amp; BareGPS | OpenBareMap</title>
 </head>
 <body>
@@ -490,21 +490,7 @@ def stage_websites(output, website, entries, countries, groups, count, *, refres
             page = maps / region / 'index.html'
             if not page.is_file():
                 raise ValueError(f'Map-set member page is missing: {region}')
-            source = page.read_text()
-            source = re.sub(
-                r'\s*<!-- map-memberships:start -->.*?<!-- map-memberships:end -->',
-                '', source, flags=re.S,
-            )
-            marker = '</div>'
-            hero = source.find('<div class="hero-actions">')
-            if hero == -1:
-                raise ValueError(f'Map-set member page lacks hero actions: {region}')
-            closing = source.find(marker, hero)
-            if closing == -1:
-                raise ValueError(f'Map-set member page has unclosed hero actions: {region}')
-            closing += len(marker)
-            source = source[:closing] + '\n        ' + member_set_links(region) + source[closing:]
-            page.write_text(source)
+            update_member_set_links(page, region)
             changed.append(page)
         update_directory(maps / 'index.html', countries, collection_groups(REGIONS))
         changed += render_explore_pages(standalone, REGIONS, countries)

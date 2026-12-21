@@ -151,7 +151,35 @@ class MapSetsTest(unittest.TestCase):
             for region in item['members']:
                 links = member_set_links(region)
                 self.assertIn(f'href="/sets/{item["slug"]}/"', links)
-                self.assertIn('>Main Page</a>', links)
+                self.assertIn('>Main page</a>', links)
+
+    def test_route_members_link_to_start_previous_next_and_end(self):
+        item = MAP_SETS_BY_SLUG['appalachian-trail']
+        members = item['members']
+
+        first = member_set_links(members[0])
+        self.assertIn('<span class="map-set-current" aria-current="page">Start</span>', first)
+        self.assertIn('<span class="map-set-disabled" aria-disabled="true">Previous</span>', first)
+        self.assertIn(f'<a href="/maps/{members[1]}/">Next</a>', first)
+        self.assertIn(f'<a href="/maps/{members[-1]}/">End</a>', first)
+
+        middle = member_set_links(members[3])
+        self.assertIn(f'<a href="/maps/{members[0]}/">Start</a>', middle)
+        self.assertIn(f'<a href="/maps/{members[2]}/">Previous</a>', middle)
+        self.assertIn(f'<a href="/maps/{members[4]}/">Next</a>', middle)
+        self.assertIn(f'<a href="/maps/{members[-1]}/">End</a>', middle)
+
+        last = member_set_links(members[-1])
+        self.assertIn(f'<a href="/maps/{members[-2]}/">Previous</a>', last)
+        self.assertIn('<span class="map-set-disabled" aria-disabled="true">Next</span>', last)
+        self.assertIn('<span class="map-set-current" aria-current="page">End</span>', last)
+
+    def test_unordered_collections_keep_main_page_link_only(self):
+        item = MAP_SETS_BY_SLUG['uk-national-parks']
+        links = member_set_links(item['members'][0])
+        self.assertIn(f'href="/sets/{item["slug"]}/"', links)
+        self.assertNotIn('route navigation', links)
+        self.assertNotIn('>Previous</a>', links)
 
     def test_every_set_has_all_three_complete_downloads(self):
         for item in MAP_SETS:
@@ -206,6 +234,14 @@ class MapSetsTest(unittest.TestCase):
             self.assertNotIn('id="map-set-links"', home)
             for item in MAP_SETS:
                 self.assertIn(f'href="/sets/{item["slug"]}/"', home)
+
+    def test_published_website_has_a_main_page_for_every_set(self):
+        sets = ROOT / 'work/AppsByOnzy-Website/openbaremap/sets'
+        self.assertTrue((sets / 'index.html').is_file())
+        for item in MAP_SETS:
+            page = sets / item['slug'] / 'index.html'
+            self.assertTrue(page.is_file(), item['slug'])
+            self.assertIn(f'<h1>{escape(item["title"])}</h1>', page.read_text())
 
 
 if __name__ == '__main__':
