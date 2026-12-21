@@ -11,7 +11,8 @@ from shapely.geometry import box, shape
 from shapely.ops import linemerge, unary_union
 
 from openbaremap import ROOT, digest
-from regions import (BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROUTES, FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
+from regions import (BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROUTES, EUROPE_ROADMAP_ROUTES,
+                     FRENCH_GRS, GERMAN_PYRENEES_TRAILS,
                      GLOBAL_GAP_MAPS,
                      GR_PRIORITY_ROUTES, NEXT_GR_ROUTES, SPANISH_GRS,
                      IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
@@ -1001,7 +1002,7 @@ for _region in NEXT_GR_ROUTES:
         'route_label': _edition['routeOverlayLabel'],
     }
 
-for _region in NEXT_EUROPEAN_ROUTES:
+for _region in NEXT_EUROPEAN_ROUTES + EUROPE_ROADMAP_ROUTES:
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32

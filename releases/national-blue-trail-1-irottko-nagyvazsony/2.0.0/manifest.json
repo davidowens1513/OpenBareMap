@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "National Blue Trail 1/4 \u00cdrott-k\u0151\u2013Nagyv\u00e1zsony, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 30433280,
+      "path": "releases/national-blue-trail-1-irottko-nagyvazsony/2.0.0/maps/basemap.mbtiles",
+      "sha256": "106bf1fc0f4eea2d95314edeb906f6d2769aa5ad687c194f467921d99f3135ce",
+      "validation": {
+        "empty_tile_count": 20,
+        "logical_tiles_sha256": "7bc42c79fe39c1d304d2d46ca9d48346c4289096fd90bbd56ce88c55bf262f98",
+        "tile_count": 2175
+      }
+    },
+    "grid": {
+      "bytes": 761856,
+      "path": "releases/national-blue-trail-1-irottko-nagyvazsony/2.0.0/maps/grid.mbtiles",
+      "sha256": "08319162fb0d550df748539497d3321c7d80a2683c3e657d0f3fe7210319af0d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1dd0a33f566758a702dd84ac670e21d4d21cee7f2b3518dc793261e2240b71a9",
+        "tile_count": 2161
+      }
+    },
+    "hillshade": {
+      "bytes": 4587520,
+      "path": "releases/national-blue-trail-1-irottko-nagyvazsony/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "314205ce977e42a906ea70c31acb58cbf7cfb15b832de1b308fa912202443054",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f4db97303d85feb32c44b8b2f1e6e2ed35b6c1d4cdc4b071fa937c77ab6aae1a",
+        "tile_count": 195
+      }
+    },
+    "topography": {
+      "bytes": 11681792,
+      "path": "releases/national-blue-trail-1-irottko-nagyvazsony/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ede8bf394aa9f52de17cebb2ee13db0bd7e38cfef194ee50ed102cc743cc32e9",
+      "validation": {
+        "empty_tile_count": 59547,
+        "logical_tiles_sha256": "ee4382b27ae5774e171d4821553a7ab307be25c6ade45021c7aa14a22ca2e3ea",
+        "tile_count": 65727
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12769280,
+    "path": "regions/national-blue-trail-1-irottko-nagyvazsony/garmin/dist/OpenBareMap-National-Blue-Trail-1-Irottko-Nagyvazsony.img",
+    "sha256": "856be92609de1f41891601bf5768825a2005787b9c80be342ec9c22fea7a697c"
+  },
+  "geometryReport": {
+    "path": "build/national-blue-trail-1-irottko-nagyvazsony-geometry/geometry-report.json",
+    "sha256": "e9c8d4ce5bc1c83970ccd5d475c55f3541381a9cb5b6e5cffa895e81a97f2293"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23801203,
+    "footprintSHA256": "8c03f939a9cdb70568523c53ba9170dd7b4197978f8d02bb41b99cd47794bf02",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/national-blue-trail-1-irottko-nagyvazsony/hungary-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "a4b8de8d394db956f7ae8b9ecd4da2ce32643301f3f4824a26825510bb379fd2",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/hungary-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 52617290,
+        "path": "regions/national-blue-trail-1-irottko-nagyvazsony/android/OpenBareMap-Android.zip",
+        "sha256": "90c0d4809e2d6492773a7e0a2b1cd468af9dbab040942de8a7a23f3b535cd8da"
+      },
+      "checksumsSHA256": "ca8d469f43afd6175aedefb581e8d16b9598d3434874995d7ae6898511fcb314",
+      "manifestSHA256": "7e9be431d6242833085a2eeb36a4489e8a7faef10c42c1bae584c8c270ee0d45",
+      "path": "regions/national-blue-trail-1-irottko-nagyvazsony/android",
+      "validationSHA256": "761a2b1b94741c3b3452954e35039bd0287ebe9606813de5b76ce226fbb1222b"
+    },
+    "ios": {
+      "checksumsSHA256": "763d0bccea5d0e543b16d606d00d03a4cc64530eec6d78bcd68097b5f40536e2",
+      "manifestSHA256": "853ee16756fda8ea0285abaced362c6047d66850094b7d183e46784326edd729",
+      "path": "regions/national-blue-trail-1-irottko-nagyvazsony/ios",
+      "validationSHA256": "47d5ca01af7cdb9beda9c4eb4e0eb4fa60c25e63e6acc4fc7ff895361ddb89b0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "national-blue-trail-1-irottko-nagyvazsony",
+  "styleSHA256": "b7d12686e125dcfbeaee3486484abab0a985c54324613c0d9045c957277035c5",
+  "terrainLockSHA256": "07194a1b08cfc18f801380ed4b7870f34ac1eeecc303a46ff44c84238ad6ef2a",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Forest Trail 7/8 Varnja\u2013Mahu, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15056896,
+      "path": "releases/baltic-forest-trail-7-varnja-mahu/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f710b44a7c5cbdbb6cd2a01c07f6335dd0a3f40e64e48ba223fc01a02e163faa",
+      "validation": {
+        "empty_tile_count": 21,
+        "logical_tiles_sha256": "72952ce7b4006affb7b5170d546b87c6530166826584457a39554bfc9395b91b",
+        "tile_count": 3597
+      }
+    },
+    "grid": {
+      "bytes": 1138688,
+      "path": "releases/baltic-forest-trail-7-varnja-mahu/2.0.0/maps/grid.mbtiles",
+      "sha256": "15d4eda59ae62c9e998b27c066a52a0812855363d789a52405f839e18eb169bb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2459306d4dd6bb57507f142e949291d351cef8c479d11b8bd00c54294c6678a0",
+        "tile_count": 4091
+      }
+    },
+    "hillshade": {
+      "bytes": 4751360,
+      "path": "releases/baltic-forest-trail-7-varnja-mahu/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cc2b76abd016e0afe374005caa6f364d0525a76ae12ad863d251abc0ad066b78",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "951feee75cd66bdd45893049c1953984560596ca7b8b8f1e5acfe1ea8c691a76",
+        "tile_count": 332
+      }
+    },
+    "topography": {
+      "bytes": 12460032,
+      "path": "releases/baltic-forest-trail-7-varnja-mahu/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "adf7f815574f956dbbae90f595a7edc4859da9197407cf1983d0a65ff3a49fc2",
+      "validation": {
+        "empty_tile_count": 67041,
+        "logical_tiles_sha256": "740518bd910d8f688efa7fdc14585de92403dcb3b94b6ae0a0a31f5b42fb2357",
+        "tile_count": 74190
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9044992,
+    "path": "regions/baltic-forest-trail-7-varnja-mahu/garmin/dist/OpenBareMap-Baltic-Forest-Trail-7-Varnja-Mahu.img",
+    "sha256": "634d11f82d2faacb1cf6b5b29e81a552a7ee149dce7d886cc033713257d8df6b"
+  },
+  "geometryReport": {
+    "path": "build/baltic-forest-trail-7-varnja-mahu-geometry/geometry-report.json",
+    "sha256": "c288569c76f3de1596d30f69ad9ab07154d0b7c1af35076e1973d20e4a63a5ab"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 10944567,
+    "footprintSHA256": "713ec56ded195b2648513165b006213b842e842ce677ed7f67532944264d1534",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-forest-trail-7-varnja-mahu/baltic-forest-trail-7-varnja-mahu-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "2b750999841b5b5596f6715476bd6f6cad9c9f292a4e708249e044e5ea39a3f3",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 41321878,
+        "path": "regions/baltic-forest-trail-7-varnja-mahu/android/OpenBareMap-Android.zip",
+        "sha256": "dcc58de16ae16067a796a48217540b9cc4a6a3e49e68e8e345c6312d15b155c4"
+      },
+      "checksumsSHA256": "321b26062f15a1296db45875a8bf8c775f1e4968eb572748af3559321ccafd32",
+      "manifestSHA256": "cd9d4134ce7ec9124e4dc4040537a00b175589fb633cb715fc02fddf19706864",
+      "path": "regions/baltic-forest-trail-7-varnja-mahu/android",
+      "validationSHA256": "51ef7a6a7f9d36b76ba686b99f65258d22135e7d29c990ca99e74f6d3cb5f3a8"
+    },
+    "ios": {
+      "checksumsSHA256": "bda0aafe44321e5d90e315e742f71bc55d97319ff77bcbeff23cbf68dd3d4722",
+      "manifestSHA256": "e0909e707dcd88344c5e7d307e0f78a0f66e7d31af8e9e753f22f54eaa972783",
+      "path": "regions/baltic-forest-trail-7-varnja-mahu/ios",
+      "validationSHA256": "b3e92eca9f8c11f033609c94eb0ef3c9e8831301f1170edce10efb6277d7f2f1"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-forest-trail-7-varnja-mahu",
+  "styleSHA256": "84647ab46a2c58a9957f8dc6d69cd746eaa1b1c469edb34e008e1fb444fa8c69",
+  "terrainLockSHA256": "d2b860b7b83a2a74adbcb9b9f53a5e4832c27294c9fe777a2adbbbe6bac133f0",
+  "validation": "validation.json"
+}

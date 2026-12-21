@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    9.096978493841945,
+    56.713507227149655,
+    10.703263845362468,
+    57.681075350468696
+  ],
+  "contextEnvelope": [
+    9.096978493841945,
+    56.713507227149655,
+    10.703263845362468,
+    57.681075350468696
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 68163,
+    "path": "regions/haervejen-4-northern-branches/garmin/render-coverage.geojson",
+    "sha256": "d2bc242b6d27079aa9bc9a4f775cabe7cbd8aea4a4e0a3e70d1fa25351e9dbe5"
+  },
+  "inputs": [
+    {
+      "path": "regions/haervejen-4-northern-branches/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a27ef8b00c1f5698bee1eae9d911811298025b0c618600dd849647348b6339aa"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      9.5085393,
+      56.81136779999999
+    ],
+    "middle": [
+      9.52402761905269,
+      57.18109393353694
+    ],
+    "start": [
+      9.9562959,
+      57.591253599999995
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "haervejen-4-northern-branches",
+  "transparentNativeMap": true
+}

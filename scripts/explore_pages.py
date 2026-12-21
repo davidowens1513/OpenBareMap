@@ -179,6 +179,11 @@ LONG_DISTANCE_WALKS = (
     )),
     ('European routes', (
         *(item(region) for region in EUROPE_COMPACT_ROUTES),
+        set_entry('national-blue-trail'),
+        set_entry('snp-trail'),
+        set_entry('kom-emine'),
+        set_entry('haervejen'),
+        set_entry('baltic-forest-trail'),
         item('gr20'),
         item('gr10-gr11-pyrenees'),
         item('rheinsteig'),

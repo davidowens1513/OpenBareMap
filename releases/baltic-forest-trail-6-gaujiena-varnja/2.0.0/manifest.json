@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Forest Trail 6/8 Gaujiena\u2013Varnja, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 27377664,
+      "path": "releases/baltic-forest-trail-6-gaujiena-varnja/2.0.0/maps/basemap.mbtiles",
+      "sha256": "49d8e5b758e8e464414fb86e338277fa95a6512c23e10d8948e773a99eb928d2",
+      "validation": {
+        "empty_tile_count": 95,
+        "logical_tiles_sha256": "a3ac091a07759fd4101559b1dfe6bff583014c151b09f5137ad61f3626e3d7f8",
+        "tile_count": 4139
+      }
+    },
+    "grid": {
+      "bytes": 1163264,
+      "path": "releases/baltic-forest-trail-6-gaujiena-varnja/2.0.0/maps/grid.mbtiles",
+      "sha256": "b10f7af7961dbb97672bfd3f3f6310742652d56ddf5878ebbd5f840e972f7fd0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "be0eba821dc803be7f653e40ece811a6b4c43c2b43d7c3d658c1e2a5a9af0231",
+        "tile_count": 4078
+      }
+    },
+    "hillshade": {
+      "bytes": 6987776,
+      "path": "releases/baltic-forest-trail-6-gaujiena-varnja/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a8b2e94320e3e8e990c78fab04a418e036fca5894a571d9422c903e263fe421d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "49106c82fbd0e57a57bfd62670501ae23c92678596a2e2aef6d54ee4e0d2dfcb",
+        "tile_count": 331
+      }
+    },
+    "topography": {
+      "bytes": 14991360,
+      "path": "releases/baltic-forest-trail-6-gaujiena-varnja/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "823233838c647556dc4161f970b955d35f1a83b98667774d847b3cc71bb6a8e3",
+      "validation": {
+        "empty_tile_count": 68648,
+        "logical_tiles_sha256": "67a6c462dd2efdc36e1babea5bf71a771e8685297fcc24a547291583bbd2cb2f",
+        "tile_count": 76832
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16900096,
+    "path": "regions/baltic-forest-trail-6-gaujiena-varnja/garmin/dist/OpenBareMap-Baltic-Forest-Trail-6-Gaujiena-Varnja.img",
+    "sha256": "4cb2f59bfa48a6d7a2b32cb68208d900cabdef44d45aa7fb5c2babd42e9f74ad"
+  },
+  "geometryReport": {
+    "path": "build/baltic-forest-trail-6-gaujiena-varnja-geometry/geometry-report.json",
+    "sha256": "a30d5fccb6896c916fe17cd274a45e02c5f5df527d1fce0e5154fc375db014c0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16937016,
+    "footprintSHA256": "aa084c70d524d79fc9ec561bf7dc825e22dad03766ea5db582bb2bba60af634e",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-forest-trail-6-gaujiena-varnja/baltic-forest-trail-6-gaujiena-varnja-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "bdd9cdc793dec96524373b9df5b657dd1aa70cfb8c57af9122ebf2895d3904cd",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 55940226,
+        "path": "regions/baltic-forest-trail-6-gaujiena-varnja/android/OpenBareMap-Android.zip",
+        "sha256": "b079515b629654aaae89ba5afb299d31b9a08913637fc93dd99f438263e95992"
+      },
+      "checksumsSHA256": "68e01ee5ceec082bcfaf5d737def9f36951a127e7d185bf5d5192d30083ccade",
+      "manifestSHA256": "3107cb8cf3a4a7ac0807eca81333a1e2fb9b9cc1ea2760ab40ba61de0d42541b",
+      "path": "regions/baltic-forest-trail-6-gaujiena-varnja/android",
+      "validationSHA256": "84e56f1ceaa14042c1f380533583b1d2eb576c0182a06bdcc65c7156afbb3953"
+    },
+    "ios": {
+      "checksumsSHA256": "e0ad0fca7330eb3a5eda978918f23083992733e1f2b4b4323dacdeea87e588e1",
+      "manifestSHA256": "64ea14f1b6d18d58a8c12336664f9989a19cd7c6ebbcd44a8b380452d58e26a7",
+      "path": "regions/baltic-forest-trail-6-gaujiena-varnja/ios",
+      "validationSHA256": "314b7fb107a8ba1b713ccd31d0653276469c00dc273bb2ea252f964c66f5f89a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-forest-trail-6-gaujiena-varnja",
+  "styleSHA256": "ecfa01d5afc912a3e979ce232ab0332d7b8b2233ef26d6a771b869df60b56bd2",
+  "terrainLockSHA256": "03efd0389757e4a8c1fa2e75cbf470decd59eade2022d70019fa59e9f2c5a602",
+  "validation": "validation.json"
+}

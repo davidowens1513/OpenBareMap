@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "H\u00e6rvejen 2/4 Jelling\u2013Viborg, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 33714176,
+      "path": "releases/haervejen-2-jelling-viborg/2.0.0/maps/basemap.mbtiles",
+      "sha256": "51196e72ae178a5dae98351956f267a71418bb538717ae1bf1077267c8af00e2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0604da2878531e671371d3ae62127253a097fcec6cbf55cdff6a44e111988007",
+        "tile_count": 1715
+      }
+    },
+    "grid": {
+      "bytes": 499712,
+      "path": "releases/haervejen-2-jelling-viborg/2.0.0/maps/grid.mbtiles",
+      "sha256": "cb895730ef051bd8fe54eca5afaad6c9fa6eaa4557b5ab555d8653d151e8da91",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9bb87dfa62fae67fa3649c7752e4e0ae9877399d6fd2c9832ddbe7739ca0fd8b",
+        "tile_count": 1675
+      }
+    },
+    "hillshade": {
+      "bytes": 3018752,
+      "path": "releases/haervejen-2-jelling-viborg/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7a35ea5ff3215c6779e2104256582409afccbe02b3101395cf1c8a64dd26f827",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5234717ba16669446ec1fd2f24c0dacd1fff4052602ab51c86b8c97274b11148",
+        "tile_count": 148
+      }
+    },
+    "topography": {
+      "bytes": 7499776,
+      "path": "releases/haervejen-2-jelling-viborg/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ad6fea37891c0969e8501bf872b20657f6222d4aad208b6b566cb1fc6bf85b11",
+      "validation": {
+        "empty_tile_count": 39889,
+        "logical_tiles_sha256": "53c680243dbeef2558275130773deb2e2b678bd527b81b6461225d2755d1bf1a",
+        "tile_count": 43950
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11638784,
+    "path": "regions/haervejen-2-jelling-viborg/garmin/dist/OpenBareMap-Haervejen-2-Jelling-Viborg.img",
+    "sha256": "7e31feebd0e929e1a6d97ce89b27d0c69b1c01a92e78c0b6a76b4ded2021d4b8"
+  },
+  "geometryReport": {
+    "path": "build/haervejen-2-jelling-viborg-geometry/geometry-report.json",
+    "sha256": "cdc5a02ae6ab620371266161c8ab9754dacd0e0e737d1fbc4e9e8f12813ee76b"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 28622068,
+    "footprintSHA256": "63a0cd4cc60dede8aa8b7981944ebd996b2affe1468254fdbf483379baf7d49f",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/haervejen-2-jelling-viborg/denmark-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "e8cc9fadb8d81b122759b2849403dca31ba7cd472203cba4e9b610dca2200ce1",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/denmark-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 50527824,
+        "path": "regions/haervejen-2-jelling-viborg/android/OpenBareMap-Android.zip",
+        "sha256": "7219f31a29a8739cfa013b74ac7ac7f7cb54546b8264df6ce3bb54316e58eb0c"
+      },
+      "checksumsSHA256": "a65bcd958ae77a20f1d0cb3d82bff60d61a176038e6951da63b3d4699bcf65bb",
+      "manifestSHA256": "25e5c5800373ee6e68558cbe5c699602c22ac696111cbb729623f83e40d0000a",
+      "path": "regions/haervejen-2-jelling-viborg/android",
+      "validationSHA256": "bc0b864f9f91cd2273ec1cdd262e4da679373441c4f5e121c7fdc5289b3bb832"
+    },
+    "ios": {
+      "checksumsSHA256": "03dc1f980388878d333679e81c1996ba5901fff09f5f0cec1a65202cfb7a55b3",
+      "manifestSHA256": "c71d9fbf077e71c9a89c7e4b051a90de43e5252a3f1b6c40c9c7dab67ed3828b",
+      "path": "regions/haervejen-2-jelling-viborg/ios",
+      "validationSHA256": "a9f30aa4ee94541294b7836feca4eb8d420aa62fe4b8b7eb81ed0dcb9a41fb4e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "haervejen-2-jelling-viborg",
+  "styleSHA256": "9ed02968a1c7be6a67ee1ee042279617955c41e7fc92f9f2af7e2aeda48a3468",
+  "terrainLockSHA256": "7df67e877ed44875801b62cc6eb75f382db2736d02f48dc48f4b2d0ce8e284ab",
+  "validation": "validation.json"
+}

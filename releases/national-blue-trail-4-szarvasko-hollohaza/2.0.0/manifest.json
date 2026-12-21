@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "National Blue Trail 4/4 Szarvask\u0151\u2013Holl\u00f3h\u00e1za, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 26198016,
+      "path": "releases/national-blue-trail-4-szarvasko-hollohaza/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6411ba39290f4864840d0038c450d0329f8c8a379698f86398851e281eb80581",
+      "validation": {
+        "empty_tile_count": 76,
+        "logical_tiles_sha256": "e7b4bd018c0cf0e6996fc239ff65ac41e09808431f2ed7cacfb0db238d1121a8",
+        "tile_count": 2260
+      }
+    },
+    "grid": {
+      "bytes": 753664,
+      "path": "releases/national-blue-trail-4-szarvasko-hollohaza/2.0.0/maps/grid.mbtiles",
+      "sha256": "4cdf8c842e4e7819eed155c1ed8083ac4826e14dd0075c45085021acf55f177b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1a6f0866d8f4c1d1bdfca63615e193954509c355b9e8997184ea63d3b48dddf9",
+        "tile_count": 2299
+      }
+    },
+    "hillshade": {
+      "bytes": 5394432,
+      "path": "releases/national-blue-trail-4-szarvasko-hollohaza/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a8ba9e7d9d14169e92b0b4359dec51e2bad7fd2b05c1637bc6fbbdfe1b18c73b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3617dc6aa2576e6decd8441bcb09328293f61b2a6e37068ab83e1ffb904fc8ff",
+        "tile_count": 204
+      }
+    },
+    "topography": {
+      "bytes": 19992576,
+      "path": "releases/national-blue-trail-4-szarvasko-hollohaza/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "09006eb677abd8302abd008239048a48fb0643fa02a8d90eaeed2d9727838526",
+      "validation": {
+        "empty_tile_count": 60475,
+        "logical_tiles_sha256": "ed4342d4a95838f2f924330f79041e2daa0820130204b37fc67d38d3aeb8ee7a",
+        "tile_count": 66861
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14135296,
+    "path": "regions/national-blue-trail-4-szarvasko-hollohaza/garmin/dist/OpenBareMap-National-Blue-Trail-4-Szarvasko-Hollohaza.img",
+    "sha256": "e433687f7e29aea6dc75a1263022214b621b8551b644f2300801fc94d6816b50"
+  },
+  "geometryReport": {
+    "path": "build/national-blue-trail-4-szarvasko-hollohaza-geometry/geometry-report.json",
+    "sha256": "7f09eec2b4327fae796493d29446741620a857fd2d1ba82e5b55211bd8219ef0"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17264746,
+    "footprintSHA256": "b1bd5fde8a998a1eeb5748b16d8a31bf197f747532fb4f3a84bf20879c3b415c",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/national-blue-trail-4-szarvasko-hollohaza/hungary-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "f764ecdd55bcd2c0fd795d7f07c59a7d5faeb1f9bfcaed46baa02dae1fa0b7d0",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/hungary-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 57624398,
+        "path": "regions/national-blue-trail-4-szarvasko-hollohaza/android/OpenBareMap-Android.zip",
+        "sha256": "bbb155752efe40a4d9fc514c56e81c5f9b37e7e7f54b4863a173841818f1f39a"
+      },
+      "checksumsSHA256": "0496453217c8bf43d8a2f1d865cb72ceab1d01ed5b8771278499038701261159",
+      "manifestSHA256": "49c0450ca6d7f46afdf3f5e04ad49365996d2a88d7e16cf4ef3486910333d24b",
+      "path": "regions/national-blue-trail-4-szarvasko-hollohaza/android",
+      "validationSHA256": "51f1c3626358d3fa43c31d5a1af0f60bf4bab06dc6754f54348d88d5578c6832"
+    },
+    "ios": {
+      "checksumsSHA256": "bacea00b0df9e67195a2cf688a7b1d5fc9d26a58e3c2ec493b30d304e583515f",
+      "manifestSHA256": "4dfc1d280b69fda1dcf47ec130a01fa325c45a29f23e16c0aa65bb4577dc1b8a",
+      "path": "regions/national-blue-trail-4-szarvasko-hollohaza/ios",
+      "validationSHA256": "f81d43182775b0e08d83546d8e0de203e680b46dad4a0de7adbe0c060dc78bc5"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "national-blue-trail-4-szarvasko-hollohaza",
+  "styleSHA256": "8f6dfb9ef5c1309793b060a2db9ad5a14decdc6f36155a9480fe64947f221840",
+  "terrainLockSHA256": "35025ce5f012995d9574baeb15d90b4b827afe38277406c2e5049bcbdf847052",
+  "validation": "validation.json"
+}

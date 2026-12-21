@@ -31,6 +31,11 @@ ROUTE_LINKS = {
 }
 
 FAMILY_LINKS = {
+    'national-blue-trail': 'https://www.kektura.hu/okt-szakaszok',
+    'snp-trail': 'https://www.cestahrdinov.sk/cesta-hrdinov-snp/',
+    'kom-emine': 'https://www.era-ewv-ferp.org/e-paths/e3/e3-in-bulgaria/',
+    'haervejen': 'https://udinaturen.dk/rute/vandrerute/?routeid=67d3512a-3dc0-11ef-8def-0d9dc0953e61',
+    'baltic-forest-trail': 'https://baltictrails.eu/en/forest/route/info',
     'via-francigena': 'https://www.viefrancigene.org/en/',
     'appalachian-trail': 'https://appalachiantrail.org/explore/hike-the-a-t/',
     'pacific-crest-trail': 'https://www.pcta.org/discover-the-trail/',
@@ -100,6 +105,11 @@ ROUTE_WARNINGS = {
 # waypoints.  Standalone entries below cover routes whose character is not obvious
 # from their title alone.
 ROUTE_CONTEXTS = {
+    'national-blue-trail': 'Hungary’s National Blue Trail crosses the country from the Austrian border to the Zemplén hills, joining volcanic uplands, beech forest, villages, castles and the Danube-side capital in one continuous blue-blazed journey.',
+    'snp-trail': 'The Cesta hrdinov SNP follows Slovakia’s long mountain axis from Devín to Dukla, linking the White Carpathians, central highlands, Low Tatras and eastern ranges while commemorating the Slovak National Uprising.',
+    'kom-emine': 'The classic Kom–Emine traverse follows the crest of Bulgaria’s Balkan Mountains from Mount Kom to the Black Sea at Cape Emine, combining high ridges, forest, remote passes and a final descent to the coast.',
+    'haervejen': 'Hærvejen follows the historic north–south travel corridor of Jutland, using heath, woodland, old lanes and open farmland between the German border and the route’s two northern branches.',
+    'baltic-forest-trail': 'The Baltic Forest Trail is the E11 long-distance route through Lithuania, Latvia and Estonia, connecting national parks, lake districts, forest villages and historic towns between Lazdijai, Rīga and Tallinn.',
     'via-francigena': 'This historic pilgrimage crosses the North Downs, the plains of northern France, the Swiss Jura and the Alps before continuing through Italy towards Rome, the Adriatic coast and the heel of Puglia.',
     'via-de-la-plata': 'Roman roads, broad Extremaduran landscapes and the historic cities of Mérida, Cáceres, Salamanca and Zamora give this northbound Camino its distinctive character.',
     'camino-mozarabe': 'The southern approaches begin in several Andalusian cities, cross olive country and the interior ranges, then converge on Córdoba before continuing to Mérida and the Vía de la Plata.',
@@ -314,6 +324,11 @@ ROUTE_CONTEXTS.update({
 # A second, route-specific observation gives the longer families enough depth
 # without falling back on a universal paragraph about previews or nearby roads.
 ROUTE_DETAILS = {
+    'national-blue-trail': 'Conceived as a national journey rather than a single mountain traverse, it reveals the variety of Hungary’s uplands and maintains a strong tradition of collecting stamps at recognised checkpoints along the way.',
+    'snp-trail': 'Castles, uprising memorials and historic mining or mountain communities add a cultural thread to the ridge walking, while the route’s repeated descents make its long sequence of ranges feel distinctly episodic.',
+    'kom-emine': 'The route is the Bulgarian strand of the E3 and a defining national traverse. Its western and central summits give way gradually to lower eastern country before the abrupt Black Sea finish.',
+    'haervejen': 'Its line reflects centuries of movement by traders, pilgrims, cattle drovers and armies along Jutland’s watershed. Runic stones, churches and ancient burial mounds repeatedly connect the quiet walking with that deeper history.',
+    'baltic-forest-trail': 'Although forest supplies the unifying theme, the journey also includes the Nemunas and Gauja valleys, Lake Peipus, Baltic coastal country and the historic centres of Kaunas, Rīga and Tallinn.',
     'via-francigena': 'Canterbury Cathedral, the Champagne towns, Lausanne, the Great St Bernard Pass, Tuscany and Rome form the historic spine, while the southern continuation reaches Benevento, Bari and Santa Maria di Leuca.',
     'via-de-la-plata': 'The route repeatedly meets the remains of Roman Hispania, from the theatre and bridge at Mérida to long straight tracks, milestones and old towns on the northward journey.',
     'camino-mozarabe': 'Granada, Málaga and Jaén feed separate approaches into the main line, so the character changes from the dry eastern valleys and Sierra Nevada foothills to the olive country around Córdoba.',
@@ -402,6 +417,11 @@ ROUTE_DETAILS = {
 # paragraph touring parts of the route that lie on other maps.  The opening and
 # named places then supply the local focus.
 SECTION_CONTEXTS = {
+    'national-blue-trail': 'Blue waymarks guide this part of Hungary’s cross-country trail through a changing mixture of wooded hills, settled valleys and historic places.',
+    'snp-trail': 'Red waymarks follow the Slovak mountain spine here, moving repeatedly between long forested ridges, passes and communities below.',
+    'kom-emine': 'This section keeps the west–east logic of the Balkan crest, with wooded traverses alternating with open summits and remote passes.',
+    'haervejen': 'Old lanes, heath, forest and farm country give this part of Jutland’s historic travel corridor its quiet, lowland character.',
+    'baltic-forest-trail': 'E11 waymarking joins forest roads, lake shores, protected landscapes and small settlements on this part of the Baltic journey.',
     'via-francigena': 'This stretch belongs to the historic Via Francigena pilgrimage, where cathedral towns, old roads and long rural stages carry walkers south towards Rome.',
     'via-de-la-plata': 'Roman roads, old bridges and broad inland landscapes give this part of the Vía de la Plata its distinctive northbound rhythm.',
     'camino-mozarabe': 'This southern Camino is shaped by Andalusian towns, olive country and the long historic approaches that eventually meet the Vía de la Plata.',
@@ -453,6 +473,11 @@ SECTION_CONTEXTS = {
 }
 
 SECTION_NOTES = {
+    'national-blue-trail': 'The traditional checkpoint-stamping culture is part of the route, while services and transport vary considerably between upland sections.',
+    'snp-trail': 'Long ridge days, rapidly changing mountain weather and seasonal water availability make current local information important.',
+    'kom-emine': 'The maps cover the classic Kom–Emine route; the newly announced western E3 extension is not included until a complete redistribution-cleared line is available.',
+    'haervejen': 'Much of the walking is gentle, but branch choices, accommodation and occasional route changes should be checked against current official information.',
+    'baltic-forest-trail': 'The official route is arranged as 102 stages; surfaces and service spacing vary widely across the three countries.',
     'via-francigena': 'Waymarking and surfaces vary by country, but the succession of historic stopping places keeps the pilgrimage identity clear.',
     'via-de-la-plata': 'Long open stages and summer heat can matter as much as climbing on this largely inland Camino.',
     'camino-mozarabe': 'Distances between services can be substantial, particularly on the quieter approaches before the branches converge.',
@@ -751,6 +776,28 @@ SECTION_DETAILS = {
     'carian-trail-1-bozburun-datca': 'Old paths circle the rugged Bozburun and Datça peninsulas through pine forest, fishing villages and long Aegean headlands.',
     'carian-trail-2-dalyan-gokova': 'The route follows the coast and hills between Dalyan and the Gulf of Gökova, passing wetlands, ancient sites and pine-backed bays.',
     'carian-trail-3-inner-caria-mugla': 'This inland strand explores the hills, villages and archaeological landscapes of historic Caria around Muğla.',
+    'national-blue-trail-1-irottko-nagyvazsony': 'From Írott-kő the blue route crosses the Kőszeg and Bakony uplands, passing old hill towns and extensive forest before Nagyvázsony.',
+    'national-blue-trail-2-nagyvazsony-budapest': 'The route continues through the Bakony and Balaton-felvidék, then approaches Budapest through the wooded Buda Hills.',
+    'national-blue-trail-3-budapest-szarvasko': 'Leaving Budapest, this section crosses the Danube country and the Börzsöny, Cserhát and Mátra ranges on the way to Szarvaskő.',
+    'national-blue-trail-4-szarvasko-hollohaza': 'The final eastern section traverses the Bükk, Aggtelek karst and Zemplén hills before reaching Hollóháza near the Slovak border.',
+    'snp-trail-1-devin-trencin': 'Devín Castle and the Danube mark the western start before the trail follows the Little and White Carpathians towards Trenčín.',
+    'snp-trail-2-trencin-telgart': 'From Trenčín the route crosses a succession of central Slovak ranges and historic upland settlements to Telgárt beneath the Low Tatras.',
+    'snp-trail-3-telgart-dukla': 'The eastern journey follows long forested ridges through Slovenský raj approaches and the eastern Carpathians to the Dukla Pass memorial landscape.',
+    'kom-emine-1-kom-zlatitsa': 'Mount Kom begins the long Balkan crest, with open western ridges and deep forest leading towards the Zlatitsa basin.',
+    'kom-emine-2-zlatitsa-vratnik': 'The central traverse climbs the highest and most sustained part of the range, passing major summits and remote mountain shelters before Vratnik.',
+    'kom-emine-3-vratnik-cape-emine': 'The eastern Balkan gradually lowers through forest and pastoral country before the route reaches the Black Sea cliffs at Cape Emine.',
+    'haervejen-1-padborg-jelling': 'From Padborg the route follows old Jutland lanes north through heath, forest and glacial landscapes towards the royal monuments at Jelling.',
+    'haervejen-2-jelling-viborg': 'Quiet tracks and farm country lead north from Jelling to Viborg, one of the historic gathering points on the old road.',
+    'haervejen-3-viborg-aars': 'North of Viborg, lakes, woodland and broad open agricultural country accompany the route towards Aars.',
+    'haervejen-4-northern-branches': 'The northern network divides beyond Aars, with signed walking branches continuing through Vendsyssel towards both Hirtshals and Frederikshavn.',
+    'baltic-forest-trail-1-lazdijai-kaunas': 'The Baltic journey begins among southern Lithuania’s forests and lakes, follows the Nemunas country and reaches Kaunas at the confluence.',
+    'baltic-forest-trail-2-kaunas-gaulenai': 'Beyond Kaunas, river valleys and rolling central Lithuanian countryside lead north-west through small towns towards Gaulėnai.',
+    'baltic-forest-trail-3-pavandene-kalvene': 'Žemaitija’s lake districts, forest and historic villages carry the route from Pavandenė across western Lithuania and into Latvia near Kalvene.',
+    'baltic-forest-trail-4-kalvene-riga': 'Western Latvia brings manor towns, the Abava valley and forests around Tukums before the trail reaches the Gulf of Rīga and the capital.',
+    'baltic-forest-trail-5-riga-gaujiena': 'From old Rīga the route moves through the Gauja landscapes, passing Sigulda, Līgatne, Cēsis and Valmiera on its way to Gaujiena.',
+    'baltic-forest-trail-6-gaujiena-varnja': 'The trail crosses into Estonia, climbs the Haanja uplands and continues through Setomaa and lake country to Varnja beside Lake Peipus.',
+    'baltic-forest-trail-7-varnja-mahu': 'Lake Peipus shores, Alutaguse forests and Estonia’s north-eastern landscapes lead from Varnja to the Baltic coast at Mahu.',
+    'baltic-forest-trail-8-mahu-tallinn': 'The final stages follow the north Estonian coast through Lahemaa’s forests and peninsulas before entering Tallinn from the east.',
 }
 
 GENERIC_DESTINATIONS = {'island', 'start', 'finish', 'centre', 'center'}

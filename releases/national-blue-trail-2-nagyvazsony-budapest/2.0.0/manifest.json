@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "National Blue Trail 2/4 Nagyv\u00e1zsony\u2013Budapest, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 62128128,
+      "path": "releases/national-blue-trail-2-nagyvazsony-budapest/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a064ff8200b0c9b5c5e3d3feceb5cb1142e9e93e56edbedd919fd4cd2de4db37",
+      "validation": {
+        "empty_tile_count": 17,
+        "logical_tiles_sha256": "2c1193fce7c83d27b8b536974cf52e12b968df027ff0351ed2fc18da15bd64f1",
+        "tile_count": 2353
+      }
+    },
+    "grid": {
+      "bytes": 798720,
+      "path": "releases/national-blue-trail-2-nagyvazsony-budapest/2.0.0/maps/grid.mbtiles",
+      "sha256": "551a170ef01c8f6ea015e561b80d8fcd3924e805419a45a9d474b495b4b2c926",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bb3c77ea45c3170db1c113352294c9b1f60e762ab938cdd9bf5ba403dfee54e6",
+        "tile_count": 2314
+      }
+    },
+    "hillshade": {
+      "bytes": 5611520,
+      "path": "releases/national-blue-trail-2-nagyvazsony-budapest/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "837f1eaa4e5a96923356f1068f7a82249044fe6cc1237010a36cc52b3a4d5cd1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c1f5598b8a683f5eeeb5d8da82ee0cf151fbad881c6edaebdbaac5a148d18a6c",
+        "tile_count": 208
+      }
+    },
+    "topography": {
+      "bytes": 17342464,
+      "path": "releases/national-blue-trail-2-nagyvazsony-budapest/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "620f45fe48358fd9826f2e29de5f1c67d47b0b35a3f54d78bc9dc1af70ba5949",
+      "validation": {
+        "empty_tile_count": 74296,
+        "logical_tiles_sha256": "af03fc6862915ef560f3b64881f1a9c8ae2359f5586bffbd929d1ef11ca9350d",
+        "tile_count": 81636
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20951040,
+    "path": "regions/national-blue-trail-2-nagyvazsony-budapest/garmin/dist/OpenBareMap-National-Blue-Trail-2-Nagyvazsony-Budapest.img",
+    "sha256": "d0527119c98dceaa38226698e773786723856ad68af99cd8b536d52b732c1c41"
+  },
+  "geometryReport": {
+    "path": "build/national-blue-trail-2-nagyvazsony-budapest-geometry/geometry-report.json",
+    "sha256": "fc7ca904dcc162f1ce2c63e519b3315815ab6b7615b10a3493b4e66e82aca755"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 47672170,
+    "footprintSHA256": "f54e4361d83211daa8c3675745affa527dc9a44b043871e3c34f868081b2ce2f",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/national-blue-trail-2-nagyvazsony-budapest/hungary-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "7477798112ab7a287e65381e9146ef9281928bfb0bd8ac6f432db31e4d6e8179",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/hungary-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 91306769,
+        "path": "regions/national-blue-trail-2-nagyvazsony-budapest/android/OpenBareMap-Android.zip",
+        "sha256": "6c4a98dd6cbca799192d4b5ce8ea043493dfe630233dbcc673ef310921019ead"
+      },
+      "checksumsSHA256": "b1f8551bc96cb8cd53bf7d1c74fed3ddc47a27bcbd1c6ae501b12b0f7bb69990",
+      "manifestSHA256": "fe341587540f2bbe268c537e60ed2e5ee77ce977671568bb432cf4ba369a2070",
+      "path": "regions/national-blue-trail-2-nagyvazsony-budapest/android",
+      "validationSHA256": "355d6cdeac028472b4368603ff3e1553709b5e3a754c10a12b568d18c7006b24"
+    },
+    "ios": {
+      "checksumsSHA256": "39a52d3ccf6a34bcd5c0be5577efd65f1e7276d9ba76103ed11e6c77cc76b97c",
+      "manifestSHA256": "31ec1168e46882e3fed864e56df96c0b8d69e560694aaad229cb8ab93f46cc37",
+      "path": "regions/national-blue-trail-2-nagyvazsony-budapest/ios",
+      "validationSHA256": "50f1f48532376adf94d64306a9d424957e71675264dd6b74fa6b40ab2ff67cb9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "national-blue-trail-2-nagyvazsony-budapest",
+  "styleSHA256": "6558f4100f8e1a089e60725852314d29adb87116978b8ca3950719986cc6374f",
+  "terrainLockSHA256": "0a5f918cd4a9ece4ae934883151b109de5b955dd4ed20ce2d45b93310c7dc55e",
+  "validation": "validation.json"
+}

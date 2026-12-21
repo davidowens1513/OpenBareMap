@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Forest Trail 5/8 R\u012bga\u2013Gaujiena, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 51437568,
+      "path": "releases/baltic-forest-trail-5-riga-gaujiena/2.0.0/maps/basemap.mbtiles",
+      "sha256": "bc69e8bee44fad63e412f91a07572ffc4a95350466d83dce466e8d493c3bdc8a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b28954f1d68e46bde9da9e56e63ee31bfb7f8273e372de7e472762ceff608207",
+        "tile_count": 3665
+      }
+    },
+    "grid": {
+      "bytes": 1069056,
+      "path": "releases/baltic-forest-trail-5-riga-gaujiena/2.0.0/maps/grid.mbtiles",
+      "sha256": "0eedf662aa97ccb974892f34b70a56971b233e002c5eb42bf7178640c996d581",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "64a4d1291bc42c7f254bb42af163d1d5c8f29cf00c64a42b80267875318d38d0",
+        "tile_count": 3593
+      }
+    },
+    "hillshade": {
+      "bytes": 7553024,
+      "path": "releases/baltic-forest-trail-5-riga-gaujiena/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d7e2efd75be995a6d1f7a66aece5aa5ac67fdca7efaf2c2215d5f6c6c0fd7da6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e4d16b25ccb88a55cb78e637bc69cefee797966c27d2ee8f9a1010062c5ea1b5",
+        "tile_count": 310
+      }
+    },
+    "topography": {
+      "bytes": 18821120,
+      "path": "releases/baltic-forest-trail-5-riga-gaujiena/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d196416e7cadbfd44c849b679a3c8f7a4ff1caae6592ae954b43a6a0f6110af9",
+      "validation": {
+        "empty_tile_count": 105675,
+        "logical_tiles_sha256": "c30cb8c81142317f3c30d9ebf25582bfa8c555221dd5b7c5c90c77f0004f1973",
+        "tile_count": 116164
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21084160,
+    "path": "regions/baltic-forest-trail-5-riga-gaujiena/garmin/dist/OpenBareMap-Baltic-Forest-Trail-5-Riga-Gaujiena.img",
+    "sha256": "af1d14892c5036fdfb1f0ac68cd87e841eab96323e63265207e548148915480e"
+  },
+  "geometryReport": {
+    "path": "build/baltic-forest-trail-5-riga-gaujiena-geometry/geometry-report.json",
+    "sha256": "019e3b79273a28cb2e2cddc53bc9487258527e857d7085dab9db49eaac8bb163"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 40089539,
+    "footprintSHA256": "0412912f152c3b813e76fbde50ba82cd60f29eb194a5dd0d332863b88ec0e70a",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-forest-trail-5-riga-gaujiena/baltic-forest-trail-5-riga-gaujiena-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "903425f026dab8af3e24204904b8db3b086542598371bee8307ecd06571fa9ed",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 85729191,
+        "path": "regions/baltic-forest-trail-5-riga-gaujiena/android/OpenBareMap-Android.zip",
+        "sha256": "161c4ef0f604dbe92d04776500e5f91676e206e7216a2e14a476f87409e09d13"
+      },
+      "checksumsSHA256": "5dc56194498b514617db8f67ffb4022806c7b6c904177272418cecfb9a3fa08c",
+      "manifestSHA256": "0524212072840b249446f4d7928652b82ffeffc56124c600da9820a32865ce09",
+      "path": "regions/baltic-forest-trail-5-riga-gaujiena/android",
+      "validationSHA256": "e54824ffb5a02b88e2912359e13f13118d327e2a79c739804e15a8e188643ff6"
+    },
+    "ios": {
+      "checksumsSHA256": "067202aafaf9d762655c63a42c351ea10383504068be57e95ae6885c1bdf3716",
+      "manifestSHA256": "6380f0cb052aaa7a7edb4dcb2dc8d0238fe5f500b1bc49018295b21ee5d9ea78",
+      "path": "regions/baltic-forest-trail-5-riga-gaujiena/ios",
+      "validationSHA256": "60188d58d6d581054abed784dc0ef8c090ec9a049fb4c549e9c85f2065070be6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-forest-trail-5-riga-gaujiena",
+  "styleSHA256": "03cc79c9c6e5a5ea1bc5b7607184b57f9431e673f485efbfb8951126a6a1f26f",
+  "terrainLockSHA256": "0b3a1da767531ad15f5bee809cf902e5eef006244dc63e8356bb51d4b88cb94a",
+  "validation": "validation.json"
+}

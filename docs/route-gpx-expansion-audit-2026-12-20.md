@@ -250,3 +250,28 @@ Slovenia are already supported.
 
 The catalogue limit is not a blocker: 539 current editions plus the roughly 34
 planned here remains well below the 1,024-region application ceiling.
+
+## European roadmap implementation update
+
+The source-ready roadmap is implemented as 22 editions and five route sets,
+using Geofabrik extracts dated 19 December 2026 and pinned ODbL relation
+graphs. National Blue Trail relation 3020505 measures 1,179.6 km and is split
+into four maps; Cesta hrdinov SNP relation 7700604 measures 737.8 km and is
+split into three. The classic Kom–Emine relation 254283 measures 580.2 km and
+is split into three maps. The 2026 western Bulgarian E3 extension is documented
+but excluded because a complete redistribution-cleared route graph is not yet
+available.
+
+Hærvejen relation 1792585 expands its mapped stage network to 645.5 km and is
+packaged as four maps, with both Hirtshals and Frederikshavn branches retained.
+The Baltic Forest Trail uses the three national E11 parent relations 6519670,
+11116577 and 11346181. Its 102 numbered stage relations and direct parent
+connectors produce a 2,113.5 km canonical merged line and
+are grouped into eight adjoining maps, preserving genuine separate components
+and never inventing connectors.
+
+Juliana Trail remains the only blocked roadmap item. The official 270 km GPX
+still has no stated redistribution licence, while the available ODbL relation
+is incomplete at about 161 km. It must not be published until the official
+publisher grants permission or a complete redistributable source becomes
+available.

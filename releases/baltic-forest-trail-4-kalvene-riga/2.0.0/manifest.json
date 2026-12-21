@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Forest Trail 4/8 Kalvene\u2013R\u012bga, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 48136192,
+      "path": "releases/baltic-forest-trail-4-kalvene-riga/2.0.0/maps/basemap.mbtiles",
+      "sha256": "edae090530f5ffd9ed9d1b7a470870b8861edf57d162276ef4bdcb94c8942c06",
+      "validation": {
+        "empty_tile_count": 48,
+        "logical_tiles_sha256": "19b0e7f52898a32b1339a47e3822994c7fa57d511277febb01c017b46561918e",
+        "tile_count": 3569
+      }
+    },
+    "grid": {
+      "bytes": 1171456,
+      "path": "releases/baltic-forest-trail-4-kalvene-riga/2.0.0/maps/grid.mbtiles",
+      "sha256": "1b3fb035a8e9fdc1d48a4d7cb19016ac8cff02ac35a46d5998988cc125c9ebe6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9355e7186aac395c4b6f56362b026c60e6412f44205492cd0c7708eb5227b3f6",
+        "tile_count": 3724
+      }
+    },
+    "hillshade": {
+      "bytes": 7380992,
+      "path": "releases/baltic-forest-trail-4-kalvene-riga/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8c4d890f9d54db7a208057eb8cae9dc4f9e028e3834452f76d233477c01aea5a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "34f8d0222a9cbc0224add46e8296c7a0e4c07d655f59b145fdbeeee47a3a730b",
+        "tile_count": 311
+      }
+    },
+    "topography": {
+      "bytes": 15495168,
+      "path": "releases/baltic-forest-trail-4-kalvene-riga/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c391fbf9d58f78b034d49427ad83331a82d1fab99a1e56783c09a7d2f30d534f",
+      "validation": {
+        "empty_tile_count": 79818,
+        "logical_tiles_sha256": "6fc14d3e365bd29ed6dc6822622aeabcdd4675dca3a481d4a9f76ca6d97cc609",
+        "tile_count": 88209
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 20828160,
+    "path": "regions/baltic-forest-trail-4-kalvene-riga/garmin/dist/OpenBareMap-Baltic-Forest-Trail-4-Kalvene-Riga.img",
+    "sha256": "a8245f2f0f480b7ff83ba7e7aa0d79cf4d0aa2df9e514dcd6ad3eb6aacc6b689"
+  },
+  "geometryReport": {
+    "path": "build/baltic-forest-trail-4-kalvene-riga-geometry/geometry-report.json",
+    "sha256": "5198fc95faed7e08a519c8a4572fa502b097d165c397f4e446a3e81f3a7d75ba"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 35581274,
+    "footprintSHA256": "074382081e3acf238b89d8c50ee8fed327a66972677931039e00cdd183a8d4ff",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-forest-trail-4-kalvene-riga/baltic-forest-trail-4-kalvene-riga-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "4ae7f2d7fab5e37a9f2f532815d4110ddfb8073ea5e3400efdb8778ce2d39e2b",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 78978797,
+        "path": "regions/baltic-forest-trail-4-kalvene-riga/android/OpenBareMap-Android.zip",
+        "sha256": "fcadfeb5c7b0a64bad557c6017d4029fd82301592247ba2d6a99254a2b41e056"
+      },
+      "checksumsSHA256": "421d0e447086aefa4929d7c7706c5be4d6cc1e867c5cbbe0488f550159e3a1ca",
+      "manifestSHA256": "8f438f1de0dc31f5f40f5577734594681c9c4443ea3ee0c2354370cd682e61ea",
+      "path": "regions/baltic-forest-trail-4-kalvene-riga/android",
+      "validationSHA256": "2a0458efea27946b405fae49bed409e04f9457f2bce52c291caec1c96a64726a"
+    },
+    "ios": {
+      "checksumsSHA256": "a4be80e49353efc1ac9111d0e7562a77efd665d0454264d86b763da69a5cda0d",
+      "manifestSHA256": "ae0257454404b233c7aa3d41384e864d66dd42c4b1da65f9eadcfb44ef6450a3",
+      "path": "regions/baltic-forest-trail-4-kalvene-riga/ios",
+      "validationSHA256": "1de204ea4b116c1be7842ee1f6b2e7c395947b734a0b253ad8df0f197683fdf0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-forest-trail-4-kalvene-riga",
+  "styleSHA256": "bd92308865d8a2d718cd4471de2eec386bef916d558d5b445e03950a1b60c9ae",
+  "terrainLockSHA256": "60df2dbb06f5a5f8810a8826edbae447011dd53c0d6e4033ac01ecbf10fdcf5a",
+  "validation": "validation.json"
+}

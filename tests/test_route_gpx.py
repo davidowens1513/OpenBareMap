@@ -19,8 +19,8 @@ class RouteGpxTests(unittest.TestCase):
     def test_route_inventory_matches_every_canonical_overlay(self):
         expected = tuple(region for region in REGIONS if has_route_overlay(profile(region)))
         self.assertEqual(ROUTE_REGIONS, expected)
-        self.assertEqual(len(ROUTE_REGIONS), 395)
-        self.assertEqual(len(ROUTE_SETS), 48)
+        self.assertEqual(len(ROUTE_REGIONS), 417)
+        self.assertEqual(len(ROUTE_SETS), 53)
         self.assertTrue(all(item['kind'] == 'Route set' for item in ROUTE_SETS))
 
     def test_length_never_bridges_separate_segments(self):

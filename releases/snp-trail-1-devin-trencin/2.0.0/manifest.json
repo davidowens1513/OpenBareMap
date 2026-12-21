@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "SNP Trail 1/3 Dev\u00edn\u2013Tren\u010d\u00edn, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 59793408,
+      "path": "releases/snp-trail-1-devin-trencin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2f24654f4e805fd0d5f4872369c3a8741e693fa3faa513e0289b8d6ead4d9bc6",
+      "validation": {
+        "empty_tile_count": 39,
+        "logical_tiles_sha256": "4a474ed415894239cc3ce5e76e24cb53963b63bd29d88339c5cb1a9b431afcf4",
+        "tile_count": 1898
+      }
+    },
+    "grid": {
+      "bytes": 643072,
+      "path": "releases/snp-trail-1-devin-trencin/2.0.0/maps/grid.mbtiles",
+      "sha256": "f6d3ff1643380a76f8cb8c3ca75ea82d22d6102e16c1c64a2c96f5d08675ba04",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c762977a8f45cf37502a69822dd1d8dc270b8484ec2627da3352de2938fc9857",
+        "tile_count": 1873
+      }
+    },
+    "hillshade": {
+      "bytes": 4694016,
+      "path": "releases/snp-trail-1-devin-trencin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c382dbac6af1b0a89b9ea70c7c644e4bec14957ad73ea53b69f8381c6e874db1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4ea0d71aff1fc39a32288c67fa4d5b1c4f221670e826cef78d76585db7789872",
+        "tile_count": 175
+      }
+    },
+    "topography": {
+      "bytes": 17657856,
+      "path": "releases/snp-trail-1-devin-trencin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1e4a12302bd9c959af73003de56cb3647bb227d364c3c6bf171cd58b8fc73d10",
+      "validation": {
+        "empty_tile_count": 78311,
+        "logical_tiles_sha256": "39294a6935ff69e1ca0df4471551401107f6fe2f9bbfa07ad5488c386222eda7",
+        "tile_count": 85509
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19912704,
+    "path": "regions/snp-trail-1-devin-trencin/garmin/dist/OpenBareMap-Snp-Trail-1-Devin-Trencin.img",
+    "sha256": "bb205d3bd74252b672e203b2281f8b946dec8c62489baf2207e7539372e9cac0"
+  },
+  "geometryReport": {
+    "path": "build/snp-trail-1-devin-trencin-geometry/geometry-report.json",
+    "sha256": "36eec2d0012b069399e99425bfa6c4d77d6f88e41ee75fcdeac50496185788e9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 88058287,
+    "footprintSHA256": "c01611edae77ee371f5832ad9657cab7527a37aad27ecc07f539cb25e6c62ffd",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/snp-trail-1-devin-trencin/snp-trail-1-devin-trencin-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "539b07c8cae92aea0709b9f060c2213e5c62beffd49eb0263658aee9b5727368",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87959820,
+        "path": "regions/snp-trail-1-devin-trencin/android/OpenBareMap-Android.zip",
+        "sha256": "a90aae9f12c90df6d730aac63666176bfe91cbb8e7f798711036777a5671dbd8"
+      },
+      "checksumsSHA256": "f608492fbc80461577805632ec648f146b8812209c194dff212d0350ea48dcad",
+      "manifestSHA256": "91f4f2c2a7bca55e929bda4f0853f7f780b28c9b3bf70c84c22a0e82bf4cfd5c",
+      "path": "regions/snp-trail-1-devin-trencin/android",
+      "validationSHA256": "7c1477728658baf303e77759117f07109053bcef8de35e6bb94694d045ed3c9a"
+    },
+    "ios": {
+      "checksumsSHA256": "f7da813d9ca2d9828dfece0ad5c5f9bf469fcc75abeb4d15084eb5509d9c9754",
+      "manifestSHA256": "ee54c62155f6d0f3be26100af59c60a9506cdd3c1a87b2c37d1d8bc296716db7",
+      "path": "regions/snp-trail-1-devin-trencin/ios",
+      "validationSHA256": "da7c80edb4518e82c6c98f341f958edc2364c3111e784680ad289fbf65b3f85e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "snp-trail-1-devin-trencin",
+  "styleSHA256": "90af57e9d02fe78d37c75cb5bb3cc2cd46d8fc85d85f54431f76ef84885b29a1",
+  "terrainLockSHA256": "c70b3f3cda39015cf2d5df91f4a6f1f5cb4cb9586f27a2630bd3e7e63d8c43e9",
+  "validation": "validation.json"
+}

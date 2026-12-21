@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "SNP Trail 3/3 Telg\u00e1rt\u2013Dukla, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 64753664,
+      "path": "releases/snp-trail-3-telgart-dukla/2.0.0/maps/basemap.mbtiles",
+      "sha256": "f4be48ee5a6a34d0ee3c5b38930c9511e11c175a9f46cbf316d0d0f4972b69ae",
+      "validation": {
+        "empty_tile_count": 17,
+        "logical_tiles_sha256": "883ea6dc9b53066306cff8904243d48f4b38825d41a72ba680af0779f1fc8562",
+        "tile_count": 2660
+      }
+    },
+    "grid": {
+      "bytes": 847872,
+      "path": "releases/snp-trail-3-telgart-dukla/2.0.0/maps/grid.mbtiles",
+      "sha256": "523aca863df2b9490f7b097f18b16124491108a88ce0cea91af378eb4fecadbe",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "39c8499f89c7c0196325b60003f49b2a4af8c97b88e7118f5f42b9aba233cdb4",
+        "tile_count": 2641
+      }
+    },
+    "hillshade": {
+      "bytes": 6934528,
+      "path": "releases/snp-trail-3-telgart-dukla/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "9071777a9681284cf872e4cc042791d5229860387f3b9d65bfda3ed8bb3f006a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "36b0ee6ec5629e30f1e77da6e8a7e60cf0505ab41d55c8aac7dc9e331f91a16e",
+        "tile_count": 234
+      }
+    },
+    "topography": {
+      "bytes": 31322112,
+      "path": "releases/snp-trail-3-telgart-dukla/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fe7a06e5c8b9e687d57abba1c98f0416179981af84d3e8334f7f8178ee9db4f3",
+      "validation": {
+        "empty_tile_count": 61492,
+        "logical_tiles_sha256": "639ddfa280791293c9ee6a52c9527da420702f8bcb42d87b7fc0dd4414d15764",
+        "tile_count": 68319
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 28448768,
+    "path": "regions/snp-trail-3-telgart-dukla/garmin/dist/OpenBareMap-Snp-Trail-3-Telgart-Dukla.img",
+    "sha256": "df2ff511d531dbaad6627039e9ce7cc7cab0953b8b61484163b9ed62f85e1e34"
+  },
+  "geometryReport": {
+    "path": "build/snp-trail-3-telgart-dukla-geometry/geometry-report.json",
+    "sha256": "df89d4690dccd05a483717a157a96c2592b4cb183f01a64634f440d6d0fd76af"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 49224165,
+    "footprintSHA256": "e6cb6e7ab04b316643902af05eb3a917ce92475c96506835798b89aedc3fc060",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/snp-trail-3-telgart-dukla/snp-trail-3-telgart-dukla-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "3e3e288d57218080326f05ee4f00749554aaf40414ada679416e123d818a8d3b",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 109253065,
+        "path": "regions/snp-trail-3-telgart-dukla/android/OpenBareMap-Android.zip",
+        "sha256": "0b5acef951fa130d003d0200e3f73ee81751d2309e66d255bcb145d1a8947f2f"
+      },
+      "checksumsSHA256": "4042cdbce37c1ca1eafbc549f16687563327e8b5bb7f3d13f27ec20ba00a244f",
+      "manifestSHA256": "4acfc90e847ce6ad90396a9f3a0aee448833e1d543b30b00d83b248a6f65c96c",
+      "path": "regions/snp-trail-3-telgart-dukla/android",
+      "validationSHA256": "841d09f536067326db23fc45d78c53ddcf1f293a66c582b60484cd38a1fa68ee"
+    },
+    "ios": {
+      "checksumsSHA256": "54bc2c1bdf79997b8b35b9375899a8fc088953ca0e1e1e9cb87a894b072b87e6",
+      "manifestSHA256": "29b3fe9dd14c76fc645f0a654620f64301fc13879808e7f78bcceda5dc217e94",
+      "path": "regions/snp-trail-3-telgart-dukla/ios",
+      "validationSHA256": "1d67a82163207796a11a32435053893d90c4a01043f155b90eab337f66cacabf"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "snp-trail-3-telgart-dukla",
+  "styleSHA256": "6c5dabc14915a229c8b080a6fd546f31d9d8c1ae9bd45f906199fa1b888613ee",
+  "terrainLockSHA256": "cb305801d5a18add35c62c1fa3e2b3b03a94951fca097560c4c9f493dce32416",
+  "validation": "validation.json"
+}

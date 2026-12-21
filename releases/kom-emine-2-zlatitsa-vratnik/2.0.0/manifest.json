@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Kom\u2013Emine 2/3 Zlatitsa\u2013Vratnik, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16486400,
+      "path": "releases/kom-emine-2-zlatitsa-vratnik/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e8c974b5b3e90ddf44a54d6321b6100e74bc86d1a0ece571c20d58eeba70b644",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d668cd05c9594b132ab0c8db485c5ef51b9e98a91acfcd8756a1703d6a2d5a55",
+        "tile_count": 1772
+      }
+    },
+    "grid": {
+      "bytes": 610304,
+      "path": "releases/kom-emine-2-zlatitsa-vratnik/2.0.0/maps/grid.mbtiles",
+      "sha256": "fd5f2ccdf6ae758f0389d17b097c4a2827b76600321b353673bbf0241583f49f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6209c7e862f17b7f6b4ce87684deb1149b1d13d60f36dc6fa53d8ac558a23eda",
+        "tile_count": 1750
+      }
+    },
+    "hillshade": {
+      "bytes": 5439488,
+      "path": "releases/kom-emine-2-zlatitsa-vratnik/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c4ca8eac32ee8d730ab38dd7304010e05d794e71bf4d6738302b5e3110d10912",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7c3fa6da01f49f4f6f8be884093c12a7bf0b90232736b6992400825e3489d3aa",
+        "tile_count": 159
+      }
+    },
+    "topography": {
+      "bytes": 33984512,
+      "path": "releases/kom-emine-2-zlatitsa-vratnik/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6b1a9ba0abafea4e22926e207640fc757ce25b673cece14291689f5bc9847b52",
+      "validation": {
+        "empty_tile_count": 51840,
+        "logical_tiles_sha256": "2234aff0a60215424086338a6f06a1a839b32a64c3dc943e85aa5c6f8d9b204f",
+        "tile_count": 57097
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 14935040,
+    "path": "regions/kom-emine-2-zlatitsa-vratnik/garmin/dist/OpenBareMap-Kom-Emine-2-Zlatitsa-Vratnik.img",
+    "sha256": "6625371b1ac6e61c223e7c900c1d1d19b49de7eba26402f599cde31f67dd8ecf"
+  },
+  "geometryReport": {
+    "path": "build/kom-emine-2-zlatitsa-vratnik-geometry/geometry-report.json",
+    "sha256": "ad2dc112744555ea8819881e44e8d97206fc5fa463816e2f9ecdd38e7680f032"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16026282,
+    "footprintSHA256": "a0844bfcfa19bc4559e337b0f60f9d3fccefcda6559544b46541357441408448",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/kom-emine-2-zlatitsa-vratnik/bulgaria-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "42f642461e84462cd7ce16b7f612a0eaf045aeb7dfaffdc92a77d2d6b428d57d",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/bulgaria-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 62135970,
+        "path": "regions/kom-emine-2-zlatitsa-vratnik/android/OpenBareMap-Android.zip",
+        "sha256": "735a46012eec338d1be1158119fa0ed611e02f521807db461e411574379bcdb8"
+      },
+      "checksumsSHA256": "f56f178b66c4b639f1a69cade58e156e1f0974d4f5ab57caf24f64ae3bcaaf98",
+      "manifestSHA256": "12cb52ea3befdf8113848a1609158bae0c43fdd4644227fd9bd688eba9a38f2f",
+      "path": "regions/kom-emine-2-zlatitsa-vratnik/android",
+      "validationSHA256": "a536964e57b939cae9a1b044a296ecee439fd5b5e5e175956b8c439dd3bf30c7"
+    },
+    "ios": {
+      "checksumsSHA256": "44ccaeb1722a3084e25c72e1dfe3a3b4d72f5721e702786cf4fc3891fb071ea2",
+      "manifestSHA256": "329a49810a878dec45915fd1a3995ee5e14e3832afbeeabf36038bf6372c1c95",
+      "path": "regions/kom-emine-2-zlatitsa-vratnik/ios",
+      "validationSHA256": "e48af828313db3f2d8e53df8df81ab5de9def20bf8eb4893ad83bffd63001e66"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "kom-emine-2-zlatitsa-vratnik",
+  "styleSHA256": "f5982feda25ea0d1055516abb900d3558f4977c7a20860eb3cc41154e1b9495d",
+  "terrainLockSHA256": "fc091781c8dd19207d4455cba890dd5d17ea3a3a519df5984fe53a563901074e",
+  "validation": "validation.json"
+}

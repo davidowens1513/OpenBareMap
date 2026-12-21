@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Forest Trail 3/8 Pavanden\u0117\u2013Kalvene, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22986752,
+      "path": "releases/baltic-forest-trail-3-pavandene-kalvene/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ff49add25cbcd43e1a6bcf36edb4c8af2aacfbe4ec5392c85ed994716f14fd17",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6d3ab535391b5957b44d1295118d204c648a1260c3758c60e2e8cee6779848a0",
+        "tile_count": 3124
+      }
+    },
+    "grid": {
+      "bytes": 995328,
+      "path": "releases/baltic-forest-trail-3-pavandene-kalvene/2.0.0/maps/grid.mbtiles",
+      "sha256": "3d0b9c8b45a54acc734280f8c7146df1d07479d1436eb07bbc20c32c05baeecf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "26f5948a93b1de4a1c7409f8d0a6ad7b98b0256e02b1d780fcd23f47a1a5e5dc",
+        "tile_count": 3059
+      }
+    },
+    "hillshade": {
+      "bytes": 6578176,
+      "path": "releases/baltic-forest-trail-3-pavandene-kalvene/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cf089af5074b524b279578b708daefa59ffd26c53a7d462d659e1b0919b7e2ce",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "39cdd89426c56360fd6c5f7b94b8bea70ddb2b814d11a9525dc4cae106b7aef0",
+        "tile_count": 264
+      }
+    },
+    "topography": {
+      "bytes": 11550720,
+      "path": "releases/baltic-forest-trail-3-pavandene-kalvene/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "f252995b9a3832f9f4fa5fa4214a6a11394f5b66780a93692423019b09c90d34",
+      "validation": {
+        "empty_tile_count": 51092,
+        "logical_tiles_sha256": "394e8596c03117dfc3ce26a89d068dabc8c89919890d33daea023dea36013ade",
+        "tile_count": 57522
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12797952,
+    "path": "regions/baltic-forest-trail-3-pavandene-kalvene/garmin/dist/OpenBareMap-Baltic-Forest-Trail-3-Pavandene-Kalvene.img",
+    "sha256": "0bb1cbaaf91dd1d0a91fb45066468b08d30c25b4f270be61970d4653c8fb0640"
+  },
+  "geometryReport": {
+    "path": "build/baltic-forest-trail-3-pavandene-kalvene-geometry/geometry-report.json",
+    "sha256": "697339deb722cd758659f8b667394dcb7a0b05db52f98bbb86e399d084b6dc74"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15501564,
+    "footprintSHA256": "eff00e2e12488ca42c721dd9f5fda582e73597091c83089b5764e173755a6f0e",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-forest-trail-3-pavandene-kalvene/baltic-forest-trail-3-pavandene-kalvene-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "4e4f063e444bb3d20bd399a10cc8e5933e5364847a106ef9edf426492d6cac79",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 47262243,
+        "path": "regions/baltic-forest-trail-3-pavandene-kalvene/android/OpenBareMap-Android.zip",
+        "sha256": "b6e8de67c89267b658d3b651af28071a49f6bdc8e5a41fef428f8e0978131fbd"
+      },
+      "checksumsSHA256": "c4ecf728dc1833a826d2ff8215f43f8eb1148d0476e323c3607d2253b1e464ee",
+      "manifestSHA256": "57da6d869dacc21407a2e470f02d19a3c02ea0ffb41d5be897f706fc216116c6",
+      "path": "regions/baltic-forest-trail-3-pavandene-kalvene/android",
+      "validationSHA256": "bbfa1a83fc6bd200a3c19365eb7407cefe7be80764c3c80f88a59f2acec1c60a"
+    },
+    "ios": {
+      "checksumsSHA256": "0e89ac1cc7739164863eb857b13229472d754c9a36d7570683f80028fd6be37c",
+      "manifestSHA256": "50d9a031c54d01d4c75e57d63f624350a3eaa1676838d99b10892321679c792c",
+      "path": "regions/baltic-forest-trail-3-pavandene-kalvene/ios",
+      "validationSHA256": "9cea1a5cc1400884cd564ee75180b885f6ca6de4ca6d992524d314d3c19de261"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-forest-trail-3-pavandene-kalvene",
+  "styleSHA256": "5a3fe179f2966a14fb2e3f774725f452356d443cde778363c473aa67057522fb",
+  "terrainLockSHA256": "f917e973b569cfb905577665a628162c8065be24807f8cf25017d45d16ac5e13",
+  "validation": "validation.json"
+}

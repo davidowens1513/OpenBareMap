@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "H\u00e6rvejen 3/4 Viborg\u2013Aars, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 16744448,
+      "path": "releases/haervejen-3-viborg-aars/2.0.0/maps/basemap.mbtiles",
+      "sha256": "851a867be977814943e22dae675c277785e64f36be9db9131f6957cefb1fb942",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4bf40969b632d532d30d3445d707f07f6da7a93fd7efcca9c1a940bd4f5abfd8",
+        "tile_count": 1070
+      }
+    },
+    "grid": {
+      "bytes": 319488,
+      "path": "releases/haervejen-3-viborg-aars/2.0.0/maps/grid.mbtiles",
+      "sha256": "bbbacc22f4926a02a31f1f0300311bcf807a11c4956cd859a12aa275f6d6ea2e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ce1ce1444becc52a9a9d5fd716979dc882ccba201c700ba7716227b5785c40e5",
+        "tile_count": 1053
+      }
+    },
+    "hillshade": {
+      "bytes": 1708032,
+      "path": "releases/haervejen-3-viborg-aars/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a8da1c22d8375fe6d4e5cfe9b74f7e774a8f55aebbebd1591b08faf977ac0c7b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1eedebb618fbf7c79a24c6078dc55f22e403105af6c7a44b2b3a0452d6042c08",
+        "tile_count": 92
+      }
+    },
+    "topography": {
+      "bytes": 4640768,
+      "path": "releases/haervejen-3-viborg-aars/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "d72e78edec82153ad6575643d40c1be93fbe9e27bba3d1cdb55d28c662957f4a",
+      "validation": {
+        "empty_tile_count": 30163,
+        "logical_tiles_sha256": "97e27042fe37db0f20701cc10e27d47a82a21f880324c1a752e5b6db5a27b1a9",
+        "tile_count": 32971
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5894144,
+    "path": "regions/haervejen-3-viborg-aars/garmin/dist/OpenBareMap-Haervejen-3-Viborg-Aars.img",
+    "sha256": "190a38df9f7695417093355609c1082b0dc222e404d2d097965a97df919069cb"
+  },
+  "geometryReport": {
+    "path": "build/haervejen-3-viborg-aars-geometry/geometry-report.json",
+    "sha256": "1919f7ab24f97b4e6c045d73eda1b5edc18af1b8fda9395fe8f1ffb88330d922"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15330444,
+    "footprintSHA256": "53f476983de0d219d4b25a679fe5a39145cc4d95906332dc7f691c9a444def05",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/haervejen-3-viborg-aars/denmark-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "ffa1ae735625f403436ea6ae5b33e497262f9027b12b47695d25c878494e842f",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/denmark-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 28748624,
+        "path": "regions/haervejen-3-viborg-aars/android/OpenBareMap-Android.zip",
+        "sha256": "710e2bd814475594a852208573a81bacd85a17803f49eaa7f87705c27d488c52"
+      },
+      "checksumsSHA256": "58956f249670c13ea5b4fc2d7be0f1c883b518d5199120da5a941f7d03c00f5f",
+      "manifestSHA256": "bfeb725c746351fbd54ee483bf8ff5d7a4fd75f5d18c9438d66823f42df2cab7",
+      "path": "regions/haervejen-3-viborg-aars/android",
+      "validationSHA256": "765f85fa01e693f4e73d6636b04ecc6f7f1555f63006e91294ef1e58c392a005"
+    },
+    "ios": {
+      "checksumsSHA256": "31cac8556f97a3bd0b41e7fef4a56e480a53ff15a2db39180818279ba2c5a114",
+      "manifestSHA256": "05ccb2124fb6640568fb06077f854c825fb025ff6336c06492beec33b99750db",
+      "path": "regions/haervejen-3-viborg-aars/ios",
+      "validationSHA256": "419ef68c9bd1eff6552116f536bc7f5702d83b7ed9690f73caefb1c07f42825b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "haervejen-3-viborg-aars",
+  "styleSHA256": "4848292ef920980c077b0d233b6ed698fae23442e674f5473aa2a9059da3493e",
+  "terrainLockSHA256": "569913f3884ed461abb5aaffc744ba0a9a7ae88207ce063d6d7dbd05b299f485",
+  "validation": "validation.json"
+}

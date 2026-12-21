@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Forest Trail 2/8 Kaunas\u2013Gaul\u0117nai, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 35860480,
+      "path": "releases/baltic-forest-trail-2-kaunas-gaulenai/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c0dc8d211fc2fc81a124ae6208854f720af1ddbd770df6adf01e92372422d40c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "18db6b56b04b2a7a054735109beebe545ac1c1ec3393143ae8b6a8bebf6d51bd",
+        "tile_count": 3268
+      }
+    },
+    "grid": {
+      "bytes": 1028096,
+      "path": "releases/baltic-forest-trail-2-kaunas-gaulenai/2.0.0/maps/grid.mbtiles",
+      "sha256": "6d2394b35c5406e3843a82131f394f402ba60574cc18df71f40a2bfff583268f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "02104b9c8a7480082882aaa1cb87b7fd0b237381f459625d6fed9d3f76b7d951",
+        "tile_count": 3200
+      }
+    },
+    "hillshade": {
+      "bytes": 6402048,
+      "path": "releases/baltic-forest-trail-2-kaunas-gaulenai/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "24212a20254f3fdde1eaf0630205443c9a63c42e6254bdadd8b0a314b8894da1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "eb27108a8ef61f2ebd98e76854549d43694156348099426c43f182cbbacd3d93",
+        "tile_count": 273
+      }
+    },
+    "topography": {
+      "bytes": 13074432,
+      "path": "releases/baltic-forest-trail-2-kaunas-gaulenai/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fa6aab8c4f9cb0e06ba7f6543c2e07834d6be2d602e0e3cba2bcb89d07261ff4",
+      "validation": {
+        "empty_tile_count": 88546,
+        "logical_tiles_sha256": "c714be9a4a32210d2b1ea756f8c1a75a95709739e80b7ea0cdf41f8253c35157",
+        "tile_count": 97671
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 17100800,
+    "path": "regions/baltic-forest-trail-2-kaunas-gaulenai/garmin/dist/OpenBareMap-Baltic-Forest-Trail-2-Kaunas-Gaulenai.img",
+    "sha256": "ec6c1b89fdeabe1b8dcceb81c77596bc286cffdd2f2d9c42e6e95022cc303415"
+  },
+  "geometryReport": {
+    "path": "build/baltic-forest-trail-2-kaunas-gaulenai-geometry/geometry-report.json",
+    "sha256": "56233c3426953e5746f9f3eb132e7bc4dc55ccb68004e3f5934ea4dc37cafd16"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 23798954,
+    "footprintSHA256": "0e5b2af6470c74ac688216a19841b92506631e9a949e53d84ff4807531aeb430",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-forest-trail-2-kaunas-gaulenai/baltic-forest-trail-2-kaunas-gaulenai-261219.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "ac4fc5e8e4e94d60500b059b61bf609d2c3685df4d9fa741c7f85278954de4c9",
+    "snapshot_date": "2026-12-19",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 61650437,
+        "path": "regions/baltic-forest-trail-2-kaunas-gaulenai/android/OpenBareMap-Android.zip",
+        "sha256": "d5bebc6c713bad2b33a0b9e045c06b5205a3dd5ac791c2c8b3d9bceb1dd77c18"
+      },
+      "checksumsSHA256": "10d504d79d612f3647966927c571f084dee018bf7c4b1d88c74efbf9d0f6086e",
+      "manifestSHA256": "a5b8738d59dee535321786409ad96192303461d8ca55e1dfe7f9a2b35c95134b",
+      "path": "regions/baltic-forest-trail-2-kaunas-gaulenai/android",
+      "validationSHA256": "e279eaf8b5830082e06362d562415b9d8ccf6284ed97c678bb0624f484ea7529"
+    },
+    "ios": {
+      "checksumsSHA256": "e693100522e55215d1a356627f47f600e69f8822887f0bd7bf8e1c6fe0c1f5e9",
+      "manifestSHA256": "b3493b5472c10cb7b73724593dd31d11c03b0b0f484526eaca63219b37d191c7",
+      "path": "regions/baltic-forest-trail-2-kaunas-gaulenai/ios",
+      "validationSHA256": "ab7452c2508267a4295ca7e09b95e89bc34c31ece6444cd43b1be68f933e8197"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-forest-trail-2-kaunas-gaulenai",
+  "styleSHA256": "0274f743bd842da066b435873e59dba9dd062492cb35fb466a333ecbbedcc3d2",
+  "terrainLockSHA256": "348bfaef854c079072dd191c5a89dd97064fc2dc20d1c27f255f65a81af34fb4",
+  "validation": "validation.json"
+}

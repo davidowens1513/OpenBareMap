@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    9.144271899888016,
+    56.3625467326993,
+    9.675904688914322,
+    56.8931527044064
+  ],
+  "contextEnvelope": [
+    9.144271899888016,
+    56.3625467326993,
+    9.675904688914322,
+    56.8931527044064
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 19595,
+    "path": "regions/haervejen-3-viborg-aars/garmin/render-coverage.geojson",
+    "sha256": "fe0d09adaf5dc6e1f8af5c822b7f74e551178e431102a4238bf8340c97fa2270"
+  },
+  "inputs": [
+    {
+      "path": "regions/haervejen-3-viborg-aars/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "53f476983de0d219d4b25a679fe5a39145cc4d95906332dc7f691c9a444def05"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      9.5121991,
+      56.8033461
+    ],
+    "middle": [
+      9.41919151655028,
+      56.60024150820588
+    ],
+    "start": [
+      9.408910200000001,
+      56.4523749
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "haervejen-3-viborg-aars",
+  "transparentNativeMap": true
+}

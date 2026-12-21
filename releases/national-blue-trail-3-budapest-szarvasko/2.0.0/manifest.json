@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "National Blue Trail 3/4 Budapest\u2013Szarvask\u0151, with 10 km of offline topographic coverage on each side of the mapped walking route.",
+  "datasets": {
+    "basemap": {
+      "bytes": 74223616,
+      "path": "releases/national-blue-trail-3-budapest-szarvasko/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5d5a4ee7e6774f8e5d6685e4d27cc90137d2b409d732470b1608e5cd1a41df33",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "2825af5dc578b55d707f850794c89da1efc5d5a4285addaddd1982451430bba0",
+        "tile_count": 2462
+      }
+    },
+    "grid": {
+      "bytes": 806912,
+      "path": "releases/national-blue-trail-3-budapest-szarvasko/2.0.0/maps/grid.mbtiles",
+      "sha256": "42349c05132a3dbed5f321e29c13beb89a4b58cef7d230bd7e6ebe3f22ddebb6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "57a8579a036feaf0d26f96eca47b71566b787bcf86a3c01043d979440dcf8f15",
+        "tile_count": 2414
+      }
+    },
+    "hillshade": {
+      "bytes": 6115328,
+      "path": "releases/national-blue-trail-3-budapest-szarvasko/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7ed3bafc12128853e8bc132486c82d0d8d23f6ff95e6963fd4d8fe36ddb90d62",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e9e4b11e79558fce90cb5d940cbf95f2ce847a2576060cdbf443cb81a61033ff",
+        "tile_count": 209
+      }
+    },
+    "topography": {
+      "bytes": 22859776,
+      "path": "releases/national-blue-trail-3-budapest-szarvasko/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "63b28d226d62dadd18fee361e1f6017a5afc82b37e494d94c4a829957edd8689",
+      "validation": {
+        "empty_tile_count": 76051,
+        "logical_tiles_sha256": "d316edd206268ba68aa3ab739450c6c7c95206409ecda477276dce8acd194d36",
+        "tile_count": 83709
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 25550848,
+    "path": "regions/national-blue-trail-3-budapest-szarvasko/garmin/dist/OpenBareMap-National-Blue-Trail-3-Budapest-Szarvasko.img",
+    "sha256": "064318d6a1f41bb97b4c09d759d8c5c2a8339f3d1e5f6b47d874571d32a4d405"
+  },
+  "geometryReport": {
+    "path": "build/national-blue-trail-3-budapest-szarvasko-geometry/geometry-report.json",
+    "sha256": "2d733acb4ee2ea367948e23ecfd51dc17593ce332c2137add9f310e9662ac1a3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 58059582,
+    "footprintSHA256": "41e438eb25c74edda5ee5d1134989c193e71e34e695acca39c81999a5242db1a",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/national-blue-trail-3-budapest-szarvasko/hungary-261219.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-19T21:20:56Z",
+    "sha256": "1280b30331c9a029349f0767c25c1470ec1cef59649952fcceee2e420d1723cb",
+    "snapshot_date": "2026-12-19",
+    "url": "https://download.geofabrik.de/europe/hungary-261219.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 109545034,
+        "path": "regions/national-blue-trail-3-budapest-szarvasko/android/OpenBareMap-Android.zip",
+        "sha256": "8dddf5f6bc84d3b5f3742a0eb17841ff1da7b127d0eba8bb1afb14158cae128b"
+      },
+      "checksumsSHA256": "de8548ac9dd504b3c7ad8f82f0c5db2881b4bfa85b1e3769bdb656b97f3fc86e",
+      "manifestSHA256": "4e6055cfb129c3ee6602176689ca43a49c3470c01401741c761f5308f4d05e67",
+      "path": "regions/national-blue-trail-3-budapest-szarvasko/android",
+      "validationSHA256": "26badd66adeb302330a449448b5f3d24e3cbaaa9f34fa7c5f83e63d3c4cb86b3"
+    },
+    "ios": {
+      "checksumsSHA256": "fb369e9f2e4d41b5c9a098cddc7f9af9ba4cdda405cbf9e94118ae1269e877a7",
+      "manifestSHA256": "1d2987cb4e00f410ba6f4b847b0c96bda440864684814410b44a5450619308a0",
+      "path": "regions/national-blue-trail-3-budapest-szarvasko/ios",
+      "validationSHA256": "4039cf26dd44433430d4ac1e11addaf7bb1ee820a4d7c63536b433416b79bc6f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "national-blue-trail-3-budapest-szarvasko",
+  "styleSHA256": "88a029873ce84cc0edf1d6d3e2a66e4e4f8af803fe191fcd2c168f767a8b7624",
+  "terrainLockSHA256": "46bd3134e402937c24d7a0ffdf845d2163086c9d747fa233d9e9ff6e38cd020b",
+  "validation": "validation.json"
+}
