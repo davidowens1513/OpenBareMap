@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Czechia North 2/4 D\u011b\u010d\u00edn\u2013Broumov, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 84832256,
+      "path": "releases/via-czechia-north-2-decin-broumov/2.0.0/maps/basemap.mbtiles",
+      "sha256": "66ff39abd1dd6b1c6818f203c18768f101255b8daff3e399a6c3b8f386ccbd19",
+      "validation": {
+        "empty_tile_count": 24,
+        "logical_tiles_sha256": "42caa339aea1f39877ed817b6cb75019d21f2294bacd91ee927fbdeb730400fb",
+        "tile_count": 2848
+      }
+    },
+    "grid": {
+      "bytes": 958464,
+      "path": "releases/via-czechia-north-2-decin-broumov/2.0.0/maps/grid.mbtiles",
+      "sha256": "795227581bf3d167e23c734899d8415539d8befa90869319c5dd0ef97f44343c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "616d5ee4ec1b6f34b64228fda6b11291e28cb24cb4316a75d7b3ea9bfbd4cf54",
+        "tile_count": 3023
+      }
+    },
+    "hillshade": {
+      "bytes": 7495680,
+      "path": "releases/via-czechia-north-2-decin-broumov/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "c320912e0e6553959204628973d1cfb61b84fa26b9ac098e40f9892d4f98c299",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0caa56bd49a46357b4adc6297da8ae87d24af9f0098adebea0b6547507e20d1e",
+        "tile_count": 264
+      }
+    },
+    "topography": {
+      "bytes": 26927104,
+      "path": "releases/via-czechia-north-2-decin-broumov/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "cb3ea512a64c96d7246f3b1df30bc22deedaff8bac8789bb4053579dfb251649",
+      "validation": {
+        "empty_tile_count": 59202,
+        "logical_tiles_sha256": "4aa4e2ef5a691790f5107720394ae76de244631f3e04e284100beb861e203614",
+        "tile_count": 66335
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 31899648,
+    "path": "regions/via-czechia-north-2-decin-broumov/garmin/dist/OpenBareMap-Via-Czechia-North-2-Decin-Broumov.img",
+    "sha256": "e12a49c10e8973aae26b738edbf1aa8efa0dff3ec510553f9acc4419fde1b53b"
+  },
+  "geometryReport": {
+    "path": "build/via-czechia-north-2-decin-broumov-geometry/geometry-report.json",
+    "sha256": "c1df1ed7cef838912907161f2e1e2783bfb990a6b7fd9a3dd7ec96a17e656bf8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 89028946,
+    "footprintSHA256": "44e6ba2b55194fea6397f2040ffa0988c08c1dd381432250e7a63197a591f6fe",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-czechia-north-2-decin-broumov/czech-republic-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "8fb57a411fd69b02ed9f56e28e20c3c92d7b21354e17b303a68b8c237889f6a8",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/czech-republic-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 125908430,
+        "path": "regions/via-czechia-north-2-decin-broumov/android/OpenBareMap-Android.zip",
+        "sha256": "683ee67fa309c685da008f5065073931572a92dc78a2fbd092d01c5f71101d01"
+      },
+      "checksumsSHA256": "4f90e83b0c2a0bd4722899d4542e6050a4c2f2421a49a23622b5f9552e8e7511",
+      "manifestSHA256": "c1ce0e6af08db2b86b88a1ab8a1978b787312436f2f37cc235de3559583ddc15",
+      "path": "regions/via-czechia-north-2-decin-broumov/android",
+      "validationSHA256": "45f27a29e817def3b5d956d6aeaf00ac156aae9d20ae03ede5a7dc0adc71b80b"
+    },
+    "ios": {
+      "checksumsSHA256": "f492e88c12fd4e18efed1bd3937b015de9836262035e39f90fbea5123ce4c4fb",
+      "manifestSHA256": "d3fddd15ee1b97b3588c1f10a435f9556935161f78356444463d52d19b4789cc",
+      "path": "regions/via-czechia-north-2-decin-broumov/ios",
+      "validationSHA256": "b835a9d69aa95a58d906277aa62098cd9c9006cfd87ac5aef12c7699d6d2f260"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-czechia-north-2-decin-broumov",
+  "styleSHA256": "70caf786017f12b76bef5f84d32ddd7c9d8df839719d9912eadd910941a977a6",
+  "terrainLockSHA256": "c4efab7260b303699a820889440ca82720a0b56ea227bd24f25bc9e9a6069acc",
+  "validation": "validation.json"
+}

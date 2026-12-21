@@ -190,7 +190,7 @@ def feature_collection(features):
 
 
 def prepare(slug, spec, named_routes, relation_versions, source_paths):
-    crs = f'EPSG:{32600 + spec["zone"]}'
+    crs = spec.get('crs', f'EPSG:{32600 + spec["zone"]}')
     project = Transformer.from_crs(4326, crs, always_xy=True).transform
     unproject = Transformer.from_crs(crs, 4326, always_xy=True).transform
     # Five metres is far below the 10 km coverage buffer and the on-screen

@@ -79,6 +79,19 @@ ROUTE_NATIONAL_PARKS = {
     ),
     'camino-lebaniego-vadiniense': ('Picos de Europa National Park',),
     'skaneleden': ('Söderåsen National Park', 'Stenshuvud National Park'),
+    'via-czechia-north': (
+        'Bohemian Switzerland National Park', 'Krkonoše National Park',
+    ),
+    'main-sudetes-trail': (
+        'Karkonosze National Park', 'Table Mountains National Park',
+    ),
+    'via-dinarica-white-trail': (
+        'Triglav National Park', 'Northern Velebit National Park',
+        'Paklenica National Park', 'Sutjeska National Park',
+    ),
+
+    # South America.
+    'torres-del-paine-treks': ('Torres del Paine National Park',),
 
     # North America.
     'appalachian-trail': (
@@ -159,6 +172,8 @@ ROUTE_NATIONAL_PARKS = {
 
 
 SECTION_NATIONAL_PARKS = {
+    'torres-del-paine-w-trek': ('Torres del Paine National Park',),
+    'torres-del-paine-o-circuit': ('Torres del Paine National Park',),
     'skaneleden-3-as-till-as': ('Söderåsen National Park',),
     'skaneleden-4-osterlen': ('Stenshuvud National Park',),
     'wales-coast-path-1-chester-caernarfon': ('Eryri National Park',),

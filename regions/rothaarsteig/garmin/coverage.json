@@ -1,0 +1,35 @@
+{
+  "areaSquareDegrees": 0.3932185548077584,
+  "bounds": [
+    8.004592989858438,
+    50.644070824415294,
+    8.750970769151909,
+    51.48542367861711
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/rothaarsteig/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 21715,
+      "path": "data/regions/rothaarsteig/nordrhein-westfalen.poly",
+      "sha256": "39de2fba930a668dd4babfe356c3ff485c0852ef20ce2706e6a7c086395c4f49",
+      "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen.poly"
+    },
+    {
+      "bytes": 9129,
+      "path": "data/regions/rothaarsteig/hessen.poly",
+      "sha256": "4637956c85ff0fb64f668b122d48a4abc2255cdaa0331d5203127c15c0152520",
+      "url": "https://download.geofabrik.de/europe/germany/hessen.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "brilon",
+    "dillenburg",
+    "island",
+    "kahler-asten",
+    "winterberg"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "3958e276712ffd2c321eabc9712cb38db2b9a69a3eed2277b6d10c11cd94940c"
+}

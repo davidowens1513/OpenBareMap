@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -5.97038910180639,
+    42.512068594663205,
+    -5.458941460411783,
+    43.45221261335699
+  ],
+  "contextEnvelope": [
+    -5.97038910180639,
+    42.512068594663205,
+    -5.458941460411783,
+    43.45221261335699
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 38958,
+    "path": "regions/camino-del-salvador/garmin/render-coverage.geojson",
+    "sha256": "56df5c6f86fc854898491d6a5d42499b05e7591c7a4c4bd5394fca741a33ea84"
+  },
+  "inputs": [
+    {
+      "path": "regions/camino-del-salvador/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "686ab9be64011207ce8360ea36f64b49a80121e7eb48cf4fbd6bde480536f8b3"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "la-robla": [
+      -5.63,
+      42.803
+    ],
+    "leon": [
+      -5.57,
+      42.599
+    ],
+    "oviedo": [
+      -5.849,
+      43.362
+    ],
+    "pajares": [
+      -5.76,
+      43.02
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "camino-del-salvador",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Coastal Hiking 3/6 R\u012bga\u2013Ikla, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 31703040,
+      "path": "releases/baltic-coastal-trail-3-riga-ikla/2.0.0/maps/basemap.mbtiles",
+      "sha256": "7f9fbd781d798692ddeefd004be80722980f7f4f2623f146efbe6b1746667274",
+      "validation": {
+        "empty_tile_count": 69,
+        "logical_tiles_sha256": "6bf44fcd71062acb3e7e0a9660f60c963a10d149028f55008e19c564f2b6ee49",
+        "tile_count": 1557
+      }
+    },
+    "grid": {
+      "bytes": 679936,
+      "path": "releases/baltic-coastal-trail-3-riga-ikla/2.0.0/maps/grid.mbtiles",
+      "sha256": "f9da3d0c1c7fc6ed2c435d71c772e92bf7b625e4a4c84eec9f05f3a370c9242f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "53368b38393d6d4d40b40d2faba55fe771d66e413ac5615fd12cbdd64806605f",
+        "tile_count": 2237
+      }
+    },
+    "hillshade": {
+      "bytes": 2887680,
+      "path": "releases/baltic-coastal-trail-3-riga-ikla/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "cdcb10aa75f21cc624b125686cf4afe4ebcff84cd8a9c533c3e3e6eef17127bc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7466be768dd05a781178499c48f8c3084a4e85b426e926b2fe38d361ae5a6622",
+        "tile_count": 188
+      }
+    },
+    "topography": {
+      "bytes": 8830976,
+      "path": "releases/baltic-coastal-trail-3-riga-ikla/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b4df290f9a1692f577c237dcc7054a3d936f2e0734d7105fb9920bbf5541c8bb",
+      "validation": {
+        "empty_tile_count": 69378,
+        "logical_tiles_sha256": "71b18c9035f165b5bf481f3cd1475c321d7f0918a7afacf5bb5c2b9cce63caa6",
+        "tile_count": 75172
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9699328,
+    "path": "regions/baltic-coastal-trail-3-riga-ikla/garmin/dist/OpenBareMap-Baltic-Coastal-Trail-3-Riga-Ikla.img",
+    "sha256": "b57281dd89b403bb8040e37b4b7d9beab70ef546b81b91f84f9fcafa52dd6f3b"
+  },
+  "geometryReport": {
+    "path": "build/baltic-coastal-trail-3-riga-ikla-geometry/geometry-report.json",
+    "sha256": "c169873f8eb89139258b11754b3f9e6ab0e001124be6907beaaeb83b8eaccd20"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 31468530,
+    "footprintSHA256": "d4fb59f247463ae977e95022a922d470d7193d6613968ce8ee440e76a375f19f",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-coastal-trail-3-riga-ikla/baltic-coastal-trail-3-riga-ikla-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "dbb2f796acd576d73b68446bb6dfb91475a8fbf4ccd3924b7db4b3bd4a02c97d",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 50244431,
+        "path": "regions/baltic-coastal-trail-3-riga-ikla/android/OpenBareMap-Android.zip",
+        "sha256": "ea5a040ca0cf12ebe8dace0b1fec6dd88c31f632b2def5ec65fe9c8e4db05511"
+      },
+      "checksumsSHA256": "4ae2b204dafdbb95645c08d6b5b0fa030dbb030a90f8662f1fe1658922740cad",
+      "manifestSHA256": "df0564620b27e4ec839168a6ca33000d88d760eb1d2a08e48f7a4019ebebaea1",
+      "path": "regions/baltic-coastal-trail-3-riga-ikla/android",
+      "validationSHA256": "3b11ee946a7ab767559f25393d06113adb0793aaf24032f5dd354394433a11af"
+    },
+    "ios": {
+      "checksumsSHA256": "bea496535870ef7691e6d3aba86a5010047db5573d23b1e95b623837cab29ea5",
+      "manifestSHA256": "4e3f94e5272b982b06c72613113fc3c05a180654ce470313b319cd7422ba0a0f",
+      "path": "regions/baltic-coastal-trail-3-riga-ikla/ios",
+      "validationSHA256": "3ae7a2e9c2b46a0734de3042cdb7e3bd59fabee7057a4974b4e6a1247ddb33f9"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-coastal-trail-3-riga-ikla",
+  "styleSHA256": "1bbb9bd443c1a18fc2268859c0949bc48f74d7069a9740c4b1dfbbd63e830f7e",
+  "terrainLockSHA256": "8775631a28cfa1bcfc271ea9823bb432ba07a5a5bc038f7285821209011fb57a",
+  "validation": "validation.json"
+}

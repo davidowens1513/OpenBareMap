@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Rothaarsteig, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 62259200,
+      "path": "releases/rothaarsteig/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5a0b3b74537c34e88e426111c4e5c57e3e1f06f169c57bc30aeb6a03a04c02b8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4bd09a8307073dc8723379d93fff3a339bf4ae42c95fd1601f6c86aff2e00a63",
+        "tile_count": 1578
+      }
+    },
+    "grid": {
+      "bytes": 495616,
+      "path": "releases/rothaarsteig/2.0.0/maps/grid.mbtiles",
+      "sha256": "f8a63edc4822b3c0041db37b3ffecba2adcb0513bc855c59e34ba984b50e69b3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "27b6baf0fab2d4ed057769418c65d08d5213c266e893151b54d90cd5c389723b",
+        "tile_count": 1552
+      }
+    },
+    "hillshade": {
+      "bytes": 3993600,
+      "path": "releases/rothaarsteig/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "6a6406e9e7378351a13f6e0575c8825d135d4314a2595921bc2c5fbec1030ada",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "15dc131ce5aee51217e2385eba39dafaae365639b5eefd3484e595e9e1240a5b",
+        "tile_count": 134
+      }
+    },
+    "topography": {
+      "bytes": 16379904,
+      "path": "releases/rothaarsteig/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3ae213b44c4cd24e54e0164c8106ba7ad6a82e13af14d652914929f7002da694",
+      "validation": {
+        "empty_tile_count": 48660,
+        "logical_tiles_sha256": "c935759ead9d198f5793d975b4984e84afedea82e33c444252b789e30f2a2274",
+        "tile_count": 53595
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16470016,
+    "path": "regions/rothaarsteig/garmin/dist/OpenBareMap-Rothaarsteig.img",
+    "sha256": "ae26ce784059bbf74b63d0c58fbf46ceb2fb6c34b4dd92ad7c9c2983a5bd6b3d"
+  },
+  "geometryReport": {
+    "path": "build/rothaarsteig-geometry/geometry-report.json",
+    "sha256": "3ca65c4e87c60f2b625c7a71bd242309cbdefca1a697bbccee36b60812fd7b39"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 71033373,
+    "footprintSHA256": "f6e91d9afdc9838daeed915d031d96982411a1fa4146a6fb9edcf04ff4ecadbb",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/rothaarsteig/rothaarsteig-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "179da9e3cd9e415165f0db633a1456a21b9668d7d7105bb7d3c0e4385f46a125",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 87972549,
+        "path": "regions/rothaarsteig/android/OpenBareMap-Android.zip",
+        "sha256": "28a04fd35b794d858cfe071e24b5eea8fe4d170fa1944a11e1c85a6b924c89fd"
+      },
+      "checksumsSHA256": "ebfd71c5ae3221031ff530c443c568b8203becfe6e6cce15ab74ae318284128c",
+      "manifestSHA256": "8d8782e66bdf2108d9ece5fd476879207129c5c24c04382f473ed310bb31b00f",
+      "path": "regions/rothaarsteig/android",
+      "validationSHA256": "b348fe7474711528b7796363387341b5a267bff1aea8a269311f49b7a6425510"
+    },
+    "ios": {
+      "checksumsSHA256": "a58191da443f5d974b821db1bd5e2d0adb0ae2fbfcab4e0a0e1cc17a804a4ee5",
+      "manifestSHA256": "ee19b46495e5488efe3869959bb1f1ce8df30b1be7658220900575e38b442510",
+      "path": "regions/rothaarsteig/ios",
+      "validationSHA256": "a7d02f63439e4138446744b01ac45bdfa77e743ddc40ce66531ae8d407c6bfd4"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "rothaarsteig",
+  "styleSHA256": "69ec7cac9fb75f5d628bb6f22cfe09eac786c871d140360fd1cf6c7daf35925a",
+  "terrainLockSHA256": "6aad624ecc4b54e65157f88ed87d7660f87aa93038cb7bb98080c22c8d20f979",
+  "validation": "validation.json"
+}

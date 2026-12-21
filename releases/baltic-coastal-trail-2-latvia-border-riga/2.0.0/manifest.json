@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Coastal Hiking 2/6 Latvia border\u2013R\u012bga, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 47411200,
+      "path": "releases/baltic-coastal-trail-2-latvia-border-riga/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9d363dd4d9659b70a7b66c552aca69db861e67e6aabfe11e229127f3e1005d7b",
+      "validation": {
+        "empty_tile_count": 315,
+        "logical_tiles_sha256": "ce54e25b2f481dfa65da2dee3c1e622eb736dfad3f176654e905d77dae95326f",
+        "tile_count": 4309
+      }
+    },
+    "grid": {
+      "bytes": 2146304,
+      "path": "releases/baltic-coastal-trail-2-latvia-border-riga/2.0.0/maps/grid.mbtiles",
+      "sha256": "1c53c65fbbcdef7d64a1d61fc134fe7f24bdb9607af421bc55fbcd623067edc2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d630eb2a4277f6b2d064b15eeeb37b1ca76116f01a68a874eff88eac6648ecb6",
+        "tile_count": 6819
+      }
+    },
+    "hillshade": {
+      "bytes": 7938048,
+      "path": "releases/baltic-coastal-trail-2-latvia-border-riga/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0d0bb37b285f9c8a6a3a02a7f5b4c12c1912f21f0b87015abc554cbbe2f670e3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "108f5abe4c29204a7fd070b4aff5e123bc6baa89af3fd5bb141be530fe4b0cd0",
+        "tile_count": 578
+      }
+    },
+    "topography": {
+      "bytes": 16773120,
+      "path": "releases/baltic-coastal-trail-2-latvia-border-riga/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "de3102a3729e2f6d1d37455284b34188e64c789b337d1714ff4162aa4a72fa8a",
+      "validation": {
+        "empty_tile_count": 110162,
+        "logical_tiles_sha256": "678283479499c233e3d2ac05273226616559ad1ae561433f6c183319f0ca8462",
+        "tile_count": 120555
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 33951744,
+    "path": "regions/baltic-coastal-trail-2-latvia-border-riga/garmin/dist/OpenBareMap-Baltic-Coastal-Trail-2-Latvia-Border-Riga.img",
+    "sha256": "ffbcebda90fb81f074d0340657a40bd14aaee26a6558c47014d7d97c41ca1791"
+  },
+  "geometryReport": {
+    "path": "build/baltic-coastal-trail-2-latvia-border-riga-geometry/geometry-report.json",
+    "sha256": "c2927a148a5f4360c7a7e3c040c37c4d766c4de2f151a456040e5095dc5752e4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 39605641,
+    "footprintSHA256": "08c86c6bdb44d36730fd8e0693e974c770bc2c7fb1cfc027d1b1481451428339",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-coastal-trail-2-latvia-border-riga/baltic-coastal-trail-2-latvia-border-riga-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "14a7380293430f3a9b18663b46e41f34fe68603869191493dc34348c807e25c4",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 81803275,
+        "path": "regions/baltic-coastal-trail-2-latvia-border-riga/android/OpenBareMap-Android.zip",
+        "sha256": "ee57e1ca996ff142dc0052e4c582b3a0e6b5a8e5dd7d3248eec0545f9ed92431"
+      },
+      "checksumsSHA256": "60a9b87acdcc72b3758abad572ad5ba5a55561c48e384a68179b55b419e875c8",
+      "manifestSHA256": "dc2735b777abfed3af444a9a23cceef49ce067357b0c6ee28e13b24bc1d62310",
+      "path": "regions/baltic-coastal-trail-2-latvia-border-riga/android",
+      "validationSHA256": "92233a77087d413c70894b4d803fba0c8d2b8e67b58466e6c8a70b2e1dc7adb8"
+    },
+    "ios": {
+      "checksumsSHA256": "6c64ac0bce92d3b5adc17deaab2623737ee181e7c726236dff85706918076c89",
+      "manifestSHA256": "11b4d9c713fd8f7db66c56954b5a7746948693b6afbae9a5e3f3b760f0e8efff",
+      "path": "regions/baltic-coastal-trail-2-latvia-border-riga/ios",
+      "validationSHA256": "e4284056a8d995987454919b4984ce9fb74fef7de6b85ccc3a8aae954ece9b1f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-coastal-trail-2-latvia-border-riga",
+  "styleSHA256": "5170bd635f6458dc11a80b1cabbd15514c4b9c9572aa5552af9e71770199e0a4",
+  "terrainLockSHA256": "769b152397bd24f1dc7937f9f72775ffdca4a786c15d4f7fcf46e3b6b4bc0765",
+  "validation": "validation.json"
+}

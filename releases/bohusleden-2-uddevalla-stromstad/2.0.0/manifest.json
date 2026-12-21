@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Bohusleden 2/2 Uddevalla\u2013Str\u00f6mstad, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22396928,
+      "path": "releases/bohusleden-2-uddevalla-stromstad/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5ed5257cff4e69eac3568ef5a1b9958ccaf7d6b6390760b3aa9e6aa98c085f0f",
+      "validation": {
+        "empty_tile_count": 10,
+        "logical_tiles_sha256": "33bda0ac0916be0469f3b57312855d752e6110d198b9977277e9a6379696bb9d",
+        "tile_count": 2402
+      }
+    },
+    "grid": {
+      "bytes": 745472,
+      "path": "releases/bohusleden-2-uddevalla-stromstad/2.0.0/maps/grid.mbtiles",
+      "sha256": "77257d33f8fd9e06e845b46262c9dc31ed2a068f84eff1f0c6fdabf28c825f21",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "db84c71b9eccec138de1e6891edc9abaf785e37108c1c141e1ba60c97cedbb64",
+        "tile_count": 2439
+      }
+    },
+    "hillshade": {
+      "bytes": 5435392,
+      "path": "releases/bohusleden-2-uddevalla-stromstad/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3d0913fe33b158f137d063696bb1f7d5142eb973a74a8c260b345c2a36b02933",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b26a103928146a72b74b31a51f3ab5544a6647b988c93b438c63464845241ff5",
+        "tile_count": 205
+      }
+    },
+    "topography": {
+      "bytes": 18505728,
+      "path": "releases/bohusleden-2-uddevalla-stromstad/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9b2cd60c9f4949035e2822723b07b9a871073174959702e101810f51ab5fb209",
+      "validation": {
+        "empty_tile_count": 68303,
+        "logical_tiles_sha256": "2b1c67f8418332c2201c4a350e780478fdb19bbaf994d98cb9ba63659ad5391b",
+        "tile_count": 75363
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11866112,
+    "path": "regions/bohusleden-2-uddevalla-stromstad/garmin/dist/OpenBareMap-Bohusleden-2-Uddevalla-Stromstad.img",
+    "sha256": "ec31fa0598895e5b935f206264e651f6ff171312a3874d60f32ca1ffa03d236c"
+  },
+  "geometryReport": {
+    "path": "build/bohusleden-2-uddevalla-stromstad-geometry/geometry-report.json",
+    "sha256": "0b118f1958c19bdbd7b64d46250de704201e43ef42941521ecd2ebec9e3e1fed"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 18958558,
+    "footprintSHA256": "ca42c19b11d1af3a45cc53db6e9cd69ae8e0d2e49c4b9d8ee1b4149316772a3d",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/bohusleden-2-uddevalla-stromstad/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "bcbbb1770e4620d13e0bd88bc7b0fbdae9c16ba491ae3ef0d1161c461b08e44e",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 56671341,
+        "path": "regions/bohusleden-2-uddevalla-stromstad/android/OpenBareMap-Android.zip",
+        "sha256": "f9fa6e0874d9c54703b6b6cc9a30872b2d7a41e74d112012ca780f9103c3b3dc"
+      },
+      "checksumsSHA256": "8105e28e397dbd2e1c86d293bcc02f13a6baac42e8b9d06c5aa586fd0a3cdec1",
+      "manifestSHA256": "2854931ee09163302f9820ea8f1042746ab2579ecfcc4504d263040125779ca9",
+      "path": "regions/bohusleden-2-uddevalla-stromstad/android",
+      "validationSHA256": "c3b10fc5f2e4dff98f5b8557ffe24c1a2b8e726032cbb2fd293f963898bf1891"
+    },
+    "ios": {
+      "checksumsSHA256": "892a79d6de0afb5ca415e1908aa83a6fe5d7cd14c249141c2272f8378119ac07",
+      "manifestSHA256": "7ebaba5850c6d96e68ce57fcf3e035eb6ab4de559efac3be4e4ec2922bffcb78",
+      "path": "regions/bohusleden-2-uddevalla-stromstad/ios",
+      "validationSHA256": "4781b4d119b0e65405c6968665ba88b8a5229d1a47fb6cdbcbd615ed85fac956"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "bohusleden-2-uddevalla-stromstad",
+  "styleSHA256": "4a14de4e14f11cdcf8a3e4c20a92c8d90aadf5ed8d3a41a3490573d0fdfeffed",
+  "terrainLockSHA256": "6ef5f79ff6c5197cf2b2483a5457c50224172e0882f321a9e7260a4e751b98b3",
+  "validation": "validation.json"
+}

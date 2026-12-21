@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "S\u00f6rmlandsleden, with 10 km of offline topographic coverage on each side of every formally mapped route component. S\u00f6rmlandsleden is a formal loop-and-branch network. Every mapped component is retained; no artificial single line is imposed.",
+  "datasets": {
+    "basemap": {
+      "bytes": 101060608,
+      "path": "releases/sormlandsleden/2.0.0/maps/basemap.mbtiles",
+      "sha256": "36b62e6fadc37be08f5a42a5b82ae02afa40b605c30a9e053e3d28288bb905e6",
+      "validation": {
+        "empty_tile_count": 40,
+        "logical_tiles_sha256": "8946c730e43aef2e19e93ab27f8b8e8210289352162ac3aa30649ed3894a5a06",
+        "tile_count": 7439
+      }
+    },
+    "grid": {
+      "bytes": 2195456,
+      "path": "releases/sormlandsleden/2.0.0/maps/grid.mbtiles",
+      "sha256": "946870e6a4423d801a9a2f5af907ccd94ca92e6ff5065cd5dfcd59eed314359e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d64ae4ec329a9df1d1032c933fc49ee90cfc22f4363f2773f98a7a05816f4a58",
+        "tile_count": 7455
+      }
+    },
+    "hillshade": {
+      "bytes": 14204928,
+      "path": "releases/sormlandsleden/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8206f532df6d417068934a4dbc18eba13c079201911d0cee322137483fdff477",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "816921c26c45b9072d473a383ba012caf0bb4dc19a82c627fb68db4c0310ab7f",
+        "tile_count": 568
+      }
+    },
+    "topography": {
+      "bytes": 34283520,
+      "path": "releases/sormlandsleden/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5536317b1c4bac63b6017da58ecabd40ed2a12fd9edf36e3256d47c1b884a8a2",
+      "validation": {
+        "empty_tile_count": 61014,
+        "logical_tiles_sha256": "8fb11adcfd045f0c3b4deafc58d11dc29a0cf5c95f930b568b51aa0e17545576",
+        "tile_count": 72020
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 38809600,
+    "path": "regions/sormlandsleden/garmin/dist/OpenBareMap-Sormlandsleden.img",
+    "sha256": "df5393ebfcbd0113145c44a44fda8f3c1c47a0617f6a4d9958bb56175a3c3e36"
+  },
+  "geometryReport": {
+    "path": "build/sormlandsleden-geometry/geometry-report.json",
+    "sha256": "792bc544a019ee7304b1ccfa05405264fe56aea3e8228ef19e223540d5feb822"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 66446631,
+    "footprintSHA256": "0ed09ab6657c23d6eeda2def74d43e0a8f0c757a827129b95d912a9f0f09302b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sormlandsleden/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "322e8fcd2ec21456f40d74130fd8e4521db4d6e8ee8d4940753169bcbc1b6a70",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 169091112,
+        "path": "regions/sormlandsleden/android/OpenBareMap-Android.zip",
+        "sha256": "04606967ba2bf394b360d69925823b4eece1d2b4557734b5dd377fcf5e748078"
+      },
+      "checksumsSHA256": "0d1cc6214c0d72968420c5bc6ad2ef4158389498ffcdf7e818af0b5523b2a0d3",
+      "manifestSHA256": "7e50b2e1f5ff50afc5a007c4e4097aa855687b85a6c6842affb0880ed67c8762",
+      "path": "regions/sormlandsleden/android",
+      "validationSHA256": "cc6631d70391efd5d7d36b994f0f2c40d725e442d5d169a3e9687d699a039081"
+    },
+    "ios": {
+      "checksumsSHA256": "8bbee6efed9e826832deea0abc1deeba029108ace6989ca7c0e0a9dddd04b849",
+      "manifestSHA256": "fa0d48149cf12e57327a42e7178c2523e84f7b4191c33483acd9daceee6fb868",
+      "path": "regions/sormlandsleden/ios",
+      "validationSHA256": "0212faa6a227a386eba16e74565f03a5ec26953a9e383600a4152e0fad77743f"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sormlandsleden",
+  "styleSHA256": "d17fbdfd718a78d295bee6c000e69a3a286874b5c4425c0a1ebc94d51dddf76f",
+  "terrainLockSHA256": "0ffe8e333d9309def7721a60c25924dd2a3d3401f7dc586c3cae50f9c8b39089",
+  "validation": "validation.json"
+}

@@ -20,15 +20,15 @@ class AreaGroupsTest(unittest.TestCase):
             [(group['title'], len(group['regions'])) for group in groups],
             [
             ('Ireland & British Isles', 89),
-                ('Western Europe', 169),
+            ('Western Europe', 174),
                 ('European Alps', 36),
-            ('Eastern Europe', 44),
+            ('Eastern Europe', 61),
                 ('Caucasus', 13),
                 ('Mediterranean Islands', 22),
                 ('Atlantic Islands', 14),
             ('Asia & Africa', 44),
                 ('North America', 93),
-            ('South America', 16),
+            ('South America', 18),
                 ('Oceania', 50),
             ],
         )

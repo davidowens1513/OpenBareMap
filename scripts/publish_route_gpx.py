@@ -36,6 +36,7 @@ ROOT_PATHS = (
     'scripts/map_sets.py', 'scripts/route_narratives.py', 'scripts/stage_us_national_parks.py',
     'tests/test_route_gpx.py', 'tests/test_collection_publication.py', 'tests/test_map_sets.py',
     'tests/test_coverage_graphics.py', 'tests/test_route_narratives.py',
+    'tests/test_next_route_programme.py',
 )
 
 
@@ -45,7 +46,7 @@ def update_readme_inventory(manifest):
     replacements = (
         (r'(?<=publishes )\d+(?= individual route GPX files)',
          str(len(manifest['routes']))),
-        (r'(?<=and )\d+(?= complete route-set GPX files)',
+        (r'(?<=and )\d+(?= combined route-set or route-collection GPX files)',
          str(len(manifest['routeSets']))),
     )
     for pattern, value in replacements:
@@ -55,8 +56,11 @@ def update_readme_inventory(manifest):
     path.write_text(text)
 
 
-def load_downloads(region, catalogue):
-    garmin_path = ROOT / f'distribution/app-bundles-v1/garmin/{region}/manifest.json'
+def load_downloads(region, catalogue, garmin_manifests=None):
+    garmin_manifests = garmin_manifests or ROOT / 'distribution/app-bundles-v1/garmin'
+    garmin_path = garmin_manifests / region / 'manifest.json'
+    if not garmin_path.is_file():
+        garmin_path = ROOT / f'distribution/app-bundles-v1/garmin/{region}/manifest.json'
     if not garmin_path.is_file():
         raise ValueError(f'{region}: missing published Garmin manifest')
     return {**catalogue['regions'][region], 'garmin': json.loads(garmin_path.read_text())}
@@ -82,13 +86,15 @@ def update_sitemap(path, urls, modified=None):
     tree.write(path, encoding='utf-8', xml_declaration=True)
 
 
-def stage(output, website, worldwide):
+def stage(output, website, worldwide, *, catalog=None, garmin_manifests=None):
     output.mkdir(parents=True, exist_ok=True)
     manifest, assets = build(output)
     write(MANIFEST, manifest)
     update_readme_inventory(manifest)
     write(output / 'release-plan.json', {'regions': {}, 'assets': assets})
-    shutil.copyfile(ROOT / 'distribution/app-bundles-v1/catalog.json', output / 'app-bundles-catalog.json')
+    catalog = catalog or ROOT / 'distribution/app-bundles-v1/catalog.json'
+    garmin_manifests = garmin_manifests or ROOT / 'distribution/app-bundles-v1/garmin'
+    shutil.copyfile(catalog, output / 'app-bundles-catalog.json')
     shutil.copyfile(worldwide / 'Distribution/worldwide-catalog-v1.json', output / 'worldwide-catalog-v1.json')
     shutil.copyfile(ROOT / 'config/preview-regions.json', output / 'preview-regions.json')
 
@@ -99,7 +105,7 @@ def stage(output, website, worldwide):
     for region in ROUTE_REGIONS:
         page = maps / region / 'index.html'
         page.write_text(area_page(
-            region, load_downloads(region, catalogue), countries, source_note(region),
+            region, load_downloads(region, catalogue, garmin_manifests), countries, source_note(region),
             route_gpx=manifest['routes'][region],
         ))
     set_members = {member for item in MAP_SETS for member in item['members']}
@@ -142,7 +148,8 @@ def validate(output, website):
 
     site = website / 'openbaremap'
     route_sections = {
-        member for item in ROUTE_SETS for member in item['members']
+        member for item in ROUTE_SETS if item['kind'] == 'Route set' and len(item['members']) > 1
+        for member in item['members']
     }
     for path in (site / 'maps').glob('*/index.html'):
         page = path.read_text()
@@ -178,20 +185,20 @@ def validate(output, website):
             expected_navigation = member_set_links(member)
             if expected_navigation not in member_page.read_text():
                 raise ValueError(f'{member}: map-set navigation is missing or out of date')
-        if item['kind'] == 'Route set':
+        if item['slug'] in manifest['routeSets']:
             record = manifest['routeSets'][item['slug']]
             if (record['asset']['url'] not in page or '<section class="map-set-overview"' not in page
                     or 'Route information and updates' not in page or 'Total route length is ' not in page):
-                raise ValueError(f'{item["slug"]}: route-set page is missing its complete GPX')
+                raise ValueError(f'{item["slug"]}: route page is missing its combined GPX')
             overview = page[page.index('<section class="map-set-overview"'):
                             page.index('</section>', page.index('<section class="map-set-overview"'))]
             if overview.index('Route information and updates') > overview.index('Total route length is '):
                 raise ValueError(f'{item["slug"]}: route-set length must end its overview')
             expected = round(sum(manifest['routes'][member]['lengthKm'] for member in item['members']), 3)
             if abs(record['lengthKm'] - expected) > .05:
-                raise ValueError(f'{item["slug"]}: complete route length differs from its sections')
+                raise ValueError(f'{item["slug"]}: combined route length differs from its maps')
         elif '.gpx' in page.lower() or '<h2>GPX Files</h2>' in page:
-            raise ValueError(f'{item["slug"]}: map collection must not claim a complete-route GPX')
+            raise ValueError(f'{item["slug"]}: area collection must not claim a route GPX')
 
     sitemap = {item.text for item in ET.parse(site / 'sitemap.xml').findall('.//{*}loc')}
     expected_urls = {f'{SITE_URL}/maps/{region}/' for region in ROUTE_REGIONS}
@@ -279,12 +286,26 @@ def publish(output, website, worldwide):
     print(f'Published and pushed OpenBareMap {root_head} and website {site_head}.', flush=True)
 
 
+def publish_assets_only(output, website):
+    """Publish GPX payloads for a coordinated map-and-website release."""
+    validate(output, website)
+    upload_release_assets(output, upload_workers=8)
+    update_inventory(output)
+    print('Published and verified route GPX assets; Pages and Git remain staged.', flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--website-repo', type=Path, required=True)
     parser.add_argument('--worldwide-repo', type=Path, required=True)
     parser.add_argument('--output', type=Path, default=ROOT / 'work/route-gpx-publication')
-    parser.add_argument('--publish', action='store_true')
+    parser.add_argument('--catalog', type=Path,
+                        default=ROOT / 'distribution/app-bundles-v1/catalog.json')
+    parser.add_argument('--garmin-manifests', type=Path,
+                        default=ROOT / 'distribution/app-bundles-v1/garmin')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--publish', action='store_true')
+    mode.add_argument('--publish-assets-only', action='store_true')
     args = parser.parse_args()
     output = args.output.resolve()
     website = args.website_repo.resolve()
@@ -293,8 +314,11 @@ def main():
         parser.error('--output must be inside OpenBareMap')
     if args.publish:
         publish(output, website, worldwide)
+    elif args.publish_assets_only:
+        publish_assets_only(output, website)
     else:
-        stage(output, website, worldwide)
+        stage(output, website, worldwide, catalog=args.catalog.resolve(),
+              garmin_manifests=args.garmin_manifests.resolve())
 
 
 if __name__ == '__main__':

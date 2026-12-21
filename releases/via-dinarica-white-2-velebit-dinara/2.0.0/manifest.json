@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Dinarica White Trail 2/5 Velebit\u2013Dinara, with 10 km of offline topographic coverage on each side of every formally mapped route component. This edition follows the complete White Trail geometry currently present in the pinned parent relation, from Slovenia through Montenegro. It does not invent the wider southern continuation where that geometry is absent from the relation.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10891264,
+      "path": "releases/via-dinarica-white-2-velebit-dinara/2.0.0/maps/basemap.mbtiles",
+      "sha256": "2d04b17c05e81d5d603dd6ba8bae0857449282ff0c60a270f06231dffba28851",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "81c7cec579d0f43c6f90d771229de01ce38018739db1ec32165264c14e101818",
+        "tile_count": 1121
+      }
+    },
+    "grid": {
+      "bytes": 413696,
+      "path": "releases/via-dinarica-white-2-velebit-dinara/2.0.0/maps/grid.mbtiles",
+      "sha256": "824afde27115f6afb68f65470158b7294d52b80b18fcba6be3d97c3491192670",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b0662c76ef8f4049ab5df62ee70898c8e77eea9704d5a457890adfca44b49e7e",
+        "tile_count": 1106
+      }
+    },
+    "hillshade": {
+      "bytes": 3010560,
+      "path": "releases/via-dinarica-white-2-velebit-dinara/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "a7ef26ff8b61afa37dc634c80a1b53ba8421d2857fe57a7bebba7ec85f97da61",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "468c1740d1640af9ccb61b662b2e838ea72084827be1efe480755e3d5a4d55de",
+        "tile_count": 107
+      }
+    },
+    "topography": {
+      "bytes": 14966784,
+      "path": "releases/via-dinarica-white-2-velebit-dinara/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "dd0f4cd3f44bf3ef642518ebb9b8537955e8c5dea6d7bdc1d24e69ccb29c7590",
+      "validation": {
+        "empty_tile_count": 38868,
+        "logical_tiles_sha256": "07c60931a613b0cdf59915b0e3868a4c39b1148d4169b98e280e61ef6515eb6a",
+        "tile_count": 42602
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7227392,
+    "path": "regions/via-dinarica-white-2-velebit-dinara/garmin/dist/OpenBareMap-Via-Dinarica-White-2-Velebit-Dinara.img",
+    "sha256": "eccf7e4531a7432106820af20f3047bc6f3ea5526e9218d857588345c6872705"
+  },
+  "geometryReport": {
+    "path": "build/via-dinarica-white-2-velebit-dinara-geometry/geometry-report.json",
+    "sha256": "97bc39a8540cf8301f12ddde8e4ef96c81f720a45b5c9bf3d585bd8297ceea49"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11346064,
+    "footprintSHA256": "42f75522b4d6f11b213cc23b4f4884c4c342b875e82afeaedaf43058c0902110",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/via-dinarica-white-2-velebit-dinara/via-dinarica-white-2-velebit-dinara-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "26e62cca5b4889bdc0cf1626c8bb2a9bae51d8bcf44bfa6102b999b23190aeb5",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 35690639,
+        "path": "regions/via-dinarica-white-2-velebit-dinara/android/OpenBareMap-Android.zip",
+        "sha256": "c44938edb77467acc61a2013d5975e93dc4bdedb761b8b3b1a9f0fa061cfcaad"
+      },
+      "checksumsSHA256": "49a659904462d0cf201fce206d164938581d50c9b331a796e53dbaf9bcc547e1",
+      "manifestSHA256": "47f421d00ec05b3d73b6a39a41e40f14af1de2bb1b8a6dfafe23f2d71dcba2fd",
+      "path": "regions/via-dinarica-white-2-velebit-dinara/android",
+      "validationSHA256": "a4cc33328c38fea1ed55841870c46c5eb40a54ecee5dd178c7535e933988ec94"
+    },
+    "ios": {
+      "checksumsSHA256": "48a2f4028ab2b325982de8d07589b1f7f7cae6fbaa6c1bcb30805d3f0b43294f",
+      "manifestSHA256": "8782f7668e9da9969f586a132b8164ca4c13fd7dc13c8c1ae9976393b2c0c7e4",
+      "path": "regions/via-dinarica-white-2-velebit-dinara/ios",
+      "validationSHA256": "e5aa676e873a211f625c16bc9665917c6ca86a142a782d3b0092136f5f45cb9c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-dinarica-white-2-velebit-dinara",
+  "styleSHA256": "f36c225f8bfb564f027c17bdcca1c22518113ccb31d25147f343ad8b48d5338a",
+  "terrainLockSHA256": "401ef9c8e413c12e6cfbf5145c247f5665fa6411e2c744492f06f68f45c8ce29",
+  "validation": "validation.json"
+}

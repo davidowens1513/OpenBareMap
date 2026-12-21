@@ -83,6 +83,7 @@ CAMINOS = (
         item('camino-sanabres'),
         item('camino-finisterre-muxia'),
         item('camino-lebaniego-vadiniense'),
+        item('camino-del-salvador'),
         item('via-podiensis'),
         item('via-tolosana-camino-aragones'),
     )),
@@ -188,6 +189,13 @@ LONG_DISTANCE_WALKS = (
         set_entry('haervejen'),
         set_entry('baltic-forest-trail'),
         set_entry('skaneleden'),
+        set_entry('baltic-coastal-hiking'),
+        set_entry('via-czechia-north'),
+        set_entry('main-sudetes-trail'),
+        set_entry('bohusleden'),
+        set_entry('via-dinarica-white-trail'),
+        item('sormlandsleden'),
+        item('rothaarsteig'),
         item('corfu-trail'),
         item('gr20'),
         item('gr10-gr11-pyrenees'),
@@ -257,6 +265,7 @@ LONG_DISTANCE_WALKS = (
         item('salkantay-trek'),
         item('choquequirao-trek'),
         item('ausangate-circuit'),
+        set_entry('torres-del-paine-treks'),
     )),
 )
 
@@ -320,6 +329,12 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_set('gr131'),
     park_item('camino-lebaniego-vadiniense'),
     park_set('skaneleden'),
+    park_set('via-czechia-north'),
+    park_set('main-sudetes-trail'),
+    park_set('via-dinarica-white-trail'),
+
+    # South America.
+    park_set('torres-del-paine-treks'),
 
     # North America.
     park_set('appalachian-trail'),

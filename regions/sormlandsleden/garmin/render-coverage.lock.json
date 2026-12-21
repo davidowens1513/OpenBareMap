@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    16.03524060992794,
+    58.52302951463225,
+    18.454133564079868,
+    59.44055921735649
+  ],
+  "contextEnvelope": [
+    16.03524060992794,
+    58.52302951463225,
+    18.454133564079868,
+    59.44055921735649
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 89414,
+    "path": "regions/sormlandsleden/garmin/render-coverage.geojson",
+    "sha256": "12f4a6d0a76bd2b63bee12a0593b69c8fcb5277df40cebd6ce9330fae0debe80"
+  },
+  "inputs": [
+    {
+      "path": "regions/sormlandsleden/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "0ed09ab6657c23d6eeda2def74d43e0a8f0c757a827129b95d912a9f0f09302b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "katrineholm": [
+      16.207,
+      58.995
+    ],
+    "nykoping": [
+      17.008,
+      58.753
+    ],
+    "sodertalje": [
+      17.629,
+      59.195
+    ],
+    "stockholm-region": [
+      17.82,
+      59.23
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sormlandsleden",
+  "transparentNativeMap": true
+}

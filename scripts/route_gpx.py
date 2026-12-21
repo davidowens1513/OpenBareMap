@@ -16,7 +16,14 @@ PUBLIC = 'https://downloads.appsbyonzy.dev/'
 SCHEMA_VERSION = 1
 GPX_NAMESPACE = 'http://www.topografix.com/GPX/1/1'
 ROUTE_REGIONS = tuple(region for region in REGIONS if has_route_overlay(profile(region)))
-ROUTE_SETS = tuple(item for item in MAP_SETS if item['kind'] == 'Route set')
+# An unordered route collection still benefits from one combined GPX download.
+# Area-only collections are excluded because they have no canonical overlays.
+# ROUTE_SETS remains as a compatibility alias for the existing manifest schema.
+ROUTE_DOWNLOAD_SETS = tuple(
+    item for item in MAP_SETS
+    if item['members'] and all(region in ROUTE_REGIONS for region in item['members'])
+)
+ROUTE_SETS = ROUTE_DOWNLOAD_SETS
 
 
 def route_source(region):
@@ -163,13 +170,16 @@ def build(output):
         path = assets_root / key
         write_gpx(
             path, item['title'],
-            f'Complete bare route geometry for {item["title"]}. Section boundaries, gaps and branches remain separate track segments.',
+            (f'Complete bare route geometry for {item["title"]}. '
+             if item['kind'] == 'Route set' else
+             f'Combined bare route geometry for the {item["title"]} collection. ')
+            + 'Section boundaries, gaps and branches remain separate track segments.',
             f'https://openbaremap.com/sets/{item["slug"]}/', complete,
         )
         asset = asset_record(path, key)
         assets.append({key: asset[key] for key in ('key', 'path', 'bytes', 'sha256')})
         set_records[item['slug']] = {
-            'title': item['title'], 'members': list(item['members']),
+            'title': item['title'], 'kind': item['kind'], 'members': list(item['members']),
             **track_stats(complete),
             'asset': {key: asset[key] for key in ('key', 'url', 'bytes', 'sha256')},
         }

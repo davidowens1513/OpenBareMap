@@ -14,13 +14,13 @@ from route_narratives import (route_link, route_section_card_narrative,
                               route_set_narrative, route_set_opening)
 
 from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
-                     BALTIC_FOREST_TRAIL,
+                     BALTIC_COASTAL_TRAIL, BALTIC_FOREST_TRAIL, BOHUSLEDEN,
                      AUSTRALIAN_ALPS_WALKING_TRACK, BIBBULMUN_TRACK,
                      BRUCE_TRAIL, COLORADO_TRAIL, CONTINENTAL_DIVIDE_TRAIL,
                      FULL_JORDAN_TRAIL, GREAT_DIVIDE_TRAIL, GR5, GR131,
                      HAERVEJEN, HEYSEN_TRAIL, KOM_EMINE, LONG_TRAIL,
                      GR4, GR6, GR7_FRANCE, GR9, GR34, GR92, GR99,
-                     MAIN_BESKID_TRAIL, NATIONAL_BLUE_TRAIL,
+                     MAIN_BESKID_TRAIL, MAIN_SUDETES_TRAIL, NATIONAL_BLUE_TRAIL,
                      NEW_ZEALAND_GREAT_WALKS, OFFAS_DYKE_PATH,
                      NORDKALOTTLEDEN, PACIFIC_CREST_TRAIL,
                      PACIFIC_NORTHWEST_TRAIL, PENNINE_WAY,
@@ -30,7 +30,9 @@ from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      TRANS_BHUTAN_TRAIL, ST_PAUL_TRAIL, CARIAN_TRAIL,
                      FLORIDA_TRAIL, ICE_AGE_TRAIL,
                      ISRAEL_NATIONAL_TRAIL, VIA_ADRIATICA, TOKAI_NATURE_TRAIL,
-                     TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
+                     TORRES_DEL_PAINE_TREKS, TRANSCAUCASIAN_TRAIL,
+                     UK_IRELAND_NATIONAL_PARKS, VIA_CZECHIA_NORTH,
+                     VIA_DINARICA_WHITE,
                      US_PARK_REGIONS, VIA_ALPINA_RED_TRAIL, VIA_FRANCIGENA,
                      WALES_COAST_PATH, WESTERN_WAY, profile)
 
@@ -165,10 +167,10 @@ MAP_SETS = (
     {
         'slug': 'transcaucasian-trail',
         'title': 'Transcaucasian Trail',
-        'kind': 'Route set',
+        'kind': 'Map collection',
         'flags': '🇦🇲 🇬🇪 🇦🇿',
         'country': 'Armenia / Georgia / Azerbaijan',
-        'description': 'The twelve officially published implemented sections: three in Armenia, three in Georgia and six in Azerbaijan. Unpublished and still-evolving connections are excluded.',
+        'description': 'A collection of the twelve officially published implemented sections: three in Armenia, three in Georgia and six in Azerbaijan. The sections are not presented as one continuous ordered route; unpublished and still-evolving connections are excluded.',
         'members': TRANSCAUCASIAN_TRAIL,
         'packageName': 'Transcaucasian-Trail',
         'packageVersion': '1.0.0',
@@ -273,10 +275,10 @@ MAP_SETS = (
     {
         'slug': 'gr131',
         'title': 'GR131',
-        'kind': 'Route set',
+        'kind': 'Map collection',
         'flags': '🇪🇸',
         'country': 'Spain',
-        'description': 'The seven implemented GR131 island routes across Lanzarote, Fuerteventura, Gran Canaria, Tenerife, La Gomera, La Palma and El Hierro.',
+        'description': 'A collection of the seven independent GR131 island routes across Lanzarote, Fuerteventura, Gran Canaria, Tenerife, La Gomera, La Palma and El Hierro.',
         'members': GR131,
         'packageName': 'GR131-Canary-Islands',
         'packageVersion': '1.0.0',
@@ -683,10 +685,10 @@ MAP_SETS = (
     {
         'slug': 'carian-trail',
         'title': 'Carian Trail',
-        'kind': 'Route set',
+        'kind': 'Map collection',
         'flags': '🇹🇷',
         'country': 'Türkiye',
-        'description': 'The complete mapped Carian Trail across the Bozburun and Datça peninsulas, Dalyan, the Gulf of Gökova, Inner Caria and Muğla, presented as three numbered maps.',
+        'description': 'A collection of the mapped Carian Trail networks across the Bozburun and Datça peninsulas, Dalyan, the Gulf of Gökova, Inner Caria and Muğla, presented as three regional maps rather than one ordered route.',
         'members': CARIAN_TRAIL,
         'packageName': 'Carian-Trail',
         'packageVersion': '1.0.0',
@@ -743,12 +745,63 @@ MAP_SETS = (
         'packages': package_urls('baltic-forest-trail', 'Baltic-Forest-Trail'),
     },
     {
-        'slug': 'skaneleden', 'title': 'Skåneleden', 'kind': 'Route set',
+        'slug': 'skaneleden', 'title': 'Skåneleden', 'kind': 'Map collection',
         'flags': '🇸🇪', 'country': 'Sweden',
-        'description': 'Seven official sub-trails spanning Skåne’s coasts, ridges, lakes, beech forests, wetlands and farmland, preserved as a branched walking network rather than presented as one continuous trail.',
+        'description': 'A collection of seven official sub-trails spanning Skåne’s coasts, ridges, lakes, beech forests, wetlands and farmland, preserved as a branched walking network rather than presented as one continuous ordered route.',
         'members': SKANELEDEN, 'packageName': 'Skaneleden',
         'packageVersion': '1.0.0',
         'packages': package_urls('skaneleden', 'Skaneleden'),
+    },
+    {
+        'slug': 'baltic-coastal-hiking', 'title': 'Baltic Coastal Hiking',
+        'kind': 'Route set', 'flags': '🇱🇹 🇱🇻 🇪🇪',
+        'country': 'Lithuania / Latvia / Estonia',
+        'description': 'The mapped Baltic Coastal Hiking route from Nida in Lithuania through Latvia to Tallinn, presented as six adjoining numbered maps with genuine mapped gaps preserved.',
+        'members': BALTIC_COASTAL_TRAIL, 'packageName': 'Baltic-Coastal-Hiking',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('baltic-coastal-hiking', 'Baltic-Coastal-Hiking'),
+    },
+    {
+        'slug': 'via-czechia-north', 'title': 'Via Czechia North',
+        'kind': 'Route set', 'flags': '🇨🇿', 'country': 'Czechia',
+        'description': 'The complete mapped northern Via Czechia traverse from the country’s westernmost to easternmost points, presented as four adjoining numbered maps.',
+        'members': VIA_CZECHIA_NORTH, 'packageName': 'Via-Czechia-North',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('via-czechia-north', 'Via-Czechia-North'),
+    },
+    {
+        'slug': 'main-sudetes-trail', 'title': 'Main Sudetes Trail',
+        'kind': 'Route set', 'flags': '🇵🇱 🇨🇿', 'country': 'Poland / Czechia',
+        'description': 'The complete mapped Main Sudetes Trail from Świeradów-Zdrój to Prudnik, presented as two adjoining numbered maps.',
+        'members': MAIN_SUDETES_TRAIL, 'packageName': 'Main-Sudetes-Trail',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('main-sudetes-trail', 'Main-Sudetes-Trail'),
+    },
+    {
+        'slug': 'bohusleden', 'title': 'Bohusleden', 'kind': 'Route set',
+        'flags': '🇸🇪', 'country': 'Sweden',
+        'description': 'The complete mapped Bohusleden from Älvsåker to Strömstad, presented as two adjoining numbered maps.',
+        'members': BOHUSLEDEN, 'packageName': 'Bohusleden',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('bohusleden', 'Bohusleden'),
+    },
+    {
+        'slug': 'via-dinarica-white-trail', 'title': 'Via Dinarica White Trail',
+        'kind': 'Route set', 'flags': '🇸🇮 🇭🇷 🇧🇦 🇲🇪',
+        'country': 'Slovenia / Croatia / Bosnia and Herzegovina / Montenegro',
+        'description': 'The verified mapped White Trail from Slovenia through the Dinaric Alps to Montenegro, presented as five numbered maps without invented continuation geometry.',
+        'members': VIA_DINARICA_WHITE, 'packageName': 'Via-Dinarica-White-Trail',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('via-dinarica-white-trail', 'Via-Dinarica-White-Trail'),
+    },
+    {
+        'slug': 'torres-del-paine-treks', 'title': 'Torres del Paine W & O Treks',
+        'kind': 'Map collection', 'flags': '🇨🇱', 'country': 'Chile',
+        'description': 'Two separately downloadable 10 km route-corridor editions for the W Trek and O Circuit, also supplied together as one complete collection package. The broader whole-park edition remains a separate map.',
+        'members': TORRES_DEL_PAINE_TREKS,
+        'packageName': 'Torres-del-Paine-W-and-O-Treks',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('torres-del-paine-treks', 'Torres-del-Paine-W-and-O-Treks'),
     },
 )
 
@@ -1013,7 +1066,10 @@ def render_set_page(item, countries, route_gpx=None):
             f'<p class="map-set-route-length">Total route length is '
             f'{round(route_gpx["lengthKm"]):,} km.</p>'
         )
-        narrative = escape(route_set_narrative(item))
+        narrative = escape(
+            route_set_narrative(item) if item['kind'] == 'Route set'
+            else item['description']
+        )
         source = route_link(item['members'][0], item['slug'])
         source_link = (
             f'<p class="route-source"><a href="{escape(source, quote=True)}">'
@@ -1023,11 +1079,12 @@ def render_set_page(item, countries, route_gpx=None):
             '<section class="map-set-overview" aria-label="Route overview">'
             f'<p>{narrative}</p>{source_link}{route_length}</section>'
         )
+        route_kind = 'Complete route.' if item['kind'] == 'Route set' else 'Combined route collection.'
         route_details = (
             '<section class="explore-group map-set-gpx"><h2>GPX Files</h2>'
-            f'<p><a href="{escape(asset["url"], quote=True)}">Download bare .gpx file for '
+            f'<p><a href="{escape(asset["url"], quote=True)}">Download combined bare .gpx file for '
             f'{escape(route_gpx["title"])}</a> · {size}</p>'
-            '<p class="map-set-download-description">Complete route. Individual section GPX files remain '
+            f'<p class="map-set-download-description">{route_kind} Individual map GPX files remain '
             'available from each map page. Route gaps and branches are kept as separate track segments.</p></section>'
         )
     count = len(item['members'])

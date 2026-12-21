@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Torres del Paine O Circuit, with 10 km of offline topographic coverage on each side of every formally mapped route component. This is a dedicated 10 km O Circuit corridor, independent of the broader Torres del Paine park edition. Reservations, seasonal opening and one-way restrictions remain authoritative.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1789952,
+      "path": "releases/torres-del-paine-o-circuit/2.0.0/maps/basemap.mbtiles",
+      "sha256": "94e642188092594fc0cbe8f9a86d40131f269bef9e3e508962199c7aa271b176",
+      "validation": {
+        "empty_tile_count": 44,
+        "logical_tiles_sha256": "f51fe8f56c024acf5e7f432bee5d7171f9d8754d312a80bf8b0cd7b5d6f94557",
+        "tile_count": 842
+      }
+    },
+    "grid": {
+      "bytes": 323584,
+      "path": "releases/torres-del-paine-o-circuit/2.0.0/maps/grid.mbtiles",
+      "sha256": "1f7e9e1be6aca1f87965ecd3e04c081b6fd494bdf49b12d8e0570adac965ceb5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "188683b20a3eb8a4239eafef7530f0c53a560c255ed7bf74e322ed3b10b36791",
+        "tile_count": 912
+      }
+    },
+    "hillshade": {
+      "bytes": 2379776,
+      "path": "releases/torres-del-paine-o-circuit/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4dad665bdc825696958145951a7589c3fd64269a856564ada2e4cfd51167fe70",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "41d4b017cd9203ff73ade8f363d2285575208633ac28eab8feac98328febec48",
+        "tile_count": 77
+      }
+    },
+    "topography": {
+      "bytes": 22872064,
+      "path": "releases/torres-del-paine-o-circuit/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c08b06480f740072006a5bcecd231d2a019949519add17b46dde0642060e04c6",
+      "validation": {
+        "empty_tile_count": 63276,
+        "logical_tiles_sha256": "66b640939ebab7da5cfd299b636b11e2b1d3d303f89450f63b4479eb7225e16c",
+        "tile_count": 68661
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3865600,
+    "path": "regions/torres-del-paine-o-circuit/garmin/dist/OpenBareMap-Torres-Del-Paine-O-Circuit.img",
+    "sha256": "a0682aec2c506d690ff1cd40684b0bb4ebc7c6d23fc2ee438583ab1c1062ed38"
+  },
+  "geometryReport": {
+    "path": "build/torres-del-paine-o-circuit-geometry/geometry-report.json",
+    "sha256": "ca19085e9b12d14c4a0a37b51f371198adf2ebbc55d497b7e6618dcf94903991"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7369961,
+    "footprintSHA256": "dc9840e65205b38af0111ff6a62b5f37d1919aa9d97beb4209098484cf18cd71",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/torres-del-paine-o-circuit/chile-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "f85624bc3280b5b56ebb482e1edb68022edd5d5b53a51ab285952ef26ee6eca2",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/south-america/chile-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 40830615,
+        "path": "regions/torres-del-paine-o-circuit/android/OpenBareMap-Android.zip",
+        "sha256": "80a42203877aa5ae06b3fe6f8be2862c7a3bd7e08f964226cce01109220960cc"
+      },
+      "checksumsSHA256": "a6a4a2c17c1cf4e741853ea71ecb1ba3b23955c6d18eee579886fcae404ab553",
+      "manifestSHA256": "5165f18730b68929f1b1a75c4accf5efae13e1fcce4f8c948493e916a97d6632",
+      "path": "regions/torres-del-paine-o-circuit/android",
+      "validationSHA256": "84e3cc4588ceed28235d81f6ba557423d9c5be369b2d1c56ad427ae46b125c46"
+    },
+    "ios": {
+      "checksumsSHA256": "8909e337fdc055da5d5b1db502de71ddb74e42aa86de79b65a0248380de311fa",
+      "manifestSHA256": "8374e517e9af59d0c37a99692a1f14ee0d963323fe92532f36a67ec4daeb4042",
+      "path": "regions/torres-del-paine-o-circuit/ios",
+      "validationSHA256": "5288d5276f151d6f25d0e85b8d731827282609adfe2ee3ad97657a9a668115de"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "torres-del-paine-o-circuit",
+  "styleSHA256": "fa25c0b7b6ed39ec5453581e10e5067a778734e9de82bdaefa0e2c5e5ac25484",
+  "terrainLockSHA256": "604e1f9bac27086418e86a0e3c51f25059558577c48cd41bd907988b77939080",
+  "validation": "validation.json"
+}

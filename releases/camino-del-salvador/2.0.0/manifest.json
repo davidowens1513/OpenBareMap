@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Camino del Salvador, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 22413312,
+      "path": "releases/camino-del-salvador/2.0.0/maps/basemap.mbtiles",
+      "sha256": "98a677d282aa4ef1daaba04e6f7cfc711efb12ff234eb4d14d6ccbbc4e9f0cf4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7714c36c0259d876e6c4ca10eff4ffbafe77530a55e7cb6323ada37aba05a4c6",
+        "tile_count": 1098
+      }
+    },
+    "grid": {
+      "bytes": 393216,
+      "path": "releases/camino-del-salvador/2.0.0/maps/grid.mbtiles",
+      "sha256": "310457766967ab75dc096b3862106edace8c7e2ec58cf5e5fe114a601405522a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ed24edfafa074767dfc26efa8e7f1c5835139f0302e9f1079b43efe81b679d1e",
+        "tile_count": 1073
+      }
+    },
+    "hillshade": {
+      "bytes": 3252224,
+      "path": "releases/camino-del-salvador/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2c778a68a9ee8401f7b92445549a62b4f625ab505284dcd83240435b930d018c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "97381f7b0eafff2f4f2a68b23bea5876f8aeb83dcbd93dfed1e0170348a5dbaa",
+        "tile_count": 96
+      }
+    },
+    "topography": {
+      "bytes": 17321984,
+      "path": "releases/camino-del-salvador/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "fb18c281989ba72f1be2901d56505af86a2bda8df3b9219ff2bba9e046874d53",
+      "validation": {
+        "empty_tile_count": 26372,
+        "logical_tiles_sha256": "20245554d9b17c80b49a44793dd6abac75ad2150508c98cc1acc17466d49063a",
+        "tile_count": 29239
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10263552,
+    "path": "regions/camino-del-salvador/garmin/dist/OpenBareMap-Camino-Del-Salvador.img",
+    "sha256": "4f3e2e7918a4542d51d57362513fc970326d2bdc895e6e4053e4c26c7435af54"
+  },
+  "geometryReport": {
+    "path": "build/camino-del-salvador-geometry/geometry-report.json",
+    "sha256": "c9fdbdc7aba01356f0ee63c57e5ca59e00b8354fe31b0ddb609ad87cde8886cc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16020495,
+    "footprintSHA256": "686ab9be64011207ce8360ea36f64b49a80121e7eb48cf4fbd6bde480536f8b3",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/camino-del-salvador/camino-del-salvador-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "58a8cb06f2d6b97df2a4dce51da49bf7e440ef4389f95b9f9edfc8a38f085668",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 48304634,
+        "path": "regions/camino-del-salvador/android/OpenBareMap-Android.zip",
+        "sha256": "da7878f9b3e227426548758f3a7c81d193ce92b632cd37d8c0a6a2597a36792e"
+      },
+      "checksumsSHA256": "f4e8cd97510114e40ee7eaef5de9eeba6af89e6a155728529f69f45abcbed0db",
+      "manifestSHA256": "75940f372b06eff03efc8efeb735af21111c03e018bf51f2fe7d753f0efd7d25",
+      "path": "regions/camino-del-salvador/android",
+      "validationSHA256": "8f6b5dc8990e9a0eb9bc47b18b342b8604a15cdf24bd1afcf08c1d59333f025a"
+    },
+    "ios": {
+      "checksumsSHA256": "e9c6db082eb9a0b05370c8fef1b8cc68ff48d9cc47a95e75cbc6da540792529c",
+      "manifestSHA256": "d7066cf5f3d28da0087e49af203ea73970e88089b610949461c9e098bba8ec36",
+      "path": "regions/camino-del-salvador/ios",
+      "validationSHA256": "0d9de12a9831db1c432e53777605c0d00891a99dac409040088b8fb9ef46ba03"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "camino-del-salvador",
+  "styleSHA256": "0f312e888dac1256aeac93c4a3973530f035f010a266455fa1c8c1550465be16",
+  "terrainLockSHA256": "dfe8fb3efc0f5c27cbdcce4a79a2269966c6998287795530e1728b8e213d1d05",
+  "validation": "validation.json"
+}

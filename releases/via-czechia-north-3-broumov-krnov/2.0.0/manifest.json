@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Czechia North 3/4 Broumov\u2013Krnov, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 57200640,
+      "path": "releases/via-czechia-north-3-broumov-krnov/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ee0223495c8f13196d5c75f0ab6c295fd29fbadb0e3d0198cea4439871d687d7",
+      "validation": {
+        "empty_tile_count": 27,
+        "logical_tiles_sha256": "2d1299130cca1f030a98e3af8476715d4c3330e4a1c3c74186c00a54c06f6012",
+        "tile_count": 2499
+      }
+    },
+    "grid": {
+      "bytes": 835584,
+      "path": "releases/via-czechia-north-3-broumov-krnov/2.0.0/maps/grid.mbtiles",
+      "sha256": "11cd470ec3cbabfee27bb7d816f12cfcc94218818a2ca6c157b1cda6d144e88c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e9c575deb26e9de78af5f0c2e77b66be0329442a582858a87a21b5685f0ef3b4",
+        "tile_count": 2516
+      }
+    },
+    "hillshade": {
+      "bytes": 6483968,
+      "path": "releases/via-czechia-north-3-broumov-krnov/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f9f051c6f2d33376d432e4e775b735af37515b5f1da1e52ff3e4625ff78529d5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3f499faf07975b9be2ca8effb86691e424f13763aeef0b9d02fe859c825fb090",
+        "tile_count": 219
+      }
+    },
+    "topography": {
+      "bytes": 24203264,
+      "path": "releases/via-czechia-north-3-broumov-krnov/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5d83d67b9af18ba5d1ff5f101fff0bdfcbd77d101601e0fbde54363393b68edb",
+      "validation": {
+        "empty_tile_count": 62985,
+        "logical_tiles_sha256": "09701b6bfe658958d13c3045a54dcb3d18951bb9ba2b8719bcbd2665ee84548d",
+        "tile_count": 69889
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22038528,
+    "path": "regions/via-czechia-north-3-broumov-krnov/garmin/dist/OpenBareMap-Via-Czechia-North-3-Broumov-Krnov.img",
+    "sha256": "aacc75cf62b8362f64ef8b35b33c7389011ec30f353d960364a14aabfff517e9"
+  },
+  "geometryReport": {
+    "path": "build/via-czechia-north-3-broumov-krnov-geometry/geometry-report.json",
+    "sha256": "2d72a77ee71e3ce2302e8c1f76b77d8d3f817ad51511b69486c58a3c700f85e3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 65461632,
+    "footprintSHA256": "f92aae5b8e112cdc9c95b9bce1784680ac0bc4dd290da6fbd3ccfe111cfd7790",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-czechia-north-3-broumov-krnov/czech-republic-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "278806ae2486269c14f44ba0ab0656b31f6553f1c472a186cc89cd69e664fe38",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/czech-republic-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 93941642,
+        "path": "regions/via-czechia-north-3-broumov-krnov/android/OpenBareMap-Android.zip",
+        "sha256": "c8c949a164b9bb1061d1f9562eeab2637da4941cd1d7ee75ea669d38f6be48e2"
+      },
+      "checksumsSHA256": "eea49353b6b3bd3a164a49c96ac39d38e529b4447ebd81f75512e041ddf3a4fb",
+      "manifestSHA256": "3affedc55595a8a97604001d8ebd1b338b323739f62c351c7e0f04e89bec3915",
+      "path": "regions/via-czechia-north-3-broumov-krnov/android",
+      "validationSHA256": "05cb74eafe0ac2e2389a31e29c8dc7c4d5444c8e952854015080ece0bfc60b94"
+    },
+    "ios": {
+      "checksumsSHA256": "6b9881123815b03d43d49f328f588ea62af7acf5b9e4fe976149dda71fec16af",
+      "manifestSHA256": "cad015e18ea5032a7669c2930abe53c2e67742cf4a42b18d6891876447472e6c",
+      "path": "regions/via-czechia-north-3-broumov-krnov/ios",
+      "validationSHA256": "ff59c3b7acb0540c7e242c487483d21bb21ecb204549005efe6bf6ae73791c8a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-czechia-north-3-broumov-krnov",
+  "styleSHA256": "a6b0e20c9a99e7ca2b36dc6dfc803f6812ac04c121e3bb10808d58442958a1ec",
+  "terrainLockSHA256": "cb5cce90be1de5ce302fa16649765f823832c721cc5efd901d0e6f33c5cb2e4e",
+  "validation": "validation.json"
+}

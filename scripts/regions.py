@@ -195,6 +195,47 @@ SKANELEDEN = tuple(
 NEXT_ROUTE_PROGRAMME = (
     *NEXT_ROUTE_PROGRAMME_UK_IRELAND, *SKANELEDEN, 'corfu-trail',
 )
+BALTIC_COASTAL_TRAIL = (
+    'baltic-coastal-trail-1-nida-latvia-border',
+    'baltic-coastal-trail-2-latvia-border-riga',
+    'baltic-coastal-trail-3-riga-ikla',
+    'baltic-coastal-trail-4-ikla-parnu',
+    'baltic-coastal-trail-5-parnu-haapsalu',
+    'baltic-coastal-trail-6-haapsalu-tallinn',
+)
+VIA_CZECHIA_NORTH = tuple(
+    f'via-czechia-north-{index}-{section}'
+    for index, section in enumerate((
+        'westernmost-decin', 'decin-broumov', 'broumov-krnov',
+        'krnov-easternmost',
+    ), 1)
+)
+MAIN_SUDETES_TRAIL = (
+    'main-sudetes-trail-1-swieradow-zdroj-klodzko',
+    'main-sudetes-trail-2-klodzko-prudnik',
+)
+BOHUSLEDEN = (
+    'bohusleden-1-alvsaker-uddevalla',
+    'bohusleden-2-uddevalla-stromstad',
+)
+VIA_DINARICA_WHITE = tuple(
+    f'via-dinarica-white-{index}-{section}'
+    for index, section in enumerate((
+        'postojna-velebit', 'velebit-dinara', 'dinara-prenj',
+        'prenj-sutjeska', 'sutjeska-prokletije',
+    ), 1)
+)
+TORRES_DEL_PAINE_TREKS = (
+    'torres-del-paine-w-trek', 'torres-del-paine-o-circuit',
+)
+NEXT_ROUTE_WAVE_STANDALONE = (
+    'sormlandsleden', 'rothaarsteig', 'camino-del-salvador',
+)
+NEXT_ROUTE_WAVE = (
+    *BALTIC_COASTAL_TRAIL, *VIA_CZECHIA_NORTH, *MAIN_SUDETES_TRAIL,
+    *BOHUSLEDEN, *NEXT_ROUTE_WAVE_STANDALONE, *VIA_DINARICA_WHITE,
+    *TORRES_DEL_PAINE_TREKS,
+)
 COLORADO_TRAIL = (
     'colorado-trail-1-waterton-canyon-twin-lakes',
     'colorado-trail-2-collegiate-routes',
@@ -616,6 +657,14 @@ PERMANENT_ICE_POLICIES = {
         'requiredPermanentIce': [],
         'permanentIceSourceNote': (
             'Glacier and permanent-snow polygons in the locked OpenStreetMap '
+            'source are included; the mandatory edition audit retains explicit '
+            'zero-feature results.'),
+    } for region in NEXT_ROUTE_WAVE},
+    **{region: {
+        'permanentIce': True,
+        'requiredPermanentIce': [],
+        'permanentIceSourceNote': (
+            'Glacier and permanent-snow polygons in the locked OpenStreetMap '
             'source are included; the mandatory edition audit was run on '
             '10 December 2026, including explicit zero-feature results.'),
     } for region in WORLDWIDE_FAMOUS_TRAILS},
@@ -827,6 +876,30 @@ PERMANENT_ICE_POLICIES = {
             'Mapped glacier polygons on the Jade Dragon and Haba Snow Mountain '
             'massifs were retained in the 9 December 2026 catalogue audit.'),
     },
+    'via-dinarica-white-5-sutjeska-prokletije': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The 21 December 2026 source audit retained Debeli Namet on '
+            'Durmitor (OSM way 236073968). Current and peer-reviewed '
+            'glaciological research identifies it as a surviving small '
+            'glacier or microglacier in Montenegro.'),
+    },
+    'torres-del-paine-w-trek': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The 21 December 2026 audit retained 24 glacier polygons from '
+            'the locked source, including Grey, Francés and Torres glaciers '
+            'and the Southern Patagonian Ice Field. CONAF identifies Grey '
+            'Glacier as a principal destination on the W route.'),
+    },
+    'torres-del-paine-o-circuit': {
+        'permanentIce': True, 'requiredPermanentIce': ['glacier'],
+        'permanentIceSourceNote': (
+            'The 21 December 2026 audit retained 28 glacier polygons from '
+            'the locked source, including Grey, Los Perros, Francés and '
+            'Torres glaciers and the Southern Patagonian Ice Field. CONAF '
+            'records the park’s glacier systems and the O circuit landmarks.'),
+    },
     'picos-de-europa': {
         'permanentIce': False, 'permanentIceExcludedOSMIds': [1201814787],
         'permanentIceSourceNote': (
@@ -870,7 +943,7 @@ PERMANENT_ICE_POLICIES = {
             'Sambuco polygon (OSM way 1066223941) was excluded.'),
     },
 }
-REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + UK_IRELAND_ROUTE_EXPANSION + EUROPE_COMPACT_ROUTES + EUROPE_ROADMAP_ROUTES + NEXT_ROUTE_PROGRAMME + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + FLORIDA_ICE_AGE_TRAILS + THREE_MAJOR_TRAILS + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS + PILGRIMAGE_ROUTES_2026
+REGIONS = ('ireland', 'england-wales', 'scotland', 'sierra-nevada', 'pyrenees', 'dolomites', 'faroe-islands','norway-south','norway-central','norway-north', 'balearic-islands', 'corsica', 'sardinia', 'sicily', 'crete', 'cyprus', 'malta', 'canary-islands', 'madeira') + ALPS_REGIONS + US_PARK_REGIONS + ('picos-de-europa', 'high-tatras') + CANADIAN_ROCKIES_REGIONS + ICELAND_PATAGONIA_REGIONS + NEPAL_REGIONS + EUROPEAN_WALKING_REGIONS + ('amalfi-bay-of-naples',) + WORLDWIDE_TREKKING_REGIONS + COAST_AND_ATLAS_REGIONS + ('camino-portugues', 'camino-del-norte', 'camino-primitivo', 'azores') + BALKANS_REGIONS + EIGHT_MAP_RELEASE_REGIONS + NINE_MAP_RELEASE_REGIONS + FIVE_MAP_RELEASE_REGIONS + NEXT_WALKING_MAPS + WORLDWIDE_WALKING_BATCH + MEDITERRANEAN_ISLANDS_BATCH + WESTERN_EUROPE_WALKING + BALKANS_EASTERN_EUROPE + US_PARK_WALKING + NORDIC_ATLANTIC_WALKING + CAMINO_SANABRES + APPALACHIAN_TRAIL + PACIFIC_CREST_TRAIL + JOHN_MUIR_TRAIL + VIA_FRANCIGENA + IBERIAN_CAMINO_EXPANSION + PILGRIMAGE_AND_AREA_MAPS + UK_IRELAND_NATIONAL_PARKS + UK_IRELAND_TRAILS + BRITISH_LONG_ROUTES + IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS + UK_IRELAND_ROUTE_EXPANSION + EUROPE_COMPACT_ROUTES + EUROPE_ROADMAP_ROUTES + NEXT_ROUTE_PROGRAMME + NEXT_ROUTE_WAVE + WORLDWIDE_FAMOUS_TRAILS + WORLDWIDE_TRAILS_7_14 + FAMOUS_COMPLEX_NINE + FLORIDA_ICE_AGE_TRAILS + THREE_MAJOR_TRAILS + TRANSCAUCASIAN_TRAIL + OCEANIA_TRAILS + tuple(region for region in PENDING_POLYLINE_TRAILS if region != 'abel-tasman-coast-track') + GERMAN_PYRENEES_TRAILS + FRENCH_GRS + SPANISH_GRS + GR_PRIORITY_ROUTES + NEXT_GR_ROUTES + ITALIAN_ROUTE_TRAILS + SENTIERO_ITALIA + NEXT_EUROPEAN_ROUTES + GLOBAL_GAP_MAPS + PILGRIMAGE_ROUTES_2026
 
 
 def clips_to_coverage(edition):

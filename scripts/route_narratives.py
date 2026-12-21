@@ -48,6 +48,12 @@ FAMILY_LINKS = {
     'st-olav-ways': 'https://www.pilegrimsleden.no/en',
     'heysen-trail': 'https://heysentrail.asn.au/heysen-trail/',
     'jordan-trail': 'https://www.jordantrail.org/',
+    'baltic-coastal-hiking': 'https://baltictrails.eu/en/coastal/route/info',
+    'via-czechia-north': 'https://viaczechia.cz/north-trail/',
+    'main-sudetes-trail': 'https://turystyczna.szklarskaporeba.pl/en/3131-szklarskaporeba-the-main-sudeten-trail',
+    'bohusleden': 'https://bohusleden.westswedentrails.se/en',
+    'via-dinarica-white-trail': 'https://viadinarica.com/',
+    'torres-del-paine-treks': 'https://parquetorresdelpaine.cl/recomendaciones-para-su-viaje-2026/',
 }
 
 # A few early route builds used numbered packaging anchors instead of place names.
@@ -83,6 +89,11 @@ ROUTE_WAYPOINTS = {
     'south-leinster-way': ('Kildavin', 'Borris', 'Graiguenamanagh', 'Inistioge', 'Carrick-on-Suir'),
     'blackwater-way': ('Clogheen', 'Fermoy', 'Mallow', 'Millstreet', 'Shrone'),
     'mullerthal-trail': ('Echternach', 'Rosport', 'Berdorf', 'Müllerthal', 'Beaufort', 'Larochette'),
+    'sormlandsleden': ('Stockholm region', 'Södertälje', 'Nyköping', 'Katrineholm'),
+    'rothaarsteig': ('Brilon', 'Winterberg', 'Kahler Asten', 'Dillenburg'),
+    'camino-del-salvador': ('León', 'La Robla', 'Pajares', 'Oviedo'),
+    'torres-del-paine-w-trek': ('Central sector', 'Grey Glacier', 'French Valley', 'Base Torres'),
+    'torres-del-paine-o-circuit': ('Central sector', 'Dickson', 'John Gardner Pass', 'Grey Glacier'),
 }
 
 ROUTE_WARNINGS = {
@@ -98,6 +109,12 @@ ROUTE_WARNINGS = {
     'south-leinster-way': (
         'Sport Ireland currently records a closure between Carrick-on-Suir and '
         'Piltown; consult the current official notice before walking.'),
+    'torres-del-paine-w-trek': (
+        'Park reservations are required. Seasonal closures, weather controls '
+        'and guide requirements can change, so check the current CONAF bulletin.'),
+    'torres-del-paine-o-circuit': (
+        'Park reservations are required. The O Circuit is seasonal and includes '
+        'controlled one-way sections; check the current CONAF bulletin.'),
 }
 
 # Route character belongs to the walk, not to the packaging.  Multi-map routes share
@@ -158,6 +175,17 @@ ROUTE_CONTEXTS = {
     'ice-age-trail': 'The trail traces the edge of Wisconsin’s former ice sheet through moraines, kettle country, woodland and farmland, using road connections where the footpath remains unfinished.',
     'st-paul-trail': 'The route follows Roman roads, forest tracks and mountain paths from the Mediterranean approaches near Antalya into the Taurus Mountains and onward to Yalvaç.',
     'carian-trail': 'The Carian Trail explores Turkey’s south-western peninsulas and gulfs, combining old stone paths, pine forest, coastal villages, ancient sites and rugged limestone country.',
+    'baltic-coastal-hiking': 'Baltic Coastal Hiking follows the E9 shoreline from Lithuania through Latvia and Estonia, moving between Curonian sand, long Baltic beaches, fishing settlements, forested headlands, wetlands and the approaches to Tallinn.',
+    'via-czechia-north': 'The northern Via Czechia crosses the country from west to east through border mountains, sandstone country and historic towns, linking the Ore Mountains, Bohemian Switzerland, the Krkonoše and the ranges of Moravia and Silesia.',
+    'main-sudetes-trail': 'Poland’s Main Sudetes Trail follows the long mountain arc from Świeradów-Zdrój to Prudnik, passing the Karkonosze, spa towns, table mountains, forested ridges and the quieter eastern Sudetes.',
+    'bohusleden': 'Bohusleden crosses western Sweden through lakes, forest, rocky ridges and sparsely settled country between Älvsåker and Strömstad, with Gothenburg’s hinterland gradually giving way to the landscapes of Bohuslän.',
+    'via-dinarica-white-trail': 'The White Trail follows the high spine of the Dinaric Alps through limestone plateaux, karst, deep valleys and major mountain groups from Slovenia towards Montenegro. This release describes only the complete geometry present in the pinned mapped relation.',
+    'torres-del-paine-treks': 'The W Trek and O Circuit are the two principal multi-day routes through Torres del Paine. The W links Grey Glacier, the French Valley and Base Torres; the longer O continues around the massif through the park’s remote northern country and John Gardner Pass.',
+    'sormlandsleden': 'Sörmlandsleden is a large network of loops and linked stages through the forests, lakes, coast and cultural landscapes south and west of Stockholm. The map retains that branching character instead of forcing the route into an artificial end-to-end line.',
+    'rothaarsteig': 'Rothaarsteig follows the wooded watershed of the Rothaar Mountains from Brilon to Dillenburg, crossing upland heath, springs, quiet forest and open viewpoints around Winterberg and Kahler Asten.',
+    'camino-del-salvador': 'The Camino del Salvador leaves the Camino Francés at León and crosses the Cantabrian Mountains to Oviedo. Its high passes, historic mountain settlements and final approach to the cathedral make it a compact but demanding pilgrimage.',
+    'torres-del-paine-w-trek': 'The W Trek links three celebrated branches of Torres del Paine: Grey Glacier, the French Valley and the ascent towards Base Torres. The route combines lakeshore paths, glacial viewpoints and exposed Patagonian mountain terrain.',
+    'torres-del-paine-o-circuit': 'The O Circuit makes a longer journey around the Paine massif, adding the quieter northern valleys and the crossing of John Gardner Pass before joining the western and eastern parts of the W.',
 
     'north-downs-way': 'The trail follows the chalk ridge across Surrey and Kent, sharing parts of the historic Pilgrims’ Way before dividing towards Canterbury and the White Cliffs of Dover.',
     'speyside-way': 'Much of the way follows the River Spey and former railway tracks, with stretches of open moorland and views towards the Cairngorms as it approaches Aviemore and Newtonmore.',
@@ -859,6 +887,54 @@ SECTION_DETAILS.update({
     'skaneleden-5-oresund': 'SL5 follows western Skåne beside the Öresund, combining Malmö and Helsingborg approaches with beaches, coastal grassland and the dramatic rocky peninsula of Kullaberg.',
     'skaneleden-6-vattenriket': 'SL6 is shaped by Kristianstad Vattenrike, where wetlands, lakes, rivers and broad sandy shores support rich birdlife before the trail reaches forested inland sections.',
     'skaneleden-7-sydkust': 'SL7 keeps close to Skåne’s southern Baltic shore, linking fishing towns, open farmland, dunes and long beaches on a relatively gentle coastal journey.',
+})
+
+# The 2026-12-21 Europe wave uses the same whole-route and section-specific
+# editorial structure as the established numbered route sets above.
+ROUTE_DETAILS.update({
+    'baltic-coastal-hiking': 'The route changes markedly around the Curonian Spit, Cape Kolka, the Gulf of Rīga, Pärnu Bay and the Matsalu coast. Long sandy shores alternate with forest tracks, reed-fringed wetlands, ferry or bridge crossings and stretches through the three Baltic capitals’ wider coastal regions.',
+    'via-czechia-north': 'Its west-to-east line joins the Ore Mountains and Elbe sandstone landscapes to the Krkonoše, Orlické and Jeseníky ranges before reaching the Beskids. Borderland villages, spa towns and protected mountain areas provide frequent cultural and natural changes along the traverse.',
+    'main-sudetes-trail': 'Red waymarks link the Jizera and Karkonosze highlands with the Table Mountains, Kłodzko Basin and the lower wooded ridges towards Prudnik. Mountain resorts and spa towns punctuate a route whose western and eastern halves have distinctly different scale and atmosphere.',
+    'bohusleden': 'The trail begins close to metropolitan Gothenburg but soon settles into a rhythm of pine and spruce forest, clear lakes, wetland and exposed granite. Farther north, the rocky inland landscapes of Bohuslän and increasing distance between settlements give the journey a wilder character.',
+    'via-dinarica-white-trail': 'This high route connects the Julian and Croatian limestone ranges with Velebit, Dinara, Prenj, Sutjeska, Durmitor and Prokletije country. Shepherd settlements, old mountain roads and deep karst valleys lie between sustained ridge traverses, while water and services can be sparse on the exposed plateaux.',
+})
+
+SECTION_CONTEXTS.update({
+    'baltic-coastal-hiking': 'This part of the E9 follows the Baltic shoreline through a local mixture of beach, dune, coastal forest, wetland and fishing settlements.',
+    'via-czechia-north': 'Border paths and mountain waymarks carry this part of the northern traverse through a distinct Czech range or sandstone landscape.',
+    'main-sudetes-trail': 'Red waymarks cross forested ridges, mountain settlements and the varied geology of the Sudetes on this part of the trail.',
+    'bohusleden': 'Orange waymarks lead through western Sweden’s forest, lake country, wetland and granite hills on this part of the northbound route.',
+    'via-dinarica-white-trail': 'This section follows the White Trail through a particular Dinaric mountain group of limestone ridges, karst valleys and upland settlements.',
+})
+
+SECTION_NOTES.update({
+    'baltic-coastal-hiking': 'Tides are modest, but storms, soft sand, seasonal services and occasional mapped gaps can influence daily stages along the three-country coast.',
+    'via-czechia-north': 'Mountain weather, seasonal accommodation and temporary forest diversions vary across the many protected landscapes and border ranges.',
+    'main-sudetes-trail': 'The route is well established, although exposed summits, winter conditions and substantial daily climbing still require appropriate planning.',
+    'bohusleden': 'Shelters and water points help with staging, but conditions and services become more widely spaced towards the remote northern sections.',
+    'via-dinarica-white-trail': 'Karst water scarcity, high summer temperatures, snow and uneven waymarking make current local information important throughout the route.',
+})
+
+SECTION_DETAILS.update({
+    'baltic-coastal-trail-1-nida-latvia-border': 'The journey begins among the Curonian Spit’s immense dunes and pine forest, crosses the Klaipėda channel, and continues north by Palanga’s beaches and coastal settlements towards the Latvian frontier.',
+    'baltic-coastal-trail-2-latvia-border-riga': 'Latvia’s western coast leads through Liepāja and Ventspils before rounding Cape Kolka, where the open Baltic meets the Gulf of Rīga, then follows the long gulf shore towards the capital.',
+    'baltic-coastal-trail-3-riga-ikla': 'From Rīga and Jūrmala, the route follows the gulf through resort towns, pine-backed beaches and the Salaca coast before reaching the Estonian border at Ikla.',
+    'baltic-coastal-trail-4-ikla-parnu': 'South-west Estonia brings quiet villages, reed-fringed bays and long sandy strands, culminating in the broad beach, river mouth and historic resort centre of Pärnu.',
+    'baltic-coastal-trail-5-parnu-haapsalu': 'Beyond Pärnu, low forest and wetland coast lead towards Matsalu Bay, an internationally important bird area, before the route reaches Haapsalu’s shallow bays and wooden old town.',
+    'baltic-coastal-trail-6-haapsalu-tallinn': 'The final coastal stretch passes the beaches and pine woods of Nõva, the cliffs and former military landscapes around Paldiski, then approaches Tallinn through the western shore settlements.',
+    'via-czechia-north-1-westernmost-decin': 'From Czechia’s westernmost point, the path crosses the wooded border hills and long Ore Mountains crest before descending through Elbe sandstone country towards Děčín.',
+    'via-czechia-north-2-decin-broumov': 'Bohemian Switzerland’s rock towers and ravines lead east through the Lusatian and Jizera mountains to the Krkonoše, followed by the sandstone walls and monastic landscape around Broumov.',
+    'via-czechia-north-3-broumov-krnov': 'The route crosses the Orlické Mountains and the broad uplands around Králický Sněžník, then traverses the Jeseníky before descending towards Krnov in Czech Silesia.',
+    'via-czechia-north-4-krnov-easternmost': 'From Krnov, wooded Silesian and Moravian hills lead towards the Beskids, where long border ridges carry the traverse to Czechia’s easternmost point near Bukovec.',
+    'main-sudetes-trail-1-swieradow-zdroj-klodzko': 'Świeradów-Zdrój and the Jizera Mountains open the trail before it crosses the Karkonosze beneath Śnieżka, continuing through spa and ridge country towards the Kłodzko Basin.',
+    'main-sudetes-trail-2-klodzko-prudnik': 'East of Kłodzko, the route reaches the Table Mountains and quieter ridges of the eastern Sudetes, then gradually descends through forest and settled foothills towards Prudnik.',
+    'bohusleden-1-alvsaker-uddevalla': 'Leaving Älvsåker, the southern half threads the forest-and-lake hinterland east of Gothenburg, passing nature reserves and granite hills before reaching the coastal approaches around Uddevalla.',
+    'bohusleden-2-uddevalla-stromstad': 'North of Uddevalla, the trail enters increasingly rugged Bohuslän terrain of bare granite, conifer forest and remote lakes, continuing towards the border country and Strömstad.',
+    'via-dinarica-white-1-postojna-velebit': 'The northern journey links Slovenia’s Alpine and karst landscapes with Croatia’s forested limestone ranges, where high plateaux and deep valleys begin the long Dinaric progression.',
+    'via-dinarica-white-2-velebit-dinara': 'This section traverses the long Velebit chain above the Adriatic, passes the dramatic Paklenica canyons and continues inland towards the open limestone country around Dinara.',
+    'via-dinarica-white-3-dinara-prenj': 'From the Dinara borderlands, the route enters Bosnia and Herzegovina through karst poljes, river valleys and high ridges, eventually reaching the austere limestone massifs around Prenj.',
+    'via-dinarica-white-4-prenj-sutjeska': 'Prenj’s rocky uplands give way to the deep Neretva country and a succession of Bosnian mountain groups before the trail reaches the forests and peaks of Sutjeska.',
+    'via-dinarica-white-5-sutjeska-prokletije': 'The southern section crosses from Sutjeska towards Montenegro’s Durmitor, Tara canyon and high limestone plateaux, finishing among the sharper ridges and glacial valleys of Prokletije.',
 })
 
 GENERIC_DESTINATIONS = {'island', 'start', 'finish', 'centre', 'center'}

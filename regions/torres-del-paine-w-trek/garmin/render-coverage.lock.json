@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -73.32605621611607,
+    -51.16114485806379,
+    -72.73160837268522,
+    -50.851585667168905
+  ],
+  "contextEnvelope": [
+    -73.32605621611607,
+    -51.16114485806379,
+    -72.73160837268522,
+    -50.851585667168905
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 20111,
+    "path": "regions/torres-del-paine-w-trek/garmin/render-coverage.geojson",
+    "sha256": "712653e10f32d72e35a82a01b9d45f57872f2c0707b3c124460e751bc2527a6f"
+  },
+  "inputs": [
+    {
+      "path": "regions/torres-del-paine-w-trek/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "37859bc661a9bd8a09160e5e38ec5a3af024e19f6b246ede349350b6a50195a5"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "base-torres": [
+      -72.875,
+      -50.943
+    ],
+    "central": [
+      -72.986,
+      -50.989
+    ],
+    "french-valley": [
+      -73.045,
+      -50.956
+    ],
+    "grey": [
+      -73.208,
+      -50.949
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "torres-del-paine-w-trek",
+  "transparentNativeMap": true
+}

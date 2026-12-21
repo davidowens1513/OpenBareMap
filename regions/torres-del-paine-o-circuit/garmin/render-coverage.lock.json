@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    -73.34609041202644,
+    -51.16114485806379,
+    -72.70669533594894,
+    -50.754572247497926
+  ],
+  "contextEnvelope": [
+    -73.34609041202644,
+    -51.16114485806379,
+    -72.70669533594894,
+    -50.754572247497926
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 26834,
+    "path": "regions/torres-del-paine-o-circuit/garmin/render-coverage.geojson",
+    "sha256": "111bfea2118f2fe24d5a9d4c4d85ae9ef311f1ebd5dd2379defa04aaf2b569ea"
+  },
+  "inputs": [
+    {
+      "path": "regions/torres-del-paine-o-circuit/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "dc9840e65205b38af0111ff6a62b5f37d1919aa9d97beb4209098484cf18cd71"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "central": [
+      -72.986,
+      -50.989
+    ],
+    "dickson": [
+      -73.13,
+      -50.875
+    ],
+    "grey": [
+      -73.208,
+      -50.949
+    ],
+    "john-gardner": [
+      -73.171,
+      -50.919
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "torres-del-paine-o-circuit",
+  "transparentNativeMap": true
+}

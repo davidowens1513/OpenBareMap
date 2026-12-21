@@ -12,7 +12,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from catalogue_presentation import website_countries
 from map_sets import (MAP_SETS, MAP_SETS_BY_SLUG, member_set_links,
                       package_size_label, render_map_set_pages, render_set_page)
-from national_park_routes import ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS
+from national_park_routes import (ROUTE_NATIONAL_PARKS, SECTION_NATIONAL_PARKS,
+                                  with_national_parks)
 from regions import REGIONS, has_route_overlay, profile, region_path, route_overlay_id
 from route_narratives import route_section_card_narrative
 from stage_mediterranean_islands_batch import add_rows
@@ -92,6 +93,11 @@ class MapSetsTest(unittest.TestCase):
         for index, region in enumerate(item['members'], 1):
             self.assertNotIn(f'{index}/{total}', profile(region)['label'])
 
+    def test_disconnected_or_networked_routes_are_collections(self):
+        for slug in ('transcaucasian-trail', 'gr131', 'carian-trail', 'skaneleden'):
+            with self.subTest(slug=slug):
+                self.assertEqual(MAP_SETS_BY_SLUG[slug]['kind'], 'Map collection')
+
     def test_st_olav_numbering_is_per_route_not_per_collection(self):
         item = MAP_SETS_BY_SLUG['st-olav-ways']
         self.assertEqual(item['kind'], 'Map collection')
@@ -135,8 +141,15 @@ class MapSetsTest(unittest.TestCase):
             self.assertEqual(len(cards), len(MAP_SETS_BY_SLUG[slug]['members']))
             for region, card in zip(MAP_SETS_BY_SLUG[slug]['members'], cards):
                 self.assertIn(f'href="/maps/{region}/"', card)
+                item = MAP_SETS_BY_SLUG[slug]
+                narrative = (
+                    route_section_card_narrative(region, family=slug, route_title=item['title'])
+                    if item['kind'] == 'Route set' else
+                    with_national_parks(profile(region)['coverage'],
+                                        SECTION_NATIONAL_PARKS.get(region, ()), section=True)
+                )
                 self.assertIn(
-                    f'<p>{escape(route_section_card_narrative(region, family=slug, route_title=MAP_SETS_BY_SLUG[slug]["title"]))}</p>',
+                    f'<p>{escape(narrative)}</p>',
                     card,
                 )
                 expected = SECTION_NATIONAL_PARKS.get(region, ())
@@ -204,7 +217,7 @@ class MapSetsTest(unittest.TestCase):
             self.assertIn('Download complete iOS map set', bundles)
             self.assertIn('Download complete Android map set', bundles)
 
-    def test_route_set_page_offers_complete_gpx_but_map_collection_does_not(self):
+    def test_route_pages_offer_combined_gpx_when_every_member_has_geometry(self):
         record = {
             'title': 'Appalachian Trail', 'lengthKm': 3524.4,
             'asset': {'url': 'https://downloads.example/Appalachian-Trail.gpx', 'bytes': 1_600_000},
@@ -212,7 +225,7 @@ class MapSetsTest(unittest.TestCase):
         page = render_set_page(MAP_SETS_BY_SLUG['appalachian-trail'], self.countries, record)
         self.assertIn('Total route length is 3,524 km.', page)
         self.assertIn('<h2>GPX Files</h2>', page)
-        self.assertIn('Download bare .gpx file for Appalachian Trail</a> · 1.6 MB', page)
+        self.assertIn('Download combined bare .gpx file for Appalachian Trail</a> · 1.6 MB', page)
         self.assertIn('Complete route.', page)
         self.assertLess(page.index('Total route length is '), page.index('Download the complete map set'))
         self.assertLess(page.index('Download the complete map set'), page.index('<h2>GPX Files</h2>'))
@@ -221,6 +234,13 @@ class MapSetsTest(unittest.TestCase):
         self.assertNotIn('GPX Files', collection)
         self.assertLess(collection.index('Download the complete map set'),
                         collection.index('map-set-developer-bundles'))
+
+        route_collection = render_set_page(
+            MAP_SETS_BY_SLUG['new-zealand-great-walks'], self.countries,
+            {**record, 'title': 'New Zealand Great Walks'},
+        )
+        self.assertIn('<h2>GPX Files</h2>', route_collection)
+        self.assertIn('Combined route collection.', route_collection)
 
     def test_renderer_writes_index_details_and_homepage_links(self):
         source = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/index.html'
@@ -236,12 +256,17 @@ class MapSetsTest(unittest.TestCase):
                 self.assertIn(f'href="/sets/{item["slug"]}/"', home)
 
     def test_published_website_has_a_main_page_for_every_set(self):
-        sets = ROOT / 'work/AppsByOnzy-Website/openbaremap/sets'
-        self.assertTrue((sets / 'index.html').is_file())
-        for item in MAP_SETS:
-            page = sets / item['slug'] / 'index.html'
-            self.assertTrue(page.is_file(), item['slug'])
-            self.assertIn(f'<h1>{escape(item["title"])}</h1>', page.read_text())
+        source = ROOT / 'work/release-2.0.2/AppsByOnzy-Website/openbaremap/index.html'
+        with tempfile.TemporaryDirectory() as temporary:
+            site = Path(temporary)
+            (site / 'index.html').write_text(source.read_text())
+            render_map_set_pages(site, REGIONS, self.countries)
+            sets = site / 'sets'
+            self.assertTrue((sets / 'index.html').is_file())
+            for item in MAP_SETS:
+                page = sets / item['slug'] / 'index.html'
+                self.assertTrue(page.is_file(), item['slug'])
+                self.assertIn(f'<h1>{escape(item["title"])}</h1>', page.read_text())
 
 
 if __name__ == '__main__':

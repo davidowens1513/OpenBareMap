@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Coastal Hiking 1/6 Nida (Lithuania)\u2013Latvia border, with 10 km of offline topographic coverage on each side of every formally mapped route component. The Lithuanian E9 relation is shorter than the publisher\u2019s full country itinerary. The map preserves its real mapped components and gaps and does not invent missing coastal connectors.",
+  "datasets": {
+    "basemap": {
+      "bytes": 17039360,
+      "path": "releases/baltic-coastal-trail-1-nida-latvia-border/2.0.0/maps/basemap.mbtiles",
+      "sha256": "d0fb1bcf1b0478d7b41d508f97ea0b16f8b5ef6620260858f46eb3e518637f9d",
+      "validation": {
+        "empty_tile_count": 175,
+        "logical_tiles_sha256": "3ea656e6565217a41a67a9e0c0ba750a3133162363b638aabb1dbf6c1ae75c65",
+        "tile_count": 1687
+      }
+    },
+    "grid": {
+      "bytes": 741376,
+      "path": "releases/baltic-coastal-trail-1-nida-latvia-border/2.0.0/maps/grid.mbtiles",
+      "sha256": "79561936d2f07b7c37b1b4865b32932f07d8c91363ce3ed5dea1ea8ea82077e0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "6e2ddf60fc246050f8ab5bcd6f477f57ffb167a77cbbcc8dabbe12a8f7ff5250",
+        "tile_count": 2238
+      }
+    },
+    "hillshade": {
+      "bytes": 2379776,
+      "path": "releases/baltic-coastal-trail-1-nida-latvia-border/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "087632c43b24c73600a3184f0a6fac911bdc43dc5b0d3296676b0c15a49682d6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "49877e0cfbb90019b8cc88a38c56454e2d46b52fd3fe5016e0a230d4a945b787",
+        "tile_count": 186
+      }
+    },
+    "topography": {
+      "bytes": 4374528,
+      "path": "releases/baltic-coastal-trail-1-nida-latvia-border/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "227d666f431b668032017c67c98709d9423326d9b1cba374ed2c7d44ba5827a7",
+      "validation": {
+        "empty_tile_count": 41478,
+        "logical_tiles_sha256": "ed3b5ab779068e5cf85946eeff7caac8899670720bffc6cb3caf142de7536a4c",
+        "tile_count": 45129
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6555136,
+    "path": "regions/baltic-coastal-trail-1-nida-latvia-border/garmin/dist/OpenBareMap-Baltic-Coastal-Trail-1-Nida-Latvia-Border.img",
+    "sha256": "379dd7f849e497b48204a197890718b59b1810032734ab19b7e8414f1f7241d5"
+  },
+  "geometryReport": {
+    "path": "build/baltic-coastal-trail-1-nida-latvia-border-geometry/geometry-report.json",
+    "sha256": "328a5b164d82364054a79be877f114c2835ecd13dc279c5a4e529431af1719ed"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 14551194,
+    "footprintSHA256": "43cc6fa7cf0925df7a12b797ece03c73b4962616128a0bc4e680740853a993a4",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-coastal-trail-1-nida-latvia-border/baltic-coastal-trail-1-nida-latvia-border-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "f3c488dd467971ec13af71bff26a09a8c0c7515c82272eaee5b85b1daed12f09",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 29616753,
+        "path": "regions/baltic-coastal-trail-1-nida-latvia-border/android/OpenBareMap-Android.zip",
+        "sha256": "3ac48a0a3247d446fe70d16dc914c4c6c20e627755333da1e0ed3210afa76743"
+      },
+      "checksumsSHA256": "3f935a213bd07e0d286cfa26cd0e2221e22086a00f9d3d017588bdf292607e9d",
+      "manifestSHA256": "09e3d5c7033d7d600abbb49575052f98356a3e525fb4a29b91ca71f279264297",
+      "path": "regions/baltic-coastal-trail-1-nida-latvia-border/android",
+      "validationSHA256": "c2f241fa62c3b762f1cfafd71aef652638f1623650722d45351a51cfe60b1e7f"
+    },
+    "ios": {
+      "checksumsSHA256": "f8f77398468b9b4f3990e1e41a95c390984f59f6cae02c766a15f8d34863b060",
+      "manifestSHA256": "bb8f6f0312eae8eeddb8f85a2a31eafd7e398b591178ffc544ae647b31a98b83",
+      "path": "regions/baltic-coastal-trail-1-nida-latvia-border/ios",
+      "validationSHA256": "aed891e7c21264dc2240dc4cc746007ed8c1cc794aa822e1a3c215a342ea4473"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-coastal-trail-1-nida-latvia-border",
+  "styleSHA256": "81f86b29f4153ecde01a6da31072418e9a8fdbb6fddb71e496350b86a972eb68",
+  "terrainLockSHA256": "2f4b4947efdb40abd2d555aa70b3cb926c3e6ba74b038bbab09ebbc5c6f4520c",
+  "validation": "validation.json"
+}

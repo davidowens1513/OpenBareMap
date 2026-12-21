@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    23.93168929315737,
+    56.85864201406936,
+    24.58279742575118,
+    57.964314503589655
+  ],
+  "contextEnvelope": [
+    23.93168929315737,
+    56.85864201406936,
+    24.58279742575118,
+    57.964314503589655
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 45360,
+    "path": "regions/baltic-coastal-trail-3-riga-ikla/garmin/render-coverage.geojson",
+    "sha256": "4e7c4cd05fda1f01efaf38ef46f24c4a8e77655a8cc069e50a260921fd2a0382"
+  },
+  "inputs": [
+    {
+      "path": "regions/baltic-coastal-trail-3-riga-ikla/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d4fb59f247463ae977e95022a922d470d7193d6613968ce8ee440e76a375f19f"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      24.130783346896276,
+      57.0330491476383
+    ],
+    "middle": [
+      24.404243762229736,
+      57.332084572402486
+    ],
+    "start": [
+      24.3577951,
+      57.7520647
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "baltic-coastal-trail-3-riga-ikla",
+  "transparentNativeMap": true
+}

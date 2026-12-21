@@ -11,17 +11,21 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from map_sets import MAP_SETS
 from regions import REGIONS, has_route_overlay, profile
-from route_gpx import (GPX_NAMESPACE, ROUTE_REGIONS, ROUTE_SETS, build, route_tracks,
-                       segment_length_km, validate_gpx)
+from route_gpx import (GPX_NAMESPACE, ROUTE_DOWNLOAD_SETS, ROUTE_REGIONS, ROUTE_SETS,
+                       build, route_tracks, segment_length_km, validate_gpx)
 
 
 class RouteGpxTests(unittest.TestCase):
     def test_route_inventory_matches_every_canonical_overlay(self):
         expected = tuple(region for region in REGIONS if has_route_overlay(profile(region)))
         self.assertEqual(ROUTE_REGIONS, expected)
-        self.assertEqual(len(ROUTE_REGIONS), 435)
-        self.assertEqual(len(ROUTE_SETS), 54)
-        self.assertTrue(all(item['kind'] == 'Route set' for item in ROUTE_SETS))
+        self.assertEqual(len(ROUTE_REGIONS), 459)
+        self.assertEqual(len(ROUTE_DOWNLOAD_SETS), 62)
+        self.assertEqual(ROUTE_SETS, ROUTE_DOWNLOAD_SETS)
+        self.assertTrue(all(
+            all(member in ROUTE_REGIONS for member in item['members'])
+            for item in ROUTE_DOWNLOAD_SETS
+        ))
 
     def test_length_never_bridges_separate_segments(self):
         first = [(0.0, 0.0), (0.0, 1.0)]
@@ -49,7 +53,7 @@ class RouteGpxTests(unittest.TestCase):
             self.assertEqual(root.tag, f'{{{GPX_NAMESPACE}}}gpx')
 
             for item in MAP_SETS:
-                if item['kind'] == 'Route set':
+                if all(member in ROUTE_REGIONS for member in item['members']):
                     record = manifest['routeSets'][item['slug']]
                     expected = round(sum(manifest['routes'][member]['lengthKm'] for member in item['members']), 3)
                     self.assertAlmostEqual(record['lengthKm'], expected, places=1, msg=item['slug'])

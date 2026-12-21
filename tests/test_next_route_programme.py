@@ -44,10 +44,10 @@ class NextRouteProgrammeTest(unittest.TestCase):
             self.assertEqual(provenance['coverageSHA256'], digest(directory / 'coverage.geojson'))
             self.assertGreater(provenance['routeLengthKilometres'], 20)
 
-    def test_skaneleden_is_one_complete_seven_route_set(self):
+    def test_skaneleden_is_one_complete_seven_map_collection(self):
         route_set = map_set('skaneleden')
         self.assertEqual(route_set['members'], SKANELEDEN)
-        self.assertEqual(route_set['kind'], 'Route set')
+        self.assertEqual(route_set['kind'], 'Map collection')
         walks = topic_region_ids(TOPICS['long-distance-walks'])
         self.assertLessEqual(set(SKANELEDEN), walks)
         for member in SKANELEDEN:

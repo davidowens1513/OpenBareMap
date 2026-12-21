@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Torres del Paine W Trek, with 10 km of offline topographic coverage on each side of every formally mapped route component. This is a dedicated 10 km W Trek corridor, independent of the broader Torres del Paine park edition. Reservations and current park access rules remain authoritative.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1564672,
+      "path": "releases/torres-del-paine-w-trek/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a022f3c51ae92c716b27ee56f5780bbb32a3712c042abf301cb3ba1250242358",
+      "validation": {
+        "empty_tile_count": 30,
+        "logical_tiles_sha256": "906098f684c6cf6adf4debfc69f06e02108964aeee4e02bbb47d85c69cbb3687",
+        "tile_count": 638
+      }
+    },
+    "grid": {
+      "bytes": 229376,
+      "path": "releases/torres-del-paine-w-trek/2.0.0/maps/grid.mbtiles",
+      "sha256": "ff3a43c8a3df9d9e23e68d6eb85708d7f044137aedf853e3bb04b5a7e1a8564a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f3d8e573b788a6687de1da78529f5ba4b2e5360e91091d890128052b52174be5",
+        "tile_count": 639
+      }
+    },
+    "hillshade": {
+      "bytes": 1638400,
+      "path": "releases/torres-del-paine-w-trek/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "686d076211c142968d80b4b7969ba95686a56fde7c4093e56d072020f1840ce5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "458233f1ab45f1e77fca20e6e0f59bb84cb8cb7f4ca939af464d2d607b341cfc",
+        "tile_count": 59
+      }
+    },
+    "topography": {
+      "bytes": 19460096,
+      "path": "releases/torres-del-paine-w-trek/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bd5fe0db04355cd17f3db40145858fe24ca7f789af9c45619cafca2c44eadf69",
+      "validation": {
+        "empty_tile_count": 63534,
+        "logical_tiles_sha256": "5f2c49577c124cfedb3d7b6a5e0ffa7b9a6f931c58b691f2bfb387f31e50dcb4",
+        "tile_count": 68661
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2694144,
+    "path": "regions/torres-del-paine-w-trek/garmin/dist/OpenBareMap-Torres-Del-Paine-W-Trek.img",
+    "sha256": "f89343ce057fbbda2324e037836189cfd5a0ac0f614ab9b1491e7490682cd6c3"
+  },
+  "geometryReport": {
+    "path": "build/torres-del-paine-w-trek-geometry/geometry-report.json",
+    "sha256": "2baa7ac829ffd2c66e02d533149db16298c55a2d52e0650a471a97c5b78eadec"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 744211,
+    "footprintSHA256": "37859bc661a9bd8a09160e5e38ec5a3af024e19f6b246ede349350b6a50195a5",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/torres-del-paine-w-trek/chile-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "f79c14dfcd5dacac6e527a4b3fc6028f1a0001985719c9e1a696af4cecfe65c3",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/south-america/chile-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 36193260,
+        "path": "regions/torres-del-paine-w-trek/android/OpenBareMap-Android.zip",
+        "sha256": "a6bbe8bdd5d368c0d39ee061145ca5051b9cfbedee9e518500b11868731cc940"
+      },
+      "checksumsSHA256": "11e956c2522092f17a68c2ae9753f803efd8c677b01cb01e4cdc8b0f4fe6f63e",
+      "manifestSHA256": "36ddc3f248a35fa48882f32fa8a5a37bb813900311ad8bf5d105e4281be91488",
+      "path": "regions/torres-del-paine-w-trek/android",
+      "validationSHA256": "9477cfc4e726d755cf611dbfd78f42881634b197b00dd78020d867ec14c08f39"
+    },
+    "ios": {
+      "checksumsSHA256": "793e2c1020ef0ce0e237cc7591e08365cbef6dd12b73797d85e3a4ceb3d3ce92",
+      "manifestSHA256": "e607aafbd84d7857cc825e180739d8082401c6ac1eea24dc16b03e9918fabd0b",
+      "path": "regions/torres-del-paine-w-trek/ios",
+      "validationSHA256": "6160ab97bc5c1c1e6398ba0617361bd229a775bf41c2d48e3398a1cabc9e56bc"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "torres-del-paine-w-trek",
+  "styleSHA256": "3b6dc18804263680b3b69d656a94053e347cc43f5b4a05bdbadd97bec4ccbc40",
+  "terrainLockSHA256": "dda90a04f18e4de110eb21c13b6584d83d177d7174a72ac37622975281dfa074",
+  "validation": "validation.json"
+}

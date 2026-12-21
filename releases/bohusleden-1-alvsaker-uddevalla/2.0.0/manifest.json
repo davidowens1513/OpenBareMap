@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Bohusleden 1/2 \u00c4lvs\u00e5ker\u2013Uddevalla, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 57667584,
+      "path": "releases/bohusleden-1-alvsaker-uddevalla/2.0.0/maps/basemap.mbtiles",
+      "sha256": "5d84b99940226cec3e88a56afaf2da32fea9f063481eafecaaa21c6f92e29660",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f76227ac3fb8b2097997c5d107526b66dc87a45d81fc512cfe45853e1ee0a17f",
+        "tile_count": 2207
+      }
+    },
+    "grid": {
+      "bytes": 667648,
+      "path": "releases/bohusleden-1-alvsaker-uddevalla/2.0.0/maps/grid.mbtiles",
+      "sha256": "7c9cf04011646b561730cccbc62dc6ac8b60486d38c1f544adb1f3a01ace9897",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "44eca1cbaa388e45a624045c6fba7b1bd18a9b32cf8ea5827fa24fd4c2e85058",
+        "tile_count": 2177
+      }
+    },
+    "hillshade": {
+      "bytes": 4984832,
+      "path": "releases/bohusleden-1-alvsaker-uddevalla/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "888d8cd023673b1ac10b20d526838b1c5da72372835f5198a831fc594822f69d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "e0daefe3f55382f762c693bd87b0812a2f15d6480e6ee9b7f23fffef4c5854ea",
+        "tile_count": 185
+      }
+    },
+    "topography": {
+      "bytes": 17883136,
+      "path": "releases/bohusleden-1-alvsaker-uddevalla/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "bb3aede96fba62d6cc052609ca17b73f9aaaedd4ba62e87dc9498affc0be8e47",
+      "validation": {
+        "empty_tile_count": 59522,
+        "logical_tiles_sha256": "a5973155803ce6613e54e9038660dc6171f4b05d894530d1c2a1bbc161c08efe",
+        "tile_count": 65702
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 19824640,
+    "path": "regions/bohusleden-1-alvsaker-uddevalla/garmin/dist/OpenBareMap-Bohusleden-1-Alvsaker-Uddevalla.img",
+    "sha256": "612d406c4498cdc688110b3350663defcf60262cd3efdd86adafba90cd33d8d6"
+  },
+  "geometryReport": {
+    "path": "build/bohusleden-1-alvsaker-uddevalla-geometry/geometry-report.json",
+    "sha256": "03be076553b8ae4b9026ec3dc24842634175f26e0691a89d5aecfe28c6c8cac8"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 52535884,
+    "footprintSHA256": "963a86611a41e0da7d15580dfcd51972aa36541f63c353c92adf5b382f758521",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/bohusleden-1-alvsaker-uddevalla/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "f5b34eeff534b3ad470aafa32df4b49e4c8f1f46198438e3a3f94e1d7dbcce90",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 90973918,
+        "path": "regions/bohusleden-1-alvsaker-uddevalla/android/OpenBareMap-Android.zip",
+        "sha256": "54990c3bad8cb1c31c3bb4955a341966fbaf3d49790a20659b8d9b3c448166ec"
+      },
+      "checksumsSHA256": "9ed18e213c6ae631309b8f3cad64126284e55ca4048e0f5e1049801f39d64b0b",
+      "manifestSHA256": "47b8ce66b4d9ae4b41cea855289a552bd4f2f6548b444fc8d8a384f0aa68d80f",
+      "path": "regions/bohusleden-1-alvsaker-uddevalla/android",
+      "validationSHA256": "661b01926a1a973075ff52923b1b19da9f611cfc23acc550f975f5c1e2f27d91"
+    },
+    "ios": {
+      "checksumsSHA256": "8b4ea5dd249b6b4ca362f0c77400a4bd29b7ac078a791145cccc12e973506ff4",
+      "manifestSHA256": "5943eff4020238398a757da06b6987be9a751443dcbf6059051b37dbee5c19c6",
+      "path": "regions/bohusleden-1-alvsaker-uddevalla/ios",
+      "validationSHA256": "c4638daaf1304add2648e065ae57e3f7d7fab2ef5a29d485cabceaecc8b5a926"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "bohusleden-1-alvsaker-uddevalla",
+  "styleSHA256": "9acb18d2257fb050069ed0dab5f7297512ac1b1365b278388379b5cccfce438d",
+  "terrainLockSHA256": "6862baf337d4c548bc7c80b28f611c03d306dbebac7192687d8b6291eeeaa434",
+  "validation": "validation.json"
+}

@@ -1,0 +1,49 @@
+{
+  "bounds": [
+    8.004592989858438,
+    50.644070824415294,
+    8.750970769151909,
+    51.48542367861711
+  ],
+  "contextEnvelope": [
+    8.004592989858438,
+    50.644070824415294,
+    8.750970769151909,
+    51.48542367861711
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 34790,
+    "path": "regions/rothaarsteig/garmin/render-coverage.geojson",
+    "sha256": "25c4359c371e2579b6641af421bf5c92fb6047da06c9ee7ebba8a551e6b926cc"
+  },
+  "inputs": [
+    {
+      "path": "regions/rothaarsteig/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f6e91d9afdc9838daeed915d031d96982411a1fa4146a6fb9edcf04ff4ecadbb"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "brilon": [
+      8.575,
+      51.395
+    ],
+    "dillenburg": [
+      8.286,
+      50.741
+    ],
+    "kahler-asten": [
+      8.489,
+      51.18
+    ],
+    "winterberg": [
+      8.533,
+      51.193
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "rothaarsteig",
+  "transparentNativeMap": true
+}

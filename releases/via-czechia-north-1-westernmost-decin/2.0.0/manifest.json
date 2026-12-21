@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Czechia North 1/4 Westernmost point\u2013D\u011b\u010d\u00edn, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 60067840,
+      "path": "releases/via-czechia-north-1-westernmost-decin/2.0.0/maps/basemap.mbtiles",
+      "sha256": "10a8186795f2c874f3158af895801eef20c356a869360e80390e1b381cbb4f21",
+      "validation": {
+        "empty_tile_count": 65,
+        "logical_tiles_sha256": "4588d04f6ca7c235a369f996f0c2d1118315e950188faf11cb7d89f387370baf",
+        "tile_count": 2581
+      }
+    },
+    "grid": {
+      "bytes": 905216,
+      "path": "releases/via-czechia-north-1-westernmost-decin/2.0.0/maps/grid.mbtiles",
+      "sha256": "eff6c53b2d36953040426356d2abf17ebc4bf87dd8abc7c0807840b90b5f9e9e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "14a66a31cc03d7d5d18996462a6dea5eb3a6ed2538bf779a791cc44c9e90767e",
+        "tile_count": 2780
+      }
+    },
+    "hillshade": {
+      "bytes": 6938624,
+      "path": "releases/via-czechia-north-1-westernmost-decin/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "2029b6f41797823f18293cec1424feedbceb5ddfb8653c919e1048cf4a7cdcd7",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "90da7aa5e51bdfce2c5529677a802ee273726b39498877ec052042c697d7ecc1",
+        "tile_count": 247
+      }
+    },
+    "topography": {
+      "bytes": 23904256,
+      "path": "releases/via-czechia-north-1-westernmost-decin/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "b61338b02eabc3c6fa22f97f10eeecff130f9c181f1eefd2e802075a9364f87d",
+      "validation": {
+        "empty_tile_count": 71640,
+        "logical_tiles_sha256": "bf501e70fba59b734b4dd7559ce9b0bcaf10a16bc0d2efa088e1abefc5ebff86",
+        "tile_count": 79430
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 23549952,
+    "path": "regions/via-czechia-north-1-westernmost-decin/garmin/dist/OpenBareMap-Via-Czechia-North-1-Westernmost-Decin.img",
+    "sha256": "a3aea7953e4104346e9656571150056d71067ce546131b32015c951b964bfcca"
+  },
+  "geometryReport": {
+    "path": "build/via-czechia-north-1-westernmost-decin-geometry/geometry-report.json",
+    "sha256": "7a1d370b712e45bdd4c6f28d7b2c9992a77402a3ba98b96a18e887718b3fea84"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 71364221,
+    "footprintSHA256": "c9875ca7a359ef4db5e1ee1280c9af048b495423790aad3c9d3c7cc079d430e1",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-czechia-north-1-westernmost-decin/czech-republic-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "f2a0c905ff4d5fe3488e6df097bcd86754f06c00c527b8715f2c38e14661862d",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/czech-republic-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 97180003,
+        "path": "regions/via-czechia-north-1-westernmost-decin/android/OpenBareMap-Android.zip",
+        "sha256": "d133acc96ad29db1cf9cef01208242c94fe4c75c27cefc9aad74190db38491ad"
+      },
+      "checksumsSHA256": "84775db4aeafcbeebacbe012ae2e7caa75a1e22d70afd810d052fe5a8f09d996",
+      "manifestSHA256": "876022ca7880e5494f8986aa1377c105eb69f6c72c3e99392ec140e7a42abebd",
+      "path": "regions/via-czechia-north-1-westernmost-decin/android",
+      "validationSHA256": "06def9b35954163dfe5911d577d501affea385d602de1175e60af4ba0a2051f4"
+    },
+    "ios": {
+      "checksumsSHA256": "4c273badfaa0197f4d0a1a0f145ee9d44690d5403322b5b4c35039d63b553342",
+      "manifestSHA256": "bd274e7b0d67a43406e7fcbdfba40771aa8431e5408203f9e482d7efeca44256",
+      "path": "regions/via-czechia-north-1-westernmost-decin/ios",
+      "validationSHA256": "d7c686a0e0b8bef46cb5e83855a7dba9bc7df9034be7ad4ae35256738a39d8a0"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-czechia-north-1-westernmost-decin",
+  "styleSHA256": "7e7664d6f7d31af998b50d1896992aa7870e99ce9f25257ee6ba8f6a2d0d057a",
+  "terrainLockSHA256": "bb3bafbfce00c8ae98349d648c450ac9064a9bb3863848c2fafcb710825fdd92",
+  "validation": "validation.json"
+}

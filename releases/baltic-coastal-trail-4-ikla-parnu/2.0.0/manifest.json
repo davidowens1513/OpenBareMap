@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Coastal Hiking 4/6 Ikla\u2013P\u00e4rnu, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 12054528,
+      "path": "releases/baltic-coastal-trail-4-ikla-parnu/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1ea66a87ff9388d8c136eef27298daa531aade361a05a6bc6f52af92238d9f03",
+      "validation": {
+        "empty_tile_count": 25,
+        "logical_tiles_sha256": "5d9f37d42cce6658e7bfe7fe19c381bdfbcf93a05c33c0527408f14981a1300c",
+        "tile_count": 1853
+      }
+    },
+    "grid": {
+      "bytes": 786432,
+      "path": "releases/baltic-coastal-trail-4-ikla-parnu/2.0.0/maps/grid.mbtiles",
+      "sha256": "1b358e685dea82a944914ca4370b728dc2aa99a228d1e75bfbdf35a75c3c1458",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1a61c15f02c49664368f8f743ec2d5835331ca4d9e51e3fdc7dfd5c43e86cc55",
+        "tile_count": 2581
+      }
+    },
+    "hillshade": {
+      "bytes": 3174400,
+      "path": "releases/baltic-coastal-trail-4-ikla-parnu/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "837e111632174abbd76790fcba46d466998bca8c4485e25d0fa2b03bb89e8d27",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ba39e2622a7df89dfb5b3cbb058e478ffdcca70d0565646af03ce2d843af5452",
+        "tile_count": 217
+      }
+    },
+    "topography": {
+      "bytes": 11497472,
+      "path": "releases/baltic-coastal-trail-4-ikla-parnu/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7cf6b286e5cbc5740b7b57c1df576c7e800fae2f5b66afde86fd200a0468377a",
+      "validation": {
+        "empty_tile_count": 60655,
+        "logical_tiles_sha256": "d05b94c005e4fd6d745cf4bbee7058c250143bd2c75df492a33ce53bbcd2636b",
+        "tile_count": 66006
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5596160,
+    "path": "regions/baltic-coastal-trail-4-ikla-parnu/garmin/dist/OpenBareMap-Baltic-Coastal-Trail-4-Ikla-Parnu.img",
+    "sha256": "8acac6a23f8b1ebf9a54de2746dc761938263715b7eb4f2449b62c3d97d72b91"
+  },
+  "geometryReport": {
+    "path": "build/baltic-coastal-trail-4-ikla-parnu-geometry/geometry-report.json",
+    "sha256": "c965d0811854008db36639f6ea1b4125933c9afc69d4d5b637fce19091b04fbc"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11824069,
+    "footprintSHA256": "1ec40ce19ea33c8ee2c06ba285ac3b132d9fcfdad088cdd232f6e30dc50d4ac5",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-coastal-trail-4-ikla-parnu/baltic-coastal-trail-4-ikla-parnu-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "444bc9bbb9b26fa173ff4529e1d69d6dbad5eef2aecf1941837da1bd79029349",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 36651397,
+        "path": "regions/baltic-coastal-trail-4-ikla-parnu/android/OpenBareMap-Android.zip",
+        "sha256": "8e503451e70da61ecef23675d3ed0dc6e3837e6d0e2b1aa5af9c8cc5b4ed7254"
+      },
+      "checksumsSHA256": "9da715030032c511764980b8cbd036878286790dc274bf4a18eefc15ef5b3118",
+      "manifestSHA256": "2f69e1515a96cd59f30743688ca015e7639391f6d8729e1472cc1707f4c37413",
+      "path": "regions/baltic-coastal-trail-4-ikla-parnu/android",
+      "validationSHA256": "7c7a0dfb52d0fec80e12a2327a637152ce74fe33dd6b6798908a941e4d8a7cf6"
+    },
+    "ios": {
+      "checksumsSHA256": "6cd5d69ebb39cec13acb87d0e02e96676ced66bcd701ca6097607e61c023de3c",
+      "manifestSHA256": "a3e02e4888981674fee3935f896ab80738f0ab4c533a1fde6e006d231432f688",
+      "path": "regions/baltic-coastal-trail-4-ikla-parnu/ios",
+      "validationSHA256": "f6bccf1f5b689d9503683d7bb6e7d89bb4d453ce2ccc27612a0b2b9f7b18974b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-coastal-trail-4-ikla-parnu",
+  "styleSHA256": "0b8f22294bbee82eddb9a7524b93f808f9c168493d034939413919897584df95",
+  "terrainLockSHA256": "d6e784921b5cc18202d0c857515800ecd1ebc39c044a2f8c71ad82d862f009e3",
+  "validation": "validation.json"
+}

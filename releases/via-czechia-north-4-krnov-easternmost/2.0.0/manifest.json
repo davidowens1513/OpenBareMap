@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Via Czechia North 4/4 Krnov\u2013Easternmost point, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 46395392,
+      "path": "releases/via-czechia-north-4-krnov-easternmost/2.0.0/maps/basemap.mbtiles",
+      "sha256": "31aa1552825241589d9bc332e32c059575ee79d7cdb6b1935e2393e8ddf6090d",
+      "validation": {
+        "empty_tile_count": 10,
+        "logical_tiles_sha256": "91cacd0b5df9de3bf53dae193b89580d91639015ddcd2ef692a27f8ee3425728",
+        "tile_count": 1577
+      }
+    },
+    "grid": {
+      "bytes": 569344,
+      "path": "releases/via-czechia-north-4-krnov-easternmost/2.0.0/maps/grid.mbtiles",
+      "sha256": "84185d5f0f60b0e9f9768b4096ae851b73d2f379103cbda062b52d9622077864",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cb31739241068d4743676ca0eca4b8d5e39b79d1de24d9bc1ad910b02d8eca5d",
+        "tile_count": 1641
+      }
+    },
+    "hillshade": {
+      "bytes": 4476928,
+      "path": "releases/via-czechia-north-4-krnov-easternmost/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b4b4ee92a49e6c6fa9a5a3ed4f9151f1df399d468608d1507ce103850c6c3367",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "84c880c24645d2653bb57e5236e9a215622977035a1fc6ca61679c796cb45aae",
+        "tile_count": 157
+      }
+    },
+    "topography": {
+      "bytes": 17551360,
+      "path": "releases/via-czechia-north-4-krnov-easternmost/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "8b06ae833add0fd32461703d03d4a0e567e60bb8c2f72282477b9fa879a57220",
+      "validation": {
+        "empty_tile_count": 47027,
+        "logical_tiles_sha256": "845f72c4d724487a0da82ac341b8129dca21f51197a9df50aaad4dec32e8dea5",
+        "tile_count": 51856
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 18020352,
+    "path": "regions/via-czechia-north-4-krnov-easternmost/garmin/dist/OpenBareMap-Via-Czechia-North-4-Krnov-Easternmost.img",
+    "sha256": "61ac9f721135d9946801f51a97c152537d370937fe2b12b9a4cb5989dd58de86"
+  },
+  "geometryReport": {
+    "path": "build/via-czechia-north-4-krnov-easternmost-geometry/geometry-report.json",
+    "sha256": "95b029edb3b1eeed72ec982392eaf86bbe0820a9e4d12dd40c294b041385b74c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 65467943,
+    "footprintSHA256": "d751111d15317c3db21d0e55eb00a304746dcdc79cb44a55c1bc941e76a6715e",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/via-czechia-north-4-krnov-easternmost/czech-republic-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "8e835e9cf94b08c089113df8267a4808ce9d2fa8cece1611cb5a1269968c343e",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/czech-republic-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 73899220,
+        "path": "regions/via-czechia-north-4-krnov-easternmost/android/OpenBareMap-Android.zip",
+        "sha256": "398bced0beb1858a6a9433f0f28aa19bef5e7a4ed6d33b9966c5b12026624cae"
+      },
+      "checksumsSHA256": "30bf7f5600b4477df9ce0fed1426b137ba64b17045d8d304a3920e5812f7af4c",
+      "manifestSHA256": "f74dcd8e62b67df458cafccc13c51eb196d0c43c5bab2952d10663093637a389",
+      "path": "regions/via-czechia-north-4-krnov-easternmost/android",
+      "validationSHA256": "29d2e6d82be4af291903192caa40980f5abab130dcae525ac8fd62de4df5b327"
+    },
+    "ios": {
+      "checksumsSHA256": "c5e283589afb891f11c6ad639098148dff30a8da4c56f2ffc2eee56c81f04bf2",
+      "manifestSHA256": "35b3387fcea4fc0b919e7408f8e821926fd32100a7d9db836ca1ce5d2b4afed6",
+      "path": "regions/via-czechia-north-4-krnov-easternmost/ios",
+      "validationSHA256": "b4bb273100cc745861f0b4669ae8dc510c1b4373bc6756d50b857f91c2a2d823"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "via-czechia-north-4-krnov-easternmost",
+  "styleSHA256": "ed87dcdb55a715256a82c3bc9b4215b041a89cedb78133090f3c520aa0043436",
+  "terrainLockSHA256": "247e02f8eb41f62f740cc569f6ab98842e8a5b889e0ab95a730ed74fe4ab6cc9",
+  "validation": "validation.json"
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Baltic Coastal Hiking 6/6 Haapsalu\u2013Tallinn, with 10 km of offline topographic coverage on each side of every formally mapped route component.",
+  "datasets": {
+    "basemap": {
+      "bytes": 34861056,
+      "path": "releases/baltic-coastal-trail-6-haapsalu-tallinn/2.0.0/maps/basemap.mbtiles",
+      "sha256": "451dd46914d83d2d0381944c59a7c35828939c68d6f5194e57ada95167ee35ef",
+      "validation": {
+        "empty_tile_count": 98,
+        "logical_tiles_sha256": "c63fe6b566660ad4b1d062f96dd6e5b210b16c777589d02ebed0f141da9c4d60",
+        "tile_count": 3121
+      }
+    },
+    "grid": {
+      "bytes": 1167360,
+      "path": "releases/baltic-coastal-trail-6-haapsalu-tallinn/2.0.0/maps/grid.mbtiles",
+      "sha256": "1dbcae67988a3df269ed62e7a4f77a04dc63caf533b5e4f63908fdacc32dac45",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9877052821028dad137c1552a1d8d56c9d42f3cdaa802de52e12a8a0afeca714",
+        "tile_count": 3963
+      }
+    },
+    "hillshade": {
+      "bytes": 4841472,
+      "path": "releases/baltic-coastal-trail-6-haapsalu-tallinn/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "08311abb3e404c6137f7bdea35a8b0cc6f6553dad01549bb3746738e31754b8f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0c6eaf355bb976ddda6bd329d2ea710498e35099c1593b56963ec3eaeb90e1e",
+        "tile_count": 344
+      }
+    },
+    "topography": {
+      "bytes": 21831680,
+      "path": "releases/baltic-coastal-trail-6-haapsalu-tallinn/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "1eb0f5792ddf5aeff1379f04ef4cf169e1bca77011330fc6fa6d8c84064f1966",
+      "validation": {
+        "empty_tile_count": 132771,
+        "logical_tiles_sha256": "93de4a1dc7485befcc88089e2adf1ad6a0c2d5fb12dcac1c705b6f88285b88b7",
+        "tile_count": 144004
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 21739520,
+    "path": "regions/baltic-coastal-trail-6-haapsalu-tallinn/garmin/dist/OpenBareMap-Baltic-Coastal-Trail-6-Haapsalu-Tallinn.img",
+    "sha256": "e8259d1c4fe54e8d790086c6edb03cba324c1974fb31890d9e614ff1e6dd9ad6"
+  },
+  "geometryReport": {
+    "path": "build/baltic-coastal-trail-6-haapsalu-tallinn-geometry/geometry-report.json",
+    "sha256": "bda8cc6338e94bf4f25cb10df18be2481ffa731b41ca3440a39cdc4c2e6b8b92"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 29486704,
+    "footprintSHA256": "2179b5e6222e7430d405197aed5caeb82c18a8090eb582550dd4cc6baac89c56",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/baltic-coastal-trail-6-haapsalu-tallinn/baltic-coastal-trail-6-haapsalu-tallinn-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "995f1d6a4b80279704a9d0c02876c298f25119305aac779e832b037cb52792d2",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 77004804,
+        "path": "regions/baltic-coastal-trail-6-haapsalu-tallinn/android/OpenBareMap-Android.zip",
+        "sha256": "3a2d465831722425a59ceecd5e1e9d05c56bdcfe1af13a3bd5abbd6cc8ba634e"
+      },
+      "checksumsSHA256": "49a347714af8a79e1d720dbdc1a8863b0e27eef6a220ca3baf230240f076e2e8",
+      "manifestSHA256": "63e2359385563499ef168e5c4de8d8e6a0f2878d19d40156792a82e1f50823ca",
+      "path": "regions/baltic-coastal-trail-6-haapsalu-tallinn/android",
+      "validationSHA256": "624abcb21ffe325d422526cda47836d7b57a2573486ca9e2e7a38995f8dceffe"
+    },
+    "ios": {
+      "checksumsSHA256": "6508d2b66a6a344d24aae5c87d1c14287f7ac63af6a2036e8b5c5d61a9b67392",
+      "manifestSHA256": "ae4769c8092f41bf43d667d6633d9c119aaac92f6bab6a70afbc031354bd94cf",
+      "path": "regions/baltic-coastal-trail-6-haapsalu-tallinn/ios",
+      "validationSHA256": "e06d8e68bd247f9ac9f237fff3dad10d39dc292ee25c81cab51ca2e5181d984e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "baltic-coastal-trail-6-haapsalu-tallinn",
+  "styleSHA256": "16b74378e2e85c0e61aa10ab6fa07220f15cc86c28cc0ea4d980613fd6c47e3e",
+  "terrainLockSHA256": "36056019b5d7bceef80126260a13308659434af21f655f026a3e5815d044010a",
+  "validation": "validation.json"
+}

@@ -2415,6 +2415,69 @@ deploy the sites and statistics Worker, sync the Worldwide fallback, commit and
 push all three repositories, and finish with the normal R2, Git LFS and local
 intermediate-file cleanup.
 
+## European route wave and Torres del Paine W & O
+
+This release adds 24 independent route-corridor editions. Five long European
+routes are split at defensible route locations and published as complete
+numbered sets: Baltic Coastal Hiking (6), Via Czechia North (4), Main Sudetes
+Trail (2), Bohusleden (2) and the currently mapped Via Dinarica White Trail
+(5). Sörmlandsleden, Rothaarsteig and Camino del Salvador each fit one map.
+
+Torres del Paine receives two new, separately downloadable maps: **Torres del
+Paine W Trek** and **Torres del Paine O Circuit**. Each is generated from its
+own pinned route relation and has 10 km of topographic coverage on each side of
+that trail. They are unnumbered because they are overlapping alternatives, not
+successive sections. Their `Torres del Paine W & O Treks` collection page
+provides complete iOS, Android and Garmin packages containing both route maps.
+The existing broad `patagonia-torres-del-paine` park edition remains available
+as a separate whole-park download and is not substituted into the collection.
+
+Every ordered member uses the exact `Route name N/X From–To` form. Its set page
+offers one complete package for each supported platform, and its individual
+page provides Main Page, Start, Previous, Next and End navigation. The W and O
+member pages link to their shared collection main page but do not claim a
+previous/next sequence.
+
+Pinned OpenStreetMap relation roots are 12635615, 9645842 and 9645763 for the
+three national parts of Baltic Coastal Hiking; 16828381 for Via Czechia North;
+951694 for the Main Sudetes Trail; 280016 for Bohusleden; 197845 for
+Sörmlandsleden; 2018275 for Rothaarsteig; 2661682 for Camino del Salvador;
+7388026 for the Via Dinarica White Trail; 2203617 for the W Trek; and 7705906
+for the O Circuit. Genuine gaps and branches are preserved. The Lithuanian E9
+and the Via Dinarica parent relation are described according to their verified
+mapped scope; no line is invented to satisfy a broader promotional itinerary.
+
+All 24 editions enable glacier and permanent-snow processing and require
+explicit locked-source audit results, including zeros. Mountain routes retain
+the named-summit and Garmin summit-feature gates. Low coastal and lowland
+networks can disable the summit requirement only through their reviewed
+profile. Local labels, Romanised glyph coverage, paths, tracks, trailheads,
+access points, coverage graphics and previews are checked before staging.
+
+```sh
+export PYTHONPATH=scripts:work/python
+python3 scripts/stage_next_route_wave.py --preflight \
+  --website-repo /Users/davidowens/Documents/ChatGPT/appsbyonzy.dev/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+python3 scripts/prepare_next_route_wave.py
+python3 scripts/build_next_route_wave.py --sources-only --resume --jobs 2
+python3 scripts/build_next_route_wave.py --resume --jobs 2
+python3 scripts/audit_catalogue_permanent_ice.py \
+  --regions $(python3 -c 'from regions import NEXT_ROUTE_WAVE; print(" ".join(NEXT_ROUTE_WAVE))') \
+  --output maintenance/permanent-ice-audit-2026-12-21.json
+python3 scripts/stage_next_route_wave.py \
+  --website-repo /Users/davidowens/Documents/ChatGPT/appsbyonzy.dev/AppsByOnzy-Website \
+  --worldwide-repo work/release-2.0.2/BareGPS-Worldwide
+```
+
+After the individual packages are staged, build and upload the six aggregate
+packages (five ordered route sets and the W/O collection), then stage again so
+the set manifests and page sizes are recorded. The reviewed
+`--publish-release` pass must publish and read back R2 assets and both
+catalogues, deploy both Pages sites and the statistics Worker, sync the
+Worldwide fallback, push all three repositories and verify every live map,
+set, preview, GPX, sitemap and package URL.
+
 ## Seven global gap projects
 
 This release adds eight editions across seven projects: Camino de Costa Rica,
