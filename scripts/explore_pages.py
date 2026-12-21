@@ -114,6 +114,7 @@ CAMINOS = (
     )),
     ('Other routes', (
         item('rota-vicentina'),
+        item('camino-del-mayab'),
     )),
 )
 CAMINO_ENTRIES = tuple(entry for _heading, entries in CAMINOS for entry in entries)
@@ -411,11 +412,13 @@ NATIONAL_PARKS = (
         'cotopaxi-quilotoa', 'cordillera-blanca', 'cerro-castillo',
         'chapada-diamantina', 'serra-dos-orgaos',
         'el-cocuy-national-park',
+        'los-nevados-cocora', 'nahuel-huapi-bariloche',
     ))),
     ('Africa & Asia', tuple(item(region) for region in (
         'high-atlas-toubkal', 'kilimanjaro', 'cape-peninsula', 'mount-kenya',
         'nepal-everest', 'mount-fuji-five-lakes', 'simien-mountains',
-        'rwenzori-mountains',
+        'rwenzori-mountains', 'langtang-gosainkunda-helambu',
+        'yushan-national-park', 'mount-rinjani-lombok',
     ))),
     ('Oceania', tuple(
         park_item(region) if region in ROUTE_NATIONAL_PARKS else item(region)

@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    120.76613176817003,
+    23.16924674742968,
+    121.30907804473863,
+    23.631642211771705
+  ],
+  "contextEnvelope": [
+    120.76613176817003,
+    23.16924674742968,
+    121.30907804473863,
+    23.631642211771705
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 48596,
+    "path": "regions/yushan-national-park/garmin/render-coverage.geojson",
+    "sha256": "87e95bc4a7f9f326ea6e40af79afa223783b1b2f48b7c7e33687fccaffc76d6e"
+  },
+  "inputs": [
+    {
+      "path": "regions/yushan-national-park/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "4e821655e3f32a81b045713fb72fb3a0ec5b294cf483114bb719e18c29fe1c9e"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "batongguan": [
+      121.025,
+      23.52
+    ],
+    "dongpu": [
+      120.891,
+      23.561
+    ],
+    "main-peak": [
+      120.957,
+      23.47
+    ],
+    "paiyun": [
+      120.944,
+      23.469
+    ],
+    "tataka": [
+      120.888,
+      23.487
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "yushan-national-park",
+  "transparentNativeMap": true
+}

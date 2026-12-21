@@ -11,35 +11,41 @@ public class CheckRegionalBackgrounds {
   Reader(ImgChannel channel) { super(channel); }
   TREHeader header() { return (TREHeader)getHeader(); }
  }
- public static void main(String[] args) throws Exception {
-  if(args.length!=2)throw new IllegalArgumentException("region image");
-  boolean roadmap=args[0].startsWith("national-blue-trail-")||args[0].startsWith("snp-trail-")
-   ||args[0].startsWith("kom-emine-")||args[0].startsWith("haervejen-")
-   ||args[0].startsWith("baltic-forest-trail-");
-  boolean nextProgramme=args[0].startsWith("skaneleden-")||Set.of(
+ static boolean usesSharedExclusions(String region) {
+  boolean roadmap=region.startsWith("national-blue-trail-")||region.startsWith("snp-trail-")
+   ||region.startsWith("kom-emine-")||region.startsWith("haervejen-")
+   ||region.startsWith("baltic-forest-trail-");
+  boolean nextProgramme=region.startsWith("skaneleden-")||Set.of(
    "cateran-trail","great-trossachs-path","moray-coast-trail","dava-way",
    "forth-clyde-union-canal-towpath","grand-canal-way","east-munster-way",
    "sli-gaeltacht-mhuscrai","miners-way-historical-trail","lough-derg-way",
-   "corfu-trail").contains(args[0]);
-  boolean nextWave=args[0].startsWith("baltic-coastal-trail-")
-   ||args[0].startsWith("via-czechia-north-")
-   ||args[0].startsWith("main-sudetes-trail-")
-   ||args[0].startsWith("bohusleden-")
-   ||args[0].startsWith("via-dinarica-white-")||Set.of(
+   "corfu-trail").contains(region);
+  boolean nextWave=region.startsWith("baltic-coastal-trail-")
+   ||region.startsWith("via-czechia-north-")
+   ||region.startsWith("main-sudetes-trail-")
+   ||region.startsWith("bohusleden-")
+   ||region.startsWith("via-dinarica-white-")||Set.of(
     "sormlandsleden","rothaarsteig","camino-del-salvador",
-    "torres-del-paine-w-trek","torres-del-paine-o-circuit").contains(args[0]);
-  boolean acatenango=args[0].equals("acatenango-trail");
-  boolean northAmericanWave=args[0].startsWith("north-country-trail-")
-   ||args[0].startsWith("superior-hiking-trail-")
-   ||args[0].startsWith("international-appalachian-trail-");
-  boolean worldwideWave=args[0].startsWith("jirisan-dulle-gil-")||Set.of(
-   "sunshine-coast-trail","chilkoot-trail","camino-del-mayab").contains(args[0]);
-  boolean nextWorldwideWave=args[0].startsWith("benton-mackaye-trail-")
-   ||args[0].startsWith("mountains-to-sea-trail-")||Set.of(
+    "torres-del-paine-w-trek","torres-del-paine-o-circuit").contains(region);
+  boolean northAmericanWave=region.startsWith("north-country-trail-")
+   ||region.startsWith("superior-hiking-trail-")
+   ||region.startsWith("international-appalachian-trail-");
+  boolean worldwideWave=region.startsWith("jirisan-dulle-gil-")||Set.of(
+   "sunshine-coast-trail","chilkoot-trail","camino-del-mayab").contains(region);
+  boolean nextWorldwideWave=region.startsWith("benton-mackaye-trail-")
+   ||region.startsWith("mountains-to-sea-trail-")||Set.of(
     "south-coast-track","travessia-petropolis-teresopolis",
     "fish-river-canyon-trail","southwest-tasmania","serra-dos-orgaos",
-    "el-cocuy-national-park").contains(args[0]);
-  double[][] excluded=(roadmap||nextProgramme||nextWave||acatenango||northAmericanWave||worldwideWave||nextWorldwideWave)?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
+    "el-cocuy-national-park").contains(region);
+  boolean firstSixRegional=Set.of("los-nevados-cocora","nahuel-huapi-bariloche",
+   "langtang-gosainkunda-helambu","yushan-national-park",
+   "mount-rinjani-lombok").contains(region);
+  return roadmap||nextProgramme||nextWave||region.equals("acatenango-trail")
+   ||northAmericanWave||worldwideWave||nextWorldwideWave||firstSixRegional;
+ }
+ public static void main(String[] args) throws Exception {
+  if(args.length!=2)throw new IllegalArgumentException("region image");
+  double[][] excluded=usesSharedExclusions(args[0])?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
    case "england-wales" -> new double[][]{{-6.2603,53.3493},{-5.93,54.60}};
    case "ireland" -> new double[][]{{-5.606,55.426},{-3.179,51.482},{-3.188,55.953}};
    case "scotland" -> new double[][]{{-5.93,54.60},{-6.2603,53.3493},{-.128,51.507}};

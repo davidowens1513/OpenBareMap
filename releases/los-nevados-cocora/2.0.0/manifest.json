@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Los Nevados National Natural Park and the Cocora approaches, including Ruiz, Santa Isabel, Tolima, Laguna del Ot\u00fan, Salento and Valle de Cocora. The park uses reservations, sector-specific hours and scheduled ecological closures; current park notices control access.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8073216,
+      "path": "releases/los-nevados-cocora/2.0.0/maps/basemap.mbtiles",
+      "sha256": "25d6321418113545fed217640b4bc2cc3f7bee46469fc37a340b28c44977fc25",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bccddd1d280827c3ff036a2e08fe98bcb5d9d82aaa7114d31a770229dda2df41",
+        "tile_count": 836
+      }
+    },
+    "grid": {
+      "bytes": 323584,
+      "path": "releases/los-nevados-cocora/2.0.0/maps/grid.mbtiles",
+      "sha256": "d5b8fc178d1832a28c5efff1f2559f7d708c470357d317ca078ce426009ba9a3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "80765772a310866496c538ae633e3e1d196540209b19690fba3c225be41c3edc",
+        "tile_count": 833
+      }
+    },
+    "hillshade": {
+      "bytes": 3018752,
+      "path": "releases/los-nevados-cocora/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ff622e9a401c2dfbcdd344baaabe6d0d27057a2f739e70e3ae2658e94ef2dee1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f90c63926583259d92df1a93db78bf3f14c9f6c612e226f94955fa7ce3acf077",
+        "tile_count": 73
+      }
+    },
+    "topography": {
+      "bytes": 31907840,
+      "path": "releases/los-nevados-cocora/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "3b6a3fdf5ad593687ef76d9ef9d106cbb4284cd38bb5042993cdee552260fb24",
+      "validation": {
+        "empty_tile_count": 31066,
+        "logical_tiles_sha256": "84ca4a2f7c584d96409a4b72bdbf7d926f0f5936683b275b136fbfce771165b6",
+        "tile_count": 34092
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 9242624,
+    "path": "regions/los-nevados-cocora/garmin/dist/OpenBareMap-Los-Nevados-Cocora.img",
+    "sha256": "5a5ef404fca930461449eb59843b3a349398f21a6560c949bbeaac40e073bd32"
+  },
+  "geometryReport": {
+    "path": "build/los-nevados-cocora-geometry/geometry-report.json",
+    "sha256": "f2482bb93917c514966e298948f041c63d3d5ee4aa063de9081863a42d3749ee"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7945641,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/los-nevados-cocora/colombia-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "02a9a9057c9b7aa2569800bc4ad7767b1645e4d63e426385bf1bde6f96e6ab19",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/south-america/colombia-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 49684644,
+        "path": "regions/los-nevados-cocora/android/OpenBareMap-Android.zip",
+        "sha256": "0255fe3bf4e990890bbbae448274ccd6d12094f76e95dd989274decd7e719504"
+      },
+      "checksumsSHA256": "d8774543f41b0b8dd98f4191e22e6b02be4784020ae90a7b609963c434e93c97",
+      "manifestSHA256": "d174f64dac06947054e606b0e3f296e9fa57ec1a695e1eefbf23c8b1184dc3b7",
+      "path": "regions/los-nevados-cocora/android",
+      "validationSHA256": "e43d0b7f3297a3495fb6d89c1a427983f3443d57d1f3547d7dd86c85cd0feeeb"
+    },
+    "ios": {
+      "checksumsSHA256": "11ffbd9c0e7e79525826ad48fefdc6b026f92b8fd0d063b19efd1f7ed17e29ce",
+      "manifestSHA256": "46a9f86dbf78d2f994199095263249c57b9d488c4924a00f32a8bd72241c9b55",
+      "path": "regions/los-nevados-cocora/ios",
+      "validationSHA256": "b01a064f87703b3ad3a9fbb128c7e97ee23d87486e3ed07706e8b5558a8845d6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "los-nevados-cocora",
+  "styleSHA256": "ff9968a932b74322f4d708701889c354d6a4e43d5a68da5a07bb7b266e69fe64",
+  "terrainLockSHA256": "3173b3fa0b9122f1741fdd0acce304afa16aaf3bb0d06a4f3019b20ae7ec91a6",
+  "validation": "validation.json"
+}

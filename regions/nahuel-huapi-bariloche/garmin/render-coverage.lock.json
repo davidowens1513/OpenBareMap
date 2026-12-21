@@ -1,0 +1,57 @@
+{
+  "bounds": [
+    -72.06204450180977,
+    -41.67466910015422,
+    -70.93695116839609,
+    -40.07084850952451
+  ],
+  "contextEnvelope": [
+    -72.06204450180977,
+    -41.67466910015422,
+    -70.93695116839609,
+    -40.07084850952451
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 85623,
+    "path": "regions/nahuel-huapi-bariloche/garmin/render-coverage.geojson",
+    "sha256": "f69ad4ef9540be1d2519c9cd5dcb1ce562966eaf6f20ac734e1008822f73d5e3"
+  },
+  "inputs": [
+    {
+      "path": "regions/nahuel-huapi-bariloche/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a9e438c98481d1fd7c436b6144a114f26987a3d6af3c074cf6c28219a17e8b98"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "bariloche": [
+      -71.31,
+      -41.133
+    ],
+    "cerro-catedral": [
+      -71.449,
+      -41.166
+    ],
+    "puerto-blest": [
+      -71.812,
+      -41.026
+    ],
+    "tronador": [
+      -71.885,
+      -41.158
+    ],
+    "villa-la-angostura": [
+      -71.646,
+      -40.762
+    ],
+    "villa-traful": [
+      -71.406,
+      -40.65
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "nahuel-huapi-bariloche",
+  "transparentNativeMap": true
+}

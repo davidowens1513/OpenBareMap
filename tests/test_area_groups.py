@@ -26,9 +26,9 @@ class AreaGroupsTest(unittest.TestCase):
                 ('Caucasus', 13),
                 ('Mediterranean Islands', 22),
                 ('Atlantic Islands', 14),
-            ('Asia & Africa', 47),
+            ('Asia & Africa', 50),
                 ('North America', 124),
-            ('South America', 21),
+            ('South America', 23),
                 ('Oceania', 52),
             ],
         )

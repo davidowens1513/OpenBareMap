@@ -126,7 +126,18 @@ class ExplorePagesTest(unittest.TestCase):
     def test_every_camino_route_is_also_a_long_distance_walk(self):
         caminos = topic_region_ids(TOPICS['caminos'])
         walks = topic_region_ids(TOPICS['long-distance-walks'])
+        self.assertIn('camino-del-mayab', caminos)
         self.assertLessEqual(caminos, walks)
+
+    def test_non_route_national_park_maps_are_in_the_park_collection(self):
+        parks = topic_region_ids(TOPICS['national-parks'])
+        for region in REGIONS:
+            metadata = profile(region)
+            description = (metadata.get('label', '') + ' '
+                           + metadata.get('coverage', '')).lower()
+            if ('national park' in description
+                    and not metadata.get('routeCorridor')):
+                self.assertIn(region, parks, region)
 
     def test_national_parks_are_grouped_as_a_curated_worldwide_collection(self):
         parks = render_topic('national-parks', set(REGIONS), self.countries)
@@ -164,7 +175,7 @@ class ExplorePagesTest(unittest.TestCase):
                        'pekoe-trail-1-hantana-udaweriya'):
             self.assertNotIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 84)
+        self.assertEqual(len(linked), 89)
 
     def test_national_park_route_cards_name_the_parks_the_route_crosses(self):
         entries = {

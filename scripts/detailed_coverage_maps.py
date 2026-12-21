@@ -23,6 +23,7 @@ from regions import (ACATENANGO_RELEASE, BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROU
                      NEXT_WORLDWIDE_ROUTE_WAVE_STANDALONE,
                      BENTON_MACKAYE_TRAIL, MOUNTAINS_TO_SEA_TRAIL,
                      NEXT_WORLDWIDE_REGIONAL_MAPS,
+                     REGIONAL_MAPS_FIRST_SIX_NEW,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING,
@@ -1139,7 +1140,7 @@ for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE,
         'route_label': _edition['routeOverlayLabel'],
     }
 
-for _region in NEXT_WORLDWIDE_REGIONAL_MAPS:
+for _region in (*NEXT_WORLDWIDE_REGIONAL_MAPS, *REGIONAL_MAPS_FIRST_SIX_NEW):
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32

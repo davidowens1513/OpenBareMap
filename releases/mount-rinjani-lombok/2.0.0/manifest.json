@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Mount Rinjani National Park on Lombok, including the Sembalun, Senaru, Torean, Tetebatu and Aik Berik approaches, Segara Anak and the summit ridge. Routes have annual and incident-driven closures; use eRinjani and current park notices before travel.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10555392,
+      "path": "releases/mount-rinjani-lombok/2.0.0/maps/basemap.mbtiles",
+      "sha256": "181c6f9fd8dda8797656130f1b6340c76e8476f3868b12c7e2010f27a4123910",
+      "validation": {
+        "empty_tile_count": 3,
+        "logical_tiles_sha256": "6e68a4cbb1a8721f17394764b35e6fc0c4e105d2700c4d2984d69686127ff7e9",
+        "tile_count": 434
+      }
+    },
+    "grid": {
+      "bytes": 176128,
+      "path": "releases/mount-rinjani-lombok/2.0.0/maps/grid.mbtiles",
+      "sha256": "8c929ed71ee9947d2d3d76467122161e3687d4b8e02d7186b8a74b3006b8fb32",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ed9cfe94dab47432a2d235c0ad8f140f3786c1ef02f60b38e21d02eade9ba08c",
+        "tile_count": 425
+      }
+    },
+    "hillshade": {
+      "bytes": 1404928,
+      "path": "releases/mount-rinjani-lombok/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7fcb6838c2c80c4b37abfb6b8bbc07bdaeb98cf50d80dbb6bee6d16b25fa3434",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "879732853e9770bf5edbbeb32e970293cfbe216e46a3e5cbcebbc8d924d5d442",
+        "tile_count": 42
+      }
+    },
+    "topography": {
+      "bytes": 10366976,
+      "path": "releases/mount-rinjani-lombok/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "569db09580b9172d1e862666b1875993c114baf2bf0479ecf778ebf8ff7d9680",
+      "validation": {
+        "empty_tile_count": 5900,
+        "logical_tiles_sha256": "109d2d55fc0b060707df37ce166ffda68950e83c9f4c1540f738264b82ead2db",
+        "tile_count": 6783
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 7983104,
+    "path": "regions/mount-rinjani-lombok/garmin/dist/OpenBareMap-Mount-Rinjani-Lombok.img",
+    "sha256": "d0d53b971898a1d9d3a92c1adea386a0abe7c01ddaba829f95170a2fba0b0885"
+  },
+  "geometryReport": {
+    "path": "build/mount-rinjani-lombok-geometry/geometry-report.json",
+    "sha256": "4551142ff1a7a1e501ff1f25817cb1c119a5f54673405aaf8ee93f165cee7c8a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 8379143,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/mount-rinjani-lombok/nusa-tenggara-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "3a9ec0033926add018b9a8b70ea842afdf02c43b9763d1d2f11b1cd8c8df93ff",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/asia/indonesia/nusa-tenggara-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 27757263,
+        "path": "regions/mount-rinjani-lombok/android/OpenBareMap-Android.zip",
+        "sha256": "676af7dac578c99810ed2c1643caccd78ed6cd66836793a728443acc96abdc02"
+      },
+      "checksumsSHA256": "47f6e871896a98f739bd6b39f6098cf010bd1823ab3148501ccc88132b00bdea",
+      "manifestSHA256": "b967e1645692703c1d1c0aed3d89975ac043f75b7f21c7fcd3fb1e00e03fda29",
+      "path": "regions/mount-rinjani-lombok/android",
+      "validationSHA256": "5dacb56436a7b94a0f1580bc7f1e5dae95d7be58fc1502b52c945478e3a2b5c7"
+    },
+    "ios": {
+      "checksumsSHA256": "bcc75732c082a9b628ecd300d1fb22388a7177ae259fa6aa3f6572eb68c6f14c",
+      "manifestSHA256": "8fc3913f195c88b3243e9f9dff78a35a4c08b073eef89ff2d3047cc87f4eacb5",
+      "path": "regions/mount-rinjani-lombok/ios",
+      "validationSHA256": "df1a65148d041afd462d0b0748dc3b2f3d834e62cac5378360496ccdbd37e967"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "mount-rinjani-lombok",
+  "styleSHA256": "92024361a0bc7a08de95f9a69a6a87a5df45bd8a369275697284d94fa5bac01f",
+  "terrainLockSHA256": "a2e63447be56d90e3f29f82637b135d7a9501a4df801150d9fc3d0422cbf0976",
+  "validation": "validation.json"
+}
