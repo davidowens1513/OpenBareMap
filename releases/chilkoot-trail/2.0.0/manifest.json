@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Chilkoot Trail, with 10 km of offline topographic coverage on each side of every mapped line. The map covers the complete historic route, but the international border on the trail is closed: hikers must remain on one side and turn around at Chilkoot Pass. Current permits and official safety guidance are essential.",
+  "datasets": {
+    "basemap": {
+      "bytes": 2990080,
+      "path": "releases/chilkoot-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1b6f93fc6f829c80aa69afb6b43c5c3543d6c519976c66ff048e13da5f54c6c5",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "f84ba5fa45fd0252a35af16336d1a036d4b5e52805682c9f6b505627b646bf06",
+        "tile_count": 1207
+      }
+    },
+    "grid": {
+      "bytes": 339968,
+      "path": "releases/chilkoot-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "cd7f86c72ac0572bd7ab778b5f17c57c1152bc77318069aafac8c9c58eb5f1ec",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "179298aefa179da7a0c3d43e37f254ff5c33d5f9544093906aee4f1fcf861192",
+        "tile_count": 1188
+      }
+    },
+    "hillshade": {
+      "bytes": 2465792,
+      "path": "releases/chilkoot-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "fcd655c9d21eb85e0eaf9e1ceee7a8ef91f04cba0e45b75dedc9d0cf01791391",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "a48150221aad5f7ec977f7a44b3c6e9ee29377e16b42a532aa4b7b9ec5031e11",
+        "tile_count": 110
+      }
+    },
+    "topography": {
+      "bytes": 15638528,
+      "path": "releases/chilkoot-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6832921b583141dc14b47c4a4ac0c0bb0006be2ccc1740b1d833d2878a68796d",
+      "validation": {
+        "empty_tile_count": 60409,
+        "logical_tiles_sha256": "6b26168a3dd63c8b4c5ffd0305ed70c6e3bd91317d5890a3f144b195e2a4638e",
+        "tile_count": 65716
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4527104,
+    "path": "regions/chilkoot-trail/garmin/dist/OpenBareMap-Chilkoot-Trail.img",
+    "sha256": "a2f3ad82c7905a3cb495c6d635e8add49324d57b8c2511da5a598969b4b61ef9"
+  },
+  "geometryReport": {
+    "path": "build/chilkoot-trail-geometry/geometry-report.json",
+    "sha256": "e2bf3481dca1a4b0069f51506a147d11bb302ca65ba36e2dc2fe3d43544615af"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9582926,
+    "footprintSHA256": "f7899b90416388ada2295d3d580378db3ac40439ba63157ce449c55565d83bc2",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/chilkoot-trail/chilkoot-trail-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "b89cff6bd7bb5139caa2259b3418aa56368d9f48d01d6eedc0c25bcd3c30e506",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 26967124,
+        "path": "regions/chilkoot-trail/android/OpenBareMap-Android.zip",
+        "sha256": "ac5efb10560cb23e84255c28af4f167d85d838168c30153c138a7b87d5f1e711"
+      },
+      "checksumsSHA256": "30a8feefbb9416ab3d51a831de69acdf19fa64d13bf76a190978a2e9b7b981ef",
+      "manifestSHA256": "b573d118c4b4733e8a8dd966898c911a0d471dd1f4d1d9ed5029b33d895caf83",
+      "path": "regions/chilkoot-trail/android",
+      "validationSHA256": "ba8420aa4ee41194b246c010399b89a4b7a6dccda17d87e9218b225ee9618cc2"
+    },
+    "ios": {
+      "checksumsSHA256": "8a682e942da846c67d429f37b9fb511823cf5664167f5cc490b4effe5fc9edf6",
+      "manifestSHA256": "e6452d379175fea5b34ab9973308edff61b8d9426d45a4d554bdc1da36916396",
+      "path": "regions/chilkoot-trail/ios",
+      "validationSHA256": "ea491ab19333c8daf2651f49c16ae309290f5a612cffbf2e928a634c1eee064c"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "chilkoot-trail",
+  "styleSHA256": "3840c7651261f655e9736438dfde919e5bff9c2f92be99487e751bf233bb7306",
+  "terrainLockSHA256": "d80e41fbc38e8d0d2db69c4bd50b0bc99c17a7b1155fe2c84b0e1c795808c119",
+  "validation": "validation.json"
+}

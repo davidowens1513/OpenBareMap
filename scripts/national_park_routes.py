@@ -124,6 +124,11 @@ ROUTE_NATIONAL_PARKS = {
     'international-appalachian-trail': (
         'Parc national de la Gaspésie', 'Forillon National Park',
     ),
+    'chilkoot-trail': (
+        'Klondike Gold Rush National Historical Park',
+        'Chilkoot Trail National Historic Site',
+    ),
+    'jirisan-dulle-gil': ('Jirisan National Park',),
 
     # Africa.
     'otter-trail': ('Garden Route National Park',),
@@ -271,6 +276,8 @@ SECTION_NATIONAL_PARKS = {
     'international-appalachian-trail-4-quebec-coast': (
         'Forillon National Park',
     ),
+    'jirisan-dulle-gil-1-jucheon-hadongho': ('Jirisan National Park',),
+    'jirisan-dulle-gil-2-hadongho-jucheon': ('Jirisan National Park',),
     'appalachian-trail-1-springer-davenport': (
         'Great Smoky Mountains National Park',
     ),

@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -124.98267362613723,
+    49.688953981624444,
+    -123.98277230567786,
+    50.152957743424125
+  ],
+  "contextEnvelope": [
+    -124.98267362613723,
+    49.688953981624444,
+    -123.98277230567786,
+    50.152957743424125
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 32599,
+    "path": "regions/sunshine-coast-trail/garmin/render-coverage.geojson",
+    "sha256": "7d4204e164d9e75c2a7f48e05a6eb160c6de40cb60c6cab369c7f251e3652290"
+  },
+  "inputs": [
+    {
+      "path": "regions/sunshine-coast-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "a3e7155a9eabc8db3e942b9f9a258af003a1b097eb441c0c96616e20bba23d79"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -124.19139907695516,
+      49.82050186798642
+    ],
+    "start": [
+      -124.8371601,
+      50.05894120000001
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "sunshine-coast-trail",
+  "transparentNativeMap": true
+}

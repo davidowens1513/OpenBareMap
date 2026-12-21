@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -135.52333349758518,
+    59.422096166887506,
+    -134.817720607099,
+    59.93525285044986
+  ],
+  "contextEnvelope": [
+    -135.52333349758518,
+    59.422096166887506,
+    -134.817720607099,
+    59.93525285044986
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 27058,
+    "path": "regions/chilkoot-trail/garmin/render-coverage.geojson",
+    "sha256": "2bfac601d4175d1b169379edf83c985b04dfb7f02967b53173b5c3748472028b"
+  },
+  "inputs": [
+    {
+      "path": "regions/chilkoot-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f7899b90416388ada2295d3d580378db3ac40439ba63157ce449c55565d83bc2"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -134.99611414472818,
+      59.84509232795874
+    ],
+    "start": [
+      -135.34664772627255,
+      59.51189490608803
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "chilkoot-trail",
+  "transparentNativeMap": true
+}

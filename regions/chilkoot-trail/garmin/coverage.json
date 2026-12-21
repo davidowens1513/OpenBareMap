@@ -1,0 +1,33 @@
+{
+  "areaSquareDegrees": 0.2083731665737685,
+  "bounds": [
+    -135.52333349758518,
+    59.422096166887506,
+    -134.817720607099,
+    59.93525285044986
+  ],
+  "entireRequestedFootprintCovered": true,
+  "exactFootprint": "regions/chilkoot-trail/coverage.geojson",
+  "inputs": [
+    {
+      "bytes": 1104,
+      "path": "data/regions/chilkoot-trail/alaska.poly",
+      "sha256": "1d5eaf56504caf1605fdd6b82fc0b5b654b29b99bab8dd1a8360897fc071bda3",
+      "url": "https://download.geofabrik.de/north-america/us/alaska/alaska.poly"
+    },
+    {
+      "bytes": 2671,
+      "path": "data/regions/chilkoot-trail/british-columbia.poly",
+      "sha256": "fce9475100adfe7030b6cad9a58759ff8c09473a78b339fe3452e240e976b408",
+      "url": "https://download.geofabrik.de/north-america/canada/british-columbia/british-columbia.poly"
+    }
+  ],
+  "knownDestinationsCovered": [
+    "finish",
+    "island",
+    "start"
+  ],
+  "operation": "Convex tile-selection envelope around the full regional footprint; the exact outline is retained as a map overlay",
+  "polygons": 1,
+  "sha256": "376c32d8c67b251c54b374f0e43fda94bed8bf7f6f9167b20b7e0913c2890e6a"
+}

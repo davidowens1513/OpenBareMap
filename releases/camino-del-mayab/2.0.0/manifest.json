@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Camino del Mayab, with 10 km of offline topographic coverage on each side of every mapped line. The highlighted line is a pinned OSM pedestrian representation through the official Dzoyaxch\u00e9\u2013Mayap\u00e1n community sequence, not an official Camino del Mayab GPX. Guided access, waymarking and land access can change.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1241088,
+      "path": "releases/camino-del-mayab/2.0.0/maps/basemap.mbtiles",
+      "sha256": "9ced0d2c48cef899e4cdefaeef049fb58161395a37d9ea7a82f875f3a5b822b5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5cfbfdc4cecfe1aa0aa00409678d4530d60999b26399ebf8c410c5baaf05c30c",
+        "tile_count": 483
+      }
+    },
+    "grid": {
+      "bytes": 204800,
+      "path": "releases/camino-del-mayab/2.0.0/maps/grid.mbtiles",
+      "sha256": "1e18f0f20ffdd2d025597627222ba1869883d4fa859fbb4b23dbe85bd094f10a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "21f811b2ca4581f75350e828050ee1d125c2bf4ae9848fe1dca87bbeed75db3f",
+        "tile_count": 484
+      }
+    },
+    "hillshade": {
+      "bytes": 1028096,
+      "path": "releases/camino-del-mayab/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8be71c44c1c0000636f7548b05466aa2e053fbdad1e3df65a95712702e68b532",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "879b5ec66ef473f02ad8cbd61745605abd2c6c6c05c44a83d3c02f0da12c7aa9",
+        "tile_count": 48
+      }
+    },
+    "topography": {
+      "bytes": 3211264,
+      "path": "releases/camino-del-mayab/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6924fc9004773ed4e2f8f7074b43b19af97ea7edc83d46b0c21170e0d3eee4c0",
+      "validation": {
+        "empty_tile_count": 18182,
+        "logical_tiles_sha256": "ad137b97bc69dab5c29101a5adbe47ab84118d4c148bbeac1f93299a16c1de14",
+        "tile_count": 19755
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 1936896,
+    "path": "regions/camino-del-mayab/garmin/dist/OpenBareMap-Camino-Del-Mayab.img",
+    "sha256": "ace453944661088c87c81344f048612ac5f787b6ab83304963f4e1337c64b7ac"
+  },
+  "geometryReport": {
+    "path": "build/camino-del-mayab-geometry/geometry-report.json",
+    "sha256": "e8e6b4772563a0ae3010f015c4538b54e8eda1d17c281a52cbcf3948cb552da4"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 13379988,
+    "footprintSHA256": "0d369421fc44276a8b31b2acf9eda1ea8745eb85a2b121c912725ac7d00e39b6",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/camino-del-mayab/mexico-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "24c8a63b88bd13747ddccf2577c2a77fe3307d5fca6ba8a78ac89aed6296f664",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/mexico/mexico-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 10222719,
+        "path": "regions/camino-del-mayab/android/OpenBareMap-Android.zip",
+        "sha256": "f35f8999544b01570a3d31017f0dc048fc706e8bd347345e2ade0c65a7a066af"
+      },
+      "checksumsSHA256": "6c4d38d04f9dad24346a6f95d74f04bf6c9608cc0da5f22164d27c97ebed933c",
+      "manifestSHA256": "dd4839729117c3db565b53c85434d83d310494994a6b170e499170f6c32a483f",
+      "path": "regions/camino-del-mayab/android",
+      "validationSHA256": "7b0383f528c9153df09fd38dc99366145953b784fbef7bc2c2f5e32a7279bbc3"
+    },
+    "ios": {
+      "checksumsSHA256": "c5e281f8df2e0ea67be440a1aa7ef5e23c4350d42e819c353826f4c3a623ed46",
+      "manifestSHA256": "667a04164f954a64cbf0f9f2f1f5a920a27add1b7aaa3e17f91ac06c90bb0055",
+      "path": "regions/camino-del-mayab/ios",
+      "validationSHA256": "49bab20bfb03928578062630f9e8a02e3d5fc4218e2acd34c344e853ca584e4e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "camino-del-mayab",
+  "styleSHA256": "705e9a12013fdd91dbf6faad878af30e148c02508c26513dcca26cc3224367ab",
+  "terrainLockSHA256": "da8b4b46eb5a7a98bbd38f3be6379ad2d76acc727eee50d4852602f825c40ff6",
+  "validation": "validation.json"
+}

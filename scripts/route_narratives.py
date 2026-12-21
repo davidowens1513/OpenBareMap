@@ -28,12 +28,16 @@ ROUTE_LINKS = {
     'tour-du-mont-blanc': 'https://www.montourdumontblanc.com/en/the-route',
     'laugavegur-fimmvorduhals': 'https://www.fi.is/en/hiking-trails/trails/laugavegur',
     'maclehose-trail': 'https://www.discoverhongkong.com/eng/explore/great-outdoor/wellness/maclehose-trail.html',
+    'sunshine-coast-trail': 'https://sunshinecoasttrail.com/',
+    'chilkoot-trail': 'https://www.nps.gov/klgo/planyourvisit/planning-your-hike.htm',
+    'camino-del-mayab': 'https://caminodelmayab.com/',
 }
 
 FAMILY_LINKS = {
     'north-country-trail': 'https://northcountrytrail.org/the-trail/hike-resources/',
     'superior-hiking-trail': 'https://superiorhiking.org/thru-hiking/',
     'international-appalachian-trail': 'https://iat-sia.org/the-trail/',
+    'jirisan-dulle-gil': 'https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=4011&headwordCd=47&headwordGroupCd=22&pageIndex=1',
     'national-blue-trail': 'https://www.kektura.hu/okt-szakaszok',
     'snp-trail': 'https://www.cestahrdinov.sk/cesta-hrdinov-snp/',
     'kom-emine': 'https://www.era-ewv-ferp.org/e-paths/e3/e3-in-bulgaria/',
@@ -899,24 +903,37 @@ ROUTE_CONTEXTS.update({
     'north-country-trail': 'The North Country National Scenic Trail makes an immense journey from the Missouri River country of North Dakota through Minnesota, Wisconsin and both Michigan peninsulas, then across Ohio, Pennsylvania and New York to Vermont. Forest, prairie, lake shore, working landscapes and small towns recur in very different proportions across the eight states.',
     'superior-hiking-trail': 'The Superior Hiking Trail follows the high ground above Lake Superior’s North Shore. Its footpath crosses a succession of rocky ridges, boreal forest, river gorges and waterfalls between the Duluth area and the Canadian-border country, repeatedly returning to wide views over the lake.',
     'international-appalachian-trail': 'The original connected International Appalachian Trail continues the Appalachian mountain story north from Katahdin Woods and Waters. It crosses rural northern Maine and New Brunswick before climbing into Québec’s Matane and Gaspésie mountains, then turns east beside the Gulf of St Lawrence to the cliffs of Cap Gaspé.',
+    'sunshine-coast-trail': 'The Sunshine Coast Trail makes a long hut-to-hut journey from Sarah Point to Saltery Bay above British Columbia’s Salish Sea. Coastal forest, lakes, old-growth stands and working forest give way to high viewpoints on Tin Hat Mountain and Mount Troubridge.',
+    'chilkoot-trail': 'The Chilkoot Trail crosses the Coast Mountains from the tidal forest at Dyea to Bennett Lake, following the historic Tlingit trade route and Klondike stampeders’ trail through river valleys, the Golden Stairs and exposed Chilkoot Pass.',
+    'jirisan-dulle-gil': 'Jirisan Dulle-gil circles the foothills of Jirisan through three provinces, five cities and counties and more than a hundred mountain villages. Traditional paths, forest roads and old passes keep the route close to community life rather than the national park’s summit ridge.',
+    'camino-del-mayab': 'Camino del Mayab crosses Yucatán’s hacienda and cenote country from Dzoyaxché to the archaeological landscape of Mayapán. Old henequen railway alignments, dirt roads and village links connect Maya communities, estates, forest and groundwater landscapes.',
 })
 
 ROUTE_DETAILS.update({
     'north-country-trail': 'Lake Sakakawea, the Minnesota lake country, the Boundary Waters region, the western Lake Superior uplands and the long passages beside three Great Lakes provide the northern chapters. Farther east, canal corridors, wooded Appalachian plateaux, the Finger Lakes and Adirondack approaches lead to the Green Mountains.',
     'superior-hiking-trail': 'Jay Cooke and the Duluth-area ridges introduce the route before the path reaches Two Harbors and the increasingly rugged North Shore. Gooseberry, Split Rock, Tettegouche and the Temperance, Cascade and Judge C. R. Magney river country punctuate the long north-eastern half.',
     'international-appalachian-trail': 'The Maine section uses logging roads, rural roads and forest paths to reach the international border. New Brunswick adds the Tobique valley and Mount Carleton country; Québec brings the route’s sustained mountain terrain around Mont Logan, Mont Albert and Mont Jacques-Cartier before the final coastal passage through Forillon.',
+    'sunshine-coast-trail': 'Fourteen backcountry huts support the route, while Powell River, Inland Lake, Confederation Lake, Fiddlehead Landing and the high Tin Hat and Troubridge sections create a varied progression from shore to mountain and back to the sea.',
+    'chilkoot-trail': 'Canyon City, Sheep Camp, the Golden Stairs, Happy Camp and Lindeman City preserve a remarkable sequence of natural and cultural landmarks. The Canadian half becomes gentler towards Bennett but remains remote, unmarked in places and exposed to rapidly changing mountain weather.',
+    'jirisan-dulle-gil': 'The numbered sections link Jucheon, Unbong, Inwol, Geumgye, Sancheong, Hadong and Gurye landscapes. Terraced fields, forested passes, river valleys and village centres reveal the inhabited foothills around Korea’s first national park.',
+    'camino-del-mayab': 'Yaxnic, Tzacalá, Pebá, Yaxcopoil, San Antonio Mulix, Abalá, Yunkú, Mucuyché, Uayalceh, Lepán and Xcanchacán provide the route’s rhythm of food, accommodation, hacienda remains and cenote visits before Mayapán.',
 })
 
 SECTION_CONTEXTS.update({
     'north-country-trail': 'This section belongs to the North Country trail’s long west-to-east progression, combining purpose-built footpath with rural roads, multi-use corridors and established regional trails where the national route uses them.',
     'superior-hiking-trail': 'Blue blazes lead through North Shore forest, rocky ridges and deeply cut river valleys, with repeated climbs away from Lake Superior and broad returns to its horizon.',
     'international-appalachian-trail': 'This section follows the northern Appalachian chain through forest, working landscapes and mountain country, with trail surfaces and remoteness changing substantially between jurisdictions.',
+    'jirisan-dulle-gil': 'This half of the circuit follows red-and-black waymarks through mountain villages, forest paths, farm lanes and old passes around the lower slopes of Jirisan.',
 })
 
 SECTION_NOTES.update({
     'north-country-trail': 'The route remains under development in places and uses road walks or temporary alignments. Check the North Country Trail Association’s current map and local chapter notices before travel.',
     'superior-hiking-trail': 'River crossings, storm damage, seasonal closures and campsite conditions can alter itineraries; current Superior Hiking Trail Association notices remain authoritative.',
     'international-appalachian-trail': 'Waymarking, access, services and road-walking conditions differ between Maine, New Brunswick and Québec. Check each chapter’s current guidance and protected-area rules.',
+    'sunshine-coast-trail': 'Backcountry huts are shared and cannot be reserved. Check the trail society’s current conditions, wildfire notices, water information and access arrangements before setting out.',
+    'chilkoot-trail': 'The international border on the trail is closed. Hikers must remain on the U.S. or Canadian side and turn around at Chilkoot Pass; permits, orientations and current official hazard guidance apply.',
+    'jirisan-dulle-gil': 'Seasonal closures, storm damage and village services can change. Check current local trail-centre guidance and respect farms, residents and protected-area boundaries.',
+    'camino-del-mayab': 'The line is an OSM-routed representation through the official community sequence, not an operator GPX. Waymarking, guided access, gates, services and archaeological-site access must be checked locally.',
 })
 
 SECTION_DETAILS.update({
@@ -939,6 +956,8 @@ SECTION_DETAILS.update({
     'international-appalachian-trail-2-new-brunswick': 'The New Brunswick line follows the Tobique country through Plaster Rock, reaches Mount Carleton and continues by road, rail trail and valley routes to the Restigouche crossing at Flatlands.',
     'international-appalachian-trail-3-quebec-inland': 'From Matapédia the route climbs through the Matapédia valley, Réserve faunique de Matane and Parc national de la Gaspésie, crossing the high Chic-Chocs before reaching the north coast.',
     'international-appalachian-trail-4-quebec-coast': 'The final section follows the Haute-Gaspésie and Côte-de-Gaspé landscapes, alternating coastal settlements and high ground before entering Forillon and ending above the sea at Cap Gaspé.',
+    'jirisan-dulle-gil-1-jucheon-hadongho': 'The first half moves east from Jucheon through Unbong and Inwol, then rounds the northern and eastern foothills through Geumgye, Donggang, Sucheol, Unri, Deoksan and Witae to Hadongho.',
+    'jirisan-dulle-gil-2-hadongho-jucheon': 'The second half returns through Samhwasil, Daechuk, Hadong, Gurye and Sandong landscapes, including the official Hadong branch before the main circuit closes at Jucheon.',
 })
 
 # The 2026-12-21 Europe wave uses the same whole-route and section-specific

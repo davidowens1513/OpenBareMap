@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -89.85000536008354,
+    20.48815173654961,
+    -89.36361972654267,
+    20.880342601175563
+  ],
+  "contextEnvelope": [
+    -89.85000536008354,
+    20.48815173654961,
+    -89.36361972654267,
+    20.880342601175563
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 19888,
+    "path": "regions/camino-del-mayab/garmin/render-coverage.geojson",
+    "sha256": "349dec80afccfb4e2ea125b916ac58875e06c0108f14f6d56a261bd43ae97bcf"
+  },
+  "inputs": [
+    {
+      "path": "regions/camino-del-mayab/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "0d369421fc44276a8b31b2acf9eda1ea8745eb85a2b121c912725ac7d00e39b6"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -89.46034215136794,
+      20.62900792543322
+    ],
+    "start": [
+      -89.590284,
+      20.78785399999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "camino-del-mayab",
+  "transparentNativeMap": true
+}

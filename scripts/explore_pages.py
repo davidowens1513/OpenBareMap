@@ -183,6 +183,9 @@ LONG_DISTANCE_WALKS = (
         set_entry('north-country-trail'),
         set_entry('superior-hiking-trail'),
         set_entry('international-appalachian-trail'),
+        item('sunshine-coast-trail'),
+        item('chilkoot-trail'),
+        item('camino-del-mayab'),
     )),
     ('European routes', (
         *(item(region) for region in EUROPE_COMPACT_ROUTES),
@@ -246,6 +249,7 @@ LONG_DISTANCE_WALKS = (
         set_entry('carian-trail'),
         set_entry('israel-national-trail'),
         set_entry('tokai-nature-trail'),
+        set_entry('jirisan-dulle-gil'),
     )),
     ('Oceania', (
         set_entry('bibbulmun-track'),
@@ -348,6 +352,10 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_set('great-divide-trail'),
     park_set('north-country-trail'),
     park_set('international-appalachian-trail'),
+    park_item('chilkoot-trail'),
+
+    # Asia.
+    park_set('jirisan-dulle-gil'),
 
     # Africa.
     park_item('otter-trail'),

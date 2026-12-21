@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Sunshine Coast Trail, with 10 km of offline topographic coverage on each side of every mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5926912,
+      "path": "releases/sunshine-coast-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c0e335bc41ee5668bbf2d0be91c741e2b0d43de2c20b5d554ab94349970945e4",
+      "validation": {
+        "empty_tile_count": 31,
+        "logical_tiles_sha256": "87c1d4db325369838bcf285fc607bf2a071dd4fab433ff072ff3f9dab536b34c",
+        "tile_count": 1210
+      }
+    },
+    "grid": {
+      "bytes": 409600,
+      "path": "releases/sunshine-coast-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "10c110c4b31800faed5fc54a02c4634a76ac6ac4edbdf300a4b076467e6d5657",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9a6a607cbea8ca16050fbe45a483d03b3bf3e49a56640600d875c92bde92c726",
+        "tile_count": 1242
+      }
+    },
+    "hillshade": {
+      "bytes": 2392064,
+      "path": "releases/sunshine-coast-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "b0d51e743d51e5ffba1eca45329b2ed21894fd307b5beba33c217cfc7871ae24",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f6c41d59e0b85529c5edac6fa1696686dc0849ed2995e4f16ad4d473177a73ff",
+        "tile_count": 114
+      }
+    },
+    "topography": {
+      "bytes": 15241216,
+      "path": "releases/sunshine-coast-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "ef85adf0723ad1385177c398ecea2958a54e9a4d710bab160e6b3009a1f534fa",
+      "validation": {
+        "empty_tile_count": 58843,
+        "logical_tiles_sha256": "a131c757020ee5694fcf632ef280319997244dc785cd1789d03758eb238fe363",
+        "tile_count": 63827
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4726784,
+    "path": "regions/sunshine-coast-trail/garmin/dist/OpenBareMap-Sunshine-Coast-Trail.img",
+    "sha256": "68d55791a1ebbd406d60f677c29b9c25062637e68337b71aeae24226013b5b7f"
+  },
+  "geometryReport": {
+    "path": "build/sunshine-coast-trail-geometry/geometry-report.json",
+    "sha256": "42c9f371edf7f8def5b04685dc5b029d5b3758adef039a58d75d5440f3385d32"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3112190,
+    "footprintSHA256": "a3e7155a9eabc8db3e942b9f9a258af003a1b097eb441c0c96616e20bba23d79",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sunshine-coast-trail/british-columbia-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "638da1b2e9e254c125972d345b64533f140755dc1f63246437417e78b2795337",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/canada/british-columbia/british-columbia-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32000236,
+        "path": "regions/sunshine-coast-trail/android/OpenBareMap-Android.zip",
+        "sha256": "f0ca5475e409fb3af7c38c7297acb98ed1f241d03f468beff5d626a1bb2c7bd7"
+      },
+      "checksumsSHA256": "e4c23e8b15d4a74385df55c9ea53774f4bfaf6d3b6c9588cc902e5fdf534d9de",
+      "manifestSHA256": "da751321d1a1eb07caf55b1910ada2ea3fd9ead153872f4a1521162e045f0692",
+      "path": "regions/sunshine-coast-trail/android",
+      "validationSHA256": "cd2c06d8f57deb73e1b36a37b61836ee614f93bda6d2d76f9401c27cf855310a"
+    },
+    "ios": {
+      "checksumsSHA256": "18750afb4ccf1c79697dbbbe9406dedae7cd674428401e86974dcb47684b67da",
+      "manifestSHA256": "ad7f80b55fdf971fdee3c8bc51dc1ea7b0f008374257b996a28014eb97db3e74",
+      "path": "regions/sunshine-coast-trail/ios",
+      "validationSHA256": "5e77df1c25738b228e6200a856b18df4c68fd932a28ee0b38e0ac958745e477b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sunshine-coast-trail",
+  "styleSHA256": "b31f0bb22d4a4517b4ab55b8ab321897a9e613f3899cbd4c29c587ac5afb38d2",
+  "terrainLockSHA256": "c9ac1b03eb1256a35c40d005406487164cca8b9d0b00960f915836f504046190",
+  "validation": "validation.json"
+}

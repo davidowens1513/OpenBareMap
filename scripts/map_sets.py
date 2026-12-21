@@ -20,7 +20,8 @@ from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      FULL_JORDAN_TRAIL, GREAT_DIVIDE_TRAIL, GR5, GR131,
                      HAERVEJEN, HEYSEN_TRAIL, KOM_EMINE, LONG_TRAIL,
                      GR4, GR6, GR7_FRANCE, GR9, GR34, GR92, GR99,
-                     INTERNATIONAL_APPALACHIAN_TRAIL, MAIN_BESKID_TRAIL,
+                     INTERNATIONAL_APPALACHIAN_TRAIL, JIRISAN_DULLE_GIL,
+                     MAIN_BESKID_TRAIL,
                      MAIN_SUDETES_TRAIL, NATIONAL_BLUE_TRAIL, NORTH_COUNTRY_TRAIL,
                      NEW_ZEALAND_GREAT_WALKS, OFFAS_DYKE_PATH,
                      NORDKALOTTLEDEN, PACIFIC_CREST_TRAIL,
@@ -832,6 +833,14 @@ MAP_SETS = (
         'packages': package_urls(
             'international-appalachian-trail',
             'International-Appalachian-Trail-Maine-New-Brunswick-Quebec'),
+    },
+    {
+        'slug': 'jirisan-dulle-gil', 'title': 'Jirisan Dulle-gil',
+        'kind': 'Route set', 'flags': '🇰🇷', 'country': 'South Korea',
+        'description': 'The complete mapped 295 km Jirisan Dulle-gil circuit and official Hadong branch, presented as two adjoining numbered maps around Jirisan National Park.',
+        'members': JIRISAN_DULLE_GIL, 'packageName': 'Jirisan-Dulle-gil',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('jirisan-dulle-gil', 'Jirisan-Dulle-gil'),
     },
 )
 

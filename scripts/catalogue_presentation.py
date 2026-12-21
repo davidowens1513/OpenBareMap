@@ -142,6 +142,7 @@ COUNTRY_PRESENTATION = {
     'Kenya': ('🇰🇪', 'Kenya'),
     'Kingdom of Denmark': ('🇫🇴', 'Faroe Islands'),
     'Malta': ('🇲🇹', 'Malta'),
+    'Mexico': ('🇲🇽', 'Mexico'),
     'Montenegro': ('🇲🇪', 'Montenegro'),
     'Morocco': ('🇲🇦', 'Morocco'),
     'Nepal': ('🇳🇵', 'Nepal'),
@@ -161,6 +162,7 @@ COUNTRY_PRESENTATION = {
     'Scotland': ('🇬🇧', 'Scotland'),
     'South Africa': ('🇿🇦', 'South Africa'),
     'South Africa & Lesotho': ('🇿🇦 🇱🇸', 'South Africa / Lesotho'),
+    'South Korea': ('🇰🇷', 'South Korea'),
     'Spain': ('🇪🇸', 'Spain'),
     'Spain & France': ('🇪🇸 🇫🇷', 'Spain / France'),
     'Sri Lanka': ('🇱🇰', 'Sri Lanka'),
@@ -179,6 +181,7 @@ COUNTRY_PRESENTATION = {
     'Uganda': ('🇺🇬', 'Uganda'),
     'United Kingdom & France': ('🇬🇧 🇫🇷', 'United Kingdom / France'),
     'United States': ('🇺🇸', 'United States'),
+    'United States / Canada': ('🇺🇸 🇨🇦', 'United States / Canada'),
     'USA': ('🇺🇸', 'United States'),
     'Wales': ('🇬🇧', 'Wales'),
 }
