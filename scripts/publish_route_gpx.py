@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 from urllib.request import Request, urlopen
@@ -24,9 +25,10 @@ from stage_us_national_parks import PUBLIC, stage_website_archive, upload_releas
 
 MANIFEST = ROOT / 'distribution/route-gpx-v1.json'
 ROOT_PATHS = (
+    'README.md',
     'assets/natural-earth-admin-0-boundaries.geojson',
     'distribution/route-gpx-v1.json', 'distribution/r2-assets.json',
-    'maintenance/permanent-ice-audit-2026-12-20.json',
+    'maintenance/permanent-ice-audit-2026-12-21.json',
     'scripts/acquire_country_boundaries.py', 'scripts/detailed_coverage_maps.py',
     'scripts/refresh_coverage_graphics.py', 'scripts/route_gpx.py',
     'scripts/publish_route_gpx.py', 'scripts/stage_map_collection.py',
@@ -34,6 +36,22 @@ ROOT_PATHS = (
     'tests/test_route_gpx.py', 'tests/test_collection_publication.py', 'tests/test_map_sets.py',
     'tests/test_coverage_graphics.py', 'tests/test_route_narratives.py',
 )
+
+
+def update_readme_inventory(manifest):
+    path = ROOT / 'README.md'
+    text = path.read_text()
+    replacements = (
+        (r'(?<=publishes )\d+(?= individual route GPX files)',
+         str(len(manifest['routes']))),
+        (r'(?<=and )\d+(?= complete route-set GPX files)',
+         str(len(manifest['routeSets']))),
+    )
+    for pattern, value in replacements:
+        text, changes = re.subn(pattern, value, text)
+        if changes != 1:
+            raise ValueError(f'Expected one README inventory count matching {pattern}')
+    path.write_text(text)
 
 
 def load_downloads(region, catalogue):
@@ -67,6 +85,7 @@ def stage(output, website, worldwide):
     output.mkdir(parents=True, exist_ok=True)
     manifest, assets = build(output)
     write(MANIFEST, manifest)
+    update_readme_inventory(manifest)
     write(output / 'release-plan.json', {'regions': {}, 'assets': assets})
     shutil.copyfile(ROOT / 'distribution/app-bundles-v1/catalog.json', output / 'app-bundles-catalog.json')
     shutil.copyfile(worldwide / 'Distribution/worldwide-catalog-v1.json', output / 'worldwide-catalog-v1.json')
@@ -235,7 +254,7 @@ def publish(output, website, worldwide):
         *(f'openbaremap/maps/{region}/coverage.svg' for region in REGIONS),
         *(f'openbaremap/sets/{item["slug"]}/index.html' for item in MAP_SETS),
     ]
-    message = 'Expand European route GPX catalogue'
+    message = 'Expand route GPX catalogue'
     root_head = commit_and_push(ROOT, message, ROOT_PATHS)
     site_head = commit_and_push(website, message, website_paths)
     if git(ROOT, 'status', '--short') or git(website, 'status', '--short') or git(worldwide, 'status', '--short'):

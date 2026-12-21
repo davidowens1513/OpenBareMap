@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sk\u00e5neleden 7/7 Sydkust, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7380992,
+      "path": "releases/skaneleden-7-sydkust/2.0.0/maps/basemap.mbtiles",
+      "sha256": "89327c4e4cc701ef2499793a96b72edcea849aa47e92b06bd2386df91da67a87",
+      "validation": {
+        "empty_tile_count": 29,
+        "logical_tiles_sha256": "54e308051822ad24a866d4a206b087d1cb8fc8dc3a3b8d6312d01b759b146063",
+        "tile_count": 798
+      }
+    },
+    "grid": {
+      "bytes": 339968,
+      "path": "releases/skaneleden-7-sydkust/2.0.0/maps/grid.mbtiles",
+      "sha256": "5a8e29ac4a31a4f7f66bbfeec35ed551d17ce5b282e1a7c01fe4889d4b8c620f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "7eda1f8d7c70e547753ce13bbae06587fbb84f81963277d4c5107916c8235e72",
+        "tile_count": 1086
+      }
+    },
+    "hillshade": {
+      "bytes": 913408,
+      "path": "releases/skaneleden-7-sydkust/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d24f89d18a9f4d301778a3381c096d18295088e714dff3f8ca81a96e6c6b9ecb",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d9d8064b0a3dfa385663817cc639744263fbe4d5574aa972600464fa45b607f9",
+        "tile_count": 96
+      }
+    },
+    "topography": {
+      "bytes": 3903488,
+      "path": "releases/skaneleden-7-sydkust/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "2fccdf5b85c6d6b5f3d4adcaf9e0a28761d0f9331d9b37acbcd067058e6be55c",
+      "validation": {
+        "empty_tile_count": 34497,
+        "logical_tiles_sha256": "88870e1c228dd85062098187ec81b327aaba69296cbd31843abdfd043f2f3689",
+        "tile_count": 37170
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2560512,
+    "path": "regions/skaneleden-7-sydkust/garmin/dist/OpenBareMap-Skaneleden-7-Sydkust.img",
+    "sha256": "106a29db549267ad9e8e13828475ccfc6d0d49d83cca435968b508f41e17ecb7"
+  },
+  "geometryReport": {
+    "path": "build/skaneleden-7-sydkust-geometry/geometry-report.json",
+    "sha256": "6bcbb98d97f83abc88ff1299023bf1c4671b5dab1c5c67ad6f7c225c1baff97a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15483346,
+    "footprintSHA256": "c65165a97effdd4518cf65fe0784a69d4d7457ee5be6c6acc515f496aa294395",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/skaneleden-7-sydkust/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "a4f9d7210951ff0d75341f69d6ce7f8f6627d3a89c723d1f0eaff1c852d43fef",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 18278991,
+        "path": "regions/skaneleden-7-sydkust/android/OpenBareMap-Android.zip",
+        "sha256": "32b0875057545377d61fccd85b3ca5863288ad314e4231def653ca91d91dd808"
+      },
+      "checksumsSHA256": "f8928baa81f6a466a4255c785212a31a777c6b18419cbe4dade25b43dd7c6135",
+      "manifestSHA256": "50efa54e7d4763e742d17329e5071c8caa2f7c2eb1471df77c2faae7c75d810d",
+      "path": "regions/skaneleden-7-sydkust/android",
+      "validationSHA256": "7064db42b52526132d00ca08c607d072da23daaee38bb8b2d5cb86ab75a3a3cc"
+    },
+    "ios": {
+      "checksumsSHA256": "059fd375b7e204a0fafae1a3700202820ecab0abb4fdae87a7c6b400997d4015",
+      "manifestSHA256": "76bdb3ea0562bce4cc6c930f5d47a840baf016604cb95bed2d13658b039e3965",
+      "path": "regions/skaneleden-7-sydkust/ios",
+      "validationSHA256": "a8227dd8d1c1d49f649693e84aeb45eec8427ab3ad157f4fd90a5ab9bcd53282"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "skaneleden-7-sydkust",
+  "styleSHA256": "720218f2ac487c8ceebf219c0542105542c3ac92439eb45b068230e6313fc412",
+  "terrainLockSHA256": "a5ea76caef9d5cf1c4e3b03999dcff5a3d5345d51fd3724abe62de347b4eb5cf",
+  "validation": "validation.json"
+}

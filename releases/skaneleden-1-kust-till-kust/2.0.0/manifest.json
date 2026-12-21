@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sk\u00e5neleden 1/7 Kust till kust, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 28143616,
+      "path": "releases/skaneleden-1-kust-till-kust/2.0.0/maps/basemap.mbtiles",
+      "sha256": "6769ccda5fe1ee091e6be09dbc1302bf1004c6640864093d1eb97e2112bf721d",
+      "validation": {
+        "empty_tile_count": 18,
+        "logical_tiles_sha256": "6527adf355434008c141b29d5abdce3158d1ed7b24354c048852e7eb90409bd3",
+        "tile_count": 3200
+      }
+    },
+    "grid": {
+      "bytes": 1036288,
+      "path": "releases/skaneleden-1-kust-till-kust/2.0.0/maps/grid.mbtiles",
+      "sha256": "c30d65a521b2220b335f16e049126b12bbe59e626e23c022fa9f541592e40516",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1c1d1d694d873d4c4198dba37b5a141d97ea780504dadf8188a96e91f7ea10af",
+        "tile_count": 3447
+      }
+    },
+    "hillshade": {
+      "bytes": 6254592,
+      "path": "releases/skaneleden-1-kust-till-kust/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "5246e88eeaa4ef6c19e334d428ecb53468555ea16d6440ef68538e617918ea6d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "80a87ce0c48234309248094dd8679d45cdf378142bf7ee2c5c5e22268898d1a3",
+        "tile_count": 288
+      }
+    },
+    "topography": {
+      "bytes": 16777216,
+      "path": "releases/skaneleden-1-kust-till-kust/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "366a61d60fe9750c337705ad68e13d6b2a261344f3d0363fbc6c008a9cae3774",
+      "validation": {
+        "empty_tile_count": 59100,
+        "logical_tiles_sha256": "53c09ac5dc228c17eb71bcfdf288a8c8d888dbbf725a5b41a6190641f7e123ec",
+        "tile_count": 65865
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 15699968,
+    "path": "regions/skaneleden-1-kust-till-kust/garmin/dist/OpenBareMap-Skaneleden-1-Kust-Till-Kust.img",
+    "sha256": "805106e0886f46e02cb143137cacfab1663db5a7b47092ca95f135537f138e6a"
+  },
+  "geometryReport": {
+    "path": "build/skaneleden-1-kust-till-kust-geometry/geometry-report.json",
+    "sha256": "2d432fa4f1bcca4c3266a3ce45fc13a9aad07985fc02bd8a1e587bf4e9139b43"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 25132496,
+    "footprintSHA256": "ffe5d56395926527e9ec70ab5a7821673435f7d8b140a70d79de51f47e48f670",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/skaneleden-1-kust-till-kust/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "b016d2db165429b4ad667d34c4e7f0ee0f4d5646cca8d4331b1002492217af68",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 60727555,
+        "path": "regions/skaneleden-1-kust-till-kust/android/OpenBareMap-Android.zip",
+        "sha256": "4e390459893fe043c6822b4bbef636ed78ba3d84b10f21cbd98f7899d5f3c4de"
+      },
+      "checksumsSHA256": "d1112270e5a8c8ffc35aca7fef23139be2e3473234682b4ea9acbbe53bbafae4",
+      "manifestSHA256": "82bf8a50828ef23a5af4e07d912f0fdb3acd5a4cbe549ecc882987cef8494f35",
+      "path": "regions/skaneleden-1-kust-till-kust/android",
+      "validationSHA256": "8e9ae8889856f14210250190334d305a3f749e501fc8bb2eb8732954b97818a2"
+    },
+    "ios": {
+      "checksumsSHA256": "62bf4a36c9c0244753f942986c3377f49b1276b3d25208f1a9d28431dc94010a",
+      "manifestSHA256": "1238d14381e600dcaac2084cde15ab6a2da03feb084e9596741a80d03a68dcdd",
+      "path": "regions/skaneleden-1-kust-till-kust/ios",
+      "validationSHA256": "b2fdc1870bb0c546e4fc59b67fa250923a8d11a28deffa31cf1ce786a1644767"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "skaneleden-1-kust-till-kust",
+  "styleSHA256": "73bd17f19720cd3bf5bc7d5c3b241e2060ac002b4ed0440fa2b96040ded64e5e",
+  "terrainLockSHA256": "0bf306611c0042ab8f646d0ef662c04fa152b86b8a666287335451143f498323",
+  "validation": "validation.json"
+}

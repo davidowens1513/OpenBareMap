@@ -18,7 +18,7 @@ from regions import (BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROUTES, EUROPE_ROADMAP_
                      IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
                      UK_IRELAND_ROUTE_EXPANSION,
                      ITALIAN_ROUTE_TRAILS, SENTIERO_ITALIA,
-                     NEXT_EUROPEAN_ROUTES,
+                     NEXT_EUROPEAN_ROUTES, NEXT_ROUTE_PROGRAMME,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING,
@@ -891,7 +891,8 @@ for _region in BRITISH_LONG_ROUTES:
     }
 
 for _region in (IRELAND_UK_TRAIL_TRANCHE + UK_IRELAND_NEXT_TRAILS +
-                UK_IRELAND_ROUTE_EXPANSION + EUROPE_COMPACT_ROUTES):
+                UK_IRELAND_ROUTE_EXPANSION + EUROPE_COMPACT_ROUTES +
+                NEXT_ROUTE_PROGRAMME):
     _edition = profile(_region)
     _labels = [(key, 10 if index % 2 == 0 else -150, -12 if index % 2 == 0 else 24)
                for index, key in enumerate(key for key in _edition['destinations'] if key != 'island')]

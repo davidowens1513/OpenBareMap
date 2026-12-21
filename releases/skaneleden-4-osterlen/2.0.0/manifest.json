@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sk\u00e5neleden 4/7 \u00d6sterlen, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13430784,
+      "path": "releases/skaneleden-4-osterlen/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ad1da6dffe679c1741ad248fe399da211bb9eaa73b93e5d49ec91c319712fbe0",
+      "validation": {
+        "empty_tile_count": 28,
+        "logical_tiles_sha256": "f7b35b0b4506b24d1bb6de7c9b2db0ad1aa84176380144ffddba116318cd0df6",
+        "tile_count": 1576
+      }
+    },
+    "grid": {
+      "bytes": 626688,
+      "path": "releases/skaneleden-4-osterlen/2.0.0/maps/grid.mbtiles",
+      "sha256": "a408fa3f43422278392154170c88847089113de1055aff4e391b161e4b022c53",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "9ab3eb80ed342ca54496027a5b3f7286d83df92d3907043253075e3a91a72d64",
+        "tile_count": 2042
+      }
+    },
+    "hillshade": {
+      "bytes": 2674688,
+      "path": "releases/skaneleden-4-osterlen/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "98092118cf9b111db46c92692768af7e42ed2ba28e6719ba58e1b074798f6802",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "25455e23c7e6123ebb9919bdc46d18764b62baac5c427597463ddd72afcd94e4",
+        "tile_count": 170
+      }
+    },
+    "topography": {
+      "bytes": 6545408,
+      "path": "releases/skaneleden-4-osterlen/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "42edfdbd2af5fb9044fe4077230e62f673469ba7917924e1a1d04f9966d6a4b9",
+      "validation": {
+        "empty_tile_count": 31918,
+        "logical_tiles_sha256": "f56ff1c6fe7f0b8b9ecbb156ab9e19509b43f2c2a207efd994cd07a4bff35866",
+        "tile_count": 35360
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 5691392,
+    "path": "regions/skaneleden-4-osterlen/garmin/dist/OpenBareMap-Skaneleden-4-Osterlen.img",
+    "sha256": "9f6a2b948fd2d5e2f08a0e80a3cd8bdcbb500c85e12de6553f55651a5ca24075"
+  },
+  "geometryReport": {
+    "path": "build/skaneleden-4-osterlen-geometry/geometry-report.json",
+    "sha256": "1f0aa584213dd0d237a4e14b2df157fb47572309412738bdc5c8deb5e35fa66c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17132026,
+    "footprintSHA256": "f1733679c0e353c293cf0a81d3e792e67798f3aba368bb3b9d79e1a8a717566b",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/skaneleden-4-osterlen/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "37b6e5e283124c4aa0e743cf87cc8c5b15400d79f4b002a06b1a210f4fb96c87",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 29363776,
+        "path": "regions/skaneleden-4-osterlen/android/OpenBareMap-Android.zip",
+        "sha256": "509ed58f831206a2534a9d686107e78317faaac6f8d7de17ef0f33845cd7457f"
+      },
+      "checksumsSHA256": "afb22ae55eab5f235127dfff78bf5453309b168a0a15eec36f9e8cbae918c0fe",
+      "manifestSHA256": "42d25a1c7e0bca06de7204fea855247a683ad2897c2277f7fefe7db1cd214574",
+      "path": "regions/skaneleden-4-osterlen/android",
+      "validationSHA256": "6f85d1365ac0406ca18471a48bd1a8115dd3b7b2d0c46aab9aff1748376c346b"
+    },
+    "ios": {
+      "checksumsSHA256": "0f40cc1440808280f4159e550d6cbfa2bcf0dc9d093d6a8618e0480adc732cec",
+      "manifestSHA256": "41c46b9702da98961c6841df1f13651beef0d836c60d962b8c30c698ba3aee63",
+      "path": "regions/skaneleden-4-osterlen/ios",
+      "validationSHA256": "30902c37e967bdcc0832fbb95708b4e05978b454d7c5d4f4b83c32c199b25186"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "skaneleden-4-osterlen",
+  "styleSHA256": "55373f94a1cc0b986fdc3b2b491e58b4ec6ee6e4afcd8df1f9932efb591a8a41",
+  "terrainLockSHA256": "3726a3d640ed5b52c8803967248669c04c1e39e9fc9b34464e6e5e1ba1705bed",
+  "validation": "validation.json"
+}

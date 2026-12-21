@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -8.141948973949777,
+    52.15596083576774,
+    -7.2607204507658185,
+    52.451832280200875
+  ],
+  "contextEnvelope": [
+    -8.141948973949777,
+    52.15596083576774,
+    -7.2607204507658185,
+    52.451832280200875
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 23135,
+    "path": "regions/east-munster-way/garmin/render-coverage.geojson",
+    "sha256": "ce5365ee947712b628a00f635b175b1fbdaca52d4130d078966aca06338303fb"
+  },
+  "inputs": [
+    {
+      "path": "regions/east-munster-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "69d88a214ca4db31cfe7b3853d6dbb045898f05846b7e1da9a55e3b549bc0992"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -7.407445900000001,
+      52.3456181
+    ],
+    "route-2": [
+      -7.699320530689163,
+      52.350941277779725
+    ],
+    "route-3": [
+      -7.994647870429862,
+      52.275910939508314
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "east-munster-way",
+  "transparentNativeMap": true
+}

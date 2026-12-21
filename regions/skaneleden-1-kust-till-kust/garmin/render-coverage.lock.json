@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    12.458959172472692,
+    55.96031234136921,
+    14.764078741894979,
+    56.55989574760411
+  ],
+  "contextEnvelope": [
+    12.458959172472692,
+    55.96031234136921,
+    14.764078741894979,
+    56.55989574760411
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 60450,
+    "path": "regions/skaneleden-1-kust-till-kust/garmin/render-coverage.geojson",
+    "sha256": "3c051c127458059a706979a4cb01dae0f0b7854bba9a0c2c69f607d6a050c261"
+  },
+  "inputs": [
+    {
+      "path": "regions/skaneleden-1-kust-till-kust/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "ffe5d56395926527e9ec70ab5a7821673435f7d8b140a70d79de51f47e48f670"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      12.9352412,
+      56.3679054
+    ],
+    "middle": [
+      13.158270355475874,
+      56.34265598085181
+    ],
+    "start": [
+      13.3672026,
+      56.283780799999995
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "skaneleden-1-kust-till-kust",
+  "transparentNativeMap": true
+}

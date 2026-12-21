@@ -800,6 +800,67 @@ SECTION_DETAILS = {
     'baltic-forest-trail-8-mahu-tallinn': 'The final stages follow the north Estonian coast through Lahemaa’s forests and peninsulas before entering Tallinn from the east.',
 }
 
+# The 2026-12-20 route programme deliberately gives each new page the same
+# route-first editorial treatment as the established catalogue: landscape,
+# history and practical character lead, while packaging details stay secondary.
+FAMILY_LINKS['skaneleden'] = 'https://www.skaneleden.se/'
+
+ROUTE_WAYPOINTS.update({
+    'cateran-trail': ('Blairgowrie', 'Kirkmichael', 'Spittal of Glenshee', 'Alyth'),
+    'great-trossachs-path': ('Callander', 'Brig o’ Turk', 'Loch Katrine', 'Stronachlachar', 'Inversnaid'),
+    'moray-coast-trail': ('Forres', 'Burghead', 'Lossiemouth', 'Buckie', 'Cullen'),
+    'dava-way': ('Grantown-on-Spey', 'Dava Moor', 'Dunphail', 'Forres'),
+    'forth-clyde-union-canal-towpath': ('Bowling', 'Glasgow', 'Falkirk Wheel', 'Linlithgow', 'Edinburgh'),
+    'grand-canal-way': ('Lucan Bridge', 'Sallins', 'Tullamore', 'Shannon Harbour'),
+    'east-munster-way': ('Carrick-on-Suir', 'Clonmel', 'Newcastle', 'Clogheen'),
+    'sli-gaeltacht-mhuscrai': ('Kealkill', 'Gougane Barra', 'Béal Átha an Ghaorthaidh', 'Millstreet'),
+    'miners-way-historical-trail': ('Arigna', 'Keadue', 'Boyle', 'Castlebaldwin', 'Drumkeeran'),
+    'lough-derg-way': ('Limerick', 'Clonlara', 'Killaloe', 'Dromineer'),
+    'corfu-trail': ('Kavos', 'Lefkimmi', 'Pelekas', 'Mount Pantokrator', 'Agios Spyridon'),
+})
+
+ROUTE_CONTEXTS.update({
+    'cateran-trail': 'The Cateran Trail circles the glens and uplands of eastern Perthshire and Angus, following old drove roads between Blairgowrie, Kirkmichael, Spittal of Glenshee and Alyth through a landscape long associated with cattle raiders and Highland trade.',
+    'great-trossachs-path': 'The Great Trossachs Path crosses the wooded heart of Loch Lomond and The Trossachs National Park, travelling from Callander past Loch Venachar and Loch Katrine to the remote eastern shore of Loch Lomond at Inversnaid.',
+    'moray-coast-trail': 'The Moray Coast Trail follows a varied North Sea shore of dunes, forest, fishing harbours and sandstone cliffs between Forres and Cullen, with long views across the firth and a strong chance of seeing seals or dolphins.',
+    'dava-way': 'The Dava Way uses the former Highland Railway line between Grantown-on-Spey and Forres, climbing gently through pine country to the open moors around Dava before descending beside rivers and farmland towards the Moray plain.',
+    'forth-clyde-union-canal-towpath': 'This coast-to-capital towpath journey follows the Forth & Clyde and Union canals from the Clyde at Bowling through Glasgow and Falkirk to Edinburgh, linking industrial heritage, aqueducts, locks and the remarkable Falkirk Wheel.',
+    'grand-canal-way': 'The Grand Canal Way follows Ireland’s historic waterway west from the Dublin fringe to Shannon Harbour, passing locks, peatland, farmland and canal-side towns on a level green corridor built for eighteenth-century trade.',
+    'east-munster-way': 'The East Munster Way links the Suir valley with the foothills of the Comeraghs and Knockmealdowns, moving from Carrick-on-Suir through wooded and pastoral country around Clonmel to Clogheen.',
+    'sli-gaeltacht-mhuscrai': 'Slí Gaeltacht Mhúscraí crosses the Irish-speaking uplands of west Cork, joining Kealkill, Gougane Barra, Béal Átha an Ghaorthaidh and Millstreet by forest roads, old tracks and quiet mountain country.',
+    'miners-way-historical-trail': 'The Miners’ Way and Historical Trail forms a broad linked network through the Arigna coalfield and the lake-and-drumlin country of counties Roscommon, Leitrim and Sligo, connecting mining heritage with ancient monuments and rural settlements.',
+    'lough-derg-way': 'The Lough Derg Way follows the Shannon from Limerick towards Killaloe, then continues along the lake’s eastern side to Dromineer through riverside paths, farmland, woodland and low hills.',
+    'skaneleden': 'Skåneleden is a seven-route walking network across Sweden’s southernmost county, ranging from the rocky Kullaberg and Öresund coast to beech forest, inland lakes, the rolling farmland of Österlen and the long beaches of the south coast.',
+    'corfu-trail': 'The Corfu Trail makes a south-to-north journey through the island beyond its resorts, linking olive groves, old villages, lagoons, beaches and limestone uplands before crossing Mount Pantokrator country to Agios Spyridon.',
+})
+
+ROUTE_DETAILS.update({
+    'cateran-trail': 'Glenisla and Glenshee provide the wildest passages, while ruined shielings, stone bridges and the return through Strathardle reveal how closely the circuit follows historic movement through the glens.',
+    'great-trossachs-path': 'The route connects Callander’s Highland Boundary setting with the Great Trossachs Forest restoration landscape, the steamship waters of Loch Katrine and Rob Roy country around Inversnaid.',
+    'moray-coast-trail': 'Findhorn Bay, Burghead’s promontory, Lossiemouth’s beaches and the fishing settlements around Buckie create a succession of estuary, dune and cliff landscapes rather than one unchanging shoreline.',
+    'dava-way': 'Railway cuttings, surviving station buildings and the great Divie Viaduct punctuate the route; its exposed central moor feels markedly more remote than the settled valleys at either end.',
+    'forth-clyde-union-canal-towpath': 'The contrast between urban Glasgow, the engineering complex at Falkirk and the quiet high-level Union Canal gives the route an unusually clear journey through two centuries of Scottish transport history.',
+    'grand-canal-way': 'Locks and lifting bridges keep the canal’s engineering visible, while the transition from suburban Kildare through the Bog of Allen to the Shannon gives the westward walk a steadily more rural character.',
+    'east-munster-way': 'The River Suir, wooded slopes above Clonmel and the approaches to the Knockmealdowns provide the principal changes of scene, with small villages giving the route a distinctly local rhythm.',
+    'sli-gaeltacht-mhuscrai': 'Gougane Barra and its forested valley form the landscape centrepiece, while Irish place-names and Gaeltacht communities give the route a cultural identity as strong as its mountain setting.',
+    'miners-way-historical-trail': 'Arigna’s industrial story sits beside a much older landscape of passage tombs, abbeys and estate towns; the branching plan is intrinsic to the route and rewards several possible circuits.',
+    'lough-derg-way': 'The early riverside miles and Ardnacrusha country lead to the twin towns of Killaloe and Ballina, after which wooded slopes and lake views dominate the northward journey.',
+    'skaneleden': 'Orange waymarks unite the network, but each numbered route has its own geography. Together they connect more than a thousand kilometres of coast, ridge, wetland, forest and cultivated countryside.',
+    'corfu-trail': 'Lake Korission, the west-coast cliffs, traditional villages around central Corfu and the high northern ridge create a varied island traverse whose quieter inland stages are as important as its beaches.',
+})
+
+SECTION_CONTEXTS['skaneleden'] = 'Orange-marked paths cross coastal reserves, beech woods, ridge country, lake districts and settled farmland; the precise balance changes substantially between the seven numbered routes.'
+SECTION_NOTES['skaneleden'] = 'Skåneleden is a branched network rather than one continuous end-to-end line. Check current official stage information for temporary diversions, accommodation, water and seasonal access.'
+SECTION_DETAILS.update({
+    'skaneleden-1-kust-till-kust': 'SL1 crosses northern Skåne from the wooded lake country around Bjäre and Örkelljunga towards the province’s north-eastern forests, alternating quiet inland paths with open cultural landscapes.',
+    'skaneleden-2-nord-till-syd': 'SL2 makes a long north–south crossing through central Skåne, linking deep forest and lakes in the north with beech woods, estates and the gentler country approaching the south coast.',
+    'skaneleden-3-as-till-as': 'SL3 joins the wooded Söderåsen and Ås-to-Ås landscapes, with ravines, high beech forest and long ridge walking giving this compact route a distinctly upland feel.',
+    'skaneleden-4-osterlen': 'SL4 explores Österlen’s rolling farmland, orchards, fishing villages and Baltic shore, reaching sandy beaches and the unusual heath and hill country of south-eastern Skåne.',
+    'skaneleden-5-oresund': 'SL5 follows western Skåne beside the Öresund, combining Malmö and Helsingborg approaches with beaches, coastal grassland and the dramatic rocky peninsula of Kullaberg.',
+    'skaneleden-6-vattenriket': 'SL6 is shaped by Kristianstad Vattenrike, where wetlands, lakes, rivers and broad sandy shores support rich birdlife before the trail reaches forested inland sections.',
+    'skaneleden-7-sydkust': 'SL7 keeps close to Skåne’s southern Baltic shore, linking fishing towns, open farmland, dunes and long beaches on a relatively gentle coastal journey.',
+})
+
 GENERIC_DESTINATIONS = {'island', 'start', 'finish', 'centre', 'center'}
 GENERIC_DESTINATION_PATTERN = re.compile(
     r'(?:(?:route|section|stage|part|map)-?\d+|(?:gr\d+|hrp)-(?:atlantic|mediterranean))$', re.I,

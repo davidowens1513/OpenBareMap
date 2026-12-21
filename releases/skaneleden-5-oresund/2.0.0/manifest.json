@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sk\u00e5neleden 5/7 \u00d6resund, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 34336768,
+      "path": "releases/skaneleden-5-oresund/2.0.0/maps/basemap.mbtiles",
+      "sha256": "68469773dba2f060cec5fd7f8209b967706ce8235e2b277e4861620f5514255b",
+      "validation": {
+        "empty_tile_count": 68,
+        "logical_tiles_sha256": "0f5d530035bef7790deb2ad6c9580aadc81ce1fd79b71d45713028c00a5b4044",
+        "tile_count": 2011
+      }
+    },
+    "grid": {
+      "bytes": 851968,
+      "path": "releases/skaneleden-5-oresund/2.0.0/maps/grid.mbtiles",
+      "sha256": "5dc1444e0e05e3282ac12e0616ab182785b0b0356b6ac068262a19f16d92a9e2",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "169d0ce5b3c3a17f2048188ae3dc587b05278f70fb3b0ac8d8f6b427f8432208",
+        "tile_count": 2746
+      }
+    },
+    "hillshade": {
+      "bytes": 2330624,
+      "path": "releases/skaneleden-5-oresund/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "dce7c627dc643b36562321bdc55ad9bf480bc4cfca00e4e4d06ffeaf0548e7a4",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ca1cbdbd23a6f16c267c9ed9d08213e5f6ee926f3a51c7b83c74f304df307ea3",
+        "tile_count": 235
+      }
+    },
+    "topography": {
+      "bytes": 6787072,
+      "path": "releases/skaneleden-5-oresund/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "03ddcbe6b9a5e685813d715fc34d123df510cb6d90968a4d0fbdb5e0d13a233a",
+      "validation": {
+        "empty_tile_count": 49956,
+        "logical_tiles_sha256": "c9a841d0f00acd46cfee9256143f169a135593d734645492bdc84d3e4b3bcbdb",
+        "tile_count": 54326
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 10460160,
+    "path": "regions/skaneleden-5-oresund/garmin/dist/OpenBareMap-Skaneleden-5-Oresund.img",
+    "sha256": "3fd9047fc1a6827ad947c5b77cfa3539109855221eb4ab18927b73bf11088b61"
+  },
+  "geometryReport": {
+    "path": "build/skaneleden-5-oresund-geometry/geometry-report.json",
+    "sha256": "fcabe5e4f32ae5f1c70c3273b620dd2f9ea9cd4e27d023217ae239ca170e0f2f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 36326561,
+    "footprintSHA256": "45b4933ae0b95cbca2ffb2b73eebbddb69178bff18b216845de75fa14d41b2c9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/skaneleden-5-oresund/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "938ee7b73cec1c718ad6a6c4a3deb0f45183a163bf6569cca52b0a567f468569",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 51893279,
+        "path": "regions/skaneleden-5-oresund/android/OpenBareMap-Android.zip",
+        "sha256": "6d3ca3c5aca8236d04964a8c267abdf4b869d0e6a05e687ac959214c2132c576"
+      },
+      "checksumsSHA256": "5c2ae3bd31e96314fe0dd8564cc15e6481eeaf1685f0be6e6e1f6b4e64584080",
+      "manifestSHA256": "702b112b861230cab2a508c262e958cd022311418d4d898c3df6e16f376203f6",
+      "path": "regions/skaneleden-5-oresund/android",
+      "validationSHA256": "90b50cc5096ea8b3b1880c61346b65bd91b861bd035f41c6847280603e34fc26"
+    },
+    "ios": {
+      "checksumsSHA256": "00811f682ec91ef3b2f3ed3f90eab2939fa1147380ed0d9a9956a6402d879648",
+      "manifestSHA256": "d39155bff3dc71dc25eca04e52013c7f3ae3bd540a2d732f6eb52f291221169a",
+      "path": "regions/skaneleden-5-oresund/ios",
+      "validationSHA256": "3ac92e5b1942a2197cad18256be55f2acf8d715f22aedcbec919eb05ff16058b"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "skaneleden-5-oresund",
+  "styleSHA256": "d22716e405ef012e7415124082753a91f1a2420a82e6aed35df95cd71ccea5b8",
+  "terrainLockSHA256": "76156cd66631fa12aa4afaafd9f8486940c8b59608fdc864290df57451ed1b0f",
+  "validation": "validation.json"
+}

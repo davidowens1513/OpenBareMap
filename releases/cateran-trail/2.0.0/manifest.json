@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Cateran Trail, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 7835648,
+      "path": "releases/cateran-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3385ed54b1bfcf80451f2a77edcf1db22f6896a6b2440ea928e34ce353de37e3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "58834b62177466d3819e1d0a67e48f444f79776c072613ea16c576aac80deb40",
+        "tile_count": 1080
+      }
+    },
+    "grid": {
+      "bytes": 319488,
+      "path": "releases/cateran-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "c6729fea1a406a415a72db6cf644d834b522ecb8abe8c6cb81ceab7bb91f59fc",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "cd5042cd8d386372774a4c490717369d6c792d7ac5af8367c980bb34d4138766",
+        "tile_count": 1052
+      }
+    },
+    "hillshade": {
+      "bytes": 2109440,
+      "path": "releases/cateran-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0dd9772d36859e3bcbb9a371de161319808e44458134969dcc32f07c0d6b0d49",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "4f3a88f2d75ef14810d641a5d4c192b2bec65a34bf8f0dfa28fc3ab4e15e1dc2",
+        "tile_count": 99
+      }
+    },
+    "topography": {
+      "bytes": 7901184,
+      "path": "releases/cateran-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "6d1da3ce832cc79e3566c0e66172faaa0bc5c359569ec357f5f134578f5b4955",
+      "validation": {
+        "empty_tile_count": 37544,
+        "logical_tiles_sha256": "659ca878eb532aa28f215b5f2114c8d1a91e343b67139db70473bf423e7379b1",
+        "tile_count": 41126
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4002816,
+    "path": "regions/cateran-trail/garmin/dist/OpenBareMap-Cateran-Trail.img",
+    "sha256": "1986941094c5740b602402c561ab10e1c71f4f6cff88a84ae8ec66b725657a9e"
+  },
+  "geometryReport": {
+    "path": "build/cateran-trail-geometry/geometry-report.json",
+    "sha256": "93589ebf112c42d84ff4f3e67ad75cf3586838f06ab6f2c37f31c2080871555f"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12737516,
+    "footprintSHA256": "1fa32f92f9ef51a55e0d156dc272dd48856ba010f12cc67d4a0ef765f2774784",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/cateran-trail/scotland-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "d5901d3372aafeeec33576a5f5e3414519765c6df7f5052122516717c40d9944",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 23253350,
+        "path": "regions/cateran-trail/android/OpenBareMap-Android.zip",
+        "sha256": "0f6f15a8bab941fc816317dac663cc653d0d3a021a04c72f43460b8486c71205"
+      },
+      "checksumsSHA256": "7f47a32228d63de6bba05837e29ec6d33cc9800d4c0467619442f9fb31b016df",
+      "manifestSHA256": "958ca95a1c87d66e3efbc204fc6cee3551fe2d6a4be07f5c6eee487ac46b15e7",
+      "path": "regions/cateran-trail/android",
+      "validationSHA256": "d97045235994439046562925b07ce41ad2313715a412b015f9f111a69854d315"
+    },
+    "ios": {
+      "checksumsSHA256": "69f03560a38fcff68a09b634c86f2af0e447596b9e31f7184ba07df721f82d21",
+      "manifestSHA256": "5c6a8c728fcb6509b8a15798c29ec1b226e2eccef8ed296548cb7d85b9ced8a5",
+      "path": "regions/cateran-trail/ios",
+      "validationSHA256": "a36843af6aa9a213e42ffa77a30397b92c2653dcbc930985f4f128bbd7f49803"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "cateran-trail",
+  "styleSHA256": "07d8bb8a19f2b27ef115b9ec570616b0af705579d315ab61a9e44b61c29da4fa",
+  "terrainLockSHA256": "977e20f484304a695e9e69305cd1df3a77db25d0feff3673e60dd82e0a3a6c3e",
+  "validation": "validation.json"
+}

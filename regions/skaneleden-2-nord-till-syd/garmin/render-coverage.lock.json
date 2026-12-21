@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    12.907307335235313,
+    55.2825975256794,
+    13.940114630027269,
+    56.402950515298684
+  ],
+  "contextEnvelope": [
+    12.907307335235313,
+    55.2825975256794,
+    13.940114630027269,
+    56.402950515298684
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 47047,
+    "path": "regions/skaneleden-2-nord-till-syd/garmin/render-coverage.geojson",
+    "sha256": "e8b5e0cde9d92fa61efa36653866e0722263907336d1db44ff7eaf0b5c47433a"
+  },
+  "inputs": [
+    {
+      "path": "regions/skaneleden-2-nord-till-syd/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "95a2276f628dec0aee5ba28c6df86cefbc0cd1257cb29621bccc0a5be34a27c8"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      13.5254587,
+      55.7153268
+    ],
+    "middle": [
+      13.48641178040003,
+      55.81743613247867
+    ],
+    "start": [
+      13.6442214,
+      55.8887414
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "skaneleden-2-nord-till-syd",
+  "transparentNativeMap": true
+}

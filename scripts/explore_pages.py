@@ -6,7 +6,8 @@ from pathlib import Path
 from area_groups import area_groups, groups_by_region
 from map_sets import map_set
 from national_park_routes import ROUTE_NATIONAL_PARKS, with_national_parks
-from regions import (EUROPE_COMPACT_ROUTES, IRELAND_UK_TRAIL_TRANCHE, UK_IRELAND_NEXT_TRAILS,
+from regions import (EUROPE_COMPACT_ROUTES, IRELAND_UK_TRAIL_TRANCHE,
+                     NEXT_ROUTE_PROGRAMME_UK_IRELAND, UK_IRELAND_NEXT_TRAILS,
                      UK_IRELAND_ROUTE_EXPANSION, UK_IRELAND_TRAILS,
                      WESTERN_WAY, profile)
 from site_rails import openbaremap_footer, openbaremap_header
@@ -139,6 +140,7 @@ ISLANDS = (
         item('gr20'),
         item('gr221-ruta-pedra-en-sec'),
         item('gr223-cami-de-cavalls'),
+        item('corfu-trail'),
     )),
 )
 ISLANDS = canonical_topic_groups(ISLANDS)
@@ -153,6 +155,7 @@ LONG_DISTANCE_WALKS = (
         set_entry('western-way'),
         *(item(region) for region in UK_IRELAND_NEXT_TRAILS),
         *(item(region) for region in UK_IRELAND_ROUTE_EXPANSION),
+        *(item(region) for region in NEXT_ROUTE_PROGRAMME_UK_IRELAND),
         set_entry('wales-coast-path'),
         item('hadrians-wall-path'),
         item('coast-to-coast-path'),
@@ -184,6 +187,8 @@ LONG_DISTANCE_WALKS = (
         set_entry('kom-emine'),
         set_entry('haervejen'),
         set_entry('baltic-forest-trail'),
+        set_entry('skaneleden'),
+        item('corfu-trail'),
         item('gr20'),
         item('gr10-gr11-pyrenees'),
         item('rheinsteig'),
@@ -289,6 +294,9 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_item('speyside-way'),
     park_item('pennine-bridleway'),
     park_item('rob-roy-way'),
+    park_item('cateran-trail'),
+    park_item('great-trossachs-path'),
+    park_item('dava-way'),
     park_set('wales-coast-path'),
     park_item('hadrians-wall-path'),
     park_item('coast-to-coast-path'),
@@ -311,6 +319,7 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_item('lycian-way'),
     park_set('gr131'),
     park_item('camino-lebaniego-vadiniense'),
+    park_set('skaneleden'),
 
     # North America.
     park_set('appalachian-trail'),

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sk\u00e5neleden 2/7 Nord till syd, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 41021440,
+      "path": "releases/skaneleden-2-nord-till-syd/2.0.0/maps/basemap.mbtiles",
+      "sha256": "af4dc2f1dcbea5b2da459283123fa74a242f6c6cbbe70771b9e08c6ad2f16a2d",
+      "validation": {
+        "empty_tile_count": 9,
+        "logical_tiles_sha256": "e292be49a7dcd5d767c91639f1d5890fd284032e453625be25808cb3fc457e60",
+        "tile_count": 2962
+      }
+    },
+    "grid": {
+      "bytes": 901120,
+      "path": "releases/skaneleden-2-nord-till-syd/2.0.0/maps/grid.mbtiles",
+      "sha256": "bef1024dbde3e84ebf15167c698cbd4dac377b1c3805766f01bd06439cdfa82a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "59257203ac43f9955cd85dd4237a8b78fed7f668c41665932b5e28379f8642b7",
+        "tile_count": 2960
+      }
+    },
+    "hillshade": {
+      "bytes": 5529600,
+      "path": "releases/skaneleden-2-nord-till-syd/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "0cb3eaa6ec6435e2d1d4f587eaee1076b2745345ff6e446373d8d5466e59b028",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f34efcb4e0439f902cc1bf3628a35eaf9493810ea60f5669cdcd7abfc1895c1c",
+        "tile_count": 255
+      }
+    },
+    "topography": {
+      "bytes": 13062144,
+      "path": "releases/skaneleden-2-nord-till-syd/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "4a67030ce6ea6ce8bd26813ecaf0cb2b183eed4d1658628ed30a6715476ae14a",
+      "validation": {
+        "empty_tile_count": 48491,
+        "logical_tiles_sha256": "495ee415e92a723cdc110abb8894bfbdecbaabcf7a263604eb6a11a6460c94a8",
+        "tile_count": 54328
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 16398336,
+    "path": "regions/skaneleden-2-nord-till-syd/garmin/dist/OpenBareMap-Skaneleden-2-Nord-Till-Syd.img",
+    "sha256": "8e5a2e81abe33bb4215ce2c3a01809ab5e1336e2f3c8d05601dfd028a6f73794"
+  },
+  "geometryReport": {
+    "path": "build/skaneleden-2-nord-till-syd-geometry/geometry-report.json",
+    "sha256": "3972b704f6f12026895d706b23dc34051572660c41de6776a61dbb5ac29b4e6a"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 36217998,
+    "footprintSHA256": "95a2276f628dec0aee5ba28c6df86cefbc0cd1257cb29621bccc0a5be34a27c8",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/skaneleden-2-nord-till-syd/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "c686558bb9ade0494c4c30dd15549ef906886ec2cc401d6fd8894b9773165bd0",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 68288126,
+        "path": "regions/skaneleden-2-nord-till-syd/android/OpenBareMap-Android.zip",
+        "sha256": "7474601ba3e2a3fc010d3763e13f5a72d2419d0b165e1e8ea274ed9dd4882119"
+      },
+      "checksumsSHA256": "64d0993b1ba8c8af22fceea24649e65c2e691568f5a0cb7dec2956b72912989c",
+      "manifestSHA256": "ad03792ad511cd1b859399c5debaa36c545650503fdc7d76a8c584627ee2f9ab",
+      "path": "regions/skaneleden-2-nord-till-syd/android",
+      "validationSHA256": "19d6c96e887e7472ff095f93bebd855901ea3ead17887409224f92d7538ca7c0"
+    },
+    "ios": {
+      "checksumsSHA256": "a66824c974bc77bfee86269eba843140357cfa10692c69a7eaa1b8508a65d9d1",
+      "manifestSHA256": "b46b01addc25ef70963b1d2385acda5ae1378ca4e82ec602835d80e192df603f",
+      "path": "regions/skaneleden-2-nord-till-syd/ios",
+      "validationSHA256": "4c8f4c1de2c6b4b741fb5f60751b6fad3690f1da8c0daa401db54ea1af86e327"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "skaneleden-2-nord-till-syd",
+  "styleSHA256": "ba7b0fa2c0e1cdaf6fbbe60311c8bf23a289d63b984dabe73699525d9eb77d5d",
+  "terrainLockSHA256": "6370e142775cc3f13ee577860c5f50cc7c10e0171fb5496c0222b67724606d11",
+  "validation": "validation.json"
+}

@@ -34,6 +34,9 @@ def record_editions(output, regions):
                             str(count), path.read_text())
     if changes != 1:
         raise ValueError('Expected one README edition count')
+    text, changes = re.subn(r'(?<=include all )\d+(?= editions\.)', str(count), text)
+    if changes != 1:
+        raise ValueError('Expected one README catalogue count')
     downloads, coverage, previews = [], [], []
     for region in regions:
         edition = profile(region)

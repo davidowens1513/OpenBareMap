@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Great Trossachs Path, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5734400,
+      "path": "releases/great-trossachs-path/2.0.0/maps/basemap.mbtiles",
+      "sha256": "546d7f880ab790c136d8a97d05b75c3686f6c38a209ddc35afdc4735d0556fef",
+      "validation": {
+        "empty_tile_count": 5,
+        "logical_tiles_sha256": "f1dd47fd6772cae56ce61a4ef0bdfafee2d55d8ed6653fa90b38392707e8f6b1",
+        "tile_count": 851
+      }
+    },
+    "grid": {
+      "bytes": 258048,
+      "path": "releases/great-trossachs-path/2.0.0/maps/grid.mbtiles",
+      "sha256": "357b64672ef7bbe2dd2caae5bb53ddfec431203ab218f2294e22d6284ef102a3",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "947af10fd143dffd3f9f5333baada9438c7f950d9bcdeb358f48e6c84ee6e45c",
+        "tile_count": 820
+      }
+    },
+    "hillshade": {
+      "bytes": 1863680,
+      "path": "releases/great-trossachs-path/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "681f961cc8daede5dd68db2b6abc282b6455f30096105e181017a55897fef23a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "08caad49945bceed2771ef628c3dd6a0d7e189c8b84ab2032c7bac655f44c405",
+        "tile_count": 81
+      }
+    },
+    "topography": {
+      "bytes": 9895936,
+      "path": "releases/great-trossachs-path/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "cc30a9dd20fa071d8fac4582efd836ff9811b84c02c3d19af6c3023b546ca989",
+      "validation": {
+        "empty_tile_count": 38605,
+        "logical_tiles_sha256": "9a70d8ead47336b2fe28e0c45d55ebb055b45ab9b0a58737f7e2365e88b95049",
+        "tile_count": 42057
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3162112,
+    "path": "regions/great-trossachs-path/garmin/dist/OpenBareMap-Great-Trossachs-Path.img",
+    "sha256": "35e1b9f9c5351faf7c80a0b5ec8413790a30d784331b768aa03ebf43cbdfd46d"
+  },
+  "geometryReport": {
+    "path": "build/great-trossachs-path-geometry/geometry-report.json",
+    "sha256": "38a453d1f784a92811a25c1b5e491762a9633ea4ce23741db078cd4b40233a52"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 15257908,
+    "footprintSHA256": "e0db03292f00dc034f65cff2ccc2651f6ca310c02c1db72477a4650075fd09cf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/great-trossachs-path/scotland-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "40fbe4cf13db3d8651fd48c03d337aade45b80b5a310e15657a18a27ec118a75",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 23952196,
+        "path": "regions/great-trossachs-path/android/OpenBareMap-Android.zip",
+        "sha256": "acd5891d4ca56fb1c447acaa23efdc1c55d7954c4800f54cc124992bec535899"
+      },
+      "checksumsSHA256": "c6127f541e5a351b91f5e4032ddcdb498b1ad9603f2b4ba1e8610d3acc04890d",
+      "manifestSHA256": "1feeb2ae13c4587ecd1733fcc31bf9286b57ea8919424a6f6377a1a94351b57c",
+      "path": "regions/great-trossachs-path/android",
+      "validationSHA256": "ba69e879a4b0a328e8123441e4303e789295d8190f201d26464927281b89c136"
+    },
+    "ios": {
+      "checksumsSHA256": "03bd47b6ea1aead12cf3bbc4b6cf846d3d1fb555f2df4c33ea55dff845144c6b",
+      "manifestSHA256": "4b017f0e269ea7690328adea366ce795a10414bad01b5e268171168dc14d008c",
+      "path": "regions/great-trossachs-path/ios",
+      "validationSHA256": "2118acddc6851502127babc1c50e3be61d66979a9a1ccb0641264e843317dedb"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "great-trossachs-path",
+  "styleSHA256": "5d1a808a17738bcf81db96a9e6202f894d2a4415c8dbdc9b3edb7ab771bbfbca",
+  "terrainLockSHA256": "9cb1aab40bd641e4baf600a28a800f6efe713b190cb67d06e0b6f07eff4ff77f",
+  "validation": "validation.json"
+}

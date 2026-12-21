@@ -73,8 +73,8 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 149)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 350)
+        self.assertEqual(len(entries), 161)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 368)
         self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
                              topic_region_ids(topic))
         self.assertLessEqual(set(UK_IRELAND_ROUTE_EXPANSION),
@@ -121,7 +121,7 @@ class ExplorePagesTest(unittest.TestCase):
         self.assertIn('href="/sets/gr131/"', islands)
         self.assertNotIn('href="/maps/gr131-', islands)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', islands))
-        self.assertEqual(len(linked), 28)
+        self.assertEqual(len(linked), 29)
 
     def test_every_camino_route_is_also_a_long_distance_walk(self):
         caminos = topic_region_ids(TOPICS['caminos'])
@@ -140,6 +140,7 @@ class ExplorePagesTest(unittest.TestCase):
                      'great-divide-trail', 'gr5', 'sentiero-italia',
                      'nordkalottleden', 'via-alpina-red-trail',
                      'alpe-adria-trail', 'via-adriatica', 'gr131',
+                     'skaneleden',
                      'bibbulmun-track', 'australian-alps-walking-track',
                      'te-araroa', 'heysen-trail'):
             self.assertIn(f'href="/sets/{slug}/"', parks)
@@ -163,7 +164,7 @@ class ExplorePagesTest(unittest.TestCase):
                        'pekoe-trail-1-hantana-udaweriya'):
             self.assertNotIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 74)
+        self.assertEqual(len(linked), 77)
 
     def test_national_park_route_cards_name_the_parks_the_route_crosses(self):
         entries = {

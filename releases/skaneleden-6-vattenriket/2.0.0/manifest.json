@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sk\u00e5neleden 6/7 Vattenriket, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 14135296,
+      "path": "releases/skaneleden-6-vattenriket/2.0.0/maps/basemap.mbtiles",
+      "sha256": "46110ee7b15297df431b01766f040df0fb2522ab138c697bae683927860fde08",
+      "validation": {
+        "empty_tile_count": 25,
+        "logical_tiles_sha256": "38717118d285ae4f83240b63b9f78fb00236ee105508151c8faa7eeff324db76",
+        "tile_count": 1543
+      }
+    },
+    "grid": {
+      "bytes": 503808,
+      "path": "releases/skaneleden-6-vattenriket/2.0.0/maps/grid.mbtiles",
+      "sha256": "7e676465fa2eaf791f1f93ed198d799adac968a859c46fa48074969201436acf",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "3cc6f03b14df948cd521ebbf528303bfcc11eefee5c36bdec2e9ca24f337886f",
+        "tile_count": 1662
+      }
+    },
+    "hillshade": {
+      "bytes": 2781184,
+      "path": "releases/skaneleden-6-vattenriket/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "ed811b1ae1dfb43eb55b237d9e79b68b07f5ad0af58af3e66af5f8fc66a6efc1",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8aedf0f1774df486aa0c075b0db72da9b9453856d089e147325067d65b608e4b",
+        "tile_count": 148
+      }
+    },
+    "topography": {
+      "bytes": 8683520,
+      "path": "releases/skaneleden-6-vattenriket/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "912a191a7ff9f35897a558c46d15b6ff07bfbe5dabe87b91710631c9cccf1ec5",
+      "validation": {
+        "empty_tile_count": 51381,
+        "logical_tiles_sha256": "57c62edbacb0d113d762033d8777b02f6ecf6fa29e91b52b8b6eca0b40b18754",
+        "tile_count": 56137
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 6141952,
+    "path": "regions/skaneleden-6-vattenriket/garmin/dist/OpenBareMap-Skaneleden-6-Vattenriket.img",
+    "sha256": "805b717fce1add2a2d9a25a0ba54190c71e676f6ce71b371e5857497b63ffc66"
+  },
+  "geometryReport": {
+    "path": "build/skaneleden-6-vattenriket-geometry/geometry-report.json",
+    "sha256": "f233b3992e5a94de85c91916e9b429a0eea9eda0e9cfed3a2f52de725ff747ff"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 17595430,
+    "footprintSHA256": "d24eece100f3c052112102484547f91139a54ce294bfe2dfa7ef99a2d920bb50",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/skaneleden-6-vattenriket/sweden-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "ff812fe63ac6d50c5525bf7ffbd9a0602adf59bc445db7bd9fa3ee126bae9061",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/sweden-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 32371540,
+        "path": "regions/skaneleden-6-vattenriket/android/OpenBareMap-Android.zip",
+        "sha256": "446521241bff9e235ec86d209c9fe15cdf77d2f901be16a37666b7503e9d7602"
+      },
+      "checksumsSHA256": "7af4a2cfe63ef840e03b24435557d975b2997c945770c3013c5e1562f8df23a9",
+      "manifestSHA256": "25caa930621efe19c3e3a010e08b0b993e953660b6cd8d8501a8168a082cc23a",
+      "path": "regions/skaneleden-6-vattenriket/android",
+      "validationSHA256": "7b8b36cb2a63d607a651531aee1186cf2dabe8ff32ebe2afe6a5f472c9b5d268"
+    },
+    "ios": {
+      "checksumsSHA256": "c728048a5b8969ba85a829227c93ec203c0cc85feab6e9df28c05694d7db4282",
+      "manifestSHA256": "6c86d1b9be9a121ce88fc86e7204183449a99b6a0ad306d07174220a993f0469",
+      "path": "regions/skaneleden-6-vattenriket/ios",
+      "validationSHA256": "748590c77fde3c9bb6d7aa81017b95473cfd5fb0e1c1cc3272a9633cc6a41f04"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "skaneleden-6-vattenriket",
+  "styleSHA256": "7b78472c52db42ce2134cd4608eb9a70dde5732a34a4501407b76923afb3f367",
+  "terrainLockSHA256": "ff9a9f2921b27b0bc317fe24334cf9facaf7890fbf40b92568e66a107332948f",
+  "validation": "validation.json"
+}

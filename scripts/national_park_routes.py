@@ -15,6 +15,9 @@ ROUTE_NATIONAL_PARKS = {
         'Peak District National Park', 'Yorkshire Dales National Park',
     ),
     'rob-roy-way': ('Loch Lomond & The Trossachs National Park',),
+    'cateran-trail': ('Cairngorms National Park',),
+    'great-trossachs-path': ('Loch Lomond & The Trossachs National Park',),
+    'dava-way': ('Cairngorms National Park',),
     'wales-coast-path': (
         'Eryri National Park', 'Pembrokeshire Coast National Park',
     ),
@@ -75,6 +78,7 @@ ROUTE_NATIONAL_PARKS = {
         'Caldera de Taburiente National Park',
     ),
     'camino-lebaniego-vadiniense': ('Picos de Europa National Park',),
+    'skaneleden': ('Söderåsen National Park', 'Stenshuvud National Park'),
 
     # North America.
     'appalachian-trail': (
@@ -155,6 +159,8 @@ ROUTE_NATIONAL_PARKS = {
 
 
 SECTION_NATIONAL_PARKS = {
+    'skaneleden-3-as-till-as': ('Söderåsen National Park',),
+    'skaneleden-4-osterlen': ('Stenshuvud National Park',),
     'wales-coast-path-1-chester-caernarfon': ('Eryri National Park',),
     'wales-coast-path-2-caernarfon-aberystwyth': ('Eryri National Park',),
     'wales-coast-path-3-aberystwyth-tenby': ('Pembrokeshire Coast National Park',),

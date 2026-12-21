@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    19.560480300665045,
+    39.27269132516037,
+    20.22978719904406,
+    39.91217045984265
+  ],
+  "contextEnvelope": [
+    19.560480300665045,
+    39.27269132516037,
+    20.22978719904406,
+    39.91217045984265
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 29800,
+    "path": "regions/corfu-trail/garmin/render-coverage.geojson",
+    "sha256": "a76cba507147b13fbd227c8141fb771b68477962d51d56b450899da0a598d09c"
+  },
+  "inputs": [
+    {
+      "path": "regions/corfu-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "732aa8e698464f65431c73e08f438cd4a852b8fc9defd14f8c2a238a2d2ce263"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      20.0579496,
+      39.41329799999999
+    ],
+    "middle": [
+      19.905891559487184,
+      39.53379493783458
+    ],
+    "start": [
+      19.71409408234358,
+      39.679515415874896
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "corfu-trail",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Moray Coast Trail, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 8388608,
+      "path": "releases/moray-coast-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "3e2c291275ef2ee9be7bbddc1c3ca6f8ea4c059a22ffec6b7f99e1dbdcf82055",
+      "validation": {
+        "empty_tile_count": 543,
+        "logical_tiles_sha256": "7a30105619cc1109f01f6b535f841c23e2caabe67b1e182c0705afa8d94b64b6",
+        "tile_count": 1337
+      }
+    },
+    "grid": {
+      "bytes": 385024,
+      "path": "releases/moray-coast-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "ce1c66a4002244d36a74e0bae00ce6cb3611330ea1472c1366b5c52113455aec",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d0e21d87ef48f59a8e4e0c57cf1c3874d0a2580ec2deb866d36cc76aded7984b",
+        "tile_count": 1304
+      }
+    },
+    "hillshade": {
+      "bytes": 1359872,
+      "path": "releases/moray-coast-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8b2fd79be83a61f4c30542b5e6b51e01d59a71a0a3ac7cb9d91eaa3f976959d9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d1834575307d123d2a77c1ad2a0955925b34ba40a1025825717f699af3f8e31d",
+        "tile_count": 113
+      }
+    },
+    "topography": {
+      "bytes": 4431872,
+      "path": "releases/moray-coast-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "063c58765f9438a8ce117bd4052f9ae22d72746a8379db0e9041784016259eb5",
+      "validation": {
+        "empty_tile_count": 31852,
+        "logical_tiles_sha256": "1f052a690f0f8aa879a3ba7cd8223b0bb60c30c321489a14f99b3bc5dfc4fb3b",
+        "tile_count": 34648
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3358720,
+    "path": "regions/moray-coast-trail/garmin/dist/OpenBareMap-Moray-Coast-Trail.img",
+    "sha256": "1047488051c255bf9d1452b6b15f6d8e5c699e46fd88ebd42049acad6186f355"
+  },
+  "geometryReport": {
+    "path": "build/moray-coast-trail-geometry/geometry-report.json",
+    "sha256": "c4471d10ae3a4a7ceaf72009e0cd4670273248d3b6ad336d71cbdff9e762241c"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 16990184,
+    "footprintSHA256": "eb4bddfd9a3929775bb350b2a4354b273487aee5b2efab0a3879717b849ec841",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/moray-coast-trail/scotland-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "8ee8455c4937fff917f4949de9bd719a6ec34fdd9ede896c010c21f6a4e84579",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 19846341,
+        "path": "regions/moray-coast-trail/android/OpenBareMap-Android.zip",
+        "sha256": "7cb552eeeca42cbf7ef98a07c45fa7ef6b0c687eb699c4da10b482e4e4a02ac6"
+      },
+      "checksumsSHA256": "eb112613aafeb94fa406373c11e5f49b73809e98855f05ff86a51b726f86d2bf",
+      "manifestSHA256": "ae7dfdc187e9aedd93abc7ac743bf8a3413d704c2bc81dc0cd68de6ac695c9c8",
+      "path": "regions/moray-coast-trail/android",
+      "validationSHA256": "de8a44debed54a23e9a286a9b9287240815fc07e89ffff518ef5bf867c2d35c7"
+    },
+    "ios": {
+      "checksumsSHA256": "2562610fae3633f0cb15b914240190df467a16f36ac653525fe8423db61e24dc",
+      "manifestSHA256": "1eb8b1783ed32e9a11738f42912a298a81c56e1c0f2d70d9bfbd1e17f72c8b48",
+      "path": "regions/moray-coast-trail/ios",
+      "validationSHA256": "6dd97783fc5b086e1803c096b9a8a5aacccb0d16f1dc0983e10416d79ab8b7fd"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "moray-coast-trail",
+  "styleSHA256": "357792a98c3e2b2e77ed9eb5aabfa76c1d9be9a304ab457b65935c58e355dab2",
+  "terrainLockSHA256": "799f358fe4412d6604fd4d0de44474cff1536aa7530c995119364c5a7dfae5bc",
+  "validation": "validation.json"
+}

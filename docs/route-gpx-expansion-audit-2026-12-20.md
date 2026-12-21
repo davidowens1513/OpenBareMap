@@ -275,3 +275,40 @@ still has no stated redistribution licence, while the available ODbL relation
 is incomplete at about 161 km. It must not be published until the official
 publisher grants permission or a complete redistributable source becomes
 available.
+
+## Next route programme implementation update
+
+The follow-on programme is implemented from Geofabrik extracts and recursively
+expanded OpenStreetMap relation graphs pinned on 20 December 2026. Ten new
+Scotland and Ireland editions cover the Cateran Trail, Great Trossachs Path,
+Moray Coast Trail, Dava Way, Forth & Clyde / Union Canal Towpath, Grand Canal
+Way, East Munster Way, Slí Gaeltacht Mhúscraí, Miners’ Way & Historical Trail,
+and Lough Derg Way. Their canonical overlays retain the mapped branches and
+small genuine breaks as separate line components; no connector is invented.
+
+Skåneleden is implemented as seven editions corresponding to SL1–SL7 and one
+seven-track route set. It is explicitly a network, not a continuous linear
+trail. The OSM parent graphs preserve branches and the disconnected SL5
+component rather than forcing a false end-to-end line. Corfu Trail is one
+edition using OSM relation 1659988; alternative relation 13268789 is excluded
+from the main-route GPX.
+
+The route-page copy follows the expanded narrative standard used by the recent
+catalogue: landscape, history, settlements, protected areas and practical
+route character lead each page, with packaging and map-source limitations
+reported separately. All 18 editions enable glacier and permanent-snow
+rendering with reviewed explicit-zero results where the locked source contains
+none.
+
+Juliana was rechecked on 21 December 2026. The official pages still make GPX
+coordinates available for personal navigation but state no licence permitting
+redistribution in OpenBareMap. The official main circuit remains 270 km, while
+the available ODbL relation remains incomplete. The publication block therefore
+stands: no official Juliana GPX is copied or republished.
+
+The legacy permanent-ice catalogue audit was also repaired without restoring
+cleaned raw extracts. Every one of the 166 former source warnings had an older
+reviewed audit whose OSM SHA-256 exactly matched the current source lock. The
+auditor now accepts those dated counts only on an exact checksum match; the
+21 December catalogue report records 572 reviewed editions, zero rebuilds and
+zero source problems.

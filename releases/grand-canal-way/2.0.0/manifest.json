@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Grand Canal Way, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 37326848,
+      "path": "releases/grand-canal-way/2.0.0/maps/basemap.mbtiles",
+      "sha256": "31e5971acc497e6272c16ccf0efb40002380b26b65d8f61e9fcdab14c77113ab",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "ef1a7b505508d7e4329a3027219242a2faf724e203577e40b1a6f52aeb8d326a",
+        "tile_count": 1831
+      }
+    },
+    "grid": {
+      "bytes": 552960,
+      "path": "releases/grand-canal-way/2.0.0/maps/grid.mbtiles",
+      "sha256": "36cc1502ef35c6cca82c52a14057a22e29472ec1607f5bf9eee77be62f32c80d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8ff4f9a95ae371fbad60e1b6b894fe74af251014defaf1b64d87f062cbf6c563",
+        "tile_count": 1799
+      }
+    },
+    "hillshade": {
+      "bytes": 2940928,
+      "path": "releases/grand-canal-way/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "8088c25b21d77ca018a1c6fb52e2cbd12acc545ffb41acf33c4305fbbc37af80",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "272d286d266a599771e91a7297c4c674bbc91b75fe9a98e12d2166d8294f3149",
+        "tile_count": 162
+      }
+    },
+    "topography": {
+      "bytes": 7237632,
+      "path": "releases/grand-canal-way/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "a7a8a3cfc10049b2e7d1b22909a217af1d7b47810a32e15da64d13eda2a39f92",
+      "validation": {
+        "empty_tile_count": 50123,
+        "logical_tiles_sha256": "1a43bc692b9300b20f8ce9a31b5869fdab57c247f7b54755cda256c28b1e115f",
+        "tile_count": 54949
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12827648,
+    "path": "regions/grand-canal-way/garmin/dist/OpenBareMap-Grand-Canal-Way.img",
+    "sha256": "3381e829dc338f19474d9ec9da726306342478267b95ba4af5a5d04f850c6731"
+  },
+  "geometryReport": {
+    "path": "build/grand-canal-way-geometry/geometry-report.json",
+    "sha256": "eae3ec58478b8a942bc296d0952cd2544c6bae7df1b30e303cf72b4cd2e2fd24"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 36256087,
+    "footprintSHA256": "564ef4526821b8356131c2e0c4e6cda08a05f5870241b4bd9fdff32077d95745",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/grand-canal-way/ireland-and-northern-ireland-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "eaa1ffbf86f017808f03db9484e84402007a1170544fc1165fadc90778c1951b",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 54145087,
+        "path": "regions/grand-canal-way/android/OpenBareMap-Android.zip",
+        "sha256": "dbe6be89008245abe4c5bd94dc40351a43111c81986b69ba9765407075d1c5cc"
+      },
+      "checksumsSHA256": "713eb4e84b664f6b9743e7ee5e9f39bdea628f9913f5c6bf1e0f10667d445077",
+      "manifestSHA256": "ea6ebeacfbf8f06a563b603440a3e80372ef1d85a5f09bee5eb0889cb420c476",
+      "path": "regions/grand-canal-way/android",
+      "validationSHA256": "f6456674dfa9f5e2dabd419bbc822a362cdb6f0a9beba30c75f65990556be635"
+    },
+    "ios": {
+      "checksumsSHA256": "9b4f3f0660e67cb7ff01646c7d3148ea8401508a13f114c1429c016e7083ff3e",
+      "manifestSHA256": "f9184497b02293e30e565151100ff8c6370b7226ebfd22a7f385d1032add056f",
+      "path": "regions/grand-canal-way/ios",
+      "validationSHA256": "e236f4ea7e669c52ec700b4776df44256d465c0569c13971fc796bb36e69d536"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "grand-canal-way",
+  "styleSHA256": "8c69e4d009be3c80877dbfc3cd39ba6790bdb50cd975dc79ac5710beadc519c9",
+  "terrainLockSHA256": "0dfd0fe736a06ec85d00e4d3601a9254f4f52f740b6c84b7244cce7ca0af459e",
+  "validation": "validation.json"
+}

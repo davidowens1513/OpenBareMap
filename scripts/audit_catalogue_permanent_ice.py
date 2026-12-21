@@ -17,6 +17,7 @@ from regions import profile
 
 
 CATALOGUE = ROOT / "distribution/app-bundles-v1/catalog.json"
+HISTORICAL_AUDITS = ROOT / "maintenance"
 
 # These editions had already had their raw extracts removed under the documented
 # post-publication cleanup policy.  They were reviewed separately because none
@@ -50,7 +51,7 @@ def _accepted_build_review(slug: str, settings: dict, source_record: dict, reaso
     validation = ROOT / 'releases' / slug / settings['mapVersion'] / 'validation.json'
     counts = (json.loads(validation.read_text()).get('permanentIceSourceCounts')
               if validation.is_file() else None)
-    count_source = 'accepted release validation'
+    count_source = 'release validation'
     if set(counts or {}) != {'glacier', 'permanent_snow'}:
         update = validation.parent / 'permanent-ice-update.json'
         extraction = (json.loads(update.read_text()).get('iceExtraction', {})
@@ -59,7 +60,7 @@ def _accepted_build_review(slug: str, settings: dict, source_record: dict, reaso
         if (extraction.get('sourceSHA256') == source_record.get('sha256') and
                 set(candidate or {}) == {'glacier', 'permanent_snow'}):
             counts = candidate
-            count_source = 'accepted permanent-ice update record'
+            count_source = 'permanent-ice update record'
     if set(counts or {}) != {'glacier', 'permanent_snow'}:
         return None
     return {
@@ -72,6 +73,42 @@ def _accepted_build_review(slug: str, settings: dict, source_record: dict, reaso
             'to the locked source SHA-256.'),
         'sourceAvailability': reason,
     }
+
+
+def _accepted_historical_review(slug: str, settings: dict, source_record: dict,
+                                reason: str):
+    """Recover reviewed counts after the matching raw extract was cleaned.
+
+    The dated catalogue audits are release evidence, not a geographical
+    shortcut: a record is accepted only when it was reviewed from a present
+    source and its recorded OSM checksum exactly matches the current lock.
+    """
+    expected = source_record.get('sha256')
+    if not expected:
+        return None
+    pattern = 'permanent-ice-audit-*.json'
+    for path in sorted(HISTORICAL_AUDITS.glob(pattern), reverse=True):
+        try:
+            record = json.loads(path.read_text()).get('regions', {}).get(slug, {})
+        except (OSError, ValueError):
+            continue
+        counts = record.get('deliveredCounts')
+        if (record.get('status') != 'reviewed' or
+                record.get('osm', {}).get('sha256') != expected or
+                set(counts or {}) != {'glacier', 'permanent_snow'}):
+            continue
+        return {
+            'region': slug, 'status': 'reviewed-accepted-audit',
+            'enabled': bool(settings.get('permanentIce')),
+            'deliveredCounts': counts, 'source': source_record,
+            'review': (
+                'The raw extract was removed after publication; the dated '
+                f'audit {path.name} retains reviewed permanent-ice counts tied '
+                'to the identical locked source SHA-256.'),
+            'sourceAvailability': reason,
+            'acceptedAudit': str(path.relative_to(ROOT)),
+        }
+    return None
 
 
 def _official_counts(lock: dict) -> tuple[dict[str, int], dict | None]:
@@ -112,6 +149,10 @@ def audit_region(slug: str) -> dict:
         if slug in REVIEWED_ZERO_WITHOUT_SOURCE:
             return _reviewed_zero(slug, 'cleaned-raw-source')
         accepted = _accepted_build_review(slug, settings, source_record, 'cleaned-raw-source')
+        if accepted:
+            return accepted
+        accepted = _accepted_historical_review(
+            slug, settings, source_record, 'cleaned-raw-source')
         if accepted:
             return accepted
         return {

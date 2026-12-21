@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    -3.819819475952686,
+    57.24102269843815,
+    -3.419071889002716,
+    57.69998624597575
+  ],
+  "contextEnvelope": [
+    -3.819819475952686,
+    57.24102269843815,
+    -3.419071889002716,
+    57.69998624597575
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 20688,
+    "path": "regions/dava-way/garmin/render-coverage.geojson",
+    "sha256": "c4de72960591e47613b985708c33dc491620ec0db8bbdf894d2f67c6014351b7"
+  },
+  "inputs": [
+    {
+      "path": "regions/dava-way/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "86ddfefb58469cad57ccdad2cc2f8eef196e650d62185ae5f4f7d60686c1366b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "route-1": [
+      -3.6081578873137974,
+      57.33083840093235
+    ],
+    "route-2": [
+      -3.63135807881805,
+      57.45808477802795
+    ],
+    "route-3": [
+      -3.611997470511346,
+      57.60957207751922
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "dava-way",
+  "transparentNativeMap": true
+}

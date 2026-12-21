@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    13.5294067117868,
+    55.2926108217538,
+    14.515589452599704,
+    55.86923352939167
+  ],
+  "contextEnvelope": [
+    13.5294067117868,
+    55.2926108217538,
+    14.515589452599704,
+    55.86923352939167
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 38134,
+    "path": "regions/skaneleden-4-osterlen/garmin/render-coverage.geojson",
+    "sha256": "e5f444db93ea06f3bcb8329bbc4c1d4724bd0b9ee9beebff1e1d5d8897486a91"
+  },
+  "inputs": [
+    {
+      "path": "regions/skaneleden-4-osterlen/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "f1733679c0e353c293cf0a81d3e792e67798f3aba368bb3b9d79e1a8a717566b"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      14.1122801,
+      55.734752699999994
+    ],
+    "middle": [
+      14.299330976466821,
+      55.48726989665132
+    ],
+    "start": [
+      13.8378358,
+      55.42277829999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "skaneleden-4-osterlen",
+  "transparentNativeMap": true
+}

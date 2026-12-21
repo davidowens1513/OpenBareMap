@@ -16,7 +16,12 @@ public class CheckRegionalBackgrounds {
   boolean roadmap=args[0].startsWith("national-blue-trail-")||args[0].startsWith("snp-trail-")
    ||args[0].startsWith("kom-emine-")||args[0].startsWith("haervejen-")
    ||args[0].startsWith("baltic-forest-trail-");
-  double[][] excluded=roadmap?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
+  boolean nextProgramme=args[0].startsWith("skaneleden-")||Set.of(
+   "cateran-trail","great-trossachs-path","moray-coast-trail","dava-way",
+   "forth-clyde-union-canal-towpath","grand-canal-way","east-munster-way",
+   "sli-gaeltacht-mhuscrai","miners-way-historical-trail","lough-derg-way",
+   "corfu-trail").contains(args[0]);
+  double[][] excluded=(roadmap||nextProgramme)?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
    case "england-wales" -> new double[][]{{-6.2603,53.3493},{-5.93,54.60}};
    case "ireland" -> new double[][]{{-5.606,55.426},{-3.179,51.482},{-3.188,55.953}};
    case "scotland" -> new double[][]{{-5.93,54.60},{-6.2603,53.3493},{-.128,51.507}};

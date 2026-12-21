@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Sl\u00ed Gaeltacht Mh\u00fascra\u00ed, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5435392,
+      "path": "releases/sli-gaeltacht-mhuscrai/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1160d92a4dca3c2e9c48bbe1cb2c9471c0245b64ec1f683f8003ecf97dbf0f00",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "53eccb17d28db657bac4b4abcd1ee2ac522eeb29d2683d6474c40b1c7f8c1090",
+        "tile_count": 855
+      }
+    },
+    "grid": {
+      "bytes": 262144,
+      "path": "releases/sli-gaeltacht-mhuscrai/2.0.0/maps/grid.mbtiles",
+      "sha256": "a494f1cd0978f24b56cc0bf6b2623ed5fabbf7518dd30867cb2c69fb613348d0",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "c6bc5e6797cb6c4b7bccdb5717616ba388c80061d78fc13df7eb2f74cbc7468a",
+        "tile_count": 821
+      }
+    },
+    "hillshade": {
+      "bytes": 1802240,
+      "path": "releases/sli-gaeltacht-mhuscrai/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d07b2fc0ccc99e1044ee29b6d84f9c76f8556059568f9bd6fd67c04e1b0d004d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8128042143fd23415d20a8040a0a5fce8b2fd90d63f92564368245129dd2c79d",
+        "tile_count": 80
+      }
+    },
+    "topography": {
+      "bytes": 7811072,
+      "path": "releases/sli-gaeltacht-mhuscrai/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "9ef8c322f303391c1154697b5ed92553f631dda1858004491cb59cf9be0c35c8",
+      "validation": {
+        "empty_tile_count": 31214,
+        "logical_tiles_sha256": "f35a096170aab9b7044d9c5b45bb3f00e183b45a29ab313d19ea0ef8f68e22f5",
+        "tile_count": 34149
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3148800,
+    "path": "regions/sli-gaeltacht-mhuscrai/garmin/dist/OpenBareMap-Sli-Gaeltacht-Mhuscrai.img",
+    "sha256": "4ddee73cf35ffb365cfc472d63b4e64b0f72b518ab67d33b6e1b569ff54a7f7b"
+  },
+  "geometryReport": {
+    "path": "build/sli-gaeltacht-mhuscrai-geometry/geometry-report.json",
+    "sha256": "6a53e74722bc1d28de8eef0973742060975246f5eb824fb262496118cc580ec3"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 9642418,
+    "footprintSHA256": "a6e4cb15ea155eae8411d487b1c625d54e0d49cfda44c4509010a69b506a8faf",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/sli-gaeltacht-mhuscrai/ireland-and-northern-ireland-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "0737360299d8317e6866506949814079f6d89429243506539c8cb4ef1b9b953b",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 21277393,
+        "path": "regions/sli-gaeltacht-mhuscrai/android/OpenBareMap-Android.zip",
+        "sha256": "22327ecf7662ee34da188c001dc41b5a9f4a3b44dff05c3f42ff4417a43b7a04"
+      },
+      "checksumsSHA256": "3feccf5b5917c32ec9c24e62831d55ea2905b6033ae1f6626d03df1a67eff2a4",
+      "manifestSHA256": "e493e2a47c4086dd24b6bf2760fa65b594d22f4c19c3e3d5468765b8acd1acf1",
+      "path": "regions/sli-gaeltacht-mhuscrai/android",
+      "validationSHA256": "0210f04f155d02e6492474f2e0d0025f0e542a6ef170929219ad14da67952199"
+    },
+    "ios": {
+      "checksumsSHA256": "4bc3e8d4afbb8a11ebac998589972f8fcb98b5d52cc2fabd5d0dbab7599d512e",
+      "manifestSHA256": "5d651fa37f32b2d9c601ee61983575fd4c904e8ff37e194067e1e638f26f6a18",
+      "path": "regions/sli-gaeltacht-mhuscrai/ios",
+      "validationSHA256": "577333c8f4467c9f4f72833b3b5f190dd5b0b99107e2c648bf85f50c80ee42ca"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "sli-gaeltacht-mhuscrai",
+  "styleSHA256": "d14ef13847fed23806837c1395098caa633bd83a5fcd5cb965dfce396b7c7dc0",
+  "terrainLockSHA256": "ad3370da9b088228bd162507ef4cb609ec5a2529fa9934d254225500b87d74b3",
+  "validation": "validation.json"
+}

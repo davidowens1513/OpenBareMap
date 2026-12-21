@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "The complete mapped Miners\u2019 Way & Historical Trail, with 10 km of offline topographic coverage on each side of every formally mapped line.",
+  "datasets": {
+    "basemap": {
+      "bytes": 11857920,
+      "path": "releases/miners-way-historical-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "c0d123591376b4c99bee53e3a685df700fd8fa065dee9551751074cd90767134",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "77c968a28f08ded106ea769646c9286ffe66cb7dd79777750f3a4551563bea5d",
+        "tile_count": 1095
+      }
+    },
+    "grid": {
+      "bytes": 323584,
+      "path": "releases/miners-way-historical-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "4e6ba7463e76372b4803b26e78644c1bda5fc94c5b51cd9c6bce88e6eb2e5f5f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "1c031f719d3c005b61d7036c6038c4e5c37761556dfe05d4adc15f38d35fa4c2",
+        "tile_count": 1058
+      }
+    },
+    "hillshade": {
+      "bytes": 2015232,
+      "path": "releases/miners-way-historical-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "caa8f88c814d83ab707554550e922d800e516dd31e563c3644ea4af2b6c25efe",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "34686b4aad89edaedaee2c8d2f3515ddb48e682fd9ca964386a663950ea71cc0",
+        "tile_count": 103
+      }
+    },
+    "topography": {
+      "bytes": 8695808,
+      "path": "releases/miners-way-historical-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "e7b72bec006786da1d7f1d954fc44f93f2e8ada37f60b07d01a9fa785ee948c5",
+      "validation": {
+        "empty_tile_count": 52135,
+        "logical_tiles_sha256": "b07a900f7575bfcc448ee6e93d9f37deeefcfa73d0d89e5e4e89ab4b5e664a5e",
+        "tile_count": 56541
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 4658688,
+    "path": "regions/miners-way-historical-trail/garmin/dist/OpenBareMap-Miners-Way-Historical-Trail.img",
+    "sha256": "f04fab9f67c58ff59b2b0c6734f6fed4a1d86f954fb7cf415c0116ae079f7355"
+  },
+  "geometryReport": {
+    "path": "build/miners-way-historical-trail-geometry/geometry-report.json",
+    "sha256": "2060dbdc758de5eb306c85ec46bd06acd2d47058aa091467bcd4fa150cf1244d"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11193613,
+    "footprintSHA256": "34ba061bd2727b2197030c0fbe4dd54ddd22b9f0aedab099699c5338021291ff",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/miners-way-historical-trail/ireland-and-northern-ireland-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "60315c84457f824a1a3f94dce7f7b886bcac17f50b533b110f207854891ef6b3",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 29353465,
+        "path": "regions/miners-way-historical-trail/android/OpenBareMap-Android.zip",
+        "sha256": "6ae3e8a9db816e2d5326bafe255037f0125dd71a14d450869de074b749e2b0d2"
+      },
+      "checksumsSHA256": "330887bee369a7051ae401319b77ebc3cacb795d4a9def36b611c3f59e170da0",
+      "manifestSHA256": "899aa39d1953cd34ad178ffca54855234ca89d8d30e15a645a2e29cdf626fd49",
+      "path": "regions/miners-way-historical-trail/android",
+      "validationSHA256": "518fffc538733b288fdb330e86cb6a8e8594747a97f790857aefcb470a3cf529"
+    },
+    "ios": {
+      "checksumsSHA256": "21eb96a483e784cf752e15e04ee5dc1d7151c069d9ec826b4eb1a4ca500b0559",
+      "manifestSHA256": "04c55bf0660a36415c1c3fdc74cb6ae6923d0ccd078e778045dcff6096b645a9",
+      "path": "regions/miners-way-historical-trail/ios",
+      "validationSHA256": "645e63beba56e9857a2718d2dd553f06cdff812c1cf3de50b036f3c47b97b8b6"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "miners-way-historical-trail",
+  "styleSHA256": "c43e4fc2ce7f0b7fd06d352e193bbf4e60d295323308d445d433659c2b6eb1c3",
+  "terrainLockSHA256": "cd651c6a7378e581b73367404e6493d1780a05d14a4208d2710f0111d92205c4",
+  "validation": "validation.json"
+}

@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    13.907870317150689,
+    55.6357746915449,
+    14.48166930824226,
+    56.38677336581077
+  ],
+  "contextEnvelope": [
+    13.907870317150689,
+    55.6357746915449,
+    14.48166930824226,
+    56.38677336581077
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 31176,
+    "path": "regions/skaneleden-6-vattenriket/garmin/render-coverage.geojson",
+    "sha256": "c28ddc993b496b88da84793cca373a8b9389637dc87e4da2496d3e496f3a8736"
+  },
+  "inputs": [
+    {
+      "path": "regions/skaneleden-6-vattenriket/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "d24eece100f3c052112102484547f91139a54ce294bfe2dfa7ef99a2d920bb50"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      14.2847586,
+      56.199270899999995
+    ],
+    "middle": [
+      14.230146690177067,
+      56.0851565344495
+    ],
+    "start": [
+      14.143868146112029,
+      56.03904768969504
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "skaneleden-6-vattenriket",
+  "transparentNativeMap": true
+}

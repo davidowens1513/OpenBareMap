@@ -25,7 +25,7 @@ from regions import (ALPE_ADRIA_TRAIL, APPALACHIAN_TRAIL, ARIZONA_TRAIL,
                      NORDKALOTTLEDEN, PACIFIC_CREST_TRAIL,
                      PACIFIC_NORTHWEST_TRAIL, PENNINE_WAY,
                      PIETERPAD, SENTIERO_ITALIA, SLOVENIAN_MOUNTAIN_TRAIL,
-                     SNP_TRAIL,
+                     SKANELEDEN, SNP_TRAIL,
                      PEKOE_TRAIL, SOUTHERN_UPLAND_WAY, ST_OLAV_WAYS, TE_ARAROA,
                      TRANS_BHUTAN_TRAIL, ST_PAUL_TRAIL, CARIAN_TRAIL,
                      FLORIDA_TRAIL, ICE_AGE_TRAIL,
@@ -741,6 +741,14 @@ MAP_SETS = (
         'members': BALTIC_FOREST_TRAIL, 'packageName': 'Baltic-Forest-Trail',
         'packageVersion': '1.0.0',
         'packages': package_urls('baltic-forest-trail', 'Baltic-Forest-Trail'),
+    },
+    {
+        'slug': 'skaneleden', 'title': 'Skåneleden', 'kind': 'Route set',
+        'flags': '🇸🇪', 'country': 'Sweden',
+        'description': 'Seven official sub-trails spanning Skåne’s coasts, ridges, lakes, beech forests, wetlands and farmland, preserved as a branched walking network rather than presented as one continuous trail.',
+        'members': SKANELEDEN, 'packageName': 'Skaneleden',
+        'packageVersion': '1.0.0',
+        'packages': package_urls('skaneleden', 'Skaneleden'),
     },
 )
 

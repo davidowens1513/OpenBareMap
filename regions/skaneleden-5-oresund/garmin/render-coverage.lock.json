@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    12.290965281998702,
+    55.28806647183885,
+    13.244118252226505,
+    56.39215252101701
+  ],
+  "contextEnvelope": [
+    12.290965281998702,
+    55.28806647183885,
+    13.244118252226505,
+    56.39215252101701
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 48743,
+    "path": "regions/skaneleden-5-oresund/garmin/render-coverage.geojson",
+    "sha256": "af706c38e2dff21820f9073c51c03513050d04a8f0d423034f3d44d66b2c50f4"
+  },
+  "inputs": [
+    {
+      "path": "regions/skaneleden-5-oresund/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "45b4933ae0b95cbca2ffb2b73eebbddb69178bff18b216845de75fa14d41b2c9"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      12.9843171,
+      55.62045989999999
+    ],
+    "middle": [
+      12.913181918713756,
+      55.52610825875874
+    ],
+    "start": [
+      12.957988500000003,
+      55.4257151
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "skaneleden-5-oresund",
+  "transparentNativeMap": true
+}
