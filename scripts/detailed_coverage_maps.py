@@ -20,6 +20,9 @@ from regions import (ACATENANGO_RELEASE, BRITISH_LONG_ROUTES, EUROPE_COMPACT_ROU
                      ITALIAN_ROUTE_TRAILS, SENTIERO_ITALIA,
                      NEXT_EUROPEAN_ROUTES, NEXT_ROUTE_PROGRAMME, NEXT_ROUTE_WAVE,
                      NORTH_AMERICAN_ROUTE_WAVE, WORLDWIDE_ROUTE_WAVE,
+                     NEXT_WORLDWIDE_ROUTE_WAVE_STANDALONE,
+                     BENTON_MACKAYE_TRAIL, MOUNTAINS_TO_SEA_TRAIL,
+                     NEXT_WORLDWIDE_REGIONAL_MAPS,
                      NORDIC_ATLANTIC_WALKING, OCEANIA_TRAILS,
                      PENDING_POLYLINE_TRAILS, TRANSCAUCASIAN_TRAIL, UK_IRELAND_NATIONAL_PARKS,
                      UK_IRELAND_TRAILS, US_PARK_WALKING,
@@ -1120,7 +1123,9 @@ for _region in GLOBAL_GAP_MAPS:
     SPECS[_region] = _spec
 
 for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE,
-                *NORTH_AMERICAN_ROUTE_WAVE, *WORLDWIDE_ROUTE_WAVE):
+                *NORTH_AMERICAN_ROUTE_WAVE, *WORLDWIDE_ROUTE_WAVE,
+                *NEXT_WORLDWIDE_ROUTE_WAVE_STANDALONE,
+                *BENTON_MACKAYE_TRAIL, *MOUNTAINS_TO_SEA_TRAIL):
     _edition = profile(_region)
     _west, _south, _east, _north = _edition['bounds']
     _width_km = ((_east - _west) * 111.32
@@ -1132,6 +1137,23 @@ for _region in (*PILGRIMAGE_ROUTES_2026, *ACATENANGO_RELEASE,
         'road_refs': (), 'coast_only': True, 'scale': _scale,
         'route': f'regions/{_region}/trail-route.geojson',
         'route_label': _edition['routeOverlayLabel'],
+    }
+
+for _region in NEXT_WORLDWIDE_REGIONAL_MAPS:
+    _edition = profile(_region)
+    _west, _south, _east, _north = _edition['bounds']
+    _width_km = ((_east - _west) * 111.32
+                 * math.cos(math.radians((_south + _north) / 2)))
+    _scale = min((5, 10, 20, 30, 50, 100, 200),
+                 key=lambda value: abs(value - _width_km / 5))
+    SPECS[_region] = {
+        'labels': [
+            (key, 10 if index % 2 == 0 else -135,
+             -18 if index % 2 == 0 else 28)
+            for index, key in enumerate(
+                key for key in _edition['destinations'] if key != 'island')
+        ],
+        'road_refs': (), 'coast_only': True, 'scale': _scale,
     }
 
 # The Dientes circuit starts and finishes in Puerto Williams; one label is

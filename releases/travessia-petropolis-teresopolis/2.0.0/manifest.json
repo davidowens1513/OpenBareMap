@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Travessia Petr\u00f3polis\u2013Teres\u00f3polis, with 10 km of offline topographic coverage on each side of every mapped line. Both mountain shelters are currently closed; Abrigo do A\u00e7u has a structural risk and no staff or support. Check ICMBio access rules and current notices before entering the national park.",
+  "datasets": {
+    "basemap": {
+      "bytes": 3964928,
+      "path": "releases/travessia-petropolis-teresopolis/2.0.0/maps/basemap.mbtiles",
+      "sha256": "a5f34d6eb0fb945f66e940171df58e54c0966322fe3658b855f9fed20f62778f",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "8f3f8ed3b50c43a76fa8a50efca8e30bf1283415cd8f746b383b02e52cbed8ff",
+        "tile_count": 193
+      }
+    },
+    "grid": {
+      "bytes": 81920,
+      "path": "releases/travessia-petropolis-teresopolis/2.0.0/maps/grid.mbtiles",
+      "sha256": "b9dfda3919ffa4a38691c1b29736e36ab975d319784e54ff0526eb1db1124f65",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "64dc17e028557c9cecceaa77f3351db788b31e3f437af2dbb4c32b09595f11ed",
+        "tile_count": 183
+      }
+    },
+    "hillshade": {
+      "bytes": 626688,
+      "path": "releases/travessia-petropolis-teresopolis/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "28b25fac683ee339762ce3759e3743f79df2432d698513c18053db6f541ca2ae",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5b15fa7bfd1afcde31124b9d3890c5d5cdd2c9e95eecbdd70dde0b5681542e5d",
+        "tile_count": 17
+      }
+    },
+    "topography": {
+      "bytes": 6750208,
+      "path": "releases/travessia-petropolis-teresopolis/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "63177c66cf9f584fa4ed9a9411ce3f66f076239caeaf15c9b1e76bfba002e02e",
+      "validation": {
+        "empty_tile_count": 23528,
+        "logical_tiles_sha256": "1865be505bd609071e75f52ff9022d73674efe7a1aa6ef42a8dfadb13c7bf6db",
+        "tile_count": 25228
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2793984,
+    "path": "regions/travessia-petropolis-teresopolis/garmin/dist/OpenBareMap-Travessia-Petropolis-Teresopolis.img",
+    "sha256": "c802fe2af68097db06af8114bb3e857aa852b562ccedbce2a7176dd8fd14a5c3"
+  },
+  "geometryReport": {
+    "path": "build/travessia-petropolis-teresopolis-geometry/geometry-report.json",
+    "sha256": "0ebf3f697299cf9e9e8cb687805b69eece98a03e43559bc0e56258852d41a8df"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5194069,
+    "footprintSHA256": "190f81423dc801573cdef5fe20e53d5e3d15f2a3c7a1a790fa3b9ebaae77beff",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/travessia-petropolis-teresopolis/sudeste-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "28ba3e1138aab7bb7d555fa92729edbfd896fd10c89f7dc5cb3aea613947afb8",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/south-america/brazil/sudeste/sudeste-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 16217516,
+        "path": "regions/travessia-petropolis-teresopolis/android/OpenBareMap-Android.zip",
+        "sha256": "cc8b7cf14e7588783d69dcc3261b803238177a6e74431fc8e17de0772c1d99af"
+      },
+      "checksumsSHA256": "9b053a23354551b3aea38eeb2a313bbb716a9edb04b58004c208271696fe799b",
+      "manifestSHA256": "5ecaf2a3342af62cb6b6c2e8ba5d29281ee86780f69b571a6f7ef0d791e6893b",
+      "path": "regions/travessia-petropolis-teresopolis/android",
+      "validationSHA256": "a2c0c28349e737a721aa13a31169f7c7e1de53f4f3a0045959dad0c8e4f74ff7"
+    },
+    "ios": {
+      "checksumsSHA256": "c43633e287480a39ea1094961f13fe8b327f20961b74220e9065834ee67118a3",
+      "manifestSHA256": "8ed75be91373830cc4e9abeb96fcd46dd943fcbe41f5a7244b6cbbb0c245adf7",
+      "path": "regions/travessia-petropolis-teresopolis/ios",
+      "validationSHA256": "3b8f12e8334784b4a09ce38cab593d02e5111af2d539f055403ad7e800eddf6a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "travessia-petropolis-teresopolis",
+  "styleSHA256": "04bb92cd6a97ed740d8926cdc6c92a699cd76737a5b6bb7f71664487301d026d",
+  "terrainLockSHA256": "844c73021ce4322b08f8261f7d5ca982d620fcca71c12bded73ef6c35f29ac5e",
+  "validation": "validation.json"
+}

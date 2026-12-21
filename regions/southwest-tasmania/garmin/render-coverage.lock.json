@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    145.53178213837262,
+    -43.915145391289904,
+    147.09955072397912,
+    -42.63594993431142
+  ],
+  "contextEnvelope": [
+    145.53178213837262,
+    -43.915145391289904,
+    147.09955072397912,
+    -42.63594993431142
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 146272,
+    "path": "regions/southwest-tasmania/garmin/render-coverage.geojson",
+    "sha256": "4452a41db4a9611bad8502509de5acc603e82d9e93d6e87c1aab0d5d54b4e1dd"
+  },
+  "inputs": [
+    {
+      "path": "regions/southwest-tasmania/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "6affb49a55460dc78436cade8bc151c5fb50860d56088d3595f544d11df2c18a"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "cockle-creek": [
+      146.967,
+      -43.58
+    ],
+    "federation-peak": [
+      146.587,
+      -43.252
+    ],
+    "lake-pedder": [
+      146.134,
+      -42.935
+    ],
+    "melaleuca": [
+      146.157,
+      -43.422
+    ],
+    "mount-anne": [
+      146.424,
+      -42.943
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "southwest-tasmania",
+  "transparentNativeMap": true
+}

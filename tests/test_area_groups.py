@@ -26,10 +26,10 @@ class AreaGroupsTest(unittest.TestCase):
                 ('Caucasus', 13),
                 ('Mediterranean Islands', 22),
                 ('Atlantic Islands', 14),
-            ('Asia & Africa', 46),
-                ('North America', 116),
-            ('South America', 18),
-                ('Oceania', 50),
+            ('Asia & Africa', 47),
+                ('North America', 124),
+            ('South America', 21),
+                ('Oceania', 52),
             ],
         )
         assigned = [region for group in groups for region in group['regions']]

@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    -72.54512480940299,
+    6.0213483376834365,
+    -71.7594473300391,
+    7.00954877711556
+  ],
+  "contextEnvelope": [
+    -72.54512480940299,
+    6.0213483376834365,
+    -71.7594473300391,
+    7.00954877711556
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 76114,
+    "path": "regions/el-cocuy-national-park/garmin/render-coverage.geojson",
+    "sha256": "e77a55bd78298dabd20788bc346c790f46413ad461e70c5f86742015fdf68e2c"
+  },
+  "inputs": [
+    {
+      "path": "regions/el-cocuy-national-park/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "1f597e012c5e5b75c1ce42319c6c14a87317447aea9b76c8ac7ff202e0940e58"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "el-cocuy": [
+      -72.444,
+      6.407
+    ],
+    "guican": [
+      -72.412,
+      6.465
+    ],
+    "laguna-grande": [
+      -72.305,
+      6.401
+    ],
+    "pulpito-del-diablo": [
+      -72.326,
+      6.357
+    ],
+    "ritacuba-blanco": [
+      -72.297,
+      6.495
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "el-cocuy-national-park",
+  "transparentNativeMap": true
+}

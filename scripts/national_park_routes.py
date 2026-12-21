@@ -92,6 +92,7 @@ ROUTE_NATIONAL_PARKS = {
 
     # South America.
     'torres-del-paine-treks': ('Torres del Paine National Park',),
+    'travessia-petropolis-teresopolis': ('Serra dos Órgãos National Park',),
 
     # North America.
     'appalachian-trail': (
@@ -128,10 +129,12 @@ ROUTE_NATIONAL_PARKS = {
         'Klondike Gold Rush National Historical Park',
         'Chilkoot Trail National Historic Site',
     ),
+    'benton-mackaye-trail': ('Great Smoky Mountains National Park',),
     'jirisan-dulle-gil': ('Jirisan National Park',),
 
     # Africa.
     'otter-trail': ('Garden Route National Park',),
+    'fish-river-canyon-trail': ('/Ai-/Ais-Richtersveld Transfrontier Park',),
 
     # Oceania.
     'bibbulmun-track': (
@@ -172,6 +175,7 @@ ROUTE_NATIONAL_PARKS = {
     'kepler-track': ('Fiordland National Park',),
     'rakiura-track': ('Rakiura National Park',),
     'hump-ridge-track': ('Fiordland National Park',),
+    'south-coast-track': ('Southwest National Park',),
 
     # Existing single-edition route cards in the Oceania park group.
     'abel-tasman-coast-track': ('Abel Tasman National Park',),
@@ -183,6 +187,9 @@ ROUTE_NATIONAL_PARKS = {
 SECTION_NATIONAL_PARKS = {
     'torres-del-paine-w-trek': ('Torres del Paine National Park',),
     'torres-del-paine-o-circuit': ('Torres del Paine National Park',),
+    'benton-mackaye-trail-2-tellico-river-big-creek': (
+        'Great Smoky Mountains National Park',
+    ),
     'skaneleden-3-as-till-as': ('Söderåsen National Park',),
     'skaneleden-4-osterlen': ('Stenshuvud National Park',),
     'wales-coast-path-1-chester-caernarfon': ('Eryri National Park',),

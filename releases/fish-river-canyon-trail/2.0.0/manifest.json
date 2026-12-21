@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Fish River Canyon Trail, with 10 km of offline topographic coverage on each side of every mapped line. The hiking season, booking rules, group minimum, fitness certificate and river conditions are controlled by Namibia Wildlife Resorts and MEFT. Confirm that the trail is open before travel; there are very limited exits.",
+  "datasets": {
+    "basemap": {
+      "bytes": 409600,
+      "path": "releases/fish-river-canyon-trail/2.0.0/maps/basemap.mbtiles",
+      "sha256": "22c71238338c72aa2357100d39d76928c3589c1523767dcedef986b4a90a2135",
+      "validation": {
+        "empty_tile_count": 6,
+        "logical_tiles_sha256": "a422842d4d71be5f6ea9d2c8a047af1e348095126f4b2bb0fd7158751a70f49b",
+        "tile_count": 356
+      }
+    },
+    "grid": {
+      "bytes": 180224,
+      "path": "releases/fish-river-canyon-trail/2.0.0/maps/grid.mbtiles",
+      "sha256": "fb9b4d03d3574fcbd2e3284c704d0c8128d08596f9039355a1ec3d85429cdc3c",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "085b5c6d5d1c150ebd7253e60e0cf7f1f0542c4694508fb1cfd55d3055cd9677",
+        "tile_count": 437
+      }
+    },
+    "hillshade": {
+      "bytes": 1331200,
+      "path": "releases/fish-river-canyon-trail/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d1d21de3600d79f97c5e5ddcaf902a2b094ea22aa58709c44d9541d14eda4135",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "46fed6d33d1dffa9eb3558defd18577b21cbf429b78dbfee11578bbbd82a7d48",
+        "tile_count": 49
+      }
+    },
+    "topography": {
+      "bytes": 9211904,
+      "path": "releases/fish-river-canyon-trail/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7bc1d5e7683dfc0ecfd5674e92790ed768a6d33d5e985bf2c083115c64061993",
+      "validation": {
+        "empty_tile_count": 32759,
+        "logical_tiles_sha256": "9c4f0d3185f1465c453188cc5fb81cede4d4afe488c52786032bb34e4b70acdd",
+        "tile_count": 35457
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 2911232,
+    "path": "regions/fish-river-canyon-trail/garmin/dist/OpenBareMap-Fish-River-Canyon-Trail.img",
+    "sha256": "43c136358182b11bbd7ff7ebec4bd1177b73b45a777d70cfc24bea3d5b6f7afb"
+  },
+  "geometryReport": {
+    "path": "build/fish-river-canyon-trail-geometry/geometry-report.json",
+    "sha256": "4c6ebe37913ebebfc0a0584efed3eb33ccd01cf73e08219e933820bcd30081f9"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 139782,
+    "footprintSHA256": "1d51f42673747de6f8d39a23035a6e82dbe5ef312aadcc3ac4cc08c520336fb9",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/fish-river-canyon-trail/namibia-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "500d842f93cc15cde862a1dc5b2fca1a35fa7db60b4f7d5b562b12384448c088",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/africa/namibia/namibia-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 15658932,
+        "path": "regions/fish-river-canyon-trail/android/OpenBareMap-Android.zip",
+        "sha256": "1187a6ba97b8e0e491f7f1f0a3939c5f588275e8c450b0293b3434ee167ea7f6"
+      },
+      "checksumsSHA256": "67fbe9b5ecf3d00baf6d9aa211b07d07d84ac2725aaacfb08b3222ed3a13f07f",
+      "manifestSHA256": "4f46ec7365ef6ffb429ab967b37ef8ce71ad8a79fbc7764b9d5d8c5ff4ccfa30",
+      "path": "regions/fish-river-canyon-trail/android",
+      "validationSHA256": "9a0efe0924cde056986b33a1faa25725858794ddbecf968c2eaa97e8d77a6a3f"
+    },
+    "ios": {
+      "checksumsSHA256": "fcecbe8e7817c9adf946b720d8ca56b97156cbbd445c181aa7061b83ac2fae83",
+      "manifestSHA256": "b5c1e74685bc5dfc703f5f4ffd76bc241188e5cf64bfc6afa2f4fcc7062352a0",
+      "path": "regions/fish-river-canyon-trail/ios",
+      "validationSHA256": "023f3bd18e1bf8cd52148815784e8ce4cdf0ad01effc6dbd09f19e5b24323517"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "fish-river-canyon-trail",
+  "styleSHA256": "9ad20fa8b4cf525ee86d09d141d203c4fda32927da1625f3a32f419566f11baa",
+  "terrainLockSHA256": "de34a3d4a49a3eee2db6b29d9b240aed5d7bdf29fd66c23ffb21b624530a1d58",
+  "validation": "validation.json"
+}

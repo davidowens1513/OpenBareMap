@@ -183,6 +183,8 @@ LONG_DISTANCE_WALKS = (
         set_entry('north-country-trail'),
         set_entry('superior-hiking-trail'),
         set_entry('international-appalachian-trail'),
+        set_entry('benton-mackaye-trail'),
+        set_entry('mountains-to-sea-trail'),
         item('sunshine-coast-trail'),
         item('chilkoot-trail'),
         item('camino-del-mayab'),
@@ -264,6 +266,7 @@ LONG_DISTANCE_WALKS = (
         item('rakiura-stewart-island'),
         item('queen-charlotte-track'),
         item('great-north-walk'),
+        item('south-coast-track'),
     )),
     ('Global additions', (
         item('otter-trail'),
@@ -273,6 +276,8 @@ LONG_DISTANCE_WALKS = (
         item('choquequirao-trek'),
         item('ausangate-circuit'),
         set_entry('torres-del-paine-treks'),
+        item('travessia-petropolis-teresopolis'),
+        item('fish-river-canyon-trail'),
     )),
 )
 
@@ -342,6 +347,7 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
 
     # South America.
     park_set('torres-del-paine-treks'),
+    park_item('travessia-petropolis-teresopolis'),
 
     # North America.
     park_set('appalachian-trail'),
@@ -352,6 +358,7 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_set('great-divide-trail'),
     park_set('north-country-trail'),
     park_set('international-appalachian-trail'),
+    park_set('benton-mackaye-trail'),
     park_item('chilkoot-trail'),
 
     # Asia.
@@ -359,6 +366,7 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
 
     # Africa.
     park_item('otter-trail'),
+    park_item('fish-river-canyon-trail'),
 
     # Oceania.
     park_set('bibbulmun-track'),
@@ -375,6 +383,7 @@ SUBSTANTIAL_NATIONAL_PARK_ROUTES = (
     park_item('kepler-track'),
     park_item('rakiura-track'),
     park_item('hump-ridge-track'),
+    park_item('south-coast-track'),
 )
 
 
@@ -400,7 +409,8 @@ NATIONAL_PARKS = (
     ('Latin America', tuple(item(region) for region in (
         'patagonia-torres-del-paine', 'patagonia-el-chalten',
         'cotopaxi-quilotoa', 'cordillera-blanca', 'cerro-castillo',
-        'chapada-diamantina',
+        'chapada-diamantina', 'serra-dos-orgaos',
+        'el-cocuy-national-park',
     ))),
     ('Africa & Asia', tuple(item(region) for region in (
         'high-atlas-toubkal', 'kilimanjaro', 'cape-peninsula', 'mount-kenya',
@@ -415,6 +425,7 @@ NATIONAL_PARKS = (
         'tongariro', 'abel-tasman-coast-track', 'blue-mountains',
         'larapinta-trail', 'grampians-gariwerd', 'heaphy-northwest-kahurangi',
         'paparoa-track', 'rakiura-stewart-island',
+        'southwest-tasmania',
     ))),
     ('Routes with substantial national park coverage',
      SUBSTANTIAL_NATIONAL_PARK_ROUTES),

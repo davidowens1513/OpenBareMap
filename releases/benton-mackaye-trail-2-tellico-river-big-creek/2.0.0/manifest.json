@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Benton MacKaye Trail 2/2 Tellico River\u2013Big Creek, with 10 km of offline topographic coverage on each side of every mapped line. This is a remote backcountry route. Great Smoky Mountains National Park requires permits and advance reservations for backcountry camping; current BMTA and land-manager closures and conditions take precedence.",
+  "datasets": {
+    "basemap": {
+      "bytes": 10665984,
+      "path": "releases/benton-mackaye-trail-2-tellico-river-big-creek/2.0.0/maps/basemap.mbtiles",
+      "sha256": "e014c89cac44f2ae39ff181275c506012ee3f5319a3b681d2e917d3163be6e79",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "f89610bf1378de9c28e50f3ee7515d8745c8daf3ff16cb9a9082f50877d98c30",
+        "tile_count": 1194
+      }
+    },
+    "grid": {
+      "bytes": 438272,
+      "path": "releases/benton-mackaye-trail-2-tellico-river-big-creek/2.0.0/maps/grid.mbtiles",
+      "sha256": "a44ebff5e8601132adfc5520e7196bd9e79c226317a058f1346f85e6bc2f8bd5",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "59b5369fc34facbbb073034831512ad98900c83e1878116928fc34af6154c3b3",
+        "tile_count": 1162
+      }
+    },
+    "hillshade": {
+      "bytes": 3874816,
+      "path": "releases/benton-mackaye-trail-2-tellico-river-big-creek/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "d7c12b2aa2497ebc433848b2cfaa30b65bce9aa8eabeecb2d607664ad1c0da5a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "bba5a5996a9dead42969f677a1995fe5c8f289b2f3487c268ff56f4567f30434",
+        "tile_count": 110
+      }
+    },
+    "topography": {
+      "bytes": 28393472,
+      "path": "releases/benton-mackaye-trail-2-tellico-river-big-creek/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "26db1c139df93d106a0d513d75ad583dd469ab92bcfb4edcb2a7a22338774641",
+      "validation": {
+        "empty_tile_count": 46920,
+        "logical_tiles_sha256": "8e54fb214eaebccbf6b787f199035e23d6d39e7a9d6bdba6246cd876ab73b429",
+        "tile_count": 51411
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 11261952,
+    "path": "regions/benton-mackaye-trail-2-tellico-river-big-creek/garmin/dist/OpenBareMap-Benton-Mackaye-Trail-2-Tellico-River-Big-Creek.img",
+    "sha256": "7a4c0b28363b1c116915a55dc2929ace14676d3dd26d09fa2794c8fed832803b"
+  },
+  "geometryReport": {
+    "path": "build/benton-mackaye-trail-2-tellico-river-big-creek-geometry/geometry-report.json",
+    "sha256": "4c59c1e13f415d83506963025ff15afbd353a1e6ab9e8c4087429fd4d0ffb273"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7653732,
+    "footprintSHA256": "273c5c2f9939deacedb05715cb6666321dc0625c24b9a5a3abe06e8c10ff31a0",
+    "operation": "Complete-feature footprint extraction followed by libosmium merge",
+    "path": "data/regions/benton-mackaye-trail-2-tellico-river-big-creek/benton-mackaye-trail-2-tellico-river-big-creek-261220.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "01835dab6831ea915fbdff8dfc253237027bfaa49e4c1d688135e9af540aa810",
+    "snapshot_date": "2026-12-20",
+    "url": null
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 48744380,
+        "path": "regions/benton-mackaye-trail-2-tellico-river-big-creek/android/OpenBareMap-Android.zip",
+        "sha256": "7a6e2cffb0e82fae4ecd894f627a9c16c0679d8833a17801483964950c01c4b9"
+      },
+      "checksumsSHA256": "539c825f8031fc8373d779312bb3a4da6025b8dcf5c0fdb90b0189e659cd65b9",
+      "manifestSHA256": "c37a843039ca4f7db4c20fd4042f9de8128a064d00baaf6c5571188880292698",
+      "path": "regions/benton-mackaye-trail-2-tellico-river-big-creek/android",
+      "validationSHA256": "2adceec2236b95abcd5cfa37948b1ee7b31690a0ff126581010e3fe3325a1c24"
+    },
+    "ios": {
+      "checksumsSHA256": "dfe51b62d79c72ea5f22fc25311e7bc73ca5a27ed1697bc8ec326af2bce39624",
+      "manifestSHA256": "403a8eac9b3d3aa48e804b0a7bf6acda68b18a8791a96fe8e3c5c7653e0de321",
+      "path": "regions/benton-mackaye-trail-2-tellico-river-big-creek/ios",
+      "validationSHA256": "9af64fccb8a0772a071420c26d282352f53a14fb80d56c77e988659bd0b7cc55"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "benton-mackaye-trail-2-tellico-river-big-creek",
+  "styleSHA256": "3786cadf8db33b29ded2521a29a9336c53898c02095b471826702bf29fd13003",
+  "terrainLockSHA256": "cd39e56ef74d1804b2f5c07b85c1434f70d6efc577f646bf9b9d191e427ff554",
+  "validation": "validation.json"
+}

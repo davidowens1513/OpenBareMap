@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    146.03354634857104,
+    -43.70137016517798,
+    147.0439714386423,
+    -43.330565266056325
+  ],
+  "contextEnvelope": [
+    146.03354634857104,
+    -43.70137016517798,
+    147.0439714386423,
+    -43.330565266056325
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 32254,
+    "path": "regions/south-coast-track/garmin/render-coverage.geojson",
+    "sha256": "443eeb92d966fcbb80da2ac1e6a0c2a5b46ff95c6b466d6c9a0c4258404d8641"
+  },
+  "inputs": [
+    {
+      "path": "regions/south-coast-track/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "c61a55002518340d6459f325b321488086e5af00afb779333f6818515607ed32"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      146.920134,
+      -43.57022499999999
+    ],
+    "start": [
+      146.157045,
+      -43.42168999999999
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "south-coast-track",
+  "transparentNativeMap": true
+}

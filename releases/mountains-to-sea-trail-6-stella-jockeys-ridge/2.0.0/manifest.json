@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Mountains-to-Sea Trail 6/6 Stella\u2013Jockey\u2019s Ridge, with 10 km of offline topographic coverage on each side of every mapped line. The highlighted line is the official current hiking route, including road walks and long-term temporary links. Access spurs, short-term detours, alternates and the Neuse River paddle route are excluded. Check live trail updates because the route changes as new trail opens.",
+  "datasets": {
+    "basemap": {
+      "bytes": 15888384,
+      "path": "releases/mountains-to-sea-trail-6-stella-jockeys-ridge/2.0.0/maps/basemap.mbtiles",
+      "sha256": "0545e8b5a0cf1fdde9e970d292ccbf2733dfe89fb59fc71004d320e4186f38b3",
+      "validation": {
+        "empty_tile_count": 174,
+        "logical_tiles_sha256": "598d2acc0098aa98a9063764080ce2e8458131b21cdd1f32f0444cbf1027a3f2",
+        "tile_count": 2059
+      }
+    },
+    "grid": {
+      "bytes": 815104,
+      "path": "releases/mountains-to-sea-trail-6-stella-jockeys-ridge/2.0.0/maps/grid.mbtiles",
+      "sha256": "72f288323b09d86e38b6af65dec3d6e0bf9a53ccbeb6c459e0337f6431d2488b",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "465773f16a09851abbe18ef63e04a31dc3fcdd14b824af5be0f7e447507b4c5c",
+        "tile_count": 2249
+      }
+    },
+    "hillshade": {
+      "bytes": 2011136,
+      "path": "releases/mountains-to-sea-trail-6-stella-jockeys-ridge/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "3299046a83d17efd6a77ab7bfe2a0aab171b4bd6a3e7bb0e0d471d1bd0be6790",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "b42f5be767c2c528cdc5cc754e341dd327eb02564ced827846164ef71702f52e",
+        "tile_count": 215
+      }
+    },
+    "topography": {
+      "bytes": 7430144,
+      "path": "releases/mountains-to-sea-trail-6-stella-jockeys-ridge/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c969f1574569f60654011e4401aaacfd3381e43b45f95e7b6b22c5f278d31afa",
+      "validation": {
+        "empty_tile_count": 41059,
+        "logical_tiles_sha256": "920f992658872eb0579e14506e5a8979e1e904a82c96d81267e09d2d91df73d2",
+        "tile_count": 44289
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 8483840,
+    "path": "regions/mountains-to-sea-trail-6-stella-jockeys-ridge/garmin/dist/OpenBareMap-Mountains-To-Sea-Trail-6-Stella-Jockeys-Ridge.img",
+    "sha256": "bcf441266c378f5eac06eee40bb11f6034329e3ae13414d7ed9460f5cb2e88bb"
+  },
+  "geometryReport": {
+    "path": "build/mountains-to-sea-trail-6-stella-jockeys-ridge-geometry/geometry-report.json",
+    "sha256": "92a9514e146d6182807e531228c6102e33f855f220cf35e42ac42d2bea2a6c24"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 11860540,
+    "footprintSHA256": "5211bf401420e6e61d51c9768b977b0989c68d4efd9eec5801a70285d19d8b6e",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/mountains-to-sea-trail-6-stella-jockeys-ridge/north-carolina-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "da412e34542c9e3f76005a8b603be1eb3c3af2ac74712363ed78aaa57e252acf",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/north-carolina/north-carolina-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 34744922,
+        "path": "regions/mountains-to-sea-trail-6-stella-jockeys-ridge/android/OpenBareMap-Android.zip",
+        "sha256": "1a7aed6143b11c9c52f31f0572987d57afe8b0924fd0297b81e7ce9b60b0b95b"
+      },
+      "checksumsSHA256": "e5c3bb8ce0e6a1a80f7bc2e178cb211b3776e08708c7af4a7168747b2a634627",
+      "manifestSHA256": "b1192c4cd0d936417246064ae22fbd4b2e686b203fa9d00d39fd09457f2cabc7",
+      "path": "regions/mountains-to-sea-trail-6-stella-jockeys-ridge/android",
+      "validationSHA256": "7b9c981b67588c200ff5ec97e8dd9c3299fbc969cc722af789b6d46befad20a6"
+    },
+    "ios": {
+      "checksumsSHA256": "08ce7d3fac7217973c60f8c2c5cb16d70af4bc373e8700f1e9bd71d6fec8b453",
+      "manifestSHA256": "fc17914fdeee3e94302bd18619af4da1c1286368e9444f9be235be45a0a20039",
+      "path": "regions/mountains-to-sea-trail-6-stella-jockeys-ridge/ios",
+      "validationSHA256": "1a910300e95a4202160ed1f435a520e826b98accdaf05cbb2ca71e8248e27baa"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "mountains-to-sea-trail-6-stella-jockeys-ridge",
+  "styleSHA256": "b6da47892fbf54268079293d468834d18e0076d90d5496ef156cb2cec4d3cfc1",
+  "terrainLockSHA256": "b5ce4d21e15e778e13199eedfa47bb8f524b9c671c77760e532ee693c01be97a",
+  "validation": "validation.json"
+}

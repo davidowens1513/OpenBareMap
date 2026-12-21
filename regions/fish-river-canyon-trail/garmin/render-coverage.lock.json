@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    17.388640079901837,
+    -28.006373860570683,
+    17.721089056942525,
+    -27.487606015151563
+  ],
+  "contextEnvelope": [
+    17.388640079901837,
+    -28.006373860570683,
+    17.721089056942525,
+    -27.487606015151563
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 19828,
+    "path": "regions/fish-river-canyon-trail/garmin/render-coverage.geojson",
+    "sha256": "d93034e3a57bb033af003183170b37dd45dd71ce82238b56b87aa916a6fdd05d"
+  },
+  "inputs": [
+    {
+      "path": "regions/fish-river-canyon-trail/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "1d51f42673747de6f8d39a23035a6e82dbe5ef312aadcc3ac4cc08c520336fb9"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      17.5860461,
+      -27.816951799999995
+    ],
+    "start": [
+      17.6114424,
+      -27.632774
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "fish-river-canyon-trail",
+  "transparentNativeMap": true
+}

@@ -1,0 +1,41 @@
+{
+  "bounds": [
+    -43.19135296716017,
+    -22.57721397659814,
+    -42.904136054046646,
+    -22.35664944628916
+  ],
+  "contextEnvelope": [
+    -43.19135296716017,
+    -22.57721397659814,
+    -42.904136054046646,
+    -22.35664944628916
+  ],
+  "drawPriority": 25,
+  "format": "openbaremap-garmin-render-footprint-v1",
+  "geometry": {
+    "bytes": 11051,
+    "path": "regions/travessia-petropolis-teresopolis/garmin/render-coverage.geojson",
+    "sha256": "11db4700e646a16d00ccc41629dd52c717a8d036f7bf3139703afe34c5356a4f"
+  },
+  "inputs": [
+    {
+      "path": "regions/travessia-petropolis-teresopolis/coverage.geojson",
+      "purpose": "Exact regional footprint for drawing the native map background",
+      "sha256": "190f81423dc801573cdef5fe20e53d5e3d15f2a3c7a1a790fa3b9ebaae77beff"
+    }
+  ],
+  "knownDestinationsCovered": {
+    "finish": [
+      -43.0012433,
+      -22.45162629999999
+    ],
+    "start": [
+      -43.0928997,
+      -22.462728700000003
+    ]
+  },
+  "purpose": "Rectangular Garmin tiles may overlap other countries. Do not fill their padding with sea, land or land-cover polygons.",
+  "region": "travessia-petropolis-teresopolis",
+  "transparentNativeMap": true
+}

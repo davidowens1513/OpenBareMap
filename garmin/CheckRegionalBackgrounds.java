@@ -34,7 +34,12 @@ public class CheckRegionalBackgrounds {
    ||args[0].startsWith("international-appalachian-trail-");
   boolean worldwideWave=args[0].startsWith("jirisan-dulle-gil-")||Set.of(
    "sunshine-coast-trail","chilkoot-trail","camino-del-mayab").contains(args[0]);
-  double[][] excluded=(roadmap||nextProgramme||nextWave||acatenango||northAmericanWave||worldwideWave)?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
+  boolean nextWorldwideWave=args[0].startsWith("benton-mackaye-trail-")
+   ||args[0].startsWith("mountains-to-sea-trail-")||Set.of(
+    "south-coast-track","travessia-petropolis-teresopolis",
+    "fish-river-canyon-trail","southwest-tasmania","serra-dos-orgaos",
+    "el-cocuy-national-park").contains(args[0]);
+  double[][] excluded=(roadmap||nextProgramme||nextWave||acatenango||northAmericanWave||worldwideWave||nextWorldwideWave)?new double[][]{{-6,52},{32,52},{15,35}}:switch(args[0]) {
    case "england-wales" -> new double[][]{{-6.2603,53.3493},{-5.93,54.60}};
    case "ireland" -> new double[][]{{-5.606,55.426},{-3.179,51.482},{-3.188,55.953}};
    case "scotland" -> new double[][]{{-5.93,54.60},{-6.2603,53.3493},{-.128,51.507}};

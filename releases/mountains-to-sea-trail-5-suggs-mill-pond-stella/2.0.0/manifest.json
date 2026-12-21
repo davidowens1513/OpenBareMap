@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Mountains-to-Sea Trail 5/6 Suggs Mill Pond\u2013Stella, with 10 km of offline topographic coverage on each side of every mapped line. The highlighted line is the official current hiking route, including road walks and long-term temporary links. Access spurs, short-term detours, alternates and the Neuse River paddle route are excluded. Check live trail updates because the route changes as new trail opens.",
+  "datasets": {
+    "basemap": {
+      "bytes": 18481152,
+      "path": "releases/mountains-to-sea-trail-5-suggs-mill-pond-stella/2.0.0/maps/basemap.mbtiles",
+      "sha256": "ac241f8a5f5a99ffdc1e5a0caba28007f44621cc04d9759574600c8afd961ad8",
+      "validation": {
+        "empty_tile_count": 60,
+        "logical_tiles_sha256": "c7d709586088b455e0f3e03f233861b63d5b63ebc6aac062cbc1b581baa852f1",
+        "tile_count": 2102
+      }
+    },
+    "grid": {
+      "bytes": 786432,
+      "path": "releases/mountains-to-sea-trail-5-suggs-mill-pond-stella/2.0.0/maps/grid.mbtiles",
+      "sha256": "58d6c9f7b37ba97ba671cff8fc8e2655deeb386fb48260f613cfcd95b7c8f99a",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "d48b491af029070f6d4486c710186ad2ed9aef5ca77ac701e71765fa02644439",
+        "tile_count": 2061
+      }
+    },
+    "hillshade": {
+      "bytes": 4714496,
+      "path": "releases/mountains-to-sea-trail-5-suggs-mill-pond-stella/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "14322e47c2b60f0d8ab4300be414c963520206f1de33e56879ded05ad7848cb6",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "008c39ad320c7dfac78fc07f6e4e650d4be314537db284f718e696b5ac12b754",
+        "tile_count": 184
+      }
+    },
+    "topography": {
+      "bytes": 9412608,
+      "path": "releases/mountains-to-sea-trail-5-suggs-mill-pond-stella/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "7d36da6f0f4ce522c9ae7e1288a99c72f2882fc5968769f07aa901dba3ed4417",
+      "validation": {
+        "empty_tile_count": 26199,
+        "logical_tiles_sha256": "240c2adc609164af2324f04c0ad043eb89821bc6ec78a86320a55c1c5d9aad40",
+        "tile_count": 29657
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 12535808,
+    "path": "regions/mountains-to-sea-trail-5-suggs-mill-pond-stella/garmin/dist/OpenBareMap-Mountains-To-Sea-Trail-5-Suggs-Mill-Pond-Stella.img",
+    "sha256": "38be6ab436a800c1b64e8a7bcf03851773f39808e01781f0fcff4b4fd0ff9e12"
+  },
+  "geometryReport": {
+    "path": "build/mountains-to-sea-trail-5-suggs-mill-pond-stella-geometry/geometry-report.json",
+    "sha256": "b66ced81a2174fece8a7bda40289b590788cefc37821d8a4795c9d6630784110"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 12416483,
+    "footprintSHA256": "477b425071185810609176c038f19deccaa9a8d7d48d10737156d7973c79b970",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/mountains-to-sea-trail-5-suggs-mill-pond-stella/north-carolina-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "08956a0077ea4295c7a784b2d2aedc75e4dcbeb864df5817089bc6c7aed2589c",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/north-america/us/north-carolina/north-carolina-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 39213688,
+        "path": "regions/mountains-to-sea-trail-5-suggs-mill-pond-stella/android/OpenBareMap-Android.zip",
+        "sha256": "941d6c4da3bce3626f1cbb5135bb77425586f2eaaea6b2ba9055b22d41a32218"
+      },
+      "checksumsSHA256": "dc43e64a816be24f9bb77f01433f4fa41827b27ffb30448af0dd4122ba45951d",
+      "manifestSHA256": "0446f3c62056b89421fb81c32d5b85b668de01a5cf0fd01b65f604c63921b16d",
+      "path": "regions/mountains-to-sea-trail-5-suggs-mill-pond-stella/android",
+      "validationSHA256": "627e3aafb93f8811ea5941b42f693afb1ba4e240603cda6a065438b84e35a913"
+    },
+    "ios": {
+      "checksumsSHA256": "25827725756910a48f2a53089639a5d2633373e4813104b993d08accdbd5fb7d",
+      "manifestSHA256": "52c7556893ced941b312c1d4982917a4210e8418269dbed9218b96ed5e129803",
+      "path": "regions/mountains-to-sea-trail-5-suggs-mill-pond-stella/ios",
+      "validationSHA256": "4cd648a9e4493a0cd4320f5b848df1f86633960fd122e6475d689c3201d5a189"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "mountains-to-sea-trail-5-suggs-mill-pond-stella",
+  "styleSHA256": "07d5a212cce54bfecab568cd180750f96304d89c7ddb1c6091f4995fae57923f",
+  "terrainLockSHA256": "d9f4a979508b8ebc48309c853020b3e379ed648a6873d293b04260ab58bff24e",
+  "validation": "validation.json"
+}

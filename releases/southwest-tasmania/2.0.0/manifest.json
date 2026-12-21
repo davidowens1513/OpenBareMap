@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "Southwest National Park and its principal wilderness walking country, including the complete South Coast Track, Lake Pedder, Mount Anne and Federation Peak. Remote tracks, unbridged rivers and rapidly changing weather make current Tasmania Parks and Wildlife Service advice essential.",
+  "datasets": {
+    "basemap": {
+      "bytes": 13033472,
+      "path": "releases/southwest-tasmania/2.0.0/maps/basemap.mbtiles",
+      "sha256": "b60d9776219a1e28529af195774e885ec2aa10df4a8614eb9030312aa1f9170d",
+      "validation": {
+        "empty_tile_count": 319,
+        "logical_tiles_sha256": "c6eb9518cf9bc9d600fc3e241d119a05e0e3925b872220804803f29de5727aeb",
+        "tile_count": 5861
+      }
+    },
+    "grid": {
+      "bytes": 2703360,
+      "path": "releases/southwest-tasmania/2.0.0/maps/grid.mbtiles",
+      "sha256": "f3fca4901d6a824515c972eab219d338448f463ba0c8464c022285487b9fe158",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "983c4ea18c9579399ef1d4b47da80eb6b598a41d8655c8a72467ff532b15ff0e",
+        "tile_count": 7894
+      }
+    },
+    "hillshade": {
+      "bytes": 14581760,
+      "path": "releases/southwest-tasmania/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "f16b7a326919188f9a972dd2c53e997b45821d458a132e44ae651e895eb78e81",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "17de96612bf8b8e1e1c4ce84c1083794e30cc77b4dacc74765094ae9193e4de8",
+        "tile_count": 380
+      }
+    },
+    "topography": {
+      "bytes": 68280320,
+      "path": "releases/southwest-tasmania/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "c3d3f739bddd9dba53afc1e7d18839ec6e84f74b3ebf49e7349afebeab315ca8",
+      "validation": {
+        "empty_tile_count": 22715,
+        "logical_tiles_sha256": "8a93dc0014cbac48a397aed8083b70bfe5111b1c89072c3914338306c84a27fa",
+        "tile_count": 29140
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 24993792,
+    "path": "regions/southwest-tasmania/garmin/dist/OpenBareMap-Southwest-Tasmania.img",
+    "sha256": "27d21cc2af7570bb120bca733b0fd8128f4c6f57531a5f6f35a999be29939250"
+  },
+  "geometryReport": {
+    "path": "build/southwest-tasmania-geometry/geometry-report.json",
+    "sha256": "593db2858380eb79512e3587b42408441d51baf2dfa9c2d8b659b760a0edfd51"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 7530950,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/southwest-tasmania/tasmania-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "7a56eb1f1c082f802f33a78936702280b04b3ff319fb04d3caee9dd0b7892a3d",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/tasmania/tasmania-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 124917358,
+        "path": "regions/southwest-tasmania/android/OpenBareMap-Android.zip",
+        "sha256": "7b2c3de432b0fa26e647c1abeb72515b63ced89ee92fed4b4f609713a9cc4803"
+      },
+      "checksumsSHA256": "66eb207517db6432be5641d190e263560c5837893752bcdb69029361f055ff7a",
+      "manifestSHA256": "65bfe08ab9cdbe57595d7d841ad420e2fce54526858d32af0e310487d11246fe",
+      "path": "regions/southwest-tasmania/android",
+      "validationSHA256": "fabbeedf140f1cfe3204d3ca90e2d00092d031926d46ab8a8a9762bdcb10be2c"
+    },
+    "ios": {
+      "checksumsSHA256": "46f9e8fcb9652d1209670547a489d112ac430574f7d3f465eff6dd6afede8d8a",
+      "manifestSHA256": "358a107c10a0bbe1520f15a84a136e0d51f6d1a773244b59ee81634c73b8679b",
+      "path": "regions/southwest-tasmania/ios",
+      "validationSHA256": "436928e68eb17be55f7a24bf76b8267ace25bfff7d65cfbb556dec6e28dbb15e"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "southwest-tasmania",
+  "styleSHA256": "4e9a2de131e3c9ad6db304b92d9f75e00b9638731fbcf0fa276a8c8ceea63085",
+  "terrainLockSHA256": "81f1617401c13cc3a9210840e40945f5cfa2a54bb3fa750db1a99a299a77e40b",
+  "validation": "validation.json"
+}

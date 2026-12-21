@@ -73,8 +73,8 @@ class ExplorePagesTest(unittest.TestCase):
     def test_long_distance_walks_have_dedicated_route_outlines(self):
         topic = TOPICS['long-distance-walks']
         entries = [entry for _heading, group in topic['groups'] for entry in group]
-        self.assertEqual(len(entries), 177)
-        self.assertEqual(sum(len(entry['regions']) for entry in entries), 416)
+        self.assertEqual(len(entries), 182)
+        self.assertEqual(sum(len(entry['regions']) for entry in entries), 427)
         self.assertLessEqual(set(UK_IRELAND_NEXT_TRAILS),
                              topic_region_ids(topic))
         self.assertLessEqual(set(UK_IRELAND_ROUTE_EXPANSION),
@@ -164,7 +164,7 @@ class ExplorePagesTest(unittest.TestCase):
                        'pekoe-trail-1-hantana-udaweriya'):
             self.assertNotIn(f'href="/maps/{region}/"', parks)
         linked = set(re.findall(r'href="/maps/([a-z0-9-]+)/"', parks))
-        self.assertEqual(len(linked), 78)
+        self.assertEqual(len(linked), 84)
 
     def test_national_park_route_cards_name_the_parks_the_route_crosses(self):
         entries = {

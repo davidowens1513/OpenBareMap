@@ -1,0 +1,108 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "South Coast Track, with 10 km of offline topographic coverage on each side of every mapped line. This remote Grade 4 route has unbridged river crossings, including a boat crossing, and typically takes 6\u20138 days. Check Tasmania Parks and Wildlife Service conditions, pass requirements and current safety advice.",
+  "datasets": {
+    "basemap": {
+      "bytes": 1941504,
+      "path": "releases/south-coast-track/2.0.0/maps/basemap.mbtiles",
+      "sha256": "13dcaedee892d4365bb9862ecfe2fc1467cab72c8eaf6b4904d3cc10a844f15f",
+      "validation": {
+        "empty_tile_count": 115,
+        "logical_tiles_sha256": "b103a4f4da38add57c847bb49cbc2a864dbae1abcb1881f46fcedba456a51129",
+        "tile_count": 797
+      }
+    },
+    "grid": {
+      "bytes": 311296,
+      "path": "releases/south-coast-track/2.0.0/maps/grid.mbtiles",
+      "sha256": "d9515e3a723779c58aa1f461b253abae7aba11cf2707813a57e8a454ccb1cb9e",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "10e58eef2e62b86113ab0a8324169f48729d7054c861cf0eacc13c42ba6c3371",
+        "tile_count": 890
+      }
+    },
+    "hillshade": {
+      "bytes": 1601536,
+      "path": "releases/south-coast-track/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "4991412fc03dad6802c4539db41f386abf41308bae6bf3c069240d8685fd905d",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "0bc21ddabe9f5f3006ba609ec145d68c8b9751f9c4fb472ab46f08fc7be831c4",
+        "tile_count": 88
+      }
+    },
+    "topography": {
+      "bytes": 8761344,
+      "path": "releases/south-coast-track/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "cc39f77d6df8f4ffbcefb252eaff19d4e9f7a73c30475defed97622dd98e2dd2",
+      "validation": {
+        "empty_tile_count": 14333,
+        "logical_tiles_sha256": "03c181b52df4f720728cb0a78836c7aee118c5ca8b04e78dd8a81c97cb06afc3",
+        "tile_count": 15920
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 3416576,
+    "path": "regions/south-coast-track/garmin/dist/OpenBareMap-South-Coast-Track.img",
+    "sha256": "c336dba3b77b0c753027185a72a8b2d5bfd6b8ee4a51ae87e2e650bd4daacadf"
+  },
+  "geometryReport": {
+    "path": "build/south-coast-track-geometry/geometry-report.json",
+    "sha256": "facdc8aed45a4d788832213fba27b01ac4b72933f789d246a7f139b52a766915"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 3385350,
+    "footprintSHA256": "c61a55002518340d6459f325b321488086e5af00afb779333f6818515607ed32",
+    "operation": "Complete-feature footprint extraction",
+    "path": "data/regions/south-coast-track/tasmania-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "b6847d1854bc1bc391bc4384d1787212ca43bb72fdc4a73f0b1285ef86e3fa16",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/australia-oceania/australia/tasmania/tasmania-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 18098469,
+        "path": "regions/south-coast-track/android/OpenBareMap-Android.zip",
+        "sha256": "aa058b0773504144b73ed2c8067eb4606f4cd58425ff3a9549e9fe4a48eaf2d3"
+      },
+      "checksumsSHA256": "c760495c949b422ed017cb8164d46f1aaaf4dcda9aef04c69946becf226e171f",
+      "manifestSHA256": "501df2623b50600385cd37f3190efb9d211cf7d54af0573744c8595ac7828713",
+      "path": "regions/south-coast-track/android",
+      "validationSHA256": "f724bf42669138feed5a34755c654ce1edb50414533a5c66ea1337a64b2a972e"
+    },
+    "ios": {
+      "checksumsSHA256": "1db45b43445eb6697722b4e9a6a0b72c95163341ca04315f8ad60df79883ee57",
+      "manifestSHA256": "cc25676accbd963a10042aeb9d86fbf9460ed47d6fa4c5ba0fedf5b7cb9e7565",
+      "path": "regions/south-coast-track/ios",
+      "validationSHA256": "168c7df9f316d0d3463605afb6ecfdc093340b06b6073e0c4f57577d2b975e8a"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "south-coast-track",
+  "styleSHA256": "78f158ced590e96f08ae10d73348a3360075fd7dab363a76dce7b8c04040953a",
+  "terrainLockSHA256": "23c2f54a98ce726336067dce4682d2bb677ea659d6f736baebb7c7670929093b",
+  "validation": "validation.json"
+}

@@ -31,6 +31,9 @@ ROUTE_LINKS = {
     'sunshine-coast-trail': 'https://sunshinecoasttrail.com/',
     'chilkoot-trail': 'https://www.nps.gov/klgo/planyourvisit/planning-your-hike.htm',
     'camino-del-mayab': 'https://caminodelmayab.com/',
+    'south-coast-track': 'https://parks.tas.gov.au/explore-our-parks/southwest-national-park/south-coast-track',
+    'travessia-petropolis-teresopolis': 'https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/mata-atlantica/lista-de-ucs/parna-da-serra-dos-orgaos/guia-do-visitante/guia-do-visitante-1/o-que-fazer/travessia-petropolis-teresopolis',
+    'fish-river-canyon-trail': 'https://www.nwr.com.na/activities/',
 }
 
 FAMILY_LINKS = {
@@ -38,6 +41,8 @@ FAMILY_LINKS = {
     'superior-hiking-trail': 'https://superiorhiking.org/thru-hiking/',
     'international-appalachian-trail': 'https://iat-sia.org/the-trail/',
     'jirisan-dulle-gil': 'https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=4011&headwordCd=47&headwordGroupCd=22&pageIndex=1',
+    'benton-mackaye-trail': 'https://bmta.org/discover-the-trail/',
+    'mountains-to-sea-trail': 'https://mountainstoseatrail.org/the-trail/map/',
     'national-blue-trail': 'https://www.kektura.hu/okt-szakaszok',
     'snp-trail': 'https://www.cestahrdinov.sk/cesta-hrdinov-snp/',
     'kom-emine': 'https://www.era-ewv-ferp.org/e-paths/e3/e3-in-bulgaria/',
@@ -1006,6 +1011,45 @@ SECTION_DETAILS.update({
     'via-dinarica-white-3-dinara-prenj': 'From the Dinara borderlands, the route enters Bosnia and Herzegovina through karst poljes, river valleys and high ridges, eventually reaching the austere limestone massifs around Prenj.',
     'via-dinarica-white-4-prenj-sutjeska': 'Prenj’s rocky uplands give way to the deep Neretva country and a succession of Bosnian mountain groups before the trail reaches the forests and peaks of Sutjeska.',
     'via-dinarica-white-5-sutjeska-prokletije': 'The southern section crosses from Sutjeska towards Montenegro’s Durmitor, Tara canyon and high limestone plateaux, finishing among the sharper ridges and glacial valleys of Prokletije.',
+})
+
+# The 2026-12-21 worldwide wave retains the fuller route-first narrative used
+# by the established long-distance sets rather than describing map mechanics.
+ROUTE_CONTEXTS.update({
+    'south-coast-track': 'Tasmania’s South Coast Track makes a remote wilderness crossing between Melaleuca and Cockle Creek. The route moves through buttongrass plains, rainforest, coastal heath and long ocean beaches beneath the rugged ranges of Southwest National Park, with few signs of settlement between its air-accessed western end and the road at Cockle Creek.',
+    'travessia-petropolis-teresopolis': 'The Travessia Petrópolis–Teresópolis crosses the high granite spine of Serra dos Órgãos National Park. From the Petrópolis side it climbs through Atlantic Forest to open campos de altitude, follows exposed ridges and rock formations around Açu and Pedra do Sino, then descends towards the Teresópolis park entrance.',
+    'fish-river-canyon-trail': 'The Fish River Canyon Trail follows the river floor through one of southern Africa’s great arid landscapes, from the descent west of Hobas to Ai-Ais. Canyon walls, boulder fields, river bends and hot-spring country define a journey with no ordinary resupply and very limited possibilities for leaving the gorge.',
+    'benton-mackaye-trail': 'The Benton MacKaye Trail follows a quieter line through the southern Appalachians from Springer Mountain to Big Creek. High forest ridges, the Cohutta and Big Frog wildernesses, the Ocoee and Hiwassee rivers, Tellico country, Fontana Lake and Great Smoky Mountains National Park give the route a sustained backcountry character.',
+    'mountains-to-sea-trail': 'North Carolina’s Mountains-to-Sea Trail links Kuwohi in the Great Smoky Mountains with Jockey’s Ridge on the Outer Banks. Its current hiking route crosses the Blue Ridge, Piedmont river and reservoir country, the agricultural coastal plain, longleaf-pine landscapes, Croatan forest and barrier islands in a single west-to-east journey.',
+})
+
+ROUTE_DETAILS.update({
+    'south-coast-track': 'New River Lagoon, Prion Beach, the Ironbound Range and South Cape Range provide the principal changes of scene. Unbridged creeks and rivers, deep mud, rapidly changing weather and the boat crossing at New River make the low elevations no indication of an easy walk.',
+    'travessia-petropolis-teresopolis': 'Castelos do Açu, Morro do Marco, Vale da Luva, Pedra do Sino and the steep descent through montane forest create a compact but demanding traverse. Cloud, rain and exposed scrambling terrain can change conditions quickly on the high ridge.',
+    'fish-river-canyon-trail': 'Sulphur Springs, broad gravel reaches, narrow bends and the final approach to Ai-Ais punctuate several days of travel beside or across the Fish River. Heat, water availability and river level determine whether the trail can operate safely in a given season.',
+    'benton-mackaye-trail': 'The route shares Springer Mountain country with the Appalachian Trail before turning towards Blue Ridge, the Georgia–Tennessee border and the Ocoee. North of the Tellico River it climbs through the Unicoi and Joyce Kilmer–Slickrock country, crosses Fontana Dam and makes a long passage through the Smokies.',
+    'mountains-to-sea-trail': 'The Blue Ridge Parkway and its surrounding high country dominate the western chapters. Pilot Mountain, Hanging Rock, the Eno and Falls Lake lead into greenways and road links across the Piedmont; farther east, Carolina bays, game lands, the Neusiok Trail and ferry-linked Outer Banks provide a very different finish.',
+})
+
+SECTION_CONTEXTS.update({
+    'benton-mackaye-trail': 'White diamond blazes mark a backcountry route of forest paths, wilderness trail and a small amount of road walking through the southern Appalachians.',
+    'mountains-to-sea-trail': 'This part of the current MST combines completed footpath with necessary road links while North Carolina’s state trail continues to develop.',
+})
+
+SECTION_NOTES.update({
+    'benton-mackaye-trail': 'Check current BMTA and land-manager conditions; dogs are not allowed in Great Smoky Mountains National Park.',
+    'mountains-to-sea-trail': 'Check the Friends of the Mountains-to-Sea Trail’s live updates before walking.',
+})
+
+SECTION_DETAILS.update({
+    'benton-mackaye-trail-1-springer-tellico-river': 'From Springer Mountain the route crosses Georgia’s Blue Ridge and the Cohutta Wilderness, enters Tennessee near Big Frog Mountain and reaches the Ocoee and Hiwassee river country before finishing beside the Tellico River.',
+    'benton-mackaye-trail-2-tellico-river-big-creek': 'North of the Tellico River, high forest and bald country lead through the Unicoi Mountains to Fontana Dam. The route then traverses the remote southern and eastern Great Smoky Mountains by Lakeshore, Deep Creek, Balsam Mountain and Mount Sterling country to Big Creek.',
+    'mountains-to-sea-trail-1-kuwohi-black-mountain': 'Segments 1–3 leave Kuwohi through Great Smoky Mountains National Park, cross the Balsams and follow long stretches of Blue Ridge Parkway high country past Pisgah landscapes and Asheville to Black Mountain Campground.',
+    'mountains-to-sea-trail-2-black-mountain-pilot-mountain': 'Segments 4–6 cross the Black Mountains and Linville country, continue through the High Country around Boone and Stone Mountain, then descend through the Elkin Valley to Pilot Mountain State Park.',
+    'mountains-to-sea-trail-3-pilot-mountain-eno-river': 'Segments 7–9 connect Pilot Mountain and Hanging Rock, then follow watershed trails, rail corridors and rural links through the northern Piedmont towards Greensboro, Hillsborough and Eno River State Park.',
+    'mountains-to-sea-trail-4-eno-river-suggs-mill-pond': 'Segments 10–12 follow the Eno and Falls Lake, use the Neuse River greenway system and continue through farming country around Smithfield, Bentonville and Roseboro to Suggs Mill Pond Game Land.',
+    'mountains-to-sea-trail-5-suggs-mill-pond-stella': 'Segments 13–15 cross Carolina bay and longleaf-pine landscapes through Bladen Lakes, Moores Creek and Holly Shelter before reaching Jacksonville and the Onslow Bight on the way to Stella.',
+    'mountains-to-sea-trail-6-stella-jockeys-ridge': 'Segments 16–18 use the Croatan National Forest and Neusiok Trail, reach the coast at Cedar Island, then continue by ferry-linked barrier islands through Ocracoke and Hatteras to Jockey’s Ridge.',
 })
 
 GENERIC_DESTINATIONS = {'island', 'start', 'finish', 'centre', 'center'}

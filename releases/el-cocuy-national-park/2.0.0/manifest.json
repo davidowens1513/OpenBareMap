@@ -1,0 +1,107 @@
+{
+  "acceptance": "Automated checks only; see validation and visual-review records for actual reviewed scope.",
+  "coverage": "El Cocuy National Park and its authorised western high-mountain access routes, including Ritacuba, Laguna Grande de la Sierra and P\u00falpito del Diablo. Capacity, registration and insurance rules apply; glacier entry, camping inside the protected area and a complete circuit of the range are prohibited.",
+  "datasets": {
+    "basemap": {
+      "bytes": 5574656,
+      "path": "releases/el-cocuy-national-park/2.0.0/maps/basemap.mbtiles",
+      "sha256": "1aee9cce0c37fbb638a4e79c9f3dbcb6d71a6128f84506910b4c64d8b3c96418",
+      "validation": {
+        "empty_tile_count": 8,
+        "logical_tiles_sha256": "00bb9f2222f719061d8bca2d1f79c0fa65e8c26462f7ed94aab7229ed54a8025",
+        "tile_count": 2274
+      }
+    },
+    "grid": {
+      "bytes": 897024,
+      "path": "releases/el-cocuy-national-park/2.0.0/maps/grid.mbtiles",
+      "sha256": "e6ee95394b35826125f850639f94d20d5d03b452fc51fefe4616a2a891bae8e9",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "52b06ff185a8a9d8e4e346c38cff7aaec6f5a7e390095b21c1e64e803411d02f",
+        "tile_count": 2298
+      }
+    },
+    "hillshade": {
+      "bytes": 8249344,
+      "path": "releases/el-cocuy-national-park/2.0.0/maps/hillshade.mbtiles",
+      "sha256": "7e1581ef4af400f0868e5daac7dd4c11be66d037478b0d4f23af03f74f5b48a8",
+      "validation": {
+        "empty_tile_count": 0,
+        "logical_tiles_sha256": "5e2a6b369cbb5ee3fa19b66efc2d266df75adaed0fde47d87ccc5e069ddd300c",
+        "tile_count": 165
+      }
+    },
+    "topography": {
+      "bytes": 78467072,
+      "path": "releases/el-cocuy-national-park/2.0.0/maps/topography-context.mbtiles",
+      "sha256": "5eb9d1c6891aff5032437d1799de81233b4567e182fe4112a8d8de6e59f11870",
+      "validation": {
+        "empty_tile_count": 40278,
+        "logical_tiles_sha256": "2f393abe7c34a949feb514155220cd0ac2e9d8c792c67626ae283f88accfce11",
+        "tile_count": 45342
+      }
+    }
+  },
+  "garmin": {
+    "bytes": 22249472,
+    "path": "regions/el-cocuy-national-park/garmin/dist/OpenBareMap-El-Cocuy-National-Park.img",
+    "sha256": "ba40e6da88ca050a4eb751f25ba4e8a5be6be87570fa2cc2be27e5ff0ad5877a"
+  },
+  "geometryReport": {
+    "path": "build/el-cocuy-national-park-geometry/geometry-report.json",
+    "sha256": "064ad3775eb2c624b2a834fadccad29a16d8bb13b27066b68084729a5e6de677"
+  },
+  "hostAppsModified": false,
+  "mapVersion": "2.0.0",
+  "osm": {
+    "bytes": 5879011,
+    "operation": "Complete-feature bbox extraction with nested relation references",
+    "path": "data/regions/el-cocuy-national-park/colombia-261220.osm.clipped.osm.pbf",
+    "replicationTimestamp": "2026-12-20T21:21:20Z",
+    "sha256": "d36ced1aa92ac191c0aa7f231c67a75aac14082a526d60f5f6052eb8d54b089f",
+    "snapshot_date": "2026-12-20",
+    "url": "https://download.geofabrik.de/south-america/colombia/colombia-261220.osm.pbf"
+  },
+  "packages": {
+    "android": {
+      "archive": {
+        "bytes": 101807859,
+        "path": "regions/el-cocuy-national-park/android/OpenBareMap-Android.zip",
+        "sha256": "51897740f3abda048b6e5cfc0994544d3d03ffeaa4cf4a59010150937c0591d1"
+      },
+      "checksumsSHA256": "ae6e531ce0a9238f75a1921f51879b28580fbf127a989c82660fb204a7b0b227",
+      "manifestSHA256": "364d3782b22e75c2562aabb2298492337031ee04ed3cf4de3a099b92d64b7843",
+      "path": "regions/el-cocuy-national-park/android",
+      "validationSHA256": "15203db9d9c9e842d3a54e5579d6a2790f0da49f05e33b949ad733677268baea"
+    },
+    "ios": {
+      "checksumsSHA256": "0915a4afc8f481634bc7ae7a9de669db0e2148674f43e1387fb51eab11c7d866",
+      "manifestSHA256": "66e382025a258a6f5a9855860e3555597755a0be0abf96a7d8b27e5f1e51410d",
+      "path": "regions/el-cocuy-national-park/ios",
+      "validationSHA256": "1fac99244a48ba42decfaedb9caa895f248bb51c03e4a011320c96c1a75ccd35"
+    }
+  },
+  "pythonRuntime": {
+    "packages": {
+      "Pillow": "12.3.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "idna": "3.20",
+      "numpy": "2.5.4",
+      "osmium": "4.3.2",
+      "pmtiles": "3.8.1",
+      "pyproj": "3.8.0",
+      "requests": "2.34.2",
+      "shapely": "2.2.0",
+      "urllib3": "2.8.0"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "requirementsSHA256": "7cca86eddafdc48921dd384cbb9ccac9ca634eb487b2221c60b3718f6dffcb44"
+  },
+  "region": "el-cocuy-national-park",
+  "styleSHA256": "47cd02543f27a2d001381bea4214b4d16a13caf768553a239de884de375a6648",
+  "terrainLockSHA256": "f259f1e01a2b48e05813d8a431196de2febd06fd6145ff3562c6eaaad44bf380",
+  "validation": "validation.json"
+}
